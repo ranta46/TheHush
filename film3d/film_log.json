@@ -745,5 +745,23 @@
   "finished": "2026-11-28 15:50 JST (render done 12:32; 26 s vertical 1080x1920, loop)",
   "duration": 26.0,
   "posted": "2026-11-28 20:33 JST (vertical short, 7 networks)"
+ },
+ {
+  "film_no": 30,
+  "folder": "films/film25",
+  "title": "Two Green Lights",
+  "date_made": "2026-11-29",
+  "frames": 624,
+  "status": "rendering",
+  "vertical": true,
+  "pattern": "P4 the rule (loop)",
+  "hook": "Green means go. Count the lights.",
+  "clever_move": "Rook keeps the rule (red = stop) and waits at the red signal on the marsh line; when two green lights come on high up he sees they are the Hush's eyes and breaks the rule for the passengers: full steam right past it.",
+  "places": [
+   "the marsh line with pools, reeds and dead trees",
+   "the old red signal"
+  ],
+  "render_started": "2026-11-29 10:44 JST (720x1280 vertical, ~4.1 s/frame + rest, done ~11:45-12:00 JST)",
+  "encode_note": "VERTICAL: blender_encode.py sets 1280x720 - after encode() setup set ENC scene to 720x1280 before rendering raw.mp4; post3d.py then takes the vertical path"
  }
 ]
