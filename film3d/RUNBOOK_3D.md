@@ -105,6 +105,9 @@ hook wording style, first-frame look, length, loop vs cliffhanger. Double down o
 for 2 weeks. Write the change under "Current rules" with the date.
 
 ## Current rules (auto-updated)
+- 2026-11-29 (lever = first frame): first 48 h numbers of the vertical era = no hit (Film 18 cut TikTok 217 / IG 139, IG avg watch 5.6-8.9 s). Frame 0 must be the Hush's FACE, BIG:
+  cuts: shot 1 uses vcut.py per-shot zoom (seg [a, b, {"x":..,"y":..,"s":480}]) on the face; PC vertical films: shot 1 = the Hush's lit face filling >= 1/2 of the frame height
+  (close-up, not a wide shot), hook text above it. Judge on IG avg watch + TikTok 48 h of the next 3 shorts; keep if better than 5.6-8.9 s / 28-217.
 - 2026-11-28: subtitle lines must fit the centre 720 px of a 1280 frame (about 38 characters max, split longer lines into two shots) so every shot can be used in vertical cuts. Vertical (9:16) films from the PC are preferred over horizontal ones.
 - 2026-11-27 (owner's order, big change): VIRAL FORMAT replaces horizontal films. The older entries below were tests on
   108 s horizontal films; keep only what still fits a vertical short (hook wording = a new threat line from this film's

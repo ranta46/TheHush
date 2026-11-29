@@ -1,5 +1,18 @@
 # Gloamrun 3D films: insights (newest first)
 
+## 2026-11-29 (tonight 20:33 = Film 30 Two Green Lights, PC vertical loop, 7 networks; tomorrow 12:33 = Film 28 The Fog Sea cut "It's in the fog. It's bending down." 7 networks + full 16:9 Film 28 on YouTube video / Facebook at 12:43)
+| Short | age | TikTok views / likes | IG views / avg watch |
+|---|---|---|---|
+| vcut Film 18 (11-27 20:33) | 48 h | 217 / 9 | 139 / 8.9 s |
+| vcut Film 16 (11-28 12:33) | 32 h | 105 / 3 | 122 / 5.6 s |
+| Film 29 PC vertical (11-28 20:33) | 24 h | 28 / 1 | 125 / 8.1 s |
+| ref: Film 27 16:9 108 s (11-26) | 72 h | 201 / 15 | 116 / 20.7 s |
+YouTube subs 53 (flat). YouTube Shorts have no YTVP rows in Metricool (only the 16:9 Film 27 shows), so YouTube Shorts views cannot be read here.
+- First 48 h result (Film 18 cut): TikTok 217 / IG 139 = the same free test pool as the old horizontal films. No hit, nothing broke out. IG avg watch on the vertical shorts is 5.6-8.9 s (of 23-28 s) - people leave in the first few seconds, so the FIRST FRAME is the bottleneck.
+- In the cuts the picture is only a 1080 px square in the middle with dark bars; the Hush in shot 1 is mid-size. Film 29 (full-screen PC vertical) is no better on IG (8.1 s), so framing alone isn't the answer; the face must be BIG and close at frame 0.
+- LEVER (first-frame look, one change): shot 1 of every vertical cut is now a zoomed crop (480 px -> 1080, 1.5x) on the Hush's face, so its face fills the square at frame 0 under the hook text. vcut.py got per-shot crop/zoom (seg 3rd item {"x","y","s"}). First used on the Film 28 cut (11-30 12:33). PC films: open on the Hush face filling >= 1/2 of the frame height. Judge on IG avg watch + TikTok views at 48 h of the next 3 shorts vs 5.6-8.9 s / 28-217.
+- Ops: ranta-videos clone in this container was detached again; pushing with `git push origin HEAD:main` worked. raw sha URLs took ~1 min to go 200 after the push.
+
 ## 2026-11-28 (tonight 20:33 = Film 29 Not a Hill, first PC-made vertical film, 7 networks; tomorrow 12:33 = Film 17 The Sky Lanterns cut "It stands under a thousand lights.", 7 networks)
 | Short | YT | TikTok | IG |
 |---|---|---|---|

@@ -4,7 +4,7 @@ cut.json: {"segs": [[t0,t1], ...]   seconds in the 16:9 video, in play order (20
            "hook": "4-7 easy words, the scariest fact",   shown big on top for the first 3.2 s
            "ask": "the question that keeps people watching",  shown on top after the hook
            "end": "Part 2? Follow.",                         shown on top for the last 2.5 s
-           "x": 0.5}   horizontal centre of the square crop (0..1) - keep the Hush's face inside
+           "x": 0.5}   (a seg may add a 3rd item {"x":..,"y":..,"s":480} = per-shot crop/zoom) horizontal centre of the square crop (0..1) - keep the Hush's face inside
 Layout: square 720x720 crop of the film (its own subtitles stay readable) scaled to 1080x1080 in the middle,
 big white text with dark outline above it, "GLOAMRUN" small below. Hard cuts, original sound.
 """
@@ -30,14 +30,18 @@ def main():
     src, cfg, out = sys.argv[1], json.load(open(sys.argv[2])), sys.argv[3]
     tmp = tempfile.mkdtemp(); parts = []
     cx = float(cfg.get("x", 0.5)); x = int(max(0, min(1280 - 720, 1280 * cx - 360)))
-    for i, (a, b) in enumerate(cfg["segs"]):
+    segs = [sg[:2] for sg in cfg["segs"]]
+    for i, sg in enumerate(cfg["segs"]):
+        a, b = sg[0], sg[1]; o = sg[2] if len(sg) > 2 else {}   # optional per-shot {"x":0..1,"y":0..1,"s":crop px <=720} (zoom, e.g. first shot face)
+        cs = int(o.get("s", 720)); xs = int(max(0, min(1280 - cs, 1280 * float(o.get("x", cx)) - cs / 2)))
+        ys = int(max(0, min(720 - cs, 720 * float(o.get("y", 0.5)) - cs / 2))) if cs < 720 else 0
         p = os.path.join(tmp, f"s{i}.mp4"); parts.append(p)
         run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(a), "-t", str(b - a), "-i", src,
-             "-vf", f"crop=720:720:{x}:0,scale={SQ}:{SQ}:flags=lanczos,pad={W}:{H}:0:{Y0}:color=0x07080f,setsar=1,fps=30",
+             "-vf", f"crop={cs}:{cs}:{xs}:{ys},scale={SQ}:{SQ}:flags=lanczos,pad={W}:{H}:0:{Y0}:color=0x07080f,setsar=1,fps=30",
              "-af", "aresample=48000", "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-c:a", "aac", "-b:a", "192k", p])
     lst = os.path.join(tmp, "l.txt"); open(lst, "w").write("".join(f"file '{p}'\n" for p in parts))
     body = os.path.join(tmp, "body.mp4"); run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", body])
-    dur = sum(b - a for a, b in cfg["segs"])
+    dur = sum(b - a for a, b in segs)
     text_png(os.path.join(tmp, "hook.png"), split2(cfg["hook"]), 104, 110)
     text_png(os.path.join(tmp, "ask.png"), split2(cfg.get("ask", "Would you stay still?")), 84, 130, (255, 226, 140))
     text_png(os.path.join(tmp, "end.png"), split2(cfg.get("end", "Part 2? Follow.")), 96, 120, (255, 226, 140))

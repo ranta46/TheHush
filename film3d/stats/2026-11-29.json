@@ -1,0 +1,13 @@
+{"taken":"2026-11-29 20:25 JST","youtube_subscribers":53,
+ "note":"Metricool YTVP (videos published in range 11-26..11-29) returns only Film 27 (16:9). None of the vertical Shorts have a YouTube row - Shorts are not listed by this metric.",
+ "youtube":[{"title":"No flash. It's right beside us. | Gloamrun Film 27: The Storm","published":"2026-11-26 20:33","views":5,"avg_view_s":33,"likes":0,"comments":1,"shares":0}],
+ "tiktok":[
+  {"short":"Film 29 Not a Hill (PC vertical)","published":"2026-11-28 20:33","age_h":24,"views":28,"likes":1,"comments":0,"shares":0},
+  {"short":"vcut Film 16 The Falls","published":"2026-11-28 12:33","age_h":32,"views":105,"likes":3,"comments":0,"shares":0},
+  {"short":"vcut Film 18 The Wheat Sea","published":"2026-11-27 20:33","age_h":48,"views":217,"likes":9,"comments":0,"shares":0},
+  {"short":"Film 27 The Storm (16:9 108 s)","published":"2026-11-26 20:33","age_h":72,"views":201,"likes":15,"comments":0,"shares":0}],
+ "instagram":[
+  {"short":"Film 29 Not a Hill (PC vertical)","age_h":24,"views":125,"likes":1,"reach":95,"comments":0,"avg_watch_s":8.1},
+  {"short":"vcut Film 16 The Falls","age_h":32,"views":122,"likes":0,"reach":107,"comments":0,"avg_watch_s":5.6},
+  {"short":"vcut Film 18 The Wheat Sea","age_h":48,"views":139,"likes":3,"reach":111,"comments":0,"avg_watch_s":8.9},
+  {"short":"Film 27 The Storm (16:9 108 s)","age_h":72,"views":116,"likes":1,"reach":104,"comments":0,"avg_watch_s":20.7}]}
