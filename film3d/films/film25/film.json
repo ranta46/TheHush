@@ -1,0 +1,20 @@
+{"film_no": 30, "title": "Two Green Lights", "pattern": "P4 the rule", "loop": true,
+ "hook": "Green means go. Count the lights.",
+ "ask": "How many green lights do you see?",
+ "question": "Would you wait at the red light, or run it?",
+ "synopsis": "The last train waits at a red signal on the marsh line. Red means stop, green means go. Then two green lights come on, high up in the dark.",
+ "poster_t": 1.0,
+ "lines": [
+  [0.5, 2.9, "Red light. We stop and wait."],
+  [6.8, 9.0, "Green means go. That's the rule."],
+  [9.8, 12.0, "Green! ...Wait. Two green lights?"],
+  [13.8, 16.0, "That's not a signal! Full steam!"],
+  [19.4, 21.6, "...Don't look up. Keep rolling."],
+  [22.7, 24.7, "...The next signal is red too."]
+ ],
+ "gate": {
+  "premise": "The train waits at a red signal for green; the two green lights that come on are the Hush's eyes.",
+  "pattern": "P4 the rule (last PC film P1, last vcuts P5/P6) - the rule is tested, Rook breaks it for the passengers",
+  "frame0": "The Hush stands huge right behind a red signal, mask lit, filling the middle of the phone screen; Rook's hat and the red engine below; hook 'Green means go. Count the lights.'",
+  "comment_moment": "Two green lights at 9.7 s (people count the lights / 'it was there the whole time'), and the loop: the next signal has it too"
+ }}

@@ -264,11 +264,11 @@ def cam(name, start_s, loc, look, lens=28, parent=None, world_look=False, free=F
     m = sc.timeline_markers.new(name, frame=F(start_s)); m.camera = c; return c
 A_LOC, A_LOOK, A_LENS = (-3.4, 1.6, 2.3), (HX0 - 8, HY + 4, 11.0), 22               # money shot: Rook + red signal below, the Hush lit above
 cam("Cam_01", 0, A_LOC, A_LOOK, A_LENS, T, world_look=True)
-cam("Cam_02", 3.2, (0, 30, 8), (22, -6, 9), 18)                                     # side wide: we wait at the red signal, the lamps near it die
+cam("Cam_02", 3.2, (-10, 12, 4), (18, -5, 9), 18)                                     # side wide: we wait at the red signal, the lamps near it die
 cam("Cam_03", 6.4, (2.4, -1.9, 1.3), (0.6, 0, 1.35), 30, T)                         # Rook: green means go
 cam("Cam_04", 9.2, (-1.6, 1.0, 2.0), "H_Mask", 30, T)                              # over Rook: two green lights come on
 cam("Cam_05", 13.2, (-6.0, 4.0, 0.8), "H_Mask", 16, T)                             # low behind-left: it bends down over the engine
-cam("Cam_06", 16.0, (100, 22, 9), (62, -6, 10), 18)                                # front: full steam past it, it strides after us
+cam("Cam_06", 16.0, (80, 12, 4), (50, -4, 8), 20)                                # front: full steam past it, it strides after us
 cam("Cam_07", 18.8, (-4.2, 2.2, 0.7), "H_Mask", 14, T)                             # low at the last car: it is over us
 cam("Cam_08", 22.4, (2.4, -1.9, 1.3), (0.6, 0, 1.35), 30, T)                        # Rook: the next signal is red too
 cam("Cam_09", LOOP, A_LOC, (HX1 - 8, A_LOOK[1], A_LOOK[2]), A_LENS, T, world_look=True)   # = Cam_01 (the loop)
