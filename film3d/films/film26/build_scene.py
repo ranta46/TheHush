@@ -75,8 +75,8 @@ def light(name, typ, energy, col, loc, parent=None, size=1.0, shadow=False):
 HL = light("T_HeadBeam", "SPOT", 900, (1, 0.85, 0.6), (5.1, 0, 0.9), T); HL.rotation_euler = (0, math.radians(90 + 6), 0)
 O["Fill"].parent = T; O["Fill"].location = (1.6, -2.4, 2.4); O["Fill"].data.energy = 45
 SIGL = light("T_SignalGlow", "POINT", 4, (1, 0.08, 0.04), (0.7, -0.5, 1.7), T)
-FACE = light("T_FaceFill", "POINT", 22, (1, 0.8, 0.6), (0.5, -0.6, 1.9), T)          # warm fill on Rook's face (he faces you)
-GLOW = light("T_HushGlow", "POINT", 25, (0.45, 1.0, 0.6), (-1.4, 0, 2.2), T)          # its green light on your back
+FACE = light("T_FaceFill", "SPOT", 60, (1, 0.8, 0.6), (-0.2, -0.5, 2.0), T); FACE.rotation_euler = (math.radians(75), 0, math.radians(-70))          # warm fill on Rook's face (he faces you)
+GLOW = light("T_HushGlow", "POINT", 25, (0.3, 1.0, 0.5), (-0.9, 0, 2.0), T)          # its green light on your back
 R = O["Rook"]; R.location = (1.5, 0, 0.62); R.rotation_euler = (0, 0, math.radians(-90))   # Rook faces the passenger (-x)
 SIGL.location = (1.3, -0.15, 1.65)
 HP = empty("R_HeadPivot", (0, -0.02, 0.98), R)
@@ -121,7 +121,7 @@ pboxes("S_Rails", railM, [(((X0 + X1) / 2, sd * 0.53, 0.03), (X1 - X0, 0.08, 0.0
 pboxes("S_Ties", tie, [((x, 0, -0.02), (0.25, 1.4, 0.06), 0) for x in axis(X0, X1, 2.0)])
 birchM = newM("S_Birch", (0.78, 0.77, 0.72), rough=0.85); markM = newM("S_BirchMark", (0.03, 0.03, 0.03), rough=1)
 leafM = newM("S_BirchLeaf", (0.55, 0.38, 0.08), rough=1)
-CLEAR = [(36, 66, -18, -3)]                                                      # the wide shot's view
+CLEAR = [(34, 62, -20, -3)]                                                      # the wide shot's view
 bm = bmesh.new(); bmm = bmesh.new(); bml = bmesh.new(); nT = 0
 for i in range(1500):
     x = rr.uniform(-110, 330); y = rr.choice((-1, 1)) * (3.6 + rr.expovariate(1 / 14.0))
@@ -202,7 +202,7 @@ gk = [(0, 60), (9.4, 60), (11.5, 110), (12.5, 160), (14.0, 160), (15.0, 90), (20
 for t, e in gk: gm.default_value = e; gm.keyframe_insert("default_value", frame=F(t))
 se = M("H_Signal").node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]
 for t, e in ((0, 60), (100, 60)): se.default_value = e; se.keyframe_insert("default_value", frame=F(t))
-for t, e in ((0, 25), (9.4, 25), (11.5, 160), (12.6, 320), (13.9, 320), (15.5, 40), (18.0, 0), (23.6, 0), (24.6, 25), (26.0, 25)):
+for t, e in ((0, 25), (9.4, 25), (11.5, 500), (12.6, 900), (13.9, 900), (15.5, 60), (18.0, 0), (23.6, 0), (24.6, 25), (26.0, 25)):
     GLOW.data.energy = e; GLOW.data.keyframe_insert("energy", frame=F(t))
 # Rook: faces you all film (head 0 = toward you). Small looks past your shoulder at it, then back to you.
 for t, rz_ in ((0, 0), (3.0, 0), (5.9, 0), (6.2, 18), (6.9, 18), (7.2, 0), (9.4, 0), (11.0, -14), (12.4, -14), (12.6, 0),
@@ -237,9 +237,9 @@ def cam(name, start_s, loc, look, lens=28, parent=None, world_look=False, free=F
 EYE = (-0.4, 0.0, 1.05); ROOKF = (1.5, 0, 1.3)
 cam("Cam_01", 0, EYE, "H_Mask", 28, T)                                            # YOU look back: its face right behind the car
 cam("Cam_02", 3.0, EYE, ROOKF, 20, T)                                             # you look at Rook: look at me
-cam("Cam_03", 6.4, (54, -13, 2.8), (40, 0, 5.0), 18)                             # wide in the birches: it walks bent behind the train
+cam("Cam_03", 6.4, (50, -14, 2.2), (42, 0, 4.0), 20)                             # wide in the birches: it walks bent behind the train
 cam("Cam_04", 9.4, (-0.3, 0.05, 1.1), (1.5, 0, 1.5), 28, T)                    # Rook close: its green light on your back
-cam("Cam_05", 12.4, (1.3, -3.4, 0.5), "H_Mask", 18, T)                             # low outside: it leans in right over your seat (sting)
+cam("Cam_05", 12.4, (3.4, -2.4, 0.7), "H_Mask", 18, T)                             # low outside: it leans in right over your seat (sting)
 cam("Cam_06", 14.0, (-0.45, 0.0, 1.2), (2.5, 0, 1.4), 18, T)                       # you: Rook, the engine, trunks flying by
 cam("Cam_07", 17.4, (2.6, 2.4, 2.6), "H_Mask", 26, T)                              # from the front: it falls back among the trunks
 cam("Cam_08", 20.6, EYE, ROOKF, 22, T)                                            # Rook: I think it's gone. Look now.
