@@ -238,7 +238,7 @@ def cam(name, start_s, loc, look, lens=28, parent=None, world_look=False, free=F
 EYE = (-0.4, 0.0, 1.05); ROOKF = (1.5, 0, 1.3)
 cam("Cam_01", 0, EYE, "H_Mask", 28, T)                                            # YOU look back: its face right behind the car
 cam("Cam_02", 3.0, EYE, ROOKF, 20, T)                                             # you look at Rook: look at me
-cam("Cam_03", 6.4, (-3.0, -10.0, 2.2), (-3.4, 0, 3.6), 13, T)                             # wide in the birches: it walks bent behind the train
+cam("Cam_03", 6.4, (9.0, -2.6, 2.4), (-4.0, 0, 2.6), 24, T)                             # from ahead: the train in front, it walks bent right behind us in the birches
 cam("Cam_04", 9.4, (-0.3, 0.05, 1.1), (1.5, 0, 1.5), 28, T)                    # Rook close: its green light on your back
 cam("Cam_05", 12.4, (3.4, -2.4, 0.7), "H_Mask", 18, T)                             # low outside: it leans in right over your seat (sting)
 cam("Cam_06", 14.0, (-0.45, 0.0, 1.2), (2.5, 0, 1.4), 18, T)                       # you: Rook, the engine, trunks flying by
