@@ -1,0 +1,20 @@
+{"film_no": 31, "title": "Don't Turn Around", "pattern": "P3 POV", "loop": true,
+ "hook": "Don't turn around. It's right behind.",
+ "ask": "Would you turn around?",
+ "question": "Would you turn around, or keep your eyes on Rook?",
+ "synopsis": "You ride the last car through the white birch woods. Rook says one thing: don't turn around. It remembers faces.",
+ "poster_t": 1.0,
+ "lines": [
+  [0.5, 2.9, "...Don't turn around."],
+  [3.4, 5.8, "Look at me. Only at me."],
+  [6.8, 9.0, "It remembers faces. Hide yours."],
+  [9.8, 12.0, "...Its light is on your back."],
+  [14.4, 16.6, "Hold the bar! Eyes on me!"],
+  [21.0, 23.2, "...I think it's gone. Look now."]
+ ],
+ "gate": {
+  "premise": "You are the passenger; the Hush is right behind you, Rook tells you not to turn around, and when you finally do, it is there.",
+  "pattern": "P3 POV (never used yet; last PC films P1 then P4, last cut P5/P6) - the camera is your eyes, Rook talks to you",
+  "frame0": "Your eyes, looking back from the open car: the Hush's lit bone mask fills over half the phone screen, green eyes, finger at its mouth, white birches behind; hook 'Don't turn around. It's right behind.'",
+  "comment_moment": "The turn at 23.6 s ('I think it's gone') straight into its face again = loop; people answer 'would you turn around?'"
+ }}
