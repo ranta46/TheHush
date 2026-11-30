@@ -1,0 +1,20 @@
+{"film_no": 32, "title": "The Stone Field", "pattern": "P2 spot it", "loop": true,
+ "hook": "One stone has a face. Find it.",
+ "ask": "Can you find it?",
+ "question": "Did you find it before it moved, or after?",
+ "synopsis": "The last train creeps past a field of pale stones. One of them is not a stone. Rook says: look for the finger.",
+ "poster_t": 1.0,
+ "lines": [
+  [0.4, 2.4, "...It's hiding in the stones."],
+  [5.6, 8.0, "One of these stones is a face."],
+  [10.6, 12.8, "...Look for the finger."],
+  [15.9, 17.9, "That one! Full steam!"],
+  [18.6, 20.8, "Hold the bar! Don't look back!"],
+  [22.0, 24.4, "...Gone. Back in the stones."]
+ ],
+ "gate": {
+  "premise": "The Hush hides as one more pale stone in a stone field; you have to find it before it stands up.",
+  "pattern": "P2 SPOT IT (never used yet; last PC films P1, P4, P3) - frame 0 is its lit face (current rule), then it goes dark among the stones",
+  "frame0": "Its lit bone mask fills over half the phone screen, finger at its mouth, black hood; hook 'One stone has a face. Find it.'",
+  "comment_moment": "The wide stone-field shot with 'Can you find it?' (people post the second they found it), its eyes opening at 15.8 s, and the loop into the next field"
+ }}
