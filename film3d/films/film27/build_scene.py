@@ -124,13 +124,14 @@ stoneM = newM("S_PaleStone", (0.62, 0.62, 0.58), rough=0.85)
 HXA, HXB, HY = 60.0, 262.0, -14.0                                   # where it hides (field A), and again at the loop (field B)
 def field(tag, cx, seed):
     r = random.Random(seed); bm = bmesh.new(); n = 0
-    spots = [(cx - 3.1, HY - 0.4, 1.35, 1.25), (cx + 3.2, HY + 0.3, 1.3, 1.4)]   # two stones beside its face (the close-up)
+    spots = [(cx - 2.5, HY + 1.2, 1.1, 1.35), (cx + 2.6, HY + 0.9, 1.15, 1.3)]   # two stones beside its face (the close-up)
     tries = 0
     while len(spots) < 95 and tries < 4000:
         tries += 1
         x = cx + r.uniform(-24, 30); y = r.uniform(-40, -5.5); rad = r.uniform(0.9, 1.7); hf = r.uniform(1.1, 1.6)
-        if abs(x - cx) < 2.8 and -17.5 < y < -10.5: continue            # its own place
-        if abs(x - cx) < 2.4 and y > -10.5: continue                     # the close-up camera
+        if abs(x - cx) < 3.2 and -17.5 < y < -10.5: continue            # its own place
+        if abs(x - cx) < 2.6 and y > -10.5: continue
+        if HXA - 16 < x < HXA - 6 and y > -9.0 and cx == HXA: continue          # the reveal camera                     # the close-up camera
         if any((x - a) ** 2 + (y - b) ** 2 < (rad + c + 0.3) ** 2 for a, b, c, d in spots): continue
         spots.append((x, y, rad, hf))
     for x, y, rad, hf in spots:
@@ -240,15 +241,15 @@ def cam(name, start_s, loc, look, lens=28, parent=None, world_look=False, free=F
     k = c.constraints.new("TRACK_TO"); k.target = tgt; k.track_axis = "TRACK_NEGATIVE_Z"; k.up_axis = "UP_Y"
     m = sc.timeline_markers.new(name, frame=F(start_s)); m.camera = c; return c
 def closeup(cx):                                                     # the money shot: its lit mask, low and close, stones on both sides
-    return (cx + 0.5, HY + 6.6, gh(cx, HY + 6.6) + 1.7), (cx, HY, gh(cx, HY) + 2.5)
+    return (cx + 0.5, HY + 7.5, gh(cx, HY + 7.5) + 1.7), (cx, HY, gh(cx, HY) + 2.5)
 RK_LOC, RK_LOOK = (2.4, -1.9, 1.3), (0.6, 0, 1.35)
 a, b = closeup(HXA); cam("Cam_01", 0, a, b, 30, free=True)                    # its face among the stones (frame 0)
 cam("Cam_02", 2.6, RK_LOC, RK_LOOK, 30, T)                                    # Rook peers at the field: slow now
 cam("Cam_03", 4.4, (HXA - 24, 8.0, 9.0), (HXA + 3, -17, 0.5), 26)             # WIDE: the stone field (Can you find it?)
-C4 = cam("Cam_04", 10.0, (HXA - 13, -3.0, 3.4), (HXA + 3, -17, 1.6), 30)     # slow push along the stones: look for the finger
-C4.keyframe_insert("location", frame=F(10.0)); C4.location = (HXA - 7, -5.0, 3.0); C4.keyframe_insert("location", frame=F(13.6)); lin(C4)
+C4 = cam("Cam_04", 10.0, (HXA - 14, -1.0, 5.5), (HXA + 1, -15, 2.0), 30)     # slow push along the stones: look for the finger
+C4.keyframe_insert("location", frame=F(10.0)); C4.location = (HXA - 8, -2.0, 4.6); C4.keyframe_insert("location", frame=F(13.6)); lin(C4)
 cam("Cam_05", 13.6, (2.0, -1.6, 1.25), (0.6, 0, 1.4), 34, T)                 # Rook close: he sees it (silence, heartbeat)
-cam("Cam_06", 15.6, (HXA - 10, -3.5, 1.4), "H_Mask", 20)                     # its eyes open, it STANDS UP out of the stones (sting)
+cam("Cam_06", 15.6, (HXA - 11, -2.0, 2.6), "H_Mask", 20)                     # its eyes open, it STANDS UP out of the stones (sting)
 cam("Cam_07", 18.0, (-4.0, 2.2, 0.8), "H_Mask", 14, T)                        # low at the last car: it strides after us
 cam("Cam_08", 21.6, RK_LOC, RK_LOOK, 30, T)                                   # Rook: gone. back in the stones.
 a, b = closeup(HXB); cam("Cam_09", LOOP, a, b, 30, free=True)                 # = Cam_01 (the loop)
