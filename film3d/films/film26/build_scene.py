@@ -75,7 +75,8 @@ def light(name, typ, energy, col, loc, parent=None, size=1.0, shadow=False):
 HL = light("T_HeadBeam", "SPOT", 900, (1, 0.85, 0.6), (5.1, 0, 0.9), T); HL.rotation_euler = (0, math.radians(90 + 6), 0)
 O["Fill"].parent = T; O["Fill"].location = (1.6, -2.4, 2.4); O["Fill"].data.energy = 45
 SIGL = light("T_SignalGlow", "POINT", 4, (1, 0.08, 0.04), (0.7, -0.5, 1.7), T)
-FACE = light("T_FaceFill", "SPOT", 60, (1, 0.8, 0.6), (-0.2, -0.5, 2.0), T); FACE.rotation_euler = (math.radians(75), 0, math.radians(-70))          # warm fill on Rook's face (he faces you)
+FACE = light("T_FaceFill", "SPOT", 60, (1, 0.8, 0.6), (-0.2, -0.5, 2.0), T); FACE.data.spot_size = math.radians(35)
+ck = FACE.constraints.new("TRACK_TO"); ck.target = O["R_Head"]; ck.track_axis = "TRACK_NEGATIVE_Z"; ck.up_axis = "UP_Y"          # warm fill on Rook's face (he faces you)
 GLOW = light("T_HushGlow", "POINT", 25, (0.3, 1.0, 0.5), (-0.9, 0, 2.0), T)          # its green light on your back
 R = O["Rook"]; R.location = (1.5, 0, 0.62); R.rotation_euler = (0, 0, math.radians(-90))   # Rook faces the passenger (-x)
 SIGL.location = (1.3, -0.15, 1.65)
