@@ -243,7 +243,7 @@ cam("Cam_05", 12.4, (1.3, -3.4, 0.5), "H_Mask", 18, T)                          
 cam("Cam_06", 14.0, (-0.45, 0.0, 1.2), (2.5, 0, 1.4), 18, T)                       # you: Rook, the engine, trunks flying by
 cam("Cam_07", 17.4, (2.6, 2.4, 2.6), "H_Mask", 26, T)                              # from the front: it falls back among the trunks
 cam("Cam_08", 20.6, EYE, ROOKF, 22, T)                                            # Rook: I think it's gone. Look now.
-C9 = cam("Cam_09", 23.6, EYE, None, 24, T)                                        # you turn around (over the left shoulder)
+C9 = cam("Cam_09", 23.6, EYE, None, 28, T)                                        # you turn around (over the left shoulder)
 cam("Cam_10", LOOP, EYE, "H_Mask", 28, T)                                         # = Cam_01 (the loop)
 sc.frame_set(F(23.6)); eye0 = T.matrix_world @ Vector(EYE); e0 = ((T.matrix_world @ Vector(ROOKF)) - eye0).to_track_quat("-Z", "Y").to_euler()
 sc.frame_set(F(LOOP)); eye1 = T.matrix_world @ Vector(EYE); e1 = (O["H_Mask"].matrix_world.translation - eye1).to_track_quat("-Z", "Y").to_euler()
