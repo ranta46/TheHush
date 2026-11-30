@@ -1,5 +1,21 @@
 # Gloamrun 3D films: insights (newest first)
 
+## 2026-11-30 (tonight 20:33 = Film 31 Don't Turn Around, PC vertical P3 POV loop, 7 networks; tomorrow 12:33 = Film 11 The Cliff Lift cut "It's right below the lift.", 7 networks)
+| Short | age | TikTok views / likes | IG views / reach / avg watch |
+|---|---|---|---|
+| Film 30 Two Green Lights (PC vertical, P4 + count ask) | 24 h | 24 / 1 | **1,565 / 1,014 / 15.5 s** |
+| vcut Film 17 (face cliffhanger) | 32 h | 115 / 4 | 144 / - / 9.9 s |
+| Film 29 Not a Hill (PC vertical, P1) | 48 h | 255 / 7 | 128 / - / 8.5 s |
+| vcut Film 16 (wrong safe place) | 56 h | 189 / 8 | 123 / - / 5.5 s |
+| vcut Film 18 (close call) | 72 h | 217 / 9 | 139 / - / 8.9 s |
+YouTube subs 55 (+2, first move in 4+ weeks). YouTube Shorts views are still not readable in Metricool.
+- LEAD: Film 30 on Instagram = 1,565 views in 24 h, 11x every other vertical short (123-144), avg watch 15.5 s of 26 s (others 5.5-9.9 s). Instagram pushed it past the test pool. Not a hit yet (5,000), but the first breakout.
+- What is different about Film 30: (1) the ask is a COUNT / FIND task ("How many green lights do you see?") - it gives the viewer a job, so they watch to the end and rewatch; (2) it is a full-screen PC vertical loop. Film 29 was also a PC vertical loop and stayed at 128, so the task-ask is the likely cause.
+- TikTok is still in the test pool for every short (24-255). TikTok and IG disagree on Film 30 - TikTok day 1 is always low; recheck at 48 h.
+- LEVER (ask style, one change): every short's "ask" (the line on top after the hook) is now a viewer TASK - count, find or spot something ("How many eyes do you see?", "Find its face.", "Watch the lamp on the left."), never a yes/no question ("Will it look up?"). PC films: build the task into the picture (something to count or find, answered at the loop point). Double down on the lead: Film 32 The Stone Field (P2 "One stone has a face. Find it.") already fits; the next new PC film after 32 = "Two Green Lights Part 2" (P7, same marsh signal, a third green light). Judge on IG views/avg watch at 48 h of the next 3 shorts vs 123-144 / 5.5-9.9 s.
+- Note: tomorrow's Film 11 cut was made before this review with ask "Will it look up?" (yes/no) - it is the control for the task-ask test.
+- Ops: ranta-videos clone was detached again; `git push origin HEAD:main` worked, sha raw URL 200 after ~20 s.
+
 ## 2026-11-29 (tonight 20:33 = Film 30 Two Green Lights, PC vertical loop, 7 networks; tomorrow 12:33 = Film 28 The Fog Sea cut "It's in the fog. It's bending down." 7 networks + full 16:9 Film 28 on YouTube video / Facebook at 12:43)
 | Short | age | TikTok views / likes | IG views / avg watch |
 |---|---|---|---|

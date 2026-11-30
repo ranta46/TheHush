@@ -105,6 +105,7 @@ hook wording style, first-frame look, length, loop vs cliffhanger. Double down o
 for 2 weeks. Write the change under "Current rules" with the date.
 
 ## Current rules (auto-updated)
+- 2026-11-30 (lever = ask style; first breakout): Film 30 Two Green Lights (ask "How many green lights do you see?") got IG 1,565 views / avg 15.5 s in 24 h vs 123-144 / 5.5-9.9 s for every other short. From now on "ask" = a viewer TASK (count / find / spot / watch something), never a yes/no question. PC films: put the countable or findable thing in the picture and pay it off at the loop point. Double down within 2 days: after Film 32 (P2 find the face) the next PC film is "Two Green Lights Part 2" (P7: same red signal on the marsh line, now THREE green lights, ask "Count them again."). Posting runs: vertical cuts of Film 30-like footage allowed. Judge on IG 48 h of the next 3 shorts.
 - 2026-11-29 (lever = first frame): first 48 h numbers of the vertical era = no hit (Film 18 cut TikTok 217 / IG 139, IG avg watch 5.6-8.9 s). Frame 0 must be the Hush's FACE, BIG:
   cuts: shot 1 uses vcut.py per-shot zoom (seg [a, b, {"x":..,"y":..,"s":480}]) on the face; PC vertical films: shot 1 = the Hush's lit face filling >= 1/2 of the frame height
   (close-up, not a wide shot), hook text above it. Judge on IG avg watch + TikTok 48 h of the next 3 shorts; keep if better than 5.6-8.9 s / 28-217.
