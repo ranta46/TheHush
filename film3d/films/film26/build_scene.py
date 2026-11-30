@@ -75,10 +75,10 @@ def light(name, typ, energy, col, loc, parent=None, size=1.0, shadow=False):
 HL = light("T_HeadBeam", "SPOT", 900, (1, 0.85, 0.6), (5.1, 0, 0.9), T); HL.rotation_euler = (0, math.radians(90 + 6), 0)
 O["Fill"].parent = T; O["Fill"].location = (1.6, -2.4, 2.4); O["Fill"].data.energy = 45
 SIGL = light("T_SignalGlow", "POINT", 4, (1, 0.08, 0.04), (0.7, -0.5, 1.7), T)
-FACE = light("T_FaceFill", "POINT", 22, (1, 0.8, 0.6), (0.2, -0.6, 1.9), T)          # warm fill on Rook's face (he faces you)
+FACE = light("T_FaceFill", "POINT", 22, (1, 0.8, 0.6), (0.5, -0.6, 1.9), T)          # warm fill on Rook's face (he faces you)
 GLOW = light("T_HushGlow", "POINT", 25, (0.45, 1.0, 0.6), (-1.4, 0, 2.2), T)          # its green light on your back
-R = O["Rook"]; R.location = (1.15, 0, 0.62); R.rotation_euler = (0, 0, math.radians(-90))   # Rook faces the passenger (-x)
-SIGL.location = (0.95, -0.15, 1.65)
+R = O["Rook"]; R.location = (1.5, 0, 0.62); R.rotation_euler = (0, 0, math.radians(-90))   # Rook faces the passenger (-x)
+SIGL.location = (1.3, -0.15, 1.65)
 HP = empty("R_HeadPivot", (0, -0.02, 0.98), R)
 for n in ("R_Head", "R_Beak", "R_EyeL", "R_PupL", "R_EyeR", "R_Ring", "R_Hat", "R_Band", "R_Brim", "R_Badge"):
     o = O[n]; o.parent = HP; o.location = o.location - Vector((0, -0.02, 0.98))
@@ -134,7 +134,7 @@ for i in range(1500):
         zz = rr.uniform(0.6, hh * 0.6); g = bmesh.ops.create_cube(bmm, size=1.0)["verts"]
         bmesh.ops.scale(bmm, vec=(r0 * 2.05, r0 * 2.05, rr.uniform(0.05, 0.14)), verts=g)
         bmesh.ops.translate(bmm, vec=(x + tx * 0 + ty * zz, y - tx * zz, z0 + zz), verts=g)
-    if rr.random() < 0.55 and abs(y) > 5:                                       # a few last yellow leaves high up
+    if False:                                       # a few last yellow leaves high up
         g = bmesh.ops.create_icosphere(bml, subdivisions=1, radius=rr.uniform(1.2, 2.2))["verts"]
         bmesh.ops.scale(bml, vec=(1, 1, 0.6), verts=g); bmesh.ops.translate(bml, vec=(x, y, z0 + hh * rr.uniform(0.8, 0.95)), verts=g)
     nT += 1
@@ -150,9 +150,9 @@ def tpos(t): return Vector((ip(TK, t), 0, 0))
 LOOP = 24.8
 HS = 1.6; MZ = 9.0 * HS                                                         # mask height above the Hush origin
 # the Hush right behind the train: (t, dx from the train, y, mask height)
-HK = [(0, -7.5, 0, 4.6), (3.0, -7.5, 0, 4.6), (6.4, -9.0, -1.0, 6.2), (9.4, -8.0, 0, 5.0), (12.2, -6.5, 0, 4.4),
-      (12.6, -4.6, 0, 3.4), (13.9, -4.6, 0, 3.4), (15.0, -9.5, 0, 6.0), (16.5, -18, -1.0, 9.0), (18.0, -30, -1.5, 12.0),
-      (19.4, -42, -2.0, 14.4), (20.58, -50, -2.0, 14.4), (20.62, -7.5, 0, 4.6), (26.0, -7.5, 0, 4.6)]
+HK = [(0, -11, 0, 3.4), (3.0, -11, 0, 3.4), (6.4, -10.5, -1.0, 5.6), (9.4, -10, 0, 4.0), (12.2, -8.5, 0, 3.4),
+      (12.6, -6.0, 0, 2.8), (13.9, -6.0, 0, 2.8), (15.0, -9.5, 0, 6.0), (16.5, -18, -1.0, 9.0), (18.0, -30, -1.5, 12.0),
+      (19.4, -42, -2.0, 14.4), (20.58, -50, -2.0, 14.4), (20.62, -11, 0, 3.4), (26.0, -11, 0, 3.4)]
 def hx(t): return ip([(a, b) for a, b, c, d in HK], t) + ip(TK, t)
 RLAMP = []
 def lamp(tag, x, y, td, e=55):
@@ -173,7 +173,7 @@ try: MK.data.use_shadow = True; MK.data.angle = math.radians(0.6)
 except Exception: pass
 # ---------------- the Hush ----------------
 H = O["Hush"]; H.scale = (HS, HS, HS)
-mask_spot = light("T_MaskLight", "SPOT", 1600, (0.7, 0.85, 1.0), (0, 0, 0)); mask_spot.data.spot_size = math.radians(22)
+mask_spot = light("T_MaskLight", "SPOT", 700, (0.7, 0.85, 1.0), (0, 0, 0)); mask_spot.data.spot_size = math.radians(22)
 c = mask_spot.constraints.new("TRACK_TO"); c.target = O["H_Mask"]; c.track_axis = "TRACK_NEGATIVE_Z"; c.up_axis = "UP_Y"
 mask_spot.parent = H; mask_spot.location = (1.2, -5.0, 8.4)
 rim = light("T_HushRim", "SPOT", 6000, (0.55, 0.7, 1.0), (0, 0, 0)); rim.data.spot_size = math.radians(40)
@@ -198,7 +198,7 @@ for f in list(range(1, END + 1, 6)) + [F(20.58), F(20.62)]:
 lin(H)
 d1 = H.constraints.new("LOCKED_TRACK"); d1.target = HT; d1.track_axis = "TRACK_NEGATIVE_Y"; d1.lock_axis = "LOCK_Z"
 gm = M("H_Green").node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]
-gk = [(0, 120), (9.4, 120), (11.5, 200), (12.5, 240), (14.0, 240), (15.0, 140), (20.5, 140), (20.6, 120), (26.0, 120)]
+gk = [(0, 60), (9.4, 60), (11.5, 110), (12.5, 160), (14.0, 160), (15.0, 90), (20.5, 90), (20.6, 60), (26.0, 60)]
 for t, e in gk: gm.default_value = e; gm.keyframe_insert("default_value", frame=F(t))
 se = M("H_Signal").node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]
 for t, e in ((0, 60), (100, 60)): se.default_value = e; se.keyframe_insert("default_value", frame=F(t))
@@ -234,17 +234,17 @@ def cam(name, start_s, loc, look, lens=28, parent=None, world_look=False, free=F
         if parent and not world_look: tgt.parent = parent
     k = c.constraints.new("TRACK_TO"); k.target = tgt; k.track_axis = "TRACK_NEGATIVE_Z"; k.up_axis = "UP_Y"
     m = sc.timeline_markers.new(name, frame=F(start_s)); m.camera = c; return c
-EYE = (-0.25, 0.0, 1.05); ROOKF = (1.15, 0, 1.45)
-cam("Cam_01", 0, EYE, "H_Mask", 22, T)                                            # YOU look back: its face right behind the car
-cam("Cam_02", 3.0, EYE, ROOKF, 26, T)                                             # you look at Rook: look at me
+EYE = (-0.4, 0.0, 1.05); ROOKF = (1.5, 0, 1.3)
+cam("Cam_01", 0, EYE, "H_Mask", 28, T)                                            # YOU look back: its face right behind the car
+cam("Cam_02", 3.0, EYE, ROOKF, 20, T)                                             # you look at Rook: look at me
 cam("Cam_03", 6.4, (54, -13, 2.8), (40, 0, 5.0), 18)                             # wide in the birches: it walks bent behind the train
-cam("Cam_04", 9.4, (-0.15, 0.05, 1.08), (1.15, 0, 1.55), 32, T)                    # Rook close: its green light on your back
+cam("Cam_04", 9.4, (-0.3, 0.05, 1.1), (1.5, 0, 1.5), 28, T)                    # Rook close: its green light on your back
 cam("Cam_05", 12.4, (1.3, -3.4, 0.5), "H_Mask", 18, T)                             # low outside: it leans in right over your seat (sting)
-cam("Cam_06", 14.0, (-0.4, 0.0, 1.15), (2.5, 0, 1.4), 22, T)                       # you: Rook, the engine, trunks flying by
+cam("Cam_06", 14.0, (-0.45, 0.0, 1.2), (2.5, 0, 1.4), 18, T)                       # you: Rook, the engine, trunks flying by
 cam("Cam_07", 17.4, (2.6, 2.4, 2.6), "H_Mask", 26, T)                              # from the front: it falls back among the trunks
-cam("Cam_08", 20.6, EYE, ROOKF, 28, T)                                            # Rook: I think it's gone. Look now.
-C9 = cam("Cam_09", 23.6, EYE, None, 22, T)                                        # you turn around (over the left shoulder)
-cam("Cam_10", LOOP, EYE, "H_Mask", 22, T)                                         # = Cam_01 (the loop)
+cam("Cam_08", 20.6, EYE, ROOKF, 22, T)                                            # Rook: I think it's gone. Look now.
+C9 = cam("Cam_09", 23.6, EYE, None, 24, T)                                        # you turn around (over the left shoulder)
+cam("Cam_10", LOOP, EYE, "H_Mask", 28, T)                                         # = Cam_01 (the loop)
 sc.frame_set(F(23.6)); eye0 = T.matrix_world @ Vector(EYE); e0 = ((T.matrix_world @ Vector(ROOKF)) - eye0).to_track_quat("-Z", "Y").to_euler()
 sc.frame_set(F(LOOP)); eye1 = T.matrix_world @ Vector(EYE); e1 = (O["H_Mask"].matrix_world.translation - eye1).to_track_quat("-Z", "Y").to_euler()
 while e0.z > 0: e0.z -= 2 * math.pi
