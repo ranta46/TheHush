@@ -173,7 +173,7 @@ sigM = newM("S_SigBody", (0.03, 0.03, 0.035), rough=0.6)
 z0 = gh(SX0, SY)
 mk("S_SigPost0", cyl(0.09, 0.12, 6.0, 10), sigM, (SX0, SY, z0 + 3.0))
 mk("S_SigHead0", box(), sigM, (SX0, SY, z0 + 5.6), scl=(0.45, 0.35, 1.3))
-REDM = newM("L_SigRed0", (1, 0.06, 0.03), emit=14); mk("L_SigRed0", sph(0.17, 12, 8), REDM, (SX0 - 0.2, SY, z0 + 5.95))
+REDM = newM("L_SigRed0", (1, 0.06, 0.03), emit=14); REDM.node_tree.nodes["Principled BSDF"].inputs["Base Color"].default_value = (0.08, 0.005, 0.004, 1); mk("L_SigRed0", sph(0.17, 12, 8), REDM, (SX0 - 0.2, SY, z0 + 5.95))
 GRNM = newM("L_SigGreen0", (0.15, 1, 0.3), emit=14); mk("L_SigGreen0", sph(0.17, 12, 8), GRNM, (SX0 - 0.2, SY, z0 + 5.3))
 REDL = light("L_SigRedL0", "POINT", 40, (1, 0.08, 0.04), (SX0 - 0.6, SY, z0 + 5.9))
 GRNL = light("L_SigGreenL0", "POINT", 40, (0.2, 1, 0.35), (SX0 - 0.6, SY, z0 + 5.3))
@@ -285,9 +285,9 @@ cam("Cam_02", 3.0, (-8, 13, 3.5), (18, -6, 6), 18)                              
 cam("Cam_03", 6.4, (2.4, -1.9, 1.3), (0.6, 0, 1.35), 30, T)                         # Rook: green!
 cam("Cam_04", 9.4, (-1.8, 1.3, 2.0), (SX0 + 6, SY - 4, 7.4), 22, T, world_look=True)  # over Rook: the low green + two high green
 cam("Cam_05", 12.6, (2.0, -1.5, 1.1), (0.6, 0, 1.4), 38, T)                         # Rook close: signals don't blink
-cam("Cam_06", 15.3, tuple(MW + dv * 22.0), (MW.x, MW.y, MW.z - 2.0), 34, free=True)   # its face + the low green: it blinks
+cam("Cam_06", 15.3, tuple(MW + dv * 22.0), (MW.x, MW.y, MW.z - 3.6), 28, free=True)   # its face + the low green: it blinks
 cam("Cam_07", 16.3, (-6.0, 4.0, 0.8), "H_Mask", 16, T)                              # low behind-left: it bends down over the engine
-cam("Cam_08", 18.9, (96, 12, 4), (60, -4, 8), 20)                                  # front: full steam, it strides after us
+cam("Cam_08", 18.9, (62, 9, 3), (36, -5, 9), 20)                                  # front: full steam, it strides after us
 cam("Cam_09", 21.8, (-4.2, 2.2, 0.7), "H_Mask", 14, T)                             # low at the last car: it is over us
 cam("Cam_10", 23.6, (-3.0, 2.6, 0.9), "H_Mask", 34, T)                             # close up at its face: the third eye lights
 sc.camera = O["Cam_01"]
