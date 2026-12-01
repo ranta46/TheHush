@@ -233,7 +233,7 @@ for t, x, y, dz in HP_:
 d1 = H.constraints.new("LOCKED_TRACK"); d1.target = HT; d1.track_axis = "TRACK_NEGATIVE_Y"; d1.lock_axis = "LOCK_Z"
 # eyes: two pupils shut (scale z) while it hides, open = "two more green lights", blink once, stay open
 gm = M("H_Green").node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]
-for t, e in [(0, 6), (9.5, 6), (9.7, 14), (15.8, 14), (16.3, 16), (17.6, 16), (18.0, 10), (21.8, 10), (22.2, 13), (26.0, 13)]:
+for t, e in [(0, 6), (2.95, 6), (3.1, 0), (9.5, 0), (9.7, 14), (15.85, 14), (15.95, 0), (16.15, 0), (16.3, 16), (17.6, 16), (18.0, 10), (21.8, 10), (22.2, 13), (26.0, 13)]:
     gm.default_value = e; gm.keyframe_insert("default_value", frame=F(t))
 for n in ("H_Pupil-1", "H_Pupil1"):
     pu = O[n]; s0 = pu.scale[2]
@@ -285,11 +285,11 @@ cam("Cam_02", 3.0, (-8, 13, 3.5), (18, -6, 6), 18)                              
 cam("Cam_03", 6.4, (2.4, -1.9, 1.3), (0.6, 0, 1.35), 30, T)                         # Rook: green!
 cam("Cam_04", 9.4, (-1.8, 1.3, 2.0), (SX0 + 6, SY - 4, 7.4), 22, T, world_look=True)  # over Rook: the low green + two high green
 cam("Cam_05", 12.6, (2.0, -1.5, 1.1), (0.6, 0, 1.4), 38, T)                         # Rook close: signals don't blink
-cam("Cam_06", 15.3, tuple(MW + dv * 22.0), (MW.x, MW.y, MW.z - 3.6), 28, free=True)   # its face + the low green: it blinks
+cam("Cam_06", 15.3, tuple(MW + dv * 22.0 + Vector((0, 0, 2.5))), (MW.x, MW.y, MW.z - 3.6), 28, free=True)   # its face + the low green: it blinks
 cam("Cam_07", 16.3, (-6.0, 4.0, 0.8), "H_Mask", 16, T)                              # low behind-left: it bends down over the engine
 cam("Cam_08", 18.9, (62, 9, 3), (36, -5, 9), 20)                                  # front: full steam, it strides after us
 cam("Cam_09", 21.8, (-4.2, 2.2, 0.7), "H_Mask", 14, T)                             # low at the last car: it is over us
-cam("Cam_10", 23.6, (-3.0, 2.6, 0.9), "H_Mask", 34, T)                             # close up at its face: the third eye lights
+cam("Cam_10", 23.6, (-3.0, 2.6, 0.9), "H_Third", 24, T)                             # close up at its face: the third eye lights
 sc.camera = O["Cam_01"]
 sc.render.resolution_x = 720; sc.render.resolution_y = 1280; sc.render.resolution_percentage = 100
 sc.eevee.taa_render_samples = 24
