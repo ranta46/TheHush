@@ -1,5 +1,18 @@
 # Gloamrun 3D films: insights (newest first)
 
+## 2026-12-01 (tonight 20:33 = Film 32 The Stone Field, PC vertical P2 + FIND ask, 7 networks; tomorrow 12:33 = vcut Film 26 The Spiral "It's right below us. Don't move." + WATCH ask, 7 networks)
+| Short | age | TikTok views / likes | IG views / likes / avg watch |
+|---|---|---|---|
+| Film 30 Two Green Lights (P4 + COUNT ask) | 48 h | 227 / 7 | **1,668 / 23 / 16.0 s** |
+| Film 31 Don't Turn Around (P3, yes/no ask) | 24 h | 25 / 2 | 157 / 2 / 10.8 s |
+| vcut Film 28 Fog Sea (zoom face, yes/no ask) | 32 h | 135 / 6 | 128 / 1 / 6.6 s |
+3 pillars: Reach = followers 100 (YT 55 / TT 44 / IG 1, flat vs 12-01 baseline), 7 d views ~6,100 (TT 1,590 + IG reels 2,939 + YT rows 1,584, YT incomplete). Revenue = 0 yen (YPP 55/1,000 subs). Love ~21 (baseline 19): IG eng 1.2/100, TT 4.4/100, follows 0.45 per 1,000 views, ride page opens +1/day (18 total).
+- Film 30 is still the only short past the IG test pool (1,668 @48h, 16 s of 26 s watched); it gained only +103 on day 2, so IG stopped pushing it. Not a hit.
+- Shorts with a yes/no ask (Film 31, Film 28 cut, Film 11 cut) stay at 128-157 on IG. The task-ask test is now live: Film 32 (FIND), Film 33 (COUNT, Part 2 of Film 30, in stock for 12-02 20:33), vcut 26 (WATCH). Judge these 3 at 48 h vs 128-157 / 6.6-10.8 s.
+- Love gap: IG gives views but 0 follows (IG 1 follower). Profile conversion is a user-side fix (bio / profile pic / pinned reel) - reported.
+- No new lever this run (task-ask lever still under test). Monthly row 2026-11 already written today.
+- Stock: PC vertical shorts left after tonight = 1 (Film 33).
+
 ## 2026-11-30 (tonight 20:33 = Film 31 Don't Turn Around, PC vertical P3 POV loop, 7 networks; tomorrow 12:33 = Film 11 The Cliff Lift cut "It's right below the lift.", 7 networks)
 | Short | age | TikTok views / likes | IG views / reach / avg watch |
 |---|---|---|---|

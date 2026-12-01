@@ -369,6 +369,98 @@
     "bluesky": 447552999,
     "pinterest": 447553051
    }
+  },
+  {
+   "film_no": 32,
+   "date": "2026-12-01 20:33 JST",
+   "source": "PC vertical film (no cut)",
+   "video": "gloamrun/films/gloamrun_film32_9x16.mp4",
+   "cover": "gloamrun/shorts/gloamrun_vshort_film32_cover.jpg",
+   "length_s": 26.0,
+   "hook": "One stone has a face. Find it.",
+   "ask": "Can you find it?",
+   "question": "Did you find it before Rook did? Yes or no?",
+   "pattern": "P2 spot it (loop) + FIND task ask",
+   "video_commit": "c8d81f3b9788b9c9869d7892e240c79ec10e03e4",
+   "metricool_ids": {
+    "youtube": 449224084,
+    "tiktok": 449224147,
+    "instagram": 449224186,
+    "facebook": 449224225,
+    "threads": 449224275,
+    "bluesky": 449224319,
+    "pinterest": 449224371
+   }
+  },
+  {
+   "film_no": 26,
+   "date": "2026-12-02 12:33 JST",
+   "folder": "films/film21",
+   "video": "gloamrun/shorts/gloamrun_vshort_film26.mp4",
+   "cover": "gloamrun/shorts/gloamrun_vshort_film26_cover.jpg",
+   "cut": "film3d/films/film21/vcut26.json",
+   "segs": [
+    [
+     6.0,
+     8.0,
+     {
+      "x": 0.5,
+      "y": 0.4,
+      "s": 480
+     }
+    ],
+    [
+     11.0,
+     13.0
+    ],
+    [
+     16.0,
+     18.0
+    ],
+    [
+     32.0,
+     34.0
+    ],
+    [
+     42.0,
+     44.0
+    ],
+    [
+     49.0,
+     51.0
+    ],
+    [
+     51.0,
+     53.5
+    ],
+    [
+     54.0,
+     57.0
+    ],
+    [
+     60.0,
+     62.2
+    ],
+    [
+     64.0,
+     66.5
+    ]
+   ],
+   "length_s": 22.2,
+   "hook": "It's right below us. Don't move.",
+   "ask": "Watch its eyes.",
+   "question": "Would you stay still, or go full steam?",
+   "pattern": "P5 close call, cliffhanger (stone falls, it looks up) + WATCH task ask; zoomed face first shot; Rook close-up mid",
+   "video_commit": "63af527df2cd02f140be5091bad8bc1daafe59f4",
+   "metricool_ids": {
+    "youtube": 449228039,
+    "tiktok": 449228094,
+    "instagram": 449228124,
+    "facebook": 449228162,
+    "threads": 449228213,
+    "bluesky": 449228243,
+    "pinterest": 449228279
+   }
   }
  ]
 }

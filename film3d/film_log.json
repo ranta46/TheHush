@@ -799,7 +799,7 @@
   "title": "The Stone Field",
   "date_made": "2026-11-30",
   "frames": 624,
-  "status": "stock",
+  "status": "posted",
   "vertical": true,
   "pattern": "P2 spot it (loop)",
   "hook": "One stone has a face. Find it.",
@@ -813,7 +813,8 @@
   "poster": "gloamrun/films/gloamrun_film32_poster.jpg",
   "finished": "2026-12-01 10:50 JST (render done 17:14 11-30; 26 s vertical loop)",
   "duration": 26.0,
-  "video_commit": "c8d81f3b9788b9c9869d7892e240c79ec10e03e4"
+  "video_commit": "c8d81f3b9788b9c9869d7892e240c79ec10e03e4",
+  "posted": "2026-12-01 20:33 JST (vertical, 7 networks)"
  },
  {
   "film_no": 33,
