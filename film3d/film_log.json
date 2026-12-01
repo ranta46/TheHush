@@ -821,7 +821,7 @@
   "title": "Three Green Lights",
   "date_made": "2026-12-01",
   "frames": 624,
-  "status": "rendering",
+  "status": "stock",
   "vertical": true,
   "pattern": "P7 part 2 of Film 30 (cliffhanger)",
   "hook": "Part 2. Count the green lights.",
@@ -830,6 +830,11 @@
    "the marsh line, the next red signal after Film 30"
   ],
   "render_started": "2026-12-01 10:51 JST 720x1280 vertical (~7.6 s/frame + 1 s rest, done ~12:25-12:40 JST)",
-  "encode_note": "VERTICAL: blender_encode.py sets 1280x720 - set ENC scene to 720x1280 before rendering raw.mp4; post3d.py then takes the vertical path"
+  "encode_note": "VERTICAL: blender_encode.py sets 1280x720 - set ENC scene to 720x1280 before rendering raw.mp4; post3d.py then takes the vertical path",
+  "video": "gloamrun/films/gloamrun_film33_9x16.mp4",
+  "poster": "gloamrun/films/gloamrun_film33_poster.jpg",
+  "finished": "2026-12-01 15:45 JST (render done 12:19; raw.mp4 encoded 720x1280, pulled via Blender base64 (folder not connected), md5 ok; 26 s vertical 1080x1920, cliffhanger)",
+  "duration": 26.0,
+  "video_commit": "4ec7ccf6cad8cd19d44d5bf85d90efc50f8c80e0"
  }
 ]
