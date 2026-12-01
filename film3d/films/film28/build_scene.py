@@ -199,7 +199,7 @@ mask_spot.parent = H; mask_spot.location = (2.0, -14, 4.0)
 rim = light("T_HushRim", "SPOT", 7000, (0.55, 0.7, 1.0), (0, 0, 0)); rim.data.spot_size = math.radians(40)
 c = rim.constraints.new("TRACK_TO"); c.target = O["H_Mask"]; c.track_axis = "TRACK_NEGATIVE_Z"; c.up_axis = "UP_Y"
 rim.parent = H; rim.location = (-6, 10, 9)
-redrim = light("T_RedUnder", "POINT", 600, (1, 0.1, 0.05), (0, 0, 0)); redrim.parent = H; redrim.location = (0, -3.2, 5.2)   # the red signal light on its mask (from below)
+redrim = light("T_RedUnder", "POINT", 2500, (1, 0.1, 0.05), (0, 0, 0)); redrim.parent = H; redrim.location = (0, -2.6, 4.6)   # the red signal light on its mask (from below)
 HP_ = [(0, HX0, HY, DZ0), (15.9, HX0, HY, DZ0), (16.5, ip(TK, 16.5) + 9.0, -6.5, -9), (17.5, ip(TK, 17.5) + 6.0, -6.5, -9),
        (19.0, 20, -9, -3), (20.5, ip(TK, 20.5) - 26, -10, 0), (21.8, ip(TK, 21.8) - 13, -6, -8)]
 for t in (22.2, 22.6, 23.0, 23.4, 23.8, 24.2, 24.6, 25.0, 25.4, 25.8, 26.0):        # bent over the last car, stays with us
@@ -225,15 +225,15 @@ def keyemit(mat, lt, ks, le):
 for hm, lt, td in RLAMP:
     if td < 150: fade(hm, lt, td)
 keyemit(REDM, REDL, [(0, 14), (6.45, 14), (6.6, 0), (26, 0)], 40)                    # red goes out...
-keyemit(GRNM, GRNL, [(0, 0), (6.5, 0), (6.65, 14), (26, 14)], 40)                   # ...the low green comes on (the real signal)
+keyemit(GRNM, GRNL, [(0, 0), (6.5, 0), (6.65, 7), (26, 7)], 80)                   # ...the low green comes on (the real signal)
 rs = redrim.data
-for t, e in ((0, 600), (6.45, 600), (6.6, 0), (26, 0)): rs.energy = e; rs.keyframe_insert("energy", frame=F(t))
+for t, e in ((0, 2500), (6.45, 2500), (6.6, 0), (26, 0)): rs.energy = e; rs.keyframe_insert("energy", frame=F(t))
 for t, x, y, dz in HP_:
     key(H, "location", F(t), Vector((x, y, gh(x, y) + dz))); key(H, "scale", F(t), Vector((HS, HS, HS)))
 d1 = H.constraints.new("LOCKED_TRACK"); d1.target = HT; d1.track_axis = "TRACK_NEGATIVE_Y"; d1.lock_axis = "LOCK_Z"
 # eyes: two pupils shut (scale z) while it hides, open = "two more green lights", blink once, stay open
 gm = M("H_Green").node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]
-for t, e in [(0, 70), (9.5, 70), (9.7, 200), (15.8, 200), (16.3, 230), (17.6, 230), (18.0, 130), (21.8, 130), (22.2, 190), (26.0, 190)]:
+for t, e in [(0, 6), (9.5, 6), (9.7, 14), (15.8, 14), (16.3, 16), (17.6, 16), (18.0, 10), (21.8, 10), (22.2, 13), (26.0, 13)]:
     gm.default_value = e; gm.keyframe_insert("default_value", frame=F(t))
 for n in ("H_Pupil-1", "H_Pupil1"):
     pu = O[n]; s0 = pu.scale[2]
@@ -245,7 +245,7 @@ if g3.animation_data: g3.animation_data_clear()
 if g3.node_tree.animation_data: g3.node_tree.animation_data_clear()
 O["H_Third"].material_slots[0].material = g3
 g3e = g3.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]
-for t, e in [(0, 0), (24.5, 0), (24.75, 320), (26.0, 320)]:
+for t, e in [(0, 0), (24.5, 0), (24.75, 18), (26.0, 18)]:
     g3e.default_value = e; g3e.keyframe_insert("default_value", frame=F(t))
 se = M("H_Signal").node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]
 for t, e in ((0, 60), (100, 60)): se.default_value = e; se.keyframe_insert("default_value", frame=F(t))
@@ -283,7 +283,7 @@ C1 = MW + dv * 14.0                                                       # mone
 cam("Cam_01", 0, tuple(C1), (MW.x, MW.y, MW.z - 1.2), 38, free=True)
 cam("Cam_02", 3.0, (-8, 13, 3.5), (18, -6, 6), 18)                                    # side wide: we wait at the red signal, lamps near it die
 cam("Cam_03", 6.4, (2.4, -1.9, 1.3), (0.6, 0, 1.35), 30, T)                         # Rook: green!
-cam("Cam_04", 9.4, (-1.8, 1.2, 1.6), (SX0 + 6, SY - 4, 6.8), 24, T, world_look=True)  # over Rook: the low green + two high green
+cam("Cam_04", 9.4, (-1.8, 1.3, 2.0), (SX0 + 6, SY - 4, 7.4), 22, T, world_look=True)  # over Rook: the low green + two high green
 cam("Cam_05", 12.6, (2.0, -1.5, 1.1), (0.6, 0, 1.4), 38, T)                         # Rook close: signals don't blink
 cam("Cam_06", 15.3, tuple(MW + dv * 22.0), (MW.x, MW.y, MW.z - 2.0), 34, free=True)   # its face + the low green: it blinks
 cam("Cam_07", 16.3, (-6.0, 4.0, 0.8), "H_Mask", 16, T)                              # low behind-left: it bends down over the engine
