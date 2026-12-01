@@ -814,5 +814,22 @@
   "finished": "2026-12-01 10:50 JST (render done 17:14 11-30; 26 s vertical loop)",
   "duration": 26.0,
   "video_commit": "c8d81f3b9788b9c9869d7892e240c79ec10e03e4"
+ },
+ {
+  "film_no": 33,
+  "folder": "films/film28",
+  "title": "Three Green Lights",
+  "date_made": "2026-12-01",
+  "frames": 624,
+  "status": "rendering",
+  "vertical": true,
+  "pattern": "P7 part 2 of Film 30 (cliffhanger)",
+  "hook": "Part 2. Count the green lights.",
+  "clever_move": "Three green lights in the dark and only one is the signal; Rook says 'Signals don't blink', waits, the two high ones blink (its eyes) and he goes on the low one.",
+  "places": [
+   "the marsh line, the next red signal after Film 30"
+  ],
+  "render_started": "2026-12-01 10:51 JST 720x1280 vertical (~7.6 s/frame + 1 s rest, done ~12:25-12:40 JST)",
+  "encode_note": "VERTICAL: blender_encode.py sets 1280x720 - set ENC scene to 720x1280 before rendering raw.mp4; post3d.py then takes the vertical path"
  }
 ]

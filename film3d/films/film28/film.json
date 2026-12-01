@@ -1,0 +1,21 @@
+{"film_no": 33, "title": "Three Green Lights", "pattern": "P7 part 2", "loop": false, "part_of": 30,
+ "hook": "Part 2. Count the green lights.",
+ "hook_corner": "top",
+ "ask": "Count them again.",
+ "question": "Did you count three green lights, or four?",
+ "synopsis": "Part 2 of Two Green Lights. The next signal on the marsh line is red, and something is hiding behind it. Then the signal turns green, and two more green lights open up high.",
+ "poster_t": 1.0,
+ "lines": [
+  [0.3, 2.7, "...It's behind the red light again."],
+  [6.7, 8.9, "Green! The signal says go."],
+  [9.9, 12.1, "...Wait. Three green lights?"],
+  [12.8, 15.0, "Signals don't blink. Watch."],
+  [16.4, 18.4, "It blinked! The low one! Go!"],
+  [24.8, 25.9, "...Now count again."]
+ ],
+ "gate": {
+  "premise": "Rook waits for green; the signal turns green, but two more green lights open above it - Rook finds the real signal because signals don't blink.",
+  "pattern": "P7 PART 2 of Film 30 Two Green Lights (the review's double-down on the first breakout, ask = a counting task); last PC film was P2",
+  "frame0": "Its lit bone mask fills the phone screen, red signal light under it, finger at its mouth; hook 'Part 2. Count the green lights.'",
+  "comment_moment": "Three green lights at 9.7 s (people count), the blink at 15.9 s, and the last shot: its small third eye lights up green = a fourth light ('I counted four!')"
+ }}
