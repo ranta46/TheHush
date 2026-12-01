@@ -289,7 +289,7 @@ cam("Cam_06", 15.3, tuple(MW + dv * 22.0 + Vector((0, 0, 2.5))), (MW.x, MW.y, MW
 cam("Cam_07", 16.3, (-6.0, 4.0, 0.8), "H_Mask", 16, T)                              # low behind-left: it bends down over the engine
 cam("Cam_08", 18.9, (62, 9, 3), (36, -5, 9), 20)                                  # front: full steam, it strides after us
 cam("Cam_09", 21.8, (-4.2, 2.2, 0.7), "H_Mask", 14, T)                             # low at the last car: it is over us
-cam("Cam_10", 23.6, (-3.0, 2.6, 0.9), "H_Third", 24, T)                             # close up at its face: the third eye lights
+cam("Cam_10", 23.6, (-3.0, 2.6, 0.9), "H_Third", 36, T)                             # close up at its face: the third eye lights
 sc.camera = O["Cam_01"]
 sc.render.resolution_x = 720; sc.render.resolution_y = 1280; sc.render.resolution_percentage = 100
 sc.eevee.taa_render_samples = 24
