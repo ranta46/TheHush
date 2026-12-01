@@ -1,6 +1,6 @@
 # Gloamrun viral patterns - score board (newest results first)
 Hit = >= 5,000 views on one network within 7 days. Baseline (Nov 2026): vertical 2D Shorts 1,000-1,400 YT views; 3D 108 s films 10-160.
-YouTube Shorts views are NOT in Metricool's YTVP rows (only 16:9 videos) - YT column stays empty unless read elsewhere.
+YouTube Shorts views ARE in Metricool YTVP rows (YTVP06; checked 2026-12-01: vcut 18 = 1,106, vcut 16 = 554, vcut 17 = 331, Film 29 = 185). Fill the YT column.
 
 ## Per pattern (48 h, best network)
 | Pattern | Shorts | Median 48 h (TT / IG) | Best | Misses in a row (<1,000 everywhere) |

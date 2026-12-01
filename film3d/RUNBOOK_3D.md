@@ -96,6 +96,14 @@ allowed = cold open choice, story pace (when the Hush appears), shot length, lin
 choice, description text. Never change: canon, the approved 3D models, GPU safety, one film per day, posting time.
 One change at a time, keep it if numbers improve over the next 3 films, otherwise roll it back.
 
+## IP SCORECARD (from 2026-12-01, owner's order) - the core of every evaluation
+Read film3d/ip_scorecard.md. Every review judges the IP on 3 pillars: 1 REACH (followers/subscribers, views), 2 MONTHLY
+REVENUE (yen, all sources), 3 LOVE (how much people like Rook and the Hush: engagement per view, follow conversion,
+shares+saves, going further to the ride, rewatch). Pattern scores below serve these 3, not the other way round: when a
+pattern wins views but loses Love (low follows / shares), prefer the pattern that grows Love. PC run: write film.json
+"love_beat" = the moment meant to make people like the characters (Rook protecting the passengers, talking to the viewer,
+a small funny or warm beat, the Hush's finger at its mouth) - every short needs one, inside the fear.
+
 ## Review (from 2026-11-27, replaces the old hashtag-by-hashtag tests)
 Every posting run: Metricool views / avg watch / likes / comments / shares of every Gloamrun short on YouTube (YTVP), TikTok
 (TKPO) and Instagram reels, at 48 h and 7 d. Write film3d/patterns.md: per pattern the median 48 h views and best result,

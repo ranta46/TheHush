@@ -1,0 +1,43 @@
+# Gloamrun IP scorecard (owner's order 2026-12-01: these 3 pillars are the core of every evaluation)
+Every decision about the IP (which pattern, which character beat, what to post, what to stop) is judged on these 3 pillars,
+in this order of weight: 1 Reach (numbers), 2 Monthly revenue, 3 Love (how much people like Rook and the Hush).
+A short that gets views but no Love is a weak win; a short that grows Love on few views is worth repeating at scale.
+
+## How each pillar is measured (posting run, from Metricool; brand 7473995)
+1. REACH - followers/subscribers and views.
+   YouTube YTEV01 subs, YTEV02 views (Shorts ARE in YTVP rows: YTVP06 views per short) | TikTok TKEV07 followers,
+   TKPO07 views per post | Instagram IGEV01 followers, IGEV23 reels views | Facebook/Threads/Bluesky/Pinterest when rows exist.
+   Report: followers total (sum of networks) + change, views last 7 d / 28 d, best short.
+2. MONTHLY REVENUE - all money the IP brought in this calendar month, in yen, by source:
+   YouTube YTEV03 (0 until the Partner Program), TikTok, ride / VR events, crowdfunding, contest prizes, licensing.
+   Sources outside Metricool are written by hand in the "Revenue log" below (owner tells Claude; Claude never invents a number).
+   While revenue is 0, also track readiness: YouTube Partner Program needs 1,000 subs + 10M Shorts views in 90 days
+   (or 4,000 watch hours); a minor needs a parent/guardian to hold the AdSense account. TikTok Creator Rewards is 18+ only.
+3. LOVE - the invisible asset. Proxies (Metricool has no comment text, so no name-mention count):
+   a. Engagement per 100 views = (likes + comments + shares + saves) / views x 100, per network. Do NOT count our own
+      first comment (subtract 1 comment per post that had firstCommentText).
+   b. Follow conversion = new followers per 1,000 views (YouTube YTEV05-YTEV06, TikTok TKEV07 change, IG IGEV43-IGEV44).
+   c. Deep love = (shares + saves) per 1,000 views - people only share/save what they like enough to show someone.
+   d. Go further = ride page opens (TremenVR play_data "ride" page/open, daily file) per 1,000 views + TikTok profile views (TKEV09).
+   e. Rewatch = avg watch seconds / length (over 100 % = people loop it).
+   Love score (0-100, for trend only) = 25 x min(1, a/5) + 25 x min(1, b/5) + 20 x min(1, c/3) + 15 x min(1, d/3) + 15 x min(1, e).
+
+## When
+- Every posting run: one line in the report: "Reach / Revenue / Love" with the change since yesterday.
+- Every Sunday run: full table below for the week vs the week before, plus which character beats raised Love
+  (e.g. Rook speaking to the viewer, the Hush's face, the finger at its mouth) -> write it as a Current rule for the PC run.
+- 1st of every month: monthly row (all 3 pillars) + report to the owner with the trend and the 1 biggest lever.
+
+## Monthly
+| Month | Followers total (YT / TT / IG) | Views (YT, 28 d) | Revenue (yen) | Love score | Notes |
+|---|---|---|---|---|---|
+| 2026-11 | 100 (55 / 44 / 1) - from 75 on 11-01 (47 / 27 / 1) | ~9,000 (YT, 11-01..27 rows) | 0 (YT not monetized; no other source) | 19 (see baseline) | Switched to vertical viral shorts 11-27. IG: thousands of reel views but 1 follower = profile does not convert. |
+
+## Baseline 2026-12-01 (vertical shorts 11-27..11-30)
+- Reach: YT subs 55 (+8 in Nov, +2 since vertical), TikTok 44 (+17 in Nov), IG 1. YT Shorts views 1,106 / 554 / 331 / 185 (vcut 18, vcut 16, vcut 17, Film 29). Best IG: Film 30 1,565 in 24 h.
+- Revenue: 0 yen. YPP readiness: subs 55 / 1,000 (5.5 %).
+- Love: a) YT 0.4 likes per 100 views, TikTok ~3.5 per 100 views (likes 5-9 on 135-255 views); b) YT ~0.8 subs per 1,000 views; c) shares+saves ~1-2 per 1,000; d) ride opens - read from play_data; e) IG avg watch 5.5-15.5 s of 22-26 s (25-60 %). Love score ~19 / 100.
+
+## Revenue log (hand-written by the owner's word only)
+| Date | Source | Yen | Note |
+|---|---|---|---|
