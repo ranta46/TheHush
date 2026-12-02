@@ -185,7 +185,7 @@ c = rim.constraints.new("TRACK_TO"); c.target = O["H_Mask"]; c.track_axis = "TRA
 rim.parent = H; rim.location = (-6, 10, 9)
 warm = light("T_LampOnFace", "POINT", 1800, (1, 0.6, 0.3), (0, 0, 0)); warm.parent = H; warm.location = (1.2, 1.5, 9.6)   # bridge lamp light on its head
 def zb(mask_z): return mask_z - MASKH                                       # base z for a wanted mask height
-DCAM = Vector((-9.0, -10.0, 0)).normalized()                                 # shot 1: it faces this way (toward the camera)
+DCAM = Vector((-10.0, -5.5, 0)).normalized()                                 # shot 1: it faces this way (toward the camera)
 HP_ = [(0, 80, -9.0, zb(2.2)), (2.75, 80, -9.0, zb(2.2)), (3.6, 78, -9.5, zb(-11)),          # peeks over the bridge, sinks
        (15.9, 50, -11.0, zb(-11)), (16.3, 47, -11.0, zb(-8)), (16.9, 46, -10.0, zb(3.6)),     # rises beside the bridge (sting)
        (17.5, 46, -7.5, zb(3.0)), (18.2, 47, -7.5, zb(3.2)),                                   # leans in: the close call
@@ -252,9 +252,9 @@ def cam(name, start_s, loc, look, lens=28, parent=None, world_look=False, free=F
     m = sc.timeline_markers.new(name, frame=F(start_s)); m.camera = c; return c
 sc.frame_set(1); bpy.context.view_layer.update()
 MW = O["H_Mask"].matrix_world.translation.copy()
-C1 = MW + DCAM * 15.0 + Vector((0, 0, 2.2))
-cam("Cam_01", 0, tuple(C1), (MW.x, MW.y, MW.z - 1.6), 38, free=True)          # money shot: its face over the bridge edge, lamps behind
-cam("Cam_02", 3.0, (-30, 9.0, 7.0), (90, -3.0, -5.0), 24)                       # down the bridge: seven lamps, we roll on
+C1 = MW + DCAM * 26.0 + Vector((0, 0, 0.8))
+cam("Cam_01", 0, tuple(C1), (MW.x + 1.0, MW.y, MW.z - 1.4), 38, free=True)          # money shot: its face over the bridge edge, lamps behind
+cam("Cam_02", 3.0, (-38, 5.5, 6.5), (80, -3.0, -3.0), 24)                       # down the bridge: seven lamps, we roll on
 cam("Cam_03", 6.4, (-1.8, 0.9, 2.0), (140, -1.85, 2.5), 22, T, world_look=True)  # over Rook: the far lamps go out
 cam("Cam_04", 9.6, (2.4, -1.9, 1.3), (0.6, 0, 1.35), 30, T)                     # Rook: it wants us to stop
 cam("Cam_05", 13.4, (2.0, 1.6, 1.15), (0.6, 0, 1.4), 36, T)                     # Rook: moving lights don't go out. Go!
