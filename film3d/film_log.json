@@ -844,7 +844,7 @@
   "title": "The Lamp Bridge",
   "date_made": "2026-12-02",
   "frames": 624,
-  "status": "rendering",
+  "status": "stock",
   "vertical": true,
   "pattern": "P4 the rule + COUNT task",
   "hook": "Seven lamps. Count them with me.",
@@ -853,6 +853,11 @@
    "a high trestle bridge with seven lamps over a deep black gorge"
   ],
   "render_started": "2026-12-02 10:48 JST 720x1280 vertical (~7 s/frame + 1 s rest, done ~12:10-12:30 JST)",
-  "encode_note": "VERTICAL: blender_encode.py sets 1280x720 - set ENC scene to 720x1280 before rendering raw.mp4; post3d.py then takes the vertical path"
+  "encode_note": "VERTICAL: blender_encode.py sets 1280x720 - set ENC scene to 720x1280 before rendering raw.mp4; post3d.py then takes the vertical path",
+  "video": "gloamrun/films/gloamrun_film34_9x16.mp4",
+  "poster": "gloamrun/films/gloamrun_film34_poster.jpg",
+  "finished": "2026-12-02 15:45 JST (render done 12:23; raw.mp4 encoded 720x1280, pulled via Blender base64 (folder not connected), md5 ok; 26 s vertical 1080x1920)",
+  "duration": 26.0,
+  "video_commit": "d543ecebfa11dce9d73ec561b7139d6749a9dfaa"
  }
 ]
