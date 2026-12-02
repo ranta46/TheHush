@@ -185,7 +185,7 @@ c = rim.constraints.new("TRACK_TO"); c.target = O["H_Mask"]; c.track_axis = "TRA
 rim.parent = H; rim.location = (-6, 10, 9)
 warm = light("T_LampOnFace", "POINT", 1800, (1, 0.6, 0.3), (0, 0, 0)); warm.parent = H; warm.location = (1.2, 1.5, 9.6)   # bridge lamp light on its head
 def zb(mask_z): return mask_z - MASKH                                       # base z for a wanted mask height
-DCAM = Vector((-6.0, -11.0, 0)).normalized()                                 # shot 1: it faces this way (toward the camera)
+DCAM = Vector((-9.0, -10.0, 0)).normalized()                                 # shot 1: it faces this way (toward the camera)
 HP_ = [(0, 80, -9.0, zb(2.2)), (2.75, 80, -9.0, zb(2.2)), (3.6, 78, -9.5, zb(-11)),          # peeks over the bridge, sinks
        (15.9, 50, -11.0, zb(-11)), (16.3, 47, -11.0, zb(-8)), (16.9, 46, -10.0, zb(3.6)),     # rises beside the bridge (sting)
        (17.5, 46, -7.5, zb(3.0)), (18.2, 47, -7.5, zb(3.2)),                                   # leans in: the close call
@@ -212,8 +212,8 @@ for hm, lt, td in RLAMP:
     if td < 150: fade(hm, lt, td)
 def keyE(lt, ks):
     for t, e in ks: lt.data.energy = e; lt.data.keyframe_insert("energy", frame=F(t))
-keyE(warm, [(0, 1800), (2.7, 1800), (3.3, 0), (26, 0)])
-keyE(mask_spot, [(0, 9000), (3.0, 9000), (3.6, 0), (16.1, 0), (16.6, 9000), (26, 9000)])
+keyE(warm, [(0, 700), (2.7, 700), (3.3, 0), (26, 0)])
+keyE(mask_spot, [(0, 4500), (3.0, 4500), (3.6, 0), (16.1, 0), (16.6, 9000), (26, 9000)])
 keyE(rim, [(0, 7000), (3.0, 7000), (3.6, 0), (16.1, 0), (16.6, 7000), (26, 7000)])
 gm = M("H_Green").node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]
 for t, e in [(0, 9), (2.8, 9), (3.0, 0), (16.2, 0), (16.4, 16), (18.0, 16), (18.4, 11), (26.0, 11)]:
@@ -252,16 +252,16 @@ def cam(name, start_s, loc, look, lens=28, parent=None, world_look=False, free=F
     m = sc.timeline_markers.new(name, frame=F(start_s)); m.camera = c; return c
 sc.frame_set(1); bpy.context.view_layer.update()
 MW = O["H_Mask"].matrix_world.translation.copy()
-C1 = MW + DCAM * 12.0 + Vector((0, 0, 0.6))
-cam("Cam_01", 0, tuple(C1), (MW.x, MW.y, MW.z - 1.0), 38, free=True)          # money shot: its face over the bridge edge, lamps behind
-cam("Cam_02", 3.0, (-34, 3.5, 5.5), (95, -1.5, 0.5), 24)                       # down the bridge: seven lamps, we roll on
+C1 = MW + DCAM * 15.0 + Vector((0, 0, 2.2))
+cam("Cam_01", 0, tuple(C1), (MW.x, MW.y, MW.z - 1.6), 38, free=True)          # money shot: its face over the bridge edge, lamps behind
+cam("Cam_02", 3.0, (-30, 9.0, 7.0), (90, -3.0, -5.0), 24)                       # down the bridge: seven lamps, we roll on
 cam("Cam_03", 6.4, (-1.8, 0.9, 2.0), (140, -1.85, 2.5), 22, T, world_look=True)  # over Rook: the far lamps go out
 cam("Cam_04", 9.6, (2.4, -1.9, 1.3), (0.6, 0, 1.35), 30, T)                     # Rook: it wants us to stop
 cam("Cam_05", 13.4, (2.0, 1.6, 1.15), (0.6, 0, 1.4), 36, T)                     # Rook: moving lights don't go out. Go!
 cam("Cam_06", 16.3, (60, 2.4, 1.2), (45, -6, 3.0), 18, free=True)              # on the deck ahead: it rises beside the bridge (sting)
 cam("Cam_07", 18.9, (-6.0, 4.0, 0.8), "H_Mask", 16, T)                          # low behind-left: it strides after us
 cam("Cam_08", 21.8, (-4.2, 2.2, 0.7), "H_Mask", 14, T)                          # low at the last car: it is right behind
-cam("Cam_09", 24.0, (192, 5.5, 2.4), (150, -2.5, 3.2), 24)                      # past the bridge: dark bridge, its face, our lamp still on
+cam("Cam_09", 24.0, (186, 4.0, 2.2), (152, -3.0, 4.0), 30)                      # past the bridge: dark bridge, its face, our lamp still on
 sc.camera = O["Cam_01"]
 sc.render.resolution_x = 720; sc.render.resolution_y = 1280; sc.render.resolution_percentage = 100
 sc.eevee.taa_render_samples = 24
