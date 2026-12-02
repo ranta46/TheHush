@@ -822,7 +822,7 @@
   "title": "Three Green Lights",
   "date_made": "2026-12-01",
   "frames": 624,
-  "status": "stock",
+  "status": "posted",
   "vertical": true,
   "pattern": "P7 part 2 of Film 30 (cliffhanger)",
   "hook": "Part 2. Count the green lights.",
@@ -836,7 +836,8 @@
   "poster": "gloamrun/films/gloamrun_film33_poster.jpg",
   "finished": "2026-12-01 15:45 JST (render done 12:19; raw.mp4 encoded 720x1280, pulled via Blender base64 (folder not connected), md5 ok; 26 s vertical 1080x1920, cliffhanger)",
   "duration": 26.0,
-  "video_commit": "4ec7ccf6cad8cd19d44d5bf85d90efc50f8c80e0"
+  "video_commit": "4ec7ccf6cad8cd19d44d5bf85d90efc50f8c80e0",
+  "posted": "2026-12-02 20:33 JST (vertical, 7 networks)"
  },
  {
   "film_no": 34,

@@ -12,13 +12,16 @@ YouTube Shorts views ARE in Metricool YTVP rows (YTVP06; checked 2026-12-01: vcu
 | P5 face cliffhanger (cut) | Film 17 | (32 h) 115 / 144 | IG 144 | 1 (provisional) |
 | P5/P6 cliffhanger + ZOOMED face first shot (cut) | Film 28, Film 11 | - | - | - |
 | P3 POV, PC loop | Film 31 | - | - | - |
+YT Shorts 7-d views (12-02): vcut 18 1,161 / Film 30 1,165 / vcut 17 1,019 / Film 31 607 / vcut 16 597 / vcut 11 509 / vcut 28 406 / Film 29 345 - YouTube is now the biggest network (5.8k of 10.8k 7-d views); vcut 18, 17 and Film 30 passed 1,000 on YT, so they are NOT misses.
 Hits (>= 5,000): none yet. Lead: Film 30 Two Green Lights IG 1,565 views / reach 1,014 in 24 h (11x every other short), avg watch 15.5 s of 26 s.
 
 | Date | Short | Source | Pattern | Hook | YT 48h | TikTok 48h | IG 48h | Hit? |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-03 12:33 | vcut Film 19 The Long Shadow | vertical cut, zoomed face shot 1 | P6 hide in its shadow + FIND task ask, cliffhanger | Stay in its shadow. Don't move. | | | | |
+| 2026-12-02 20:33 | Film 33 Three Green Lights | PC vertical film (26 s) | P7 Part 2 of Film 30 + COUNT task ask | Part 2. Count the green lights. | | | | |
 | 2026-12-02 12:33 | vcut Film 26 The Spiral | vertical cut, zoomed face shot 1 | P5 close call + WATCH task ask | It's right below us. Don't move. | | | | |
-| 2026-12-01 20:33 | Film 32 The Stone Field | PC vertical film (26 s loop) | P2 spot it (loop) + FIND task ask | One stone has a face. Find it. | | | | |
-| 2026-12-01 12:33 | vcut Film 11 The Cliff Lift | vertical cut, zoomed face shot 1 | P5 close call, cliffhanger (face at the lift) | It's right below the lift. | | | | |
+| 2026-12-01 20:33 | Film 32 The Stone Field | PC vertical film (26 s loop) | P2 spot it (loop) + FIND task ask | One stone has a face. Find it. | (no row @24h) | 39 @24h | 183 @24h (avg 12.1 s) | (24 h) |
+| 2026-12-01 12:33 | vcut Film 11 The Cliff Lift | vertical cut, zoomed face shot 1 | P5 close call, cliffhanger (face at the lift) | It's right below the lift. | 509 @32h | 180 @32h | 111 @32h | no |
 | 2026-11-30 20:33 | Film 31 Don't Turn Around | PC vertical film (26 s loop) | P3 POV (loop) | Don't turn around. It's right behind. | | 25 @24h | 157 @24h (avg 10.8 s) | no (24 h) |
 | 2026-11-30 12:33 | vcut Film 28 The Fog Sea | vertical cut, zoomed face shot 1 | P5/P6 cliffhanger (fog over its face) | It's in the fog. It's bending down. | | 135 @32h | 128 @32h (avg 6.6 s) | no |
 | 2026-11-29 20:33 | Film 30 Two Green Lights | PC vertical film (26 s loop) | P4 the rule (loop) + count ask | Green means go. Count the lights. | n/a | 227 @48h | **1,668 @48h (avg 16.0 s)** | lead |

@@ -461,6 +461,102 @@
     "bluesky": 449228243,
     "pinterest": 449228279
    }
+  },
+  {
+   "film_no": 33,
+   "date": "2026-12-02 20:33 JST",
+   "source": "PC vertical film (no cut)",
+   "video": "gloamrun/films/gloamrun_film33_9x16.mp4",
+   "cover": "gloamrun/shorts/gloamrun_vshort_film33_cover.jpg",
+   "length_s": 26.0,
+   "hook": "Part 2. Count the green lights.",
+   "ask": "Count them again.",
+   "question": "Did you count three green lights, or four?",
+   "pattern": "P7 Part 2 of Film 30 (lead) + COUNT task ask",
+   "video_commit": "d543ecebfa11dce9d73ec561b7139d6749a9dfaa",
+   "metricool_ids": {
+    "youtube": 450812232,
+    "tiktok": 450812316,
+    "instagram": 450812356,
+    "facebook": 450812397,
+    "threads": 450812427,
+    "bluesky": 450812444,
+    "pinterest": 450812478
+   }
+  },
+  {
+   "film_no": 19,
+   "date": "2026-12-03 12:33 JST",
+   "folder": "films/film16",
+   "video": "gloamrun/shorts/gloamrun_vshort_film19.mp4",
+   "cover": "gloamrun/shorts/gloamrun_vshort_film19_cover.jpg",
+   "cut": "film3d/films/film16/vcut19.json",
+   "segs": [
+    [
+     69.0,
+     71.5,
+     {
+      "x": 0.5,
+      "y": 0.45,
+      "s": 600
+     }
+    ],
+    [
+     0.0,
+     2.5
+    ],
+    [
+     9.0,
+     11.0
+    ],
+    [
+     19.5,
+     21.5
+    ],
+    [
+     23.0,
+     25.0
+    ],
+    [
+     26.0,
+     28.0
+    ],
+    [
+     28.0,
+     30.0
+    ],
+    [
+     33.0,
+     35.5
+    ],
+    [
+     44.0,
+     46.0
+    ],
+    [
+     49.0,
+     51.0
+    ],
+    [
+     59.0,
+     61.2
+    ]
+   ],
+   "length_s": 23.7,
+   "hook": "Stay in its shadow. Don't move.",
+   "ask": "Find the train.",
+   "question": "Would you hide in its shadow, or run for Salt Town?",
+   "pattern": "P6 hide in plain sight + FIND task ask; zoomed face first shot; Rook to viewer ('Don't move. Not a sound.') + 'Hold the bar!' love beats; cliffhanger end (its shadow is moving)",
+   "video_commit": "34045532bcecb30bc8758b0eaabb702cb8f5fa05",
+   "metricool_ids": {
+    "youtube": 450815594,
+    "tiktok": 450815638,
+    "instagram": 450815676,
+    "facebook": 450815714,
+    "threads": 450815747,
+    "bluesky": 450815786,
+    "pinterest": 450815812
+   }
   }
  ]
 }

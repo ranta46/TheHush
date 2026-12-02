@@ -1,0 +1,126 @@
+{
+ "date": "2026-12-02 20:30 JST",
+ "followers": {
+  "youtube": 55,
+  "tiktok": 44,
+  "instagram": 1,
+  "total": 100
+ },
+ "views_7d": {
+  "youtube_shorts_YTVP06": 5826,
+  "tiktok_posts": 2106,
+  "instagram_reels": 2915,
+  "total": 10847
+ },
+ "youtube_shorts_views": {
+  "vcut11": 509,
+  "film31": 607,
+  "vcut28": 406,
+  "film30": 1165,
+  "vcut17": 1019,
+  "film29": 345,
+  "vcut16": 597,
+  "vcut18": 1161
+ },
+ "tiktok": {
+  "film32": [
+   39,
+   2
+  ],
+  "vcut11": [
+   180,
+   11
+  ],
+  "film31": [
+   259,
+   9
+  ],
+  "vcut28": [
+   197,
+   6
+  ],
+  "film30": [
+   228,
+   7
+  ],
+  "vcut17": [
+   150,
+   5
+  ],
+  "film29": [
+   255,
+   7
+  ],
+  "vcut16": [
+   189,
+   8
+  ],
+  "vcut18": [
+   217,
+   9
+  ]
+ },
+ "ig_reels_views_likes_avgwatch": {
+  "film32": [
+   183,
+   0,
+   12.1
+  ],
+  "vcut11": [
+   111,
+   0,
+   null
+  ],
+  "film31": [
+   158,
+   2,
+   10.8
+  ],
+  "vcut28": [
+   128,
+   1,
+   6.6
+  ],
+  "film30": [
+   1668,
+   23,
+   16.0
+  ],
+  "vcut17": [
+   144,
+   3,
+   9.9
+  ],
+  "film29": [
+   128,
+   1,
+   8.5
+  ],
+  "vcut16": [
+   123,
+   0,
+   5.5
+  ],
+  "vcut18": [
+   139,
+   3,
+   8.9
+  ]
+ },
+ "ride_page_open_cum": {
+  "2026-11-29": 17,
+  "2026-11-30": 18,
+  "2026-12-01": 20
+ },
+ "revenue_yen_month": 0,
+ "ypp_subs": "55/1000",
+ "love": {
+  "a_eng_per100": 1.4,
+  "b_follows_per1000": 0.28,
+  "c_share_save_per1000": 0.1,
+  "d_ride_per1000": 0.37,
+  "e_rewatch": 0.45,
+  "score": 18,
+  "note": "from 12-02 the views base includes YouTube Shorts (YTVP06), which have a low like rate - not fully comparable with 21 on 12-01"
+ }
+}

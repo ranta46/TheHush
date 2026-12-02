@@ -1,5 +1,18 @@
 # Gloamrun 3D films: insights (newest first)
 
+## 2026-12-02 (tonight 20:33 = Film 33 Three Green Lights, PC vertical Part 2 of Film 30 + COUNT ask, 7 networks; tomorrow 12:33 = vcut Film 19 The Long Shadow "Stay in its shadow. Don't move." + FIND ask, 7 networks)
+| Short | age | YT Shorts views | TikTok views / likes | IG views / avg watch |
+|---|---|---|---|---|
+| Film 32 The Stone Field (FIND ask) | 24 h | no row yet | 39 / 2 | **183 / 12.1 s** |
+| vcut Film 11 (yes/no ask, control) | 32 h | 509 | 180 / 11 | 111 / - |
+| Film 31 Don't Turn Around (yes/no) | 48 h | 607 | 259 / 9 | 158 / 10.8 s |
+| Film 30 Two Green Lights (COUNT) | 3 d | **1,165** | 228 / 7 | **1,668 / 16.0 s** |
+3 pillars: Reach = followers 100 (YT 55 / TT 44 / IG 1, flat), 7 d views ~10,800 (YT Shorts 5,826 + TT 2,106 + IG 2,915). Revenue = 0 yen (YPP 55/1,000). Love 18 (a 1.4 eng/100, b 0.28 follows/1,000, c ~0.1 shares/1,000, d 0.37 ride opens/1,000, e 0.45) - lower than 21 mostly because YouTube Shorts views (low like rate) are now in the base; no new followers anywhere this week is the real gap.
+- YouTube Shorts are now the biggest network: 8 shorts at 345-1,165 views, three past 1,000 (vcut 18, Film 30, vcut 17). TikTok and IG stay in the 110-260 test pool except Film 30 on IG.
+- Task-ask early read (24 h): Film 32 FIND = IG 183 / 12.1 s vs yes/no shorts 111-158 / 6.6-10.8 s. Positive but small; final judge at 48 h with Film 33 (COUNT) and vcut 19 (FIND).
+- Follow conversion is 0 on ~10.8k views/week: views come but nobody follows. Profile fix (IG bio / profile pic / pinned reel, TikTok pinned Film 30) is user-side - reported again.
+- No new lever this run (task-ask test still running). Stock after tonight: 1 PC vertical short (Film 34 The Lamp Bridge, COUNT ask) for 12-03 20:33.
+
 ## 2026-12-01 (tonight 20:33 = Film 32 The Stone Field, PC vertical P2 + FIND ask, 7 networks; tomorrow 12:33 = vcut Film 26 The Spiral "It's right below us. Don't move." + WATCH ask, 7 networks)
 | Short | age | TikTok views / likes | IG views / likes / avg watch |
 |---|---|---|---|
