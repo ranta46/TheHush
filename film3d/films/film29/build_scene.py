@@ -259,7 +259,7 @@ cam("Cam_03", 6.4, (-1.8, 0.9, 2.0), (140, -1.85, 2.5), 22, T, world_look=True) 
 cam("Cam_04", 9.6, (2.4, -1.9, 1.3), (0.6, 0, 1.35), 30, T)                     # Rook: it wants us to stop
 cam("Cam_05", 13.4, (2.0, 1.6, 1.15), (0.6, 0, 1.4), 36, T)                     # Rook: moving lights don't go out. Go!
 cam("Cam_06", 16.3, (33, -4.0, 2.5), (46, -9, 3.5), 20, free=True)              # over the gorge: it rises, face to the train: it rises beside the bridge (sting)
-cam("Cam_07", 18.9, (-6.0, 4.0, 0.8), "H_Mask", 16, T)                          # low behind-left: it strides after us
+cam("Cam_07", 17.5, (-6.0, 4.0, 0.8), "H_Mask", 16, T)                          # low behind-left: it strides after us
 cam("Cam_08", 21.8, (-4.2, 2.2, 0.7), "H_Mask", 14, T)                          # low at the last car: it is right behind
 cam("Cam_09", 24.0, (186, 4.0, 2.2), (152, -3.0, 4.0), 30)                      # past the bridge: dark bridge, its face, our lamp still on
 sc.camera = O["Cam_01"]
