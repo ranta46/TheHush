@@ -1,0 +1,153 @@
+{
+ "date": "2026-12-03 20:25 JST",
+ "followers": {
+  "youtube": 55,
+  "tiktok": 44,
+  "instagram": 1,
+  "total": 100
+ },
+ "views_7d": {
+  "youtube_shorts_YTVP06": 5809,
+  "tiktok_posts": 2178,
+  "instagram_reels": 3197,
+  "total": 11184,
+  "note": "YTVP has no rows yet for shorts posted after 12-01 03:33 (Film 32, vcut 26, Film 33, vcut 19)"
+ },
+ "youtube_shorts_views": {
+  "vcut11": 509,
+  "film31": 607,
+  "vcut28": 406,
+  "film30": 1165,
+  "vcut17": 1019,
+  "film29": 345,
+  "vcut16": 597,
+  "vcut18": 1161
+ },
+ "tiktok_views_likes": {
+  "film33": [
+   27,
+   0
+  ],
+  "vcut26": [
+   169,
+   5
+  ],
+  "film32": [
+   216,
+   6
+  ],
+  "vcut11": [
+   270,
+   13
+  ],
+  "film31": [
+   260,
+   9
+  ],
+  "vcut28": [
+   197,
+   6
+  ],
+  "film30": [
+   228,
+   7
+  ],
+  "vcut17": [
+   150,
+   5
+  ],
+  "film29": [
+   255,
+   7
+  ],
+  "vcut16": [
+   189,
+   8
+  ],
+  "vcut18": [
+   217,
+   9
+  ]
+ },
+ "ig_reels_views_likes_avgwatch_skip": {
+  "film33": [
+   125,
+   0,
+   7.7,
+   50.0
+  ],
+  "vcut26": [
+   145,
+   0,
+   7.4,
+   42.9
+  ],
+  "film32": [
+   226,
+   0,
+   11.7,
+   33.3
+  ],
+  "vcut11": [
+   113,
+   0,
+   null,
+   46.5
+  ],
+  "film31": [
+   158,
+   2,
+   10.8,
+   45.6
+  ],
+  "vcut28": [
+   128,
+   1,
+   6.6,
+   44.5
+  ],
+  "film30": [
+   1668,
+   23,
+   16.0,
+   27.9
+  ],
+  "vcut17": [
+   144,
+   3,
+   9.9,
+   44.1
+  ],
+  "film29": [
+   128,
+   1,
+   8.5,
+   44.8
+  ],
+  "vcut16": [
+   123,
+   0,
+   5.5,
+   39.8
+  ],
+  "vcut18": [
+   139,
+   3,
+   8.9,
+   37.5
+  ]
+ },
+ "ride_page_open_cum": {
+  "2026-12-02": 20
+ },
+ "revenue_yen_month": 0,
+ "ypp_subs": "55/1000",
+ "love": {
+  "a_eng_per100": 1.3,
+  "b_follows_per1000": 0.0,
+  "c_share_save_per1000": 0.18,
+  "d_ride_per1000": 0.3,
+  "e_rewatch": 0.35,
+  "score": 15
+ }
+}

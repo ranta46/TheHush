@@ -1,5 +1,20 @@
 # Gloamrun 3D films: insights (newest first)
 
+## 2026-12-03 (tonight 20:33 = Film 34 The Lamp Bridge, PC vertical P4 + COUNT ask, 7 networks; tomorrow 12:33 = vcut Film 27 The Storm "No flash. It's right beside us." + WATCH ask, 7 networks)
+| Short | age | YT Shorts views | TikTok views / likes | IG views / avg watch / 3 s skip |
+|---|---|---|---|---|
+| Film 33 Three Green Lights (COUNT, Part 2) | 24 h | no row | 27 / 0 | 125 / 7.7 s / 50 % |
+| vcut Film 26 (WATCH) | 32 h | no row | 169 / 5 | 145 / 7.4 s / 43 % |
+| Film 32 The Stone Field (FIND) | 48 h | no row | 216 / 6 | **226 / 11.7 s / 33 %** |
+| vcut Film 11 (yes/no, control) | 56 h | 509 | 270 / 13 | 113 / - / 47 % |
+| Film 30 Two Green Lights (COUNT) | 4 d | 1,165 | 228 / 7 | 1,668 / 16.0 s / 28 % |
+3 pillars: Reach = followers 100 (YT 55 / TT 44 / IG 1, flat for 7 days), 7 d views ~11,200 (YT Shorts 5,809 + TT 2,178 + IG 3,197). Revenue = 0 yen (YPP 55/1,000). Love 15 (-3): a 1.3 eng/100, b 0 follows/1,000, c 0.18 shares+saves/1,000, d ~0.3 ride opens/1,000, e 0.35.
+- Task-ask test closed: FIND (Film 32) beat the yes/no control on IG (226 / 11.7 s, lowest skip 33 %), WATCH and COUNT-Part 2 did not. Keep task asks (no harm), but the ask alone does not make a hit.
+- Part 2 of the lead (Film 33) did worse than the original on every network at 24 h (TT 27, IG 125, skip 50 %): the green-light idea does not repeat by itself.
+- YouTube: no YTVP rows for shorts posted after 12-01 03:33 (Metricool lag); YT subs flat at 55.
+- Biggest gap = LOVE: 11k views/week, 0 new followers, ~0 shares. LEVER: every short ends on Rook talking to the viewer as a friend with a reason to come back (Current rules 2026-12-03). The Film 27 cut already ends on Rook's "Come on, storm. One more flash..." + end text "One more flash? Follow.".
+- Stock: 1 PC vertical short left (Film 35 The Wrong Cave) for 12-04 20:33.
+
 ## 2026-12-02 (tonight 20:33 = Film 33 Three Green Lights, PC vertical Part 2 of Film 30 + COUNT ask, 7 networks; tomorrow 12:33 = vcut Film 19 The Long Shadow "Stay in its shadow. Don't move." + FIND ask, 7 networks)
 | Short | age | YT Shorts views | TikTok views / likes | IG views / avg watch |
 |---|---|---|---|---|

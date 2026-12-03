@@ -557,6 +557,103 @@
     "bluesky": 450815786,
     "pinterest": 450815812
    }
+  },
+  {
+   "film_no": 34,
+   "date": "2026-12-03 20:33 JST",
+   "source": "PC vertical film (no cut)",
+   "video": "gloamrun/films/gloamrun_film34_9x16.mp4",
+   "cover": "gloamrun/films/gloamrun_film34_poster.jpg",
+   "length_s": 26.0,
+   "hook": "Seven lamps. Count them with me.",
+   "ask": "Count the lamps that go out.",
+   "question": "Would you stop on the dark bridge, or go full steam?",
+   "pattern": "P4 the rule + COUNT task ask",
+   "video_commit": "d543ecebfa11dce9d73ec561b7139d6749a9dfaa",
+   "metricool_ids": {
+    "youtube": 452377920,
+    "tiktok": 452377966,
+    "instagram": 452377993,
+    "facebook": 452378030,
+    "threads": 452378066,
+    "bluesky": 452378110,
+    "pinterest": 452378163
+   }
+  },
+  {
+   "film_no": 27,
+   "date": "2026-12-04 12:33 JST",
+   "folder": "films/film22",
+   "video": "gloamrun/shorts/gloamrun_vshort_film27.mp4",
+   "cover": "gloamrun/shorts/gloamrun_vshort_film27_cover.jpg",
+   "cut": "film3d/films/film22/vcut27.json",
+   "segs": [
+    [
+     6.0,
+     8.2,
+     {
+      "x": 0.42,
+      "y": 0.46,
+      "s": 520
+     }
+    ],
+    [
+     3.2,
+     5.6
+    ],
+    [
+     10.9,
+     12.9
+    ],
+    [
+     19.8,
+     22.0
+    ],
+    [
+     24.1,
+     26.2
+    ],
+    [
+     26.4,
+     28.8
+    ],
+    [
+     30.0,
+     31.6
+    ],
+    [
+     37.7,
+     39.8
+    ],
+    [
+     44.7,
+     47.0
+    ],
+    [
+     48.6,
+     51.0
+    ],
+    [
+     53.5,
+     55.6
+    ]
+   ],
+   "length_s": 23.8,
+   "hook": "No flash. It's right beside us.",
+   "ask": "Wait for the flash.",
+   "end": "One more flash? Follow.",
+   "question": "Would you run in the lightning, or wait in the dark?",
+   "pattern": "P4 rule (move only on the flash) + WATCH task ask, cliffhanger 'One more flash...'; zoomed face shot 1; love beat = Rook 'Lights out. We go only when it flashes.'",
+   "video_commit": "b4916deb8395e9791dbc475afa891366bf9f876d",
+   "metricool_ids": {
+    "youtube": 452381559,
+    "tiktok": 452381597,
+    "instagram": 452381626,
+    "facebook": 452381643,
+    "threads": 452381667,
+    "bluesky": 452381701,
+    "pinterest": 452381739
+   }
   }
  ]
 }

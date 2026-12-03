@@ -845,7 +845,7 @@
   "title": "The Lamp Bridge",
   "date_made": "2026-12-02",
   "frames": 624,
-  "status": "stock",
+  "status": "posted",
   "vertical": true,
   "pattern": "P4 the rule + COUNT task",
   "hook": "Seven lamps. Count them with me.",
@@ -859,7 +859,8 @@
   "poster": "gloamrun/films/gloamrun_film34_poster.jpg",
   "finished": "2026-12-02 15:45 JST (render done 12:23; raw.mp4 encoded 720x1280, pulled via Blender base64 (folder not connected), md5 ok; 26 s vertical 1080x1920)",
   "duration": 26.0,
-  "video_commit": "d543ecebfa11dce9d73ec561b7139d6749a9dfaa"
+  "video_commit": "d543ecebfa11dce9d73ec561b7139d6749a9dfaa",
+  "posted": "2026-12-03 20:33 JST (vertical, 7 networks)"
  },
  {
   "film_no": 35,
