@@ -1,0 +1,22 @@
+{"film_no": 35, "title": "The Wrong Cave", "pattern": "P6 wrong safe place + COUNT task", "loop": true,
+ "hook": "The cave was safe. Then it blinked.",
+ "hook_corner": "top",
+ "ask": "Count its blinks.",
+ "question": "Would you hide in the dark cave, or stay out on the line?",
+ "synopsis": "The lamps on the moor line go out, so Rook hides the train in a dark cave. Two eyes open at the back. The back of the cave is the Hush. Rook's way out: move only when it blinks.",
+ "poster_t": 1.0,
+ "lines": [
+  [0.3, 2.6, "...Don't move. Count its blinks."],
+  [3.4, 5.6, "Lamps going out. It's near. Hide!"],
+  [7.4, 9.4, "In here. Lights off. We're safe."],
+  [13.6, 15.8, "...Caves don't have eyes."],
+  [17.7, 19.9, "Move only when it blinks."],
+  [24.5, 25.7, "...We're out. Did you count?"]
+ ],
+ "love_beat": "Rook stays calm for you inside its face: he whispers the plan ('Move only when it blinks.'), gets every passenger out, and the last line 'Did you count?' is him checking on you, the passenger.",
+ "gate": {
+  "premise": "Rook hides the train from the Hush in a dark cave, but the back of the cave is the Hush; he backs out moving only while it blinks.",
+  "pattern": "P6 WRONG SAFE PLACE (first PC film with it) + a COUNT task (the lead ask lever); last PC film was P4 + COUNT",
+  "frame0": "Its lit bone mask with green eyes and the finger at its mouth fills the middle of the phone, framed by a rock cave arch and the end of the rails; hook 'The cave was safe. Then it blinked.'",
+  "comment_moment": "Count the blinks: 4 while the train dashes out (each one clicks), plus one at 2.8 s before the cut, so people argue 4 or 5; rewatchers spot its dark face at the back of the cave at 7 s and see the lamps went out nearest the cave first (it was in there all along)"
+ }}

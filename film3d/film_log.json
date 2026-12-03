@@ -860,5 +860,23 @@
   "finished": "2026-12-02 15:45 JST (render done 12:23; raw.mp4 encoded 720x1280, pulled via Blender base64 (folder not connected), md5 ok; 26 s vertical 1080x1920)",
   "duration": 26.0,
   "video_commit": "d543ecebfa11dce9d73ec561b7139d6749a9dfaa"
+ },
+ {
+  "film_no": 35,
+  "folder": "films/film30",
+  "title": "The Wrong Cave",
+  "date_made": "2026-12-03",
+  "frames": 624,
+  "status": "rendering",
+  "vertical": true,
+  "pattern": "P6 wrong safe place + COUNT task",
+  "hook": "The cave was safe. Then it blinked.",
+  "clever_move": "The line lamps go out, so Rook hides the dark train in a cave, but the back of the cave is the Hush; he backs out moving ONLY while it blinks ('Move only when it blinks.') - four dashes, four blinks.",
+  "places": [
+   "the moor line with lamps",
+   "a deep rock cave (old cave siding) whose back is the Hush"
+  ],
+  "render_started": "2026-12-03 10:50 JST 720x1280 vertical (~9.2 s/frame + 3 s rest, done ~12:55-13:15 JST)",
+  "encode_note": "VERTICAL: blender_encode.py sets 1280x720 - set ENC scene to 720x1280 before rendering raw.mp4; post3d.py then takes the vertical path"
  }
 ]

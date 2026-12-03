@@ -282,7 +282,7 @@ cam("Cam_04", 9.6, (2.4, -1.9, 1.3), (0.6, 0, 1.35), 30, T)                     
 cam("Cam_05", 11.6, (-1.8, 0.9, 2.0), (HX - 1.5, 0, 5.2), 26, T, world_look=True)  # over Rook to the back of the cave: two eyes open
 cam("Cam_06", 16.3, (17.0, -3.4, 0.9), tuple(MW), 20, free=True)                 # sting: low behind the loco, its face fills the cave
 cam("Cam_07", 17.5, (2.0, 1.6, 1.15), (0.6, 0, 1.4), 36, T)                     # Rook whispers: move only when it blinks
-cam("Cam_08", 19.95, (-5.0, -5.2, 1.5), (30, 0.5, 3.6), 20, free=True)          # from the mouth, looking in: we dash back on each blink
+cam("Cam_08", 19.95, (-5.0, -5.2, 1.5), (30, 0.5, 3.6), 26, free=True)          # from the mouth, looking in: we dash back on each blink
 cam("Cam_09", 24.0, (-34, -5.0, 1.8), (16, 0, 4.0), 32)                         # outside: we back out of the mouth, its eyes in the dark
 cam("Cam_10", 25.5, C1, L1, 40, free=True)                                       # LOOP: back to shot 1
 sc.camera = O["Cam_01"]
