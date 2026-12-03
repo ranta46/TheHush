@@ -149,7 +149,7 @@ def lamp(tag, x, y, td, e=90):
 LAMPX = [-8, -22, -36, -50, -64, -78, -92, -106]
 LAMPT = [3.5, 3.9, 4.3, 4.7, 5.1, 5.5, 999, 999]                              # nearest the cave first (a clue: it is in there)
 for i, (x, td) in enumerate(zip(LAMPX, LAMPT)): lamp(f"M{i}", x, -2.4, td)
-cave_fill = light("L_CaveFill", "POINT", 160, (0.5, 0.6, 0.9), (22, 0, 6.5))   # faint cool light so the walls read
+cave_fill = light("L_CaveFill", "POINT", 90, (0.5, 0.6, 0.9), (7, 0, 6.0))   # faint cool light so the walls read
 # ---------------- train group ----------------
 T = empty("Train")
 for n in ("Car", "CarTrim", "Cab", "CabWin", "Boiler", "Stack", "Lamp", "Rook") + tuple(o.name for o in sc.collection.all_objects if o.name.startswith("Wheel")):
@@ -222,7 +222,7 @@ keyE(rim, [(0, 2200), (2.7, 2200), (3.0, 0), (16.2, 0), (16.5, 2200), (26, 2200)
 keyE(HL, [(0, 1100), (8.3, 1100), (8.5, 0), (26, 0)])                          # "Lights off."
 keyE(OURS, [(0, 60), (8.3, 60), (8.5, 0), (26, 0)])
 keyE(FIRE, [(0, 25), (8.3, 25), (8.6, 6), (26, 6)])
-keyE(cave_fill, [(0, 160), (26, 160)])
+keyE(cave_fill, [(0, 90), (26, 90)])
 # eyes: open in shot 1, blink at 2.8, dark until 12.6 (they open in the dark), sting at 16.3, four blinks while we back out
 EYE = [(0, 1), (2.75, 1), (2.85, 0), (12.5, 0), (12.9, 0.45), (16.2, 0.45), (16.35, 1)]
 for b in BL: EYE += [(b - 0.06, 1), (b + 0.04, 0), (b + 0.42, 0), (b + 0.52, 1)]
@@ -233,6 +233,14 @@ for t, k in EYE: greenL.data.energy = 220 * k; greenL.data.keyframe_insert("ener
 for n in ("H_Pupil-1", "H_Pupil1"):
     pu = O[n]; s0 = pu.scale[2]
     for t, k in EYE: key(pu, "scale", F(t), s0 * max(k, 0.04), 2)
+# while it hides (3.0-16.3 s) its bone mask, small eyes and smoke rim do not glow: the back of the cave looks like rock in the dark
+def keyS(sock, ks):
+    for t, v in ks: sock.default_value = v; sock.keyframe_insert("default_value", frame=F(t))
+HID = lambda v0, v1: [(0, v0), (2.85, v0), (3.0, v1), (16.2, v1), (16.4, v0), (26, v0)]
+keyS(M("H_Bone").node_tree.nodes["Principled BSDF"].inputs["Emission Strength"], HID(0.7, 0.0))
+keyS(M("H_Pale").node_tree.nodes["Principled BSDF"].inputs["Emission Strength"], HID(6.0, 0.0))
+for nd in M("H_Smoke").node_tree.nodes:
+    if nd.type == "EMISSION": keyS(nd.inputs["Strength"], HID(nd.inputs["Strength"].default_value, nd.inputs["Strength"].default_value * 0.2))
 se = M("H_Signal").node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]
 for t, e in ((0, 60), (8.3, 60), (8.6, 21), (100, 21)): se.default_value = e; se.keyframe_insert("default_value", frame=F(t))   # hides: eye down to 0.35
 keyE(SIGL, [(0, 4), (8.3, 4), (8.6, 1.4), (26, 1.4)])
@@ -266,9 +274,9 @@ def cam(name, start_s, loc, look, lens=28, parent=None, world_look=False, free=F
     m = sc.timeline_markers.new(name, frame=F(start_s)); m.camera = c; return c
 sc.frame_set(1); bpy.context.view_layer.update()
 MW = O["H_Mask"].matrix_world.translation.copy()
-C1 = (MW.x - 13.5, -2.2, 4.4); L1 = (MW.x, MW.y, MW.z - 0.9)
+C1 = (MW.x - 21.0, -3.0, 4.2); L1 = (MW.x, MW.y, MW.z - 1.6)
 cam("Cam_01", 0, C1, L1, 40, free=True)                                         # money shot: its lit face fills the back of the cave
-cam("Cam_02", 3.0, (-4, 5.0, 3.2), (-70, -1.5, 1.6), 24)                        # at the mouth, looking back: the lamps go out toward us
+cam("Cam_02", 3.0, (-18, 4.5, 2.6), (-75, -1.5, 1.4), 26)                        # at the mouth, looking back: the lamps go out toward us
 cam("Cam_03", 6.4, (-40, 7.5, 2.6), (6, 0, 4.5), 24)                            # the train runs into the dark cave mouth
 cam("Cam_04", 9.6, (2.4, -1.9, 1.3), (0.6, 0, 1.35), 30, T)                     # Rook in the dark: lights off, we're safe
 cam("Cam_05", 11.6, (-1.8, 0.9, 2.0), (HX - 1.5, 0, 5.2), 26, T, world_look=True)  # over Rook to the back of the cave: two eyes open
