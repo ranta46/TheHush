@@ -165,7 +165,7 @@ for n in ("R_Head", "R_Beak", "R_EyeL", "R_PupL", "R_EyeR", "R_Ring", "R_Hat", "
 for n in ("R_KeyLoop-1", "R_KeyLoop1"):
     o = O[n]; key(o, "rotation_euler", 1, 0.0, 0); key(o, "rotation_euler", END, math.radians(-360 * 40), 0); lin(o)
 # ---------------- sky / moon ----------------
-EL = math.radians(16.0); AZ = math.radians(150)
+EL = math.radians(16.0); AZ = math.radians(8)              # moon behind the hill: no moonlight into the cave mouth
 moonM = newM("S_Moon", (0.95, 0.95, 0.9), emit=6)
 MD = mk("S_Moon", cyl(34, 34, 0.2, 48), moonM, (0, 0, 0), (math.pi / 2, 0, math.pi / 2 + AZ))
 MD.location = Vector((900 * math.cos(AZ), 900 * math.sin(AZ), 900 * math.tan(EL)))
@@ -229,7 +229,7 @@ for b in BL: EYE += [(b - 0.06, 1), (b + 0.04, 0), (b + 0.42, 0), (b + 0.52, 1)]
 EYE += [(26.0, 1)]
 gm = M("H_Green").node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]
 for t, k in EYE: gm.default_value = 14 * k; gm.keyframe_insert("default_value", frame=F(t))
-for t, k in EYE: greenL.data.energy = 220 * k; greenL.data.keyframe_insert("energy", frame=F(t))
+for t, k in EYE: greenL.data.energy = (220 * k if (t < 2.9 or t >= 16.3) else 0); greenL.data.keyframe_insert("energy", frame=F(t))
 for n in ("H_Pupil-1", "H_Pupil1"):
     pu = O[n]; s0 = pu.scale[2]
     for t, k in EYE: key(pu, "scale", F(t), s0 * max(k, 0.04), 2)
@@ -240,7 +240,7 @@ HID = lambda v0, v1: [(0, v0), (2.85, v0), (3.0, v1), (16.2, v1), (16.4, v0), (2
 keyS(M("H_Bone").node_tree.nodes["Principled BSDF"].inputs["Emission Strength"], HID(0.7, 0.0))
 keyS(M("H_Pale").node_tree.nodes["Principled BSDF"].inputs["Emission Strength"], HID(6.0, 0.0))
 for nd in M("H_Smoke").node_tree.nodes:
-    if nd.type == "EMISSION": keyS(nd.inputs["Strength"], HID(nd.inputs["Strength"].default_value, nd.inputs["Strength"].default_value * 0.2))
+    if nd.type == "EMISSION": keyS(nd.inputs["Strength"], HID(nd.inputs["Strength"].default_value, nd.inputs["Strength"].default_value * 0.06))
 se = M("H_Signal").node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]
 for t, e in ((0, 60), (8.3, 60), (8.6, 21), (100, 21)): se.default_value = e; se.keyframe_insert("default_value", frame=F(t))   # hides: eye down to 0.35
 keyE(SIGL, [(0, 4), (8.3, 4), (8.6, 1.4), (26, 1.4)])
