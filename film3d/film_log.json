@@ -867,7 +867,7 @@
   "title": "The Wrong Cave",
   "date_made": "2026-12-03",
   "frames": 624,
-  "status": "rendering",
+  "status": "stock",
   "vertical": true,
   "pattern": "P6 wrong safe place + COUNT task",
   "hook": "The cave was safe. Then it blinked.",
@@ -877,6 +877,11 @@
    "a deep rock cave (old cave siding) whose back is the Hush"
   ],
   "render_started": "2026-12-03 10:50 JST 720x1280 vertical (~9.2 s/frame + 3 s rest, done ~12:55-13:15 JST)",
-  "encode_note": "VERTICAL: blender_encode.py sets 1280x720 - set ENC scene to 720x1280 before rendering raw.mp4; post3d.py then takes the vertical path"
+  "encode_note": "VERTICAL: blender_encode.py sets 1280x720 - set ENC scene to 720x1280 before rendering raw.mp4; post3d.py then takes the vertical path",
+  "video": "gloamrun/films/gloamrun_film35_9x16.mp4",
+  "poster": "gloamrun/films/gloamrun_film35_poster.jpg",
+  "finished": "2026-12-03 15:50 JST (render done 12:35; raw.mp4 encoded 720x1280, pulled via Blender base64 (folder not connected), md5 ok; 26 s vertical 1080x1920, loop)",
+  "duration": 26.0,
+  "video_commit": "301b022bcda53077cddebff02105fb281779e79d"
  }
 ]
