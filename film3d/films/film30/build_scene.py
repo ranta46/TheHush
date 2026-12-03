@@ -131,7 +131,7 @@ pboxes("S_Rails", railM, [(((X0 + X1) / 2, sd * 0.53, 0.03), (X1 - X0, 0.08, 0.0
 pboxes("S_Ties", tie, [((x, 0, -0.02), (0.25, 1.4, 0.06), 0) for x in axis(X0, X1, 2.0)])
 pboxes("S_Buffer", newM("S_BufM", (0.25, 0.03, 0.02), rough=0.6), [((X1 + 0.3, 0, 0.5), (0.4, 1.8, 0.35), 0), ((X1 + 0.6, 0, 0.25), (0.3, 0.3, 0.5), 0)])
 for i in range(70):                                                            # dark stones and heather on the moor
-    x = rr.uniform(-200, -12); y = rr.choice((-1, 1)) * rr.uniform(4, 60); s = rr.uniform(0.3, 1.4)
+    x = rr.uniform(-200, -12); y = rr.choice((-1, 1)) * rr.uniform(16, 70); s = rr.uniform(0.3, 1.4)
     mk("S_Stone", sph(s, 8, 6), rockM, (x, y, gh(x, y) + s * 0.2), (0, 0, rr.uniform(0, 3)), (1.3, 1, 0.6))
 def light(name, typ, energy, col, loc, parent=None, size=1.0, shadow=False):
     d = bpy.data.lights.new(name, typ); d.energy = energy; d.color = col
@@ -282,7 +282,7 @@ cam("Cam_04", 9.6, (2.4, -1.9, 1.3), (0.6, 0, 1.35), 30, T)                     
 cam("Cam_05", 11.6, (-1.8, 0.9, 2.0), (HX - 1.5, 0, 5.2), 26, T, world_look=True)  # over Rook to the back of the cave: two eyes open
 cam("Cam_06", 16.3, (17.0, -3.4, 0.9), tuple(MW), 20, free=True)                 # sting: low behind the loco, its face fills the cave
 cam("Cam_07", 17.5, (2.0, 1.6, 1.15), (0.6, 0, 1.4), 36, T)                     # Rook whispers: move only when it blinks
-cam("Cam_08", 21.8, (7.0, -6.6, 1.4), (22, 1.0, 3.4), 14, free=True)            # inside, wide: we dash back on each blink
+cam("Cam_08", 19.95, (-5.0, -5.2, 1.5), (30, 0.5, 3.6), 20, free=True)          # from the mouth, looking in: we dash back on each blink
 cam("Cam_09", 24.0, (-34, -5.0, 1.8), (16, 0, 4.0), 32)                         # outside: we back out of the mouth, its eyes in the dark
 cam("Cam_10", 25.5, C1, L1, 40, free=True)                                       # LOOP: back to shot 1
 sc.camera = O["Cam_01"]
