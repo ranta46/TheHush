@@ -1,0 +1,22 @@
+{"film_no": 36, "title": "The Stone Arches", "pattern": "P5 close call + COUNTDOWN task", "loop": true,
+ "hook": "It can't reach under stone. Yet.",
+ "hook_corner": "top",
+ "ask": "Count down with Rook.",
+ "question": "Would you stay under the stones, or run for the tunnel?",
+ "synopsis": "The line runs under an old stone arcade on the moor. The Hush bends into every gap, but it can't reach under the stone. Then comes one long gap, and Rook counts down to the tunnel.",
+ "poster_t": 18.9,
+ "lines": [
+  [0.3, 2.6, "...Under the stones. Don't look up."],
+  [3.4, 5.6, "It can't reach under stone!"],
+  [9.8, 12.0, "One long gap. Full steam!"],
+  [14.6, 17.4, "Count with me. Three... two..."],
+  [18.4, 19.8, "...One!"],
+  [23.4, 25.6, "You were brave. Ride again tomorrow?"]
+ ],
+ "love_beat": "Rook counts down WITH the viewer while its face comes down over him, then turns to the camera, looks right at us and says 'You were brave. Ride again tomorrow?' (Current rules 2026-12-03: end on Rook talking to the viewer as a friend).",
+ "gate": {
+  "premise": "The Hush bends into every gap of an old stone arcade but can't reach under the stone; in the last long gap Rook counts down 3-2-1 and the train makes the tunnel as its face comes down.",
+  "pattern": "P5 CLOSE CALL (first PC film with it) + a COUNTDOWN task; last PC film was P6 + COUNT",
+  "frame0": "Its lit bone mask, green eyes and the finger at its mouth fill the top 2/3 of the phone, bending down to look in under the last stone arch; hook 'It can't reach under stone. Yet.'",
+  "comment_moment": "The countdown: its face is right over Rook on 'One!' - did it touch him or not? (rewatch the sting frame); the 'Yet.' in the hook makes people ask what happens when the stones end"
+ }}

@@ -276,16 +276,17 @@ def cam(name, start_s, loc, look, lens=28, parent=None, world_look=False, free=F
 sc.frame_set(1); bpy.context.view_layer.update()
 MW = O["H_Mask"].matrix_world.translation.copy()
 C1 = (17.4, -1.3, 1.0); L1 = (MW.x, MW.y, MW.z - 0.9)
-cam("Cam_01", 0, C1, L1, 26, free=True)                                         # money shot: under the last arch, its lit face bends down and looks in
+cam("Cam_01", 0, C1, L1, 22, free=True)                                         # money shot: under the last arch, its lit face bends down and looks in
 cam("Cam_02", 3.0, (-28, -34, 6.0), (-47, 8, 7.5), 22)                           # wide: the train under the arcade, the Hush walking beside it
 cam("Cam_03", 6.4, (-12, -9, 1.6), (-21, 2, 4.0), 22, free=True)                 # gap 1: it bends in, we are already under the next stones
 cam("Cam_04", 9.6, (2.6, -1.6, 1.25), (0.6, 0, 1.35), 30, T)                     # Rook: one long gap, full steam
-cam("Cam_05", 12.6, (5, -20, 6.0), (45, 6, 5.0), 20)                             # wide down the long gap to the tunnel, train shooting out
-cam("Cam_06", 15.0, (-1.6, -1.2, 1.9), (-6, 4, 9.0), 22, T, world_look=False)    # over Rook, looking back up: its face coming down (countdown)
-cam("Cam_07", 18.4, (TX0 - 9, -6.5, 1.0), (TX0 - 4, 1.2, 3.2), 20, free=True)    # ONE: the train shoots into the tunnel, its mask stops at the lip
-cam("Cam_08", 21.5, (TX0 + 34, 1.2, 1.4), (TX0 - 2, -1.0, 2.6), 30, free=True)  # inside the tunnel, looking back: the train lamp, its face at the mouth
+cam("Cam_05", 12.6, (5, -20, 6.0), (30, 10, 6.5), 20)                             # wide down the long gap to the tunnel, train shooting out
+cam("Cam_06", 15.0, (3.6, -1.9, 0.75), (-0.3, 0.5, 5.0), 16, T)                 # low in front of Rook, looking up: its face coming down over him (countdown)
+cam("Cam_07", 18.4, (TX0 - 10, -3.8, 1.2), (TX0 - 3, 1.5, 3.2), 18, free=True)   # ONE: its mask right over Rook as the train shoots into the tunnel
+cam("Cam_08b", 19.25, (TX0 + 13, 1.9, 2.1), (TX0 - 2, -0.8, 3.0), 22, free=True)  # inside, by the wall: the train rushes past, its mask stuck at the lip
+cam("Cam_08", 21.0, (TX0 + 40, 0.9, 1.8), (TX0 - 2, -1.0, 2.6), 30, free=True)  # deep inside, looking back: the train lamp, its face at the mouth
 cam("Cam_09", 23.4, (2.5, -1.7, 1.25), (0.6, 0, 1.4), 32, T)                     # Rook looks at us: you were brave
-cam("Cam_10", 25.6, C1, L1, 26, free=True)                                       # LOOP: back to shot 1
+cam("Cam_10", 25.6, C1, L1, 22, free=True)                                       # LOOP: back to shot 1
 sc.camera = O["Cam_01"]
 sc.render.resolution_x = 720; sc.render.resolution_y = 1280; sc.render.resolution_percentage = 100
 sc.eevee.taa_render_samples = 24
