@@ -140,14 +140,14 @@ items = []; NS = 14
 for xa in axis(TX0, TX1, 3.0):
     for k in range(NS + 1):
         th = math.pi * k / NS; r = TR + 0.9 + rr.uniform(-0.15, 0.15)
-        items.append(((xa + rr.uniform(-0.2, 0.2), r * math.cos(th), r * math.sin(th)), (3.2, 1.8, 2 * (TR + 0.9) * math.sin(math.pi / NS / 2) + 0.5), th))
+        items.append(((xa + rr.uniform(-0.2, 0.2), r * math.cos(th), r * math.sin(th)), (3.2, 1.8, 2 * (TR + 0.9) * math.sin(math.pi / NS / 2) + 0.5), (th, 0)))
 items.append((((TX0 + TX1) / 2 + 1, 0, TR + 4.5), (TX1 - TX0 + 4, 12, 6), 0))      # fill above the tube
 items.append(((TX1 + 1.5, 0, 3), (2, 10, 7), 0))                                 # end wall inside
 pboxes("S_Tunnel", rockM, items)
 items = []
 for k in range(NS + 1):                                                          # stone portal ring (pale, so the lip reads)
     th = math.pi * k / NS; r = TR + 0.55
-    items.append(((TX0 - 0.6, r * math.cos(th), r * math.sin(th)), (1.0, 1.1, 1.2), th))
+    items.append(((TX0 - 0.6, r * math.cos(th), r * math.sin(th)), (1.0, 1.1, 1.2), (th, 0)))
 items += [((TX0 - 0.2, -(TR + 7.5), 7), (1.4, 12, 14), 0), ((TX0 - 0.2, TR + 7.5, 7), (1.4, 12, 14), 0), ((TX0 - 0.2, 0, TR + 6.5), (1.4, 6, 9), 0)]
 pboxes("S_Portal", stoneM, items)
 railM = newM("S_RailM", (0.2, 0.2, 0.22), rough=0.4, metal=0.8); tie = newM("S_Tie", (0.05, 0.04, 0.035), rough=1)
@@ -203,7 +203,7 @@ for c in list(H.constraints): H.constraints.remove(c)
 MASKL = Vector((0, -0.95, 9.0)) * HS
 def base_for(mask_w, lean, yaw):
     R3 = Euler((math.radians(lean), 0, math.radians(yaw)), "XYZ").to_matrix(); return Vector(mask_w) - R3 @ MASKL
-P0 = (base_for((25.5, -0.6, 5.6), 52, -38), 52, -38)                            # shot 1 / loop pose: its face bends to the end of the arcade
+P0 = (base_for((24.3, -0.5, 4.9), 52, -62), 52, -62)                            # shot 1 / loop pose: it stands on the line ahead and bends to look in under the last arch
 # keys: t, base (x, y, z) or "P0", lean deg, yaw deg
 HK = [(0, "P0"), (2.99, "P0"),
       (3.0, (-58, 13, 0), 6, 0), (6.4, (-30, 12.5, 0), 14, 0),
@@ -275,17 +275,17 @@ def cam(name, start_s, loc, look, lens=28, parent=None, world_look=False, free=F
     m = sc.timeline_markers.new(name, frame=F(start_s)); m.camera = c; return c
 sc.frame_set(1); bpy.context.view_layer.update()
 MW = O["H_Mask"].matrix_world.translation.copy()
-C1 = (15.5, -1.2, 1.3); L1 = (MW.x, MW.y, MW.z - 0.9)
-cam("Cam_01", 0, C1, L1, 30, free=True)                                         # money shot: under the last arch, its lit face bends down and looks in
-cam("Cam_02", 3.0, (-36, -26, 7.0), (-55, 4, 3.5), 26)                           # wide: the train under the arcade, the Hush walking beside it
+C1 = (17.4, -1.3, 1.0); L1 = (MW.x, MW.y, MW.z - 0.9)
+cam("Cam_01", 0, C1, L1, 26, free=True)                                         # money shot: under the last arch, its lit face bends down and looks in
+cam("Cam_02", 3.0, (-28, -34, 6.0), (-47, 8, 7.5), 22)                           # wide: the train under the arcade, the Hush walking beside it
 cam("Cam_03", 6.4, (-12, -9, 1.6), (-21, 2, 4.0), 22, free=True)                 # gap 1: it bends in, we are already under the next stones
 cam("Cam_04", 9.6, (2.6, -1.6, 1.25), (0.6, 0, 1.35), 30, T)                     # Rook: one long gap, full steam
-cam("Cam_05", 12.6, (8, -14, 5.0), (60, 2, 3.0), 22)                             # wide down the long gap to the tunnel, train shooting out
+cam("Cam_05", 12.6, (5, -20, 6.0), (45, 6, 5.0), 20)                             # wide down the long gap to the tunnel, train shooting out
 cam("Cam_06", 15.0, (-1.6, -1.2, 1.9), (-6, 4, 9.0), 22, T, world_look=False)    # over Rook, looking back up: its face coming down (countdown)
 cam("Cam_07", 18.4, (TX0 - 9, -6.5, 1.0), (TX0 - 4, 1.2, 3.2), 20, free=True)    # ONE: the train shoots into the tunnel, its mask stops at the lip
 cam("Cam_08", 21.5, (TX0 + 34, 1.2, 1.4), (TX0 - 2, -1.0, 2.6), 30, free=True)  # inside the tunnel, looking back: the train lamp, its face at the mouth
 cam("Cam_09", 23.4, (2.5, -1.7, 1.25), (0.6, 0, 1.4), 32, T)                     # Rook looks at us: you were brave
-cam("Cam_10", 25.6, C1, L1, 30, free=True)                                       # LOOP: back to shot 1
+cam("Cam_10", 25.6, C1, L1, 26, free=True)                                       # LOOP: back to shot 1
 sc.camera = O["Cam_01"]
 sc.render.resolution_x = 720; sc.render.resolution_y = 1280; sc.render.resolution_percentage = 100
 sc.eevee.taa_render_samples = 24
