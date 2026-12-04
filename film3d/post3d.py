@@ -48,7 +48,16 @@ def main_v(fd, raw, meta):
     m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); m.score(sc, dur)
     wav = os.path.join(tmp, "vaudio.wav"); sc.write(wav)
     tag = f"gloamrun_film{meta['film_no']:02d}"; final = os.path.join(out, f"{tag}_9x16.mp4")
-    run(["ffmpeg", "-y", "-loglevel", "error", "-i", body, "-i", wav, "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", final])
+    nov = os.path.join(tmp, "novoice.mp4")
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", body, "-i", wav, "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", nov])
+    try:   # Rook's voice (CANON 2026-12-04): every line spoken, music ducks under it
+        import rook_voice
+        vw = rook_voice.voice_track(meta["lines"], dur, os.path.join(tmp, "voice.wav"))
+        rook_voice.mix_over(nov, vw, os.path.join(tmp, "voiced.mp4"))
+        run(["ffmpeg", "-y", "-loglevel", "error", "-i", os.path.join(tmp, "voiced.mp4"), "-c", "copy", "-movflags", "+faststart", final])
+    except Exception as e:
+        print("VOICE FAILED (posting without voice):", e)
+        run(["ffmpeg", "-y", "-loglevel", "error", "-i", nov, "-c", "copy", "-movflags", "+faststart", final])
     poster = os.path.join(out, f"{tag}_poster.jpg")
     run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(min(1.0, dur / 2)), "-i", final, "-frames:v", "1", "-q:v", "3", poster])
     info = dict(meta, duration=round(dur, 1), video=os.path.basename(final), poster=os.path.basename(poster), vertical=True, size_mb=round(os.path.getsize(final) / 1e6, 1))

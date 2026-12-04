@@ -31,6 +31,12 @@ Owner's order: analyse excellent works and build them in; ideas have no copyrigh
    nothing that copies protected expression (characters, designs, names, music, footage, lines, shot-for-shot scenes).
 4. After posting, the review compares each short's numbers against the refs it used, so the library learns which techniques work for us.
 
+## ROOK SPEAKS (from 2026-12-04, CANON) - every short
+post3d.py voices every line in film.json "lines" with film3d/rook_voice.py (fixed voice; music ducks under it; whisper lines quieter).
+vcut.py voices a cut when cut.json has "voice_lines" [[t0, t1, text]] (times inside the cut) - write them for every cut from the
+burned-in subtitles you see. Lines must read naturally aloud (short, Rook's voice: fast, brave, a joke when scared, whisper at the peak).
+Characters are improved by Claude from data (CANON "キャラは Claude がデータで育てる"): add / sharpen, never contradict; log every change in CANON.
+
 ## VIRAL FORMAT (from 2026-11-27) - read this first, it beats every rule below
 Why: Nov 2026 data. Horizontal 108 s films: YouTube 10-160 views each, subs flat at 53 for 4 weeks. Vertical ~23 s Gloamrun
 Shorts on the same channel: 1,000-1,400 YouTube views EVERY time, subs +4-6/day while they ran daily. TikTok/IG stuck at

@@ -4,6 +4,7 @@ cut.json: {"segs": [[t0,t1], ...]   seconds in the 16:9 video, in play order (20
            "hook": "4-7 easy words, the scariest fact",   shown big on top for the first 3.2 s
            "ask": "the question that keeps people watching",  shown on top after the hook
            "end": "Part 2? Follow.",                         shown on top for the last 2.5 s
+           "voice_lines": [[t0, t1, "line"]] optional - Rook speaks (times inside the cut),
            "x": 0.5}   (a seg may add a 3rd item {"x":..,"y":..,"s":480} = per-shot crop/zoom) horizontal centre of the square crop (0..1) - keep the Hush's face inside
 Layout: square 720x720 crop of the film (its own subtitles stay readable) scaled to 1080x1080 in the middle,
 big white text with dark outline above it, "GLOAMRUN" small below. Hard cuts, original sound.
@@ -51,6 +52,13 @@ def main():
            f"[b][3:v]overlay=0:0:enable='gte(t,{e0})'[c];[c][4:v]overlay=0:0,format=yuv420p[v]")
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", body, *sum([["-i", os.path.join(tmp, n)] for n in ("hook.png", "ask.png", "end.png", "brand.png")], []),
          "-filter_complex", flt, "-map", "[v]", "-map", "0:a", "-c:v", "libx264", "-crf", "19", "-preset", "medium", "-c:a", "copy", "-movflags", "+faststart", out])
+    if cfg.get("voice_lines"):   # [[t0_in_cut, t1, "Rook's line"], ...] = Rook speaks the burned-in subtitles (CANON 2026-12-04)
+        try:
+            sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import rook_voice
+            vw = rook_voice.voice_track(cfg["voice_lines"], dur, os.path.join(tmp, "voice.wav"))
+            tmpo = os.path.join(tmp, "voiced.mp4"); rook_voice.mix_over(out, vw, tmpo); os.replace(tmpo, out)
+        except Exception as e:
+            print("VOICE FAILED (cut stays without voice):", e)
     print(out, round(dur, 1), "s")
 if __name__ == "__main__":
     main()

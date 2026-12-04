@@ -908,6 +908,7 @@
   "poster": "gloamrun/films/gloamrun_film36_poster.jpg",
   "finished": "2026-12-04 15:50 JST (render done 12:29; raw.mp4 encoded 720x1280, pulled via Blender base64 (folder not connected), md5 ok; 26 s vertical 1080x1920, loop)",
   "duration": 26.0,
-  "video_commit": "cd7ccfaad80660ca51ec0085c08d57315d33cf82"
+  "video_commit": "cd7ccfaad80660ca51ec0085c08d57315d33cf82",
+  "note": "2026-12-04 re-mixed with Rook voice (rook_voice.py)"
  }
 ]
