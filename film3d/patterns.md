@@ -17,9 +17,11 @@ Hits (>= 5,000): none yet. Lead: Film 30 Two Green Lights IG 1,565 views / reach
 
 | Date | Short | Source | Pattern | Hook | YT 48h | TikTok 48h | IG 48h | Hit? |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-04 12:33 | vcut Film 27 The Storm | vertical cut, zoomed face shot 1 | P4 rule (move only on the flash) + WATCH ask, cliffhanger | No flash. It's right beside us. | | | | |
-| 2026-12-03 20:33 | Film 34 The Lamp Bridge | PC vertical film (26 s) | P4 the rule + COUNT task ask | Seven lamps. Count them with me. | | | | |
-| 2026-12-03 12:33 | vcut Film 19 The Long Shadow | vertical cut, zoomed face shot 1 | P6 hide in its shadow + FIND task ask, cliffhanger | Stay in its shadow. Don't move. | | | | |
+| 2026-12-05 12:33 | vcut Film 20 The Sea Road | vertical cut, zoomed face shot 1 | P5 close call (sea closes behind) + WATCH ask, Rook-voiced Follow end | The sea is rising. It's right behind. | | | | |
+| 2026-12-04 20:33 | Film 35 The Wrong Cave | PC vertical film (26 s loop) | P6 wrong safe place + COUNT task ask | The cave was safe. Then it blinked. | | | | |
+| 2026-12-04 12:33 | vcut Film 27 The Storm | vertical cut, zoomed face shot 1 | P4 rule (move only on the flash) + WATCH ask, cliffhanger | No flash. It's right beside us. | no row yet | (8 h) no row | no row | |
+| 2026-12-03 20:33 | Film 34 The Lamp Bridge | PC vertical film (26 s) | P4 the rule + COUNT task ask | Seven lamps. Count them with me. | no row | 37 @24h | 164 @24h (avg 12.6 s, skip 44 %) | no |
+| 2026-12-03 12:33 | vcut Film 19 The Long Shadow | vertical cut, zoomed face shot 1 | P6 hide in its shadow + FIND task ask, cliffhanger | Stay in its shadow. Don't move. | no row | 230 / 10 likes @32h | 148 @32h (avg 10.2 s, skip 37 %) | no |
 | 2026-12-02 20:33 | Film 33 Three Green Lights | PC vertical film (26 s) | P7 Part 2 of Film 30 + COUNT task ask | Part 2. Count the green lights. | (no row) | 27 @24h | 125 @24h (avg 7.7 s, skip 50 %) | no (24 h) |
 | 2026-12-02 12:33 | vcut Film 26 The Spiral | vertical cut, zoomed face shot 1 | P5 close call + WATCH task ask | It's right below us. Don't move. | (no row) | 169 @32h | 145 @32h (avg 7.4 s) | no |
 | 2026-12-01 20:33 | Film 32 The Stone Field | PC vertical film (26 s loop) | P2 spot it (loop) + FIND task ask | One stone has a face. Find it. | (no row) | 216 @48h | 226 @48h (avg 11.7 s, skip 33 %) | no |

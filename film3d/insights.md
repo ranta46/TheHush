@@ -1,5 +1,19 @@
 # Gloamrun 3D films: insights (newest first)
 
+## 2026-12-04 (tonight 20:33 = Film 35 The Wrong Cave, PC vertical P6 + COUNT ask, 7 networks; tomorrow 12:33 = vcut Film 20 The Sea Road "The sea is rising. It's right behind." + WATCH ask + Rook-voiced Follow end, 7 networks)
+| Short | age | YT Shorts views | TikTok views / likes | IG views / avg watch / 3 s skip |
+|---|---|---|---|---|
+| Film 34 The Lamp Bridge (COUNT) | 24 h | no row | 37 / 0 | 164 / 12.6 s / 44 % |
+| vcut Film 19 (FIND) | 32 h | no row | **230 / 10** | 148 / 10.2 s / 37 % |
+| Film 33 Three Green Lights (Part 2) | 48 h | no row | 254 / 4 | 127 / 7.7 s / 50 % |
+| vcut Film 26 (WATCH) | 56 h | **1,028** | 222 / 5 | 146 / 7.4 s / 43 % |
+| Film 32 The Stone Field (FIND) | 3 d | 893 | 216 / 6 | 226 / 11.7 s / 33 % |
+3 pillars: Reach = followers 101 (YT 55 / TT 45 / IG 1, +1 TikTok), views of shorts since 11-28 ~13,500 (YT Shorts 7,253 + TT 2,775 + IG 3,451). Revenue = 0 yen (YPP 55/1,000). Love 15 (=): a 1.26 eng/100, b 0.07 follows/1,000, c 0.22 shares+saves/1,000, d 0.22 ride opens/1,000 (ride page/open 21 cum), e 0.37.
+- No hit. YouTube Shorts stay the steady network (8 of 9 shorts since 11-28 at 400-1,230; vcut 26 passed 1,000 on day 2). TikTok/IG stay in the test pool (120-260) except Film 30 on IG.
+- Film 34 (COUNT, made before the 12-03 love rule) is the weakest TikTok start yet (37 @24h); COUNT has now worked once (Film 30) and not since (33, 34). Not dropped (YT rows missing, so not yet "3 misses <1,000 everywhere").
+- No new lever this run: the 12-03 LOVE lever (end on Rook speaking to the viewer + Follow) is running. Cuts that carry it: vcut 27 (12-04 12:33) and vcut 20 (12-05 12:33). PC films that carry it start with Film 36 or later (35 tonight was made before). Judge on follows/1,000 + IG likes of the next 3.
+- Stock after tonight: 1 PC vertical short (Film 36 The Stone Arches) for 12-05 20:33.
+
 ## 2026-12-03 (tonight 20:33 = Film 34 The Lamp Bridge, PC vertical P4 + COUNT ask, 7 networks; tomorrow 12:33 = vcut Film 27 The Storm "No flash. It's right beside us." + WATCH ask, 7 networks)
 | Short | age | YT Shorts views | TikTok views / likes | IG views / avg watch / 3 s skip |
 |---|---|---|---|---|

@@ -654,6 +654,103 @@
     "bluesky": 452381701,
     "pinterest": 452381739
    }
+  },
+  {
+   "film_no": 35,
+   "date": "2026-12-04 20:33 JST",
+   "source": "PC vertical film (no cut)",
+   "video": "gloamrun/films/gloamrun_film35_9x16.mp4",
+   "cover": "gloamrun/films/gloamrun_film35_poster.jpg",
+   "length_s": 26.0,
+   "hook": "The cave was safe. Then it blinked.",
+   "ask": "Count its blinks.",
+   "question": "Would you hide in the dark cave, or stay out on the line?",
+   "pattern": "P6 wrong safe place + COUNT task ask",
+   "video_commit": "301b022bcda53077cddebff02105fb281779e79d",
+   "metricool_ids": {
+    "youtube": 453940839,
+    "tiktok": 453940870,
+    "instagram": 453940894,
+    "facebook": 453940918,
+    "threads": 453940941,
+    "bluesky": 453940966,
+    "pinterest": 453940992
+   }
+  },
+  {
+   "film_no": 20,
+   "date": "2026-12-05 12:33 JST",
+   "folder": "films/film17",
+   "video": "gloamrun/shorts/gloamrun_vshort_film20.mp4",
+   "cover": "gloamrun/shorts/gloamrun_vshort_film20_cover.jpg",
+   "cut": "film3d/films/film17/vcut20.json",
+   "segs": [
+    [
+     61.6,
+     63.6,
+     {
+      "x": 0.5,
+      "y": 0.5,
+      "s": 400
+     }
+    ],
+    [
+     3.4,
+     5.8
+    ],
+    [
+     8.8,
+     11.2
+    ],
+    [
+     14.2,
+     16.8
+    ],
+    [
+     25.4,
+     27.6
+    ],
+    [
+     33.4,
+     35.8
+    ],
+    [
+     44.6,
+     46.6
+    ],
+    [
+     47.6,
+     50.0
+    ],
+    [
+     53.0,
+     55.6
+    ],
+    [
+     59.0,
+     61.0
+    ],
+    [
+     63.6,
+     66.0
+    ]
+   ],
+   "length_s": 25.4,
+   "hook": "The sea is rising. It's right behind.",
+   "ask": "Watch the water behind us.",
+   "end": "Ride with Rook tomorrow? Follow.",
+   "question": "Would you cross the sea road, or wait for low tide?",
+   "pattern": "P5 close call (the sea closes the road behind) + WATCH ask; zoomed face shot 1; love beat = Rook 'Hold the bar!' + Rook-voiced Follow end (Current rules 12-03)",
+   "video_commit": "49973cc4b10eb51b72f94120698b8f7012f87480",
+   "metricool_ids": {
+    "youtube": 453946488,
+    "tiktok": 453946526,
+    "instagram": 453946561,
+    "facebook": 453946584,
+    "threads": 453946606,
+    "bluesky": 453946634,
+    "pinterest": 453946650
+   }
   }
  ]
 }
