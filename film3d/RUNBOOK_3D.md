@@ -22,6 +22,15 @@ Fetch repo files inside Blender with the GitHub API (no cache):
   urllib Request("https://api.github.com/repos/ranta46/TheHush/contents/<path>", headers {Accept: application/vnd.github.raw})
 Open the base file in one execute_blender_code call, run the build in the NEXT call (context is empty right after open).
 
+## REFERENCE ANALYSIS (from 2026-12-04) - THE MOST IMPORTANT STEP, do it before writing any film or cut
+Owner's order: analyse excellent works and build them in; ideas have no copyright; put the most effort here.
+1. Read film3d/references/library.md (USE NEXT list + entries + latest research log). It is refreshed every day by the research run.
+2. Before writing film.json / cut.json, pick 2-3 techniques (at least one of USE NEXT 1-3) and write them in "refs"
+   ({ref, technique, how_here}). Design the short around them - the technique comes first, the plot second.
+3. Reference gate before render: first 3 s must have sound-before-sight OR a scale reference; one warm/funny beat (LOVE);
+   nothing that copies protected expression (characters, designs, names, music, footage, lines, shot-for-shot scenes).
+4. After posting, the review compares each short's numbers against the refs it used, so the library learns which techniques work for us.
+
 ## VIRAL FORMAT (from 2026-11-27) - read this first, it beats every rule below
 Why: Nov 2026 data. Horizontal 108 s films: YouTube 10-160 views each, subs flat at 53 for 4 weeks. Vertical ~23 s Gloamrun
 Shorts on the same channel: 1,000-1,400 YouTube views EVERY time, subs +4-6/day while they ran daily. TikTok/IG stuck at
