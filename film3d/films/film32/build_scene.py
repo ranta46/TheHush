@@ -248,8 +248,13 @@ for sd in (-1, 1):
     ks += [(10.4, 0), (10.6, 0.9), (11.8, 0.9), (12.0, 0)]                     # uh oh!
     ks += [(24.8, 0), (25.0, 1.0), (25.4, 0.6), (25.8, 1.0), (26.2, 0.6), (LOOP_T, 0.6), (LOOP_T + 0.01, 0), (28.1, 0)]   # wave to us
     for t, a in ks: key(wg, "rotation_euler", F(t), math.radians(sd * 12) + sd * a * 0.6, 1)
-    for t, b in ((0, 0), (15.5, 0), (15.8, 65), (22.2, 65), (22.6, 0), (28.1, 0)):
+    for t, b in ((0, 0), (15.5, 0), (15.8, 80), (22.2, 80), (22.6, 0), (28.1, 0)):    # wings wrap back around his key
         key(wg, "rotation_euler", F(t), math.radians(b), 0)
+    for t, b in ((0, 0), (15.5, 0), (15.8, -sd * 28), (22.2, -sd * 28), (22.6, 0), (28.1, 0)):
+        key(wg, "rotation_euler", F(t), math.radians(b), 2)
+    L0 = wg.location.copy()
+    for t, l in ((0, L0), (15.5, L0), (15.8, Vector((sd * 0.2, 0.3, 0.52))), (22.2, Vector((sd * 0.2, 0.3, 0.52))), (22.6, L0), (28.1, L0)):
+        key(wg, "location", F(t), l)
     lin(wg)
 for f in range(1, END, 12):
     key(R, "location", f, 0.62 + (0.012 if (f // 12) % 2 else 0.0), 2)
@@ -265,19 +270,20 @@ def cam(name, start_s, loc, look, lens=28, parent=None, world_look=False):
         if parent and not world_look: tgt.parent = parent
     k = c.constraints.new("TRACK_TO"); k.target = tgt; k.track_axis = "TRACK_NEGATIVE_Z"; k.up_axis = "UP_Y"
     m = sc.timeline_markers.new(name, frame=F(start_s)); m.camera = c; return c
-C1 = (4.2, -2.6, 0.75); L1 = (2.0, 3.4, 4.4)
+C1 = (5.2, -4.2, 0.8); L1 = (2.0, 3.4, 4.6)
 cam("Cam_01", 0, C1, L1, 17, T)                                                   # money shot: low by the loco, its mask bending down over us
-cam("Cam_02", 3.0, (tx(4.7) - 22, -26, 3.2), (tx(4.7) + 10, 14, 7.0), 22)         # wide over the black water: lamps die toward the train, it wades in
+cam("Cam_02", 3.0, (tx(4.7) - 8, -19, 1.6), (tx(4.7) + 13, 15, 8.0), 20)         # wide over the black water: lamps die toward the train, it wades in
 cam("Cam_03", 6.4, (-10.5, -1.9, 0.9), (-1.5, 5.0, 4.2), 18, T)                   # low behind the last car: it bends down by the cars and listens
-cam("Cam_04", 9.6, (0.7, -1.55, 1.1), (0.55, 0.15, 1.2), 30, T)                  # Rook side-on, his key ticking: "Uh oh. My key ticks!"
+cam("Cam_04", 9.6, (-0.9, -1.75, 1.35), (0.55, 0.12, 1.05), 30, T)                  # Rook side-on, his key ticking: "Uh oh. My key ticks!"
 cam("Cam_05", 12.6, (6.8, -2.2, 0.55), (0.8, 3.6, 4.4), 17, T)                    # low ahead: its face turns to the tick and comes down over the loco
-cam("Cam_06", 15.4, (1.95, -1.1, 1.25), (0.6, 0.05, 1.3), 30, T)                  # Rook grabs his key with both wings: "...Not one tick."
+cam("Cam_06", 15.4, (2.6, -1.6, 1.3), (0.6, 0.1, 1.15), 30, T)                  # Rook grabs his key with both wings: "...Not one tick."
 # EYE CLOSE-UP: on the line from (just under) its mask through Rook's red eye, so its face looms right behind the eye
 sc.frame_set(F(19.6)); bpy.context.view_layer.update()
 EYE = O["R_EyeR"].matrix_world.translation.copy(); MASKW = O["H_Mask"].matrix_world.translation.copy(); TW = T.matrix_world.translation.copy()
-d = (EYE - (MASKW + Vector((0, 0, -2.2)))).normalized()
-CE = EYE + d * 0.42
-cam("Cam_07", 18.4, tuple(CE - TW), tuple(EYE - TW + Vector((0, 0, 0.035))), 60, T)
+Q = MASKW + Vector((0, 0, -0.7)); d = (EYE - Q).normalized()                       # Q hides behind the eye, so its face shows just above the eye
+CE = EYE + d * 1.0
+AIM = EYE + (MASKW - EYE).normalized() * 0.06
+cam("Cam_07", 18.4, tuple(CE - TW), tuple(AIM - TW), 85, T)
 cam("Cam_08", 21.6, (tx(23) - 26, -14, 2.6), (tx(23) + 12, 22, 7.5), 20)         # wide: it straightens and wades away, the lamps come back
 cam("Cam_09", 24.4, (2.5, -1.75, 1.25), (0.6, 0, 1.4), 32, T)                     # Rook to us: "So quiet! Ride with me tomorrow?"
 cam("Cam_10", LOOP_T, C1, L1, 17, T)                                              # LOOP: back to shot 1
