@@ -862,5 +862,18 @@
     "pinterest": 455290601
    }
   }
+ ],
+ "weekly": [
+  {
+   "week": "2026-11-29..12-05",
+   "video": "gloamrun/weekly/gloamrun_week_2026-11-29_12-05.mp4",
+   "duration": 377.6,
+   "scheduled": "2026-12-06 18:33 JST",
+   "metricool_ids": {
+    "youtube": 455352435,
+    "facebook": 455352455
+   },
+   "youtube_url": null
+  }
  ]
 }
