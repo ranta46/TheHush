@@ -166,7 +166,7 @@ P0 = ((2.2, 3.7, 5.6), 50, -8)                                                  
 HK = [(0, *P0), (2.99, *P0),
       (3.0, (42, 36, 11.6), 6, -40), (6.4, (15, 17, 11.4), 8, -35), (7.8, (2, 9.5, 8.6), 28, -15),
       (9.6, (-4.2, 5.2, 5.6), 48, 10), (12.6, (-3.4, 5.3, 5.8), 46, 14), (14.8, (1.4, 4.1, 4.6), 52, -4),
-      (17.8, (0.7, 3.25, 4.0), 56, -4), (21.0, (0.7, 3.25, 4.0), 56, -4), (22.6, (2.5, 8.5, 10.2), 14, 30),
+      (17.6, (0.7, 2.5, 4.3), 56, -4), (18.6, (0.7, 1.8, 4.7), 58, -4), (21.0, (0.7, 1.8, 4.7), 58, -4), (22.6, (2.5, 8.5, 10.2), 14, 30),
       (24.4, (12, 24, 11.6), 6, 150), (27.19, (22, 40, 11.6), 6, 165),
       (LOOP_T, *P0), (28.1, *P0)]
 def hpose(t):
@@ -206,9 +206,11 @@ interp(M("H_Green").node_tree)
 # Rook's signal eye: 1.0 (60) normally; at the peak it dims to 0.35 (21) on the ticks of his held key; back at the end
 se = M("H_Signal").node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]
 SE = [(0, 60), (18.9, 60), (19.25, 44), (19.6, 44), (19.95, 30), (20.3, 30), (20.65, 21), (22.4, 21), (23.0, 60), (28.1, 60)]
-for t, e in SE: se.default_value = e; se.keyframe_insert("default_value", frame=F(t))
-interp(M("H_Signal").node_tree, "CONSTANT")
 keyE(SIGL, [(t, e / 15.0) for t, e in SE], "CONSTANT")
+# the close-up is exposed for the lamp glass (16 reads as full 1.0 red that close; same steps down to 0.35)
+SEC = [(0, 60), (18.39, 60), (18.4, 16), (18.9, 16), (19.25, 12), (19.6, 12), (19.95, 8.5), (20.3, 8.5), (20.65, 5.6), (21.59, 5.6), (21.6, 21), (22.4, 21), (23.0, 60), (28.1, 60)]
+for t, e in SEC: se.default_value = e; se.keyframe_insert("default_value", frame=F(t))
+interp(M("H_Signal").node_tree, "CONSTANT")
 # train lights: on at frame 0 (loop), Rook puts them out after "Steam off", back on when it has gone
 keyE(HL, [(0, 1100), (5.6, 1100), (5.7, 0), (22.8, 0), (23.2, 1100), (28.1, 1100)])
 keyE(OURS, [(0, 70), (5.6, 70), (5.7, 0), (22.8, 0), (23.2, 70), (28.1, 70)])
@@ -280,10 +282,9 @@ cam("Cam_06", 15.4, (2.6, -1.6, 1.3), (0.6, 0.1, 1.15), 30, T)                  
 # EYE CLOSE-UP: on the line from (just under) its mask through Rook's red eye, so its face looms right behind the eye
 sc.frame_set(F(19.6)); bpy.context.view_layer.update()
 EYE = O["R_EyeR"].matrix_world.translation.copy(); MASKW = O["H_Mask"].matrix_world.translation.copy(); TW = T.matrix_world.translation.copy()
-Q = MASKW + Vector((0, 0, -0.7)); d = (EYE - Q).normalized()                       # Q hides behind the eye, so its face shows just above the eye
-CE = EYE + d * 1.0
-AIM = EYE + (MASKW - EYE).normalized() * 0.06
-cam("Cam_07", 18.4, tuple(CE - TW), tuple(AIM - TW), 85, T)
+CE = EYE + Vector((-0.07, -0.26, -0.08))                                           # wide lens, very close, low: the eye fills the bottom,
+AIM = CE + Vector((0, math.cos(math.radians(31)), math.sin(math.radians(31))))      # its face looms down from the top
+cam("Cam_07", 18.4, tuple(CE - TW), tuple(AIM - TW), 28, T)
 cam("Cam_08", 21.6, (tx(23) - 26, -14, 2.6), (tx(23) + 12, 22, 7.5), 20)         # wide: it straightens and wades away, the lamps come back
 cam("Cam_09", 24.4, (2.5, -1.75, 1.25), (0.6, 0, 1.4), 32, T)                     # Rook to us: "So quiet! Ride with me tomorrow?"
 cam("Cam_10", LOOP_T, C1, L1, 17, T)                                              # LOOP: back to shot 1
