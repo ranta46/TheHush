@@ -1,0 +1,70 @@
+{
+ "segs": [
+  [
+   0.0,
+   2.6
+  ],
+  [
+   17.0,
+   19.2
+  ],
+  [
+   19.2,
+   21.8
+  ],
+  [
+   23.0,
+   25.0
+  ],
+  [
+   28.2,
+   30.6
+  ],
+  [
+   32.8,
+   35.2
+  ],
+  [
+   44.2,
+   46.8
+  ],
+  [
+   49.2,
+   51.8
+  ],
+  [
+   58.4,
+   60.8
+  ],
+  [
+   62.4,
+   64.4
+  ],
+  [
+   64.4,
+   66.6
+  ]
+ ],
+ "hook": "It's too big to come in. So it climbs.",
+ "ask": "Watch the top of the walls.",
+ "end": "Ride with Rook tomorrow? Follow.",
+ "x": 0.5,
+ "question": "Would you hide in the narrow gorge, or run the open moor?",
+ "refs": [
+  {
+   "ref": "Siren Head / Trevor Henderson",
+   "technique": "USE NEXT 3 SCALE AGAINST SOMETHING SMALL",
+   "how_here": "shot 1 = the Hush's face above Rook's small head; gorge walls it can't fit between; it walks on top of the walls"
+  },
+  {
+   "ref": "Lucas the Spider",
+   "technique": "USE NEXT 4 SCARY THING MADE LOVABLE",
+   "how_here": "Rook's proud little 'It stopped at the walls. Too big!' beat inside the chase + Rook-voiced Follow end"
+  },
+  {
+   "ref": "Amazing Digital Circus",
+   "technique": "USE NEXT 7 ONE QUOTABLE LINE",
+   "how_here": "'Too big!' as the repeatable line; ends on 'Full steam! Into the Needle!' cliffhanger"
+  }
+ ]
+}

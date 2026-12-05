@@ -17,11 +17,13 @@ Hits (>= 5,000): none yet. Lead: Film 30 Two Green Lights IG 1,565 views / reach
 
 | Date | Short | Source | Pattern | Hook | YT 48h | TikTok 48h | IG 48h | Hit? |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-06 12:33 | vcut Film 22 The Needle | vertical cut, shot 1 = Hush face over Rook (scale) | P1 scale (too big for the gorge) + WATCH ask, Rook-voiced Follow end; refs: SCALE (UN3) + LOVABLE (UN4) + QUOTABLE LINE (UN7) | It's too big to come in. So it climbs. | | | | |
+| 2026-12-05 20:33 | Film 36 The Stone Arches | PC vertical film (26 s loop) | P5 close call + COUNTDOWN ask; first PC film with the Rook-to-viewer end (12-03 love lever); refs: none | It can't reach under stone. Yet. | | | | |
 | 2026-12-05 12:33 | vcut Film 20 The Sea Road | vertical cut, zoomed face shot 1 | P5 close call (sea closes behind) + WATCH ask, Rook-voiced Follow end | The sea is rising. It's right behind. | | | | |
-| 2026-12-04 20:33 | Film 35 The Wrong Cave | PC vertical film (26 s loop) | P6 wrong safe place + COUNT task ask | The cave was safe. Then it blinked. | | | | |
-| 2026-12-04 12:33 | vcut Film 27 The Storm | vertical cut, zoomed face shot 1 | P4 rule (move only on the flash) + WATCH ask, cliffhanger | No flash. It's right beside us. | no row yet | (8 h) no row | no row | |
-| 2026-12-03 20:33 | Film 34 The Lamp Bridge | PC vertical film (26 s) | P4 the rule + COUNT task ask | Seven lamps. Count them with me. | no row | 37 @24h | 164 @24h (avg 12.6 s, skip 44 %) | no |
-| 2026-12-03 12:33 | vcut Film 19 The Long Shadow | vertical cut, zoomed face shot 1 | P6 hide in its shadow + FIND task ask, cliffhanger | Stay in its shadow. Don't move. | no row | 230 / 10 likes @32h | 148 @32h (avg 10.2 s, skip 37 %) | no |
+| 2026-12-04 20:33 | Film 35 The Wrong Cave | PC vertical film (26 s loop) | P6 wrong safe place + COUNT task ask | The cave was safe. Then it blinked. | (no row) | 39 @24h | 0 @24h (IG row shows 0 - lag?) | |
+| 2026-12-04 12:33 | vcut Film 27 The Storm | vertical cut, zoomed face shot 1 | P4 rule (move only on the flash) + WATCH ask, cliffhanger, Rook-voiced Follow end | No flash. It's right beside us. | 976 @40h | 164 / 6 likes @32h | 134 @32h (avg 8.0 s, skip **30.6 %**) | no |
+| 2026-12-03 20:33 | Film 34 The Lamp Bridge | PC vertical film (26 s) | P4 the rule + COUNT task ask | Seven lamps. Count them with me. | 803 @48h (TT 293 @48h) | 37 @24h | 164 @24h (avg 12.6 s, skip 44 %) | no |
+| 2026-12-03 12:33 | vcut Film 19 The Long Shadow | vertical cut, zoomed face shot 1 | P6 hide in its shadow + FIND task ask, cliffhanger | Stay in its shadow. Don't move. | 343 (TT 283) | 230 / 10 likes @32h | 148 @32h (avg 10.2 s, skip 37 %) | no |
 | 2026-12-02 20:33 | Film 33 Three Green Lights | PC vertical film (26 s) | P7 Part 2 of Film 30 + COUNT task ask | Part 2. Count the green lights. | (no row) | 27 @24h | 125 @24h (avg 7.7 s, skip 50 %) | no (24 h) |
 | 2026-12-02 12:33 | vcut Film 26 The Spiral | vertical cut, zoomed face shot 1 | P5 close call + WATCH task ask | It's right below us. Don't move. | (no row) | 169 @32h | 145 @32h (avg 7.4 s) | no |
 | 2026-12-01 20:33 | Film 32 The Stone Field | PC vertical film (26 s loop) | P2 spot it (loop) + FIND task ask | One stone has a face. Find it. | (no row) | 216 @48h | 226 @48h (avg 11.7 s, skip 33 %) | no |
@@ -33,3 +35,14 @@ Hits (>= 5,000): none yet. Lead: Film 30 Two Green Lights IG 1,565 views / reach
 | 2026-11-28 20:33 | Film 29 Not a Hill | PC vertical film (26 s loop) | P1 scale reveal (loop) | That is not a hill. It's awake. | n/a | 255 @48h | 128 @48h (avg 8.5 s) | no |
 | 2026-11-28 12:33 | vcut Film 16 The Falls | vertical cut (vcut.py) | P6 wrong safe place / P5 close call | It's looking through the waterfall. | n/a | 189 @56h | 123 @56h (avg 5.5 s) | no |
 | 2026-11-27 | vcut Film 18 The Wheat Sea | vertical cut (vcut.py) | P4 rule / P5 close call | It's right over the train. | n/a | 217 | 139 (avg 8.9 s) | no |
+
+## Per technique (refs from library.md USE NEXT) - feeds the USE NEXT ranking
+| Technique | Shorts that used it | 48 h best network | 7 d | Follows / shares | Verdict |
+|---|---|---|---|---|---|
+| UN1 SOUND BEFORE SIGHT | Film 37 (12-06 20:33) | | | | pending |
+| UN2 ONE DEADLY RULE | Film 37; (pre-refs: Film 30 lead IG 1,668, vcut 27 YT 976 / skip 30.6 %) | | | | pending (pre-refs evidence positive) |
+| UN3 SCALE AGAINST SOMETHING SMALL | vcut 22 (12-06 12:33) | | | | pending |
+| UN4 SCARY THING MADE LOVABLE | vcut 22 | | | | pending |
+| UN6 SIGNATURE EYE CLOSE-UP | Film 37 | | | | pending |
+| UN7 ONE QUOTABLE LINE | vcut 22 | | | | pending |
+2026-12-05 note: no posted short carries refs yet (Film 36 tonight has none); first results on 12-08. Pre-refs read: the "rule" hook (Film 30, vcut 27) has the two lowest IG 3 s skips (27.9 / 30.6 %).

@@ -751,6 +751,116 @@
     "bluesky": 453946634,
     "pinterest": 453946650
    }
+  },
+  {
+   "film_no": 36,
+   "date": "2026-12-05 20:33 JST",
+   "source": "PC vertical film (film_log stock)",
+   "video": "gloamrun/films/gloamrun_film36_9x16.mp4",
+   "cover": "gloamrun/shorts/gloamrun_film36_cover.jpg",
+   "length_s": 26.0,
+   "hook": "It can't reach under stone. Yet.",
+   "ask": "Count down with Rook.",
+   "question": "Would you stay under the stones, or run the last gap?",
+   "pattern": "P5 close call + COUNTDOWN task; first PC film with the 12-03 Rook-to-viewer end ('You were brave. Ride again tomorrow?')",
+   "refs": [],
+   "video_commit": "141bf37d569ec28ca76148cb826ac71a952878d8",
+   "metricool_ids": {
+    "youtube": 455287143,
+    "tiktok": 455287155,
+    "instagram": 455287173,
+    "facebook": 455287184,
+    "threads": 455287202,
+    "bluesky": 455287211,
+    "pinterest": 455287352
+   }
+  },
+  {
+   "film_no": 22,
+   "date": "2026-12-06 12:33 JST",
+   "folder": "films/film19",
+   "video": "gloamrun/shorts/gloamrun_vshort_film22.mp4",
+   "cover": "gloamrun/shorts/gloamrun_vshort_film22_cover.jpg",
+   "cut": "film3d/films/film19/vcut22.json",
+   "segs": [
+    [
+     0.0,
+     2.6
+    ],
+    [
+     17.0,
+     19.2
+    ],
+    [
+     19.2,
+     21.8
+    ],
+    [
+     23.0,
+     25.0
+    ],
+    [
+     28.2,
+     30.6
+    ],
+    [
+     32.8,
+     35.2
+    ],
+    [
+     44.2,
+     46.8
+    ],
+    [
+     49.2,
+     51.8
+    ],
+    [
+     58.4,
+     60.8
+    ],
+    [
+     62.4,
+     64.4
+    ],
+    [
+     64.4,
+     66.6
+    ]
+   ],
+   "length_s": 26.0,
+   "hook": "It's too big to come in. So it climbs.",
+   "ask": "Watch the top of the walls.",
+   "end": "Ride with Rook tomorrow? Follow.",
+   "question": "Would you hide in the narrow gorge, or run the open moor?",
+   "pattern": "P1 scale (too big for the gorge) + WATCH ask; shot 1 = Hush face over Rook's small head; love beat = Rook 'It stopped at the walls. Too big!' + Rook-voiced Follow end; ends on 'Full steam! Into the Needle!'",
+   "refs": [
+    {
+     "ref": "Siren Head / Trevor Henderson",
+     "technique": "USE NEXT 3 SCALE AGAINST SOMETHING SMALL",
+     "how_here": "shot 1 = the Hush's face above Rook's small head; gorge walls it can't fit between; it walks on top of the walls"
+    },
+    {
+     "ref": "Lucas the Spider",
+     "technique": "USE NEXT 4 SCARY THING MADE LOVABLE",
+     "how_here": "Rook's proud little 'It stopped at the walls. Too big!' beat inside the chase + Rook-voiced Follow end"
+    },
+    {
+     "ref": "Amazing Digital Circus",
+     "technique": "USE NEXT 7 ONE QUOTABLE LINE",
+     "how_here": "'Too big!' as the repeatable line; ends on 'Full steam! Into the Needle!' cliffhanger"
+    }
+   ],
+   "video_commit": "77957a268e2f740b9558ac3ca3acf802610eed2d",
+   "metricool_ids": {
+    "youtube": 455290499,
+    "tiktok": 455290518,
+    "instagram": 455290530,
+    "facebook": 455290545,
+    "threads": 455290563,
+    "bluesky": 455290583,
+    "pinterest": 455290601
+   }
   }
  ]
 }

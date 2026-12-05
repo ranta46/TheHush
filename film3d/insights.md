@@ -1,5 +1,20 @@
 # Gloamrun 3D films: insights (newest first)
 
+## 2026-12-05 (tonight 20:33 = Film 36 The Stone Arches, PC vertical P5 + COUNTDOWN ask, first PC film with the Rook-to-viewer end, 7 networks; tomorrow 12:33 = vcut Film 22 The Needle "It's too big to come in. So it climbs." + WATCH ask, refs SCALE / LOVABLE / QUOTABLE, 7 networks)
+| Short | age | YT Shorts views | TikTok views / likes | IG views / avg watch / 3 s skip |
+|---|---|---|---|---|
+| Film 35 The Wrong Cave (COUNT) | 24 h | no row | 39 / 0 | 0 (row shows 0 - lag?) |
+| vcut Film 27 The Storm (rule + WATCH, love end) | 32-40 h | **976** | 164 / 6 | 134 / 8.0 s / **30.6 %** |
+| Film 34 The Lamp Bridge (COUNT) | 48 h | 803 | 293 / 3 | 176 / 12.7 s / 43.5 % |
+| vcut Film 19 (FIND) | 56 h | 343 | 283 / 11 | 148 / 10.2 s / 36.7 % |
+| vcut Film 26 (WATCH) | 3.5 d | **1,268** | 223 / 5 | 146 / 7.4 s / 42.5 % |
+3 pillars: Reach = followers 103 (YT 57 / TT 45 / IG 1, +2 YT), 3D-short views since 11-28 ~16,400 (YT Shorts 9,973 + TT 3,034 + IG 3,419). Revenue = 0 yen (YPP 57/1,000). Love 14 (-1): a 1.11 eng/100, b 0.24 follows/1,000, c 0.18 shares+saves/1,000, d 0.18 ride opens/1,000 (ride page/open 21 cum, flat), e 0.37.
+- No hit. YouTube Shorts keep carrying reach: 5 of the last 13 shorts are near or past 1,000 (vcut 26 1,268, Film 30 1,228, vcut 17 1,009, vcut 27 976 @40h).
+- vcut 27 is the first short with the 12-03 love end (Rook-voiced "One more flash? Follow."): YT 976 @40h, IG skip 30.6 % (2nd lowest ever), and YT subs +2 the same day (55 -> 57, first gain in a week). Early positive for the love lever; judge after vcut 20 and Film 36.
+- PC films posted at 20:33 start very slow on TikTok (Films 33/34/35: 27 / 37 / 39 @24h) but reach 250-290 by 48-72 h, same as cuts. Judge TikTok at 48 h, not 24 h.
+- COUNT ask: Film 33 and Film 34 both < 1,000 everywhere (2 misses); Film 35 is the 3rd test - if it stays < 1,000 on YT too, COUNT is dropped for 2 weeks.
+- No new lever this run (love lever + the 12-05 ref rule for Film 37 are running). Stock after tonight: 1 PC vertical short (Film 37 Not One Tick) for 12-06 20:33.
+
 ## 2026-12-04 (tonight 20:33 = Film 35 The Wrong Cave, PC vertical P6 + COUNT ask, 7 networks; tomorrow 12:33 = vcut Film 20 The Sea Road "The sea is rising. It's right behind." + WATCH ask + Rook-voiced Follow end, 7 networks)
 | Short | age | YT Shorts views | TikTok views / likes | IG views / avg watch / 3 s skip |
 |---|---|---|---|---|
