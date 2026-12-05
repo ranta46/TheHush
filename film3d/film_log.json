@@ -917,7 +917,7 @@
   "title": "Not One Tick",
   "date_made": "2026-12-05",
   "frames": 672,
-  "status": "rendering",
+  "status": "stock",
   "pattern": "P4 one deadly rule + signature eye close-up + COUNT task (loop)",
   "clever_move": "The rule is not one sound; Rook lets the dark train glide with steam off, and when his own back key keeps ticking he holds it still with both wings while the Hush's face hangs right over him.",
   "places": [
@@ -930,6 +930,12 @@
    "USE NEXT 6 signature eye close-up (eye trend)",
    "USE NEXT 1 sound before sight (Siren Head)"
   ],
-  "render_started": "2026-12-05 10:54 JST 720x1280 vertical (~10.6 s/frame + 3 s rest, ~13.6 s/frame incl. rest, done ~13:30-13:50 JST)"
+  "render_started": "2026-12-05 10:54 JST 720x1280 vertical (~10.6 s/frame + 3 s rest, ~13.6 s/frame incl. rest, done ~13:30-13:50 JST)",
+  "vertical": true,
+  "video": "gloamrun/films/gloamrun_film37_9x16.mp4",
+  "poster": "gloamrun/films/gloamrun_film37_poster.jpg",
+  "finished": "2026-12-05 15:45 JST (render done 13:16; raw.mp4 encoded 720x1280, pulled via Blender base64 (folder not connected), md5 ok; 28 s vertical 1080x1920, loop, Rook voice)",
+  "duration": 28.0,
+  "video_commit": "c3f77ca99d7b050207c6e32be2c4aa305126fdcc"
  }
 ]
