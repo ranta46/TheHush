@@ -910,5 +910,26 @@
   "duration": 26.0,
   "video_commit": "cd7ccfaad80660ca51ec0085c08d57315d33cf82",
   "note": "2026-12-04 re-mixed with Rook voice (rook_voice.py)"
+ },
+ {
+  "film_no": 37,
+  "folder": "films/film32",
+  "title": "Not One Tick",
+  "date_made": "2026-12-05",
+  "frames": 672,
+  "status": "rendering",
+  "pattern": "P4 one deadly rule + signature eye close-up + COUNT task (loop)",
+  "clever_move": "The rule is not one sound; Rook lets the dark train glide with steam off, and when his own back key keeps ticking he holds it still with both wings while the Hush's face hangs right over him.",
+  "places": [
+   "black lake",
+   "stone causeway with lamp posts"
+  ],
+  "hook": "Lights out? Not one sound.",
+  "refs": [
+   "USE NEXT 2 one deadly rule (Remain Calm)",
+   "USE NEXT 6 signature eye close-up (eye trend)",
+   "USE NEXT 1 sound before sight (Siren Head)"
+  ],
+  "render_started": "2026-12-05 10:54 JST 720x1280 vertical (~10.6 s/frame + 3 s rest, ~13.6 s/frame incl. rest, done ~13:30-13:50 JST)"
  }
 ]

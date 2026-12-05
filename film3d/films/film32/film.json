@@ -1,0 +1,30 @@
+{"film_no": 37, "title": "Not One Tick", "pattern": "P4 ONE DEADLY RULE + SIGNATURE EYE CLOSE-UP + COUNT task", "loop": true,
+ "hook": "Lights out? Not one sound.",
+ "hook_corner": "top",
+ "ask": "Count the ticks.",
+ "question": "Would you hold your breath, or run for it?",
+ "synopsis": "The last train glides over a black lake with every light out. The rule: not one sound. The Hush wades in to listen. But Rook's back key always ticks.",
+ "poster_t": 20.9,
+ "lines": [
+  [0.3, 2.5, "...Lights out? Not one sound."],
+  [3.4, 5.6, "Steam off. We glide past it."],
+  [10.0, 12.0, "Uh oh. My key ticks!"],
+  [16.0, 18.0, "...Not one tick."],
+  [22.4, 24.0, "It's going. Breathe."],
+  [24.8, 27.0, "So quiet! Ride with me tomorrow?"]
+ ],
+ "refs": [
+  {"ref": "Remain Calm (2026) - USE NEXT 2 ONE DEADLY RULE, AIMED AT YOU", "technique": "one simple rule with a death stake in the hook, then tested on the hero and the viewer",
+   "how_here": "Hook = the canon rule 'Lights out? Not one sound.'; it is broken by something of Rook's own: his back key always ticks, so he must hold it still with both wings."},
+  {"ref": "Eye-trend animation (TikTok, Nov 2026) - USE NEXT 6 SIGNATURE EYE CLOSE-UP", "technique": "extreme close-up of the character's eye at the peak = brand shot",
+   "how_here": "18.4-21.6 s: wide-lens macro on Rook's red signal-lamp eye (about half the frame) while its lit face looms down from the top; the lamp steps down 1.0 -> 0.35 on the beats of his held key. Our own clockwork tick, no trend audio."},
+  {"ref": "Siren Head - USE NEXT 1 SOUND BEFORE SIGHT", "technique": "the monster is heard first, seen a moment later",
+   "how_here": "Frame 0: its hum starts on a dark-eyed mask; the green eyes open at 0.8 s (and again on every loop)."}
+ ],
+ "love_beat": "Rook's 'Uh oh. My key ticks!' and then the tiny hop as he grabs his own back key with both wings and whispers '...Not one tick.' (fear + aww), then he looks into the camera: 'So quiet! Ride with me tomorrow?'",
+ "gate": {
+  "premise": "The rule is not one sound, the Hush wades in to listen, and Rook's own clockwork key keeps ticking - so he holds it still while its face comes down right over him.",
+  "pattern": "P4 ONE DEADLY RULE (last PC film was P5 close call) + SIGNATURE EYE CLOSE-UP + COUNT task",
+  "frame0": "Its lit bone mask fills the top 2/3 of the phone, bending down over the loco on a black lake; hum first, the eyes open at 0.8 s; hook 'Lights out? Not one sound.'",
+  "comment_moment": "How many ticks before he grabs the key (the count task)? and the eye close-up - its face right over him while his lamp dims: does it hear him or not?"
+ }}
