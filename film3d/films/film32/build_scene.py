@@ -166,7 +166,7 @@ P0 = ((2.2, 3.7, 5.6), 50, -8)                                                  
 HK = [(0, *P0), (2.99, *P0),
       (3.0, (42, 36, 11.6), 6, -40), (6.4, (15, 17, 11.4), 8, -35), (7.8, (2, 9.5, 8.6), 28, -15),
       (9.6, (-4.2, 5.2, 5.6), 48, 10), (12.6, (-3.4, 5.3, 5.8), 46, 14), (14.8, (1.4, 4.1, 4.6), 52, -4),
-      (17.6, (0.7, 2.5, 4.3), 56, -4), (18.6, (0.7, 1.8, 4.7), 58, -4), (21.0, (0.7, 1.8, 4.7), 58, -4), (22.6, (2.5, 8.5, 10.2), 14, 30),
+      (17.6, (0.7, 2.9, 4.9), 56, -4), (18.6, (0.7, 2.6, 5.5), 58, -4), (21.0, (0.7, 2.6, 5.5), 58, -4), (22.6, (2.5, 8.5, 10.2), 14, 30),
       (24.4, (12, 24, 11.6), 6, 150), (27.19, (22, 40, 11.6), 6, 165),
       (LOOP_T, *P0), (28.1, *P0)]
 def hpose(t):
@@ -278,13 +278,13 @@ cam("Cam_02", 3.0, (tx(4.7) - 8, -19, 1.6), (tx(4.7) + 13, 15, 8.0), 20)        
 cam("Cam_03", 6.4, (-10.5, -1.9, 0.9), (-1.5, 5.0, 4.2), 18, T)                   # low behind the last car: it bends down by the cars and listens
 cam("Cam_04", 9.6, (-0.9, -1.75, 1.35), (0.55, 0.12, 1.05), 30, T)                  # Rook side-on, his key ticking: "Uh oh. My key ticks!"
 cam("Cam_05", 12.6, (6.8, -2.2, 0.55), (0.8, 3.6, 4.4), 17, T)                    # low ahead: its face turns to the tick and comes down over the loco
-cam("Cam_06", 15.4, (2.6, -1.6, 1.3), (0.6, 0.1, 1.15), 30, T)                  # Rook grabs his key with both wings: "...Not one tick."
+cam("Cam_06", 15.4, (-0.6, -2.0, 1.45), (0.6, 0.15, 1.1), 28, T)                  # Rook grabs his key with both wings: "...Not one tick."
 # EYE CLOSE-UP: on the line from (just under) its mask through Rook's red eye, so its face looms right behind the eye
 sc.frame_set(F(19.6)); bpy.context.view_layer.update()
 EYE = O["R_EyeR"].matrix_world.translation.copy(); MASKW = O["H_Mask"].matrix_world.translation.copy(); TW = T.matrix_world.translation.copy()
-CE = EYE + Vector((-0.07, -0.26, -0.08))                                           # wide lens, very close, low: the eye fills the bottom,
-AIM = CE + Vector((0, math.cos(math.radians(31)), math.sin(math.radians(31))))      # its face looms down from the top
-cam("Cam_07", 18.4, tuple(CE - TW), tuple(AIM - TW), 28, T)
+CE = EYE + Vector((-0.08, -0.36, -0.11))                                           # wide lens, very close, low: the eye fills the bottom,
+AIM = CE + Vector((0, math.cos(math.radians(34)), math.sin(math.radians(34))))      # its face looms down from the top
+cam("Cam_07", 18.4, tuple(CE - TW), tuple(AIM - TW), 26, T)
 cam("Cam_08", 21.6, (tx(23) - 26, -14, 2.6), (tx(23) + 12, 22, 7.5), 20)         # wide: it straightens and wades away, the lamps come back
 cam("Cam_09", 24.4, (2.5, -1.75, 1.25), (0.6, 0, 1.4), 32, T)                     # Rook to us: "So quiet! Ride with me tomorrow?"
 cam("Cam_10", LOOP_T, C1, L1, 17, T)                                              # LOOP: back to shot 1
