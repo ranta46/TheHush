@@ -241,6 +241,13 @@ keyE(O["Fill"], [(0, 45), (DARK0, 0), (DARK1, 30), (22.8, 45), (27.6, 45)], "CON
 for lo in [o for o in bpy.data.objects if o.type == "LIGHT" and not o.name.startswith("T_") and o.name not in ("Fill", "MoonKey")]:
     e0 = lo.data.energy                                                            # the base file's other lights go black too
     keyE(lo, [(0, e0), (DARK0, 0.0), (DARK1, e0), (27.6, e0)], "CONSTANT")
+for mn in ("H_Bone", "H_Pale"):                                                   # its own faint glow goes out in the black too
+    bs = M(mn).node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]; e0 = bs.default_value
+    keyval(bs, M(mn).node_tree, [(0, e0), (DARK0, 0.0), (DARK1, e0), (27.6, e0)], "CONSTANT")
+for nd in M("H_Smoke").node_tree.nodes:
+    if nd.type == "EMISSION":
+        e0 = nd.inputs["Strength"].default_value
+        keyval(nd.inputs["Strength"], M("H_Smoke").node_tree, [(0, e0), (DARK0, 0.0), (DARK1, e0), (27.6, e0)], "CONSTANT")
 # train lights: on at frame 0 (loop); they flicker and die as it bends over (15.0-16.0); back on when it has gone (22.8)
 FLK = [(0, 1), (15.0, 1), (15.2, 0.3), (15.35, 1), (15.55, 0.15), (15.7, 0.7), (DARK0, 0), (22.8, 0), (23.2, 1), (27.6, 1)]
 keyE(HL, [(t, 1100 * k) for t, k in FLK]); keyE(OURS, [(t, 70 * k) for t, k in FLK]); keyE(FIRE, [(t, 25 * max(k, 0.0)) for t, k in FLK])
