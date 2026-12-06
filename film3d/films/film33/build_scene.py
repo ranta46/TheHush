@@ -118,9 +118,13 @@ pboxes("S_Ties", tie, [((x, 0, 0.0), (0.25, 1.4, 0.06), (0, 0)) for x in axis(X0
 def hush_lane(x, y):
     """keep lanes open for the Hush (walk on +y, exit on -y) and the cameras"""
     if abs(y) < 3.4: return True
+    for cx, cy, cr in CLEAR:
+        if (x - cx) ** 2 + (y - cy) ** 2 < cr * cr: return True
     if -30 < x < 30 and 7.5 < y < 16.5: return True                                # walk lane beside the line
     if -6 < x < 40 and -34 < y < -1.5 and (y < -1.5 - 0.0 * x): return True           # exit lane / the other side
     return False
+CAM2 = (tx(4.8) - 6, -10.5, 1.3); CAM7 = (tx(22) - 6, 15.5, 2.0)
+CLEAR = [(CAM2[0], CAM2[1], 4.5), (CAM2[0] + 3, CAM2[1] + 4, 3.0), (CAM7[0], CAM7[1], 4.5), (CAM7[0] + 3, CAM7[1] - 5, 3.5)]
 bmT = bmesh.new(); MARKS = []
 n = 0
 while n < 1100:
@@ -255,7 +259,7 @@ for n_ in ("R_KeyLoop-1", "R_KeyLoop1"):
     interp(o, "CONSTANT")
 WR = O["R_Wing-1"]; WL = O["R_Wing1"]                                               # Rook faces -y: his right wing is -x
 WR0 = WR.location.copy(); WRr = WR.rotation_euler.copy()
-TAP_LOC = Vector((-0.2, -0.1, 0.98)); TAP_ROT = Euler((-0.35, 0.55, 0.0), "XYZ")
+TAP_LOC = Vector((-0.3, -0.04, 0.95)); TAP_ROT = Euler((0.3, 0.75, 0.0), "XYZ")
 for m0 in MOTIF:
     a = m0 + 0.42                                                                  # after the two ticks: up - tap - tap - down
     for t, up, dip in ((a, 0, 0), (a + 0.12, 1, 0), (a + 0.2, 1, 1), (a + 0.28, 1, 0), (a + 0.36, 1, 1), (a + 0.5, 1, 0), (a + 0.64, 0, 0)):
@@ -289,14 +293,14 @@ def cam(name, start_s, loc, look, lens=28, parent=None, world_look=False):
         if parent and not world_look: tgt.parent = parent
     k = c.constraints.new("TRACK_TO"); k.target = tgt; k.track_axis = "TRACK_NEGATIVE_Z"; k.up_axis = "UP_Y"
     m = sc.timeline_markers.new(name, frame=F(start_s)); m.camera = c; return c
-C1 = (3.3, -2.5, 0.75); L1 = (1.7, 1.4, 3.2)
+C1 = (1.9, -2.6, 0.7); L1 = (1.7, 1.6, 3.3)
 cam("Cam_01", 0, C1, L1, 17, T)                                                    # money shot: low by the car, Rook small in front, its mask bending down
-cam("Cam_02", 3.0, (tx(4.8) - 7, -15, 1.3), (tx(4.8) + 3, 10, 7.5), 19)          # wide through the white trunks: the train on dry leaves, it walks beside
+cam("Cam_02", 3.0, CAM2, (tx(4.8) + 2, 10, 6.5), 19)          # wide through the white trunks: the train on dry leaves, it walks beside
 cam("Cam_03", 6.6, (2.3, -1.8, 1.35), (0.5, 0.3, 1.35), 30, T)                     # Rook ahead-side: "Move only when it steps."
 cam("Cam_04", 10.0, (-9.5, -1.9, 0.8), (-1.0, 6.0, 5.0), 18, T)                    # low behind the car: it steps beside us, the train creeps on each step
 cam("Cam_05", 13.0, (6.8, -2.2, 0.55), (1.0, 3.4, 4.2), 17, T)                     # low ahead: it stops stepping and its face comes down over the loco
 cam("Cam_06", DARK0, (1.15, 1.65, 1.5), (0.5, -0.6, 2.05), 22, T)                  # black... then its face right behind Rook on the OTHER side
-cam("Cam_07", 20.4, (tx(22) - 6, 15.5, 2.0), (tx(22) + 6, -14, 6.5), 20)         # wide from the far side: it walks away, the train goes on its steps
+cam("Cam_07", 20.4, CAM7, (tx(22) + 6, -14, 6.5), 20)         # wide from the far side: it walks away, the train goes on its steps
 cam("Cam_08", 23.8, (2.5, -1.75, 1.25), (0.6, 0, 1.4), 32, T)                      # Rook to us: "You did it! Ride with me tomorrow?" + the motif
 cam("Cam_09", LOOP_T, C1, L1, 17, T)                                               # LOOP: back to shot 1
 sc.camera = O["Cam_01"]
