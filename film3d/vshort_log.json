@@ -861,6 +861,156 @@
     "bluesky": 455290583,
     "pinterest": 455290601
    }
+  },
+  {
+   "film_no": 37,
+   "date": "2026-12-06 19:03 JST",
+   "source": "PC vertical film (film_log stock)",
+   "video": "gloamrun/films/gloamrun_film37_9x16.mp4",
+   "cover": "gloamrun/shorts/gloamrun_film37_cover.jpg",
+   "length_s": 28.0,
+   "hook": "Lights out? Not one sound.",
+   "hook_b": "It's right above you. Shh.",
+   "ask": "Count the ticks.",
+   "question": "Would you hold your breath, or run at full steam?",
+   "pattern": "P4 one deadly rule + signature eye close-up + COUNT task (loop), Rook voice + Rook-to-viewer end",
+   "refs": [
+    {
+     "ref": "Remain Calm / Ignore It",
+     "technique": "UN1 ONE DEADLY RULE",
+     "how_here": "hook = the canon rule 'Lights out? Not one sound.'; Rook's own key ticks and he holds it still"
+    },
+    {
+     "ref": "Siren Head",
+     "technique": "UN2 SOUND BEFORE SIGHT",
+     "how_here": "frame 0 hum then the lit face"
+    },
+    {
+     "ref": "eye trend",
+     "technique": "UN6 SIGNATURE EYE CLOSE-UP",
+     "how_here": "eye fills the frame over Rook's cap"
+    }
+   ],
+   "trial_reel": {
+    "video": "gloamrun/shorts/gloamrun_film37_trial.mp4",
+    "hook_b_overlay": "top band replaced 0-3.25 s with ffmpeg",
+    "date": "2026-12-06 22:03 JST",
+    "metricool_id": 456211319
+   },
+   "video_commit": "b83276963215b007a3f792205064b03c792505fd",
+   "metricool_ids": {
+    "youtube": 456211275,
+    "tiktok": 456211287,
+    "instagram": 456211305,
+    "facebook": 456211326,
+    "threads": 456211341,
+    "bluesky": 456211355,
+    "pinterest": 456211359,
+    "instagram_trial": 456211319
+   }
+  },
+  {
+   "film_no": 25,
+   "date": "2026-12-07 10:43 JST",
+   "folder": "films/film20",
+   "video": "gloamrun/shorts/gloamrun_vshort_film25.mp4",
+   "cover": "gloamrun/shorts/gloamrun_vshort_film25_cover.jpg",
+   "cut": "film3d/films/film20/vcut25.json",
+   "segs": [
+    [
+     44.0,
+     46.8,
+     {
+      "x": 0.5,
+      "y": 0.55,
+      "s": 480
+     }
+    ],
+    [
+     6.0,
+     8.0
+    ],
+    [
+     11.0,
+     13.0
+    ],
+    [
+     20.0,
+     22.0
+    ],
+    [
+     24.0,
+     26.0
+    ],
+    [
+     28.0,
+     30.0
+    ],
+    [
+     32.0,
+     34.6
+    ],
+    [
+     40.0,
+     42.0
+    ],
+    [
+     48.6,
+     51.0
+    ],
+    [
+     51.0,
+     53.0
+    ],
+    [
+     58.0,
+     60.0
+    ],
+    [
+     61.4,
+     64.4
+    ]
+   ],
+   "length_s": 26.8,
+   "hook": "Don't look up. It's on the roof.",
+   "hook_b": "The roof is glass. It looks in.",
+   "ask": "Watch the glass.",
+   "end": "Ride with Rook tomorrow? Follow.",
+   "question": "Would you hide in the dark shed, or run for the back door?",
+   "pattern": "P4 rule as a NEGATIVE COMMAND to the viewer + scale (face fills the glass roof) + WATCH ask; love beat = Rook frozen stiff under the glass; ends on 'The glass fell! It heard us!' cliffhanger; Rook voice",
+   "refs": [
+    {
+     "ref": "Ignore It / Remain Calm",
+     "technique": "USE NEXT 1 ONE DEADLY RULE, AIMED AT YOU",
+     "how_here": "hook = a negative command to the viewer ('Don't look up.'); the short tests it: Rook's 'Don't move. Not a sound.' under the glass, then the glass falls"
+    },
+    {
+     "ref": "Siren Head / Trevor Henderson",
+     "technique": "USE NEXT 3 SCALE AGAINST SOMETHING SMALL",
+     "how_here": "shot 1 = the Hush's face filling the glass roof over Rook's tiny cap at the bottom left; the whole shed under one face"
+    },
+    {
+     "ref": "Lucas the Spider",
+     "technique": "USE NEXT 4 SCARY THING MADE LOVABLE",
+     "how_here": "Rook frozen stiff with both wings tight against the window light (51-53 s) = the 'aww' inside the fear + Rook-voiced Follow end"
+    }
+   ],
+   "trial_reel": {
+    "video": "gloamrun/shorts/gloamrun_vshort_film25_trial.mp4",
+    "date": "2026-12-07 13:43 JST",
+    "metricool_id": 456213447
+   },
+   "video_commit": "26780fdc35cda6d98e1ebabac307236a3f6aa461",
+   "metricool_ids": {
+    "youtube": 456213411,
+    "tiktok": 456213416,
+    "instagram": 456213434,
+    "facebook": 456213458,
+    "threads": 456213472,
+    "bluesky": 456213489,
+    "pinterest": 456213506,
+    "instagram_trial": 456213447
+   }
   }
  ],
  "weekly": [
@@ -873,7 +1023,8 @@
     "youtube": 455352435,
     "facebook": 455352455
    },
-   "youtube_url": null
+   "youtube_url": "https://www.youtube.com/watch?v=4_IolZz-GpE",
+   "published": "2026-12-06 15:33 JST (Metricool 455975162 YT / 455975169 FB; ran as 'Nights 1-14')"
   }
  ]
 }

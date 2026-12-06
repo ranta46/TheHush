@@ -1,0 +1,127 @@
+{
+ "segs": [
+  [
+   44.0,
+   46.8,
+   {
+    "x": 0.5,
+    "y": 0.55,
+    "s": 480
+   }
+  ],
+  [
+   6.0,
+   8.0
+  ],
+  [
+   11.0,
+   13.0
+  ],
+  [
+   20.0,
+   22.0
+  ],
+  [
+   24.0,
+   26.0
+  ],
+  [
+   28.0,
+   30.0
+  ],
+  [
+   32.0,
+   34.6
+  ],
+  [
+   40.0,
+   42.0
+  ],
+  [
+   48.6,
+   51.0
+  ],
+  [
+   51.0,
+   53.0
+  ],
+  [
+   58.0,
+   60.0
+  ],
+  [
+   61.4,
+   64.4
+  ]
+ ],
+ "hook": "Don't look up. It's on the roof.",
+ "hook_b": "The roof is glass. It looks in.",
+ "ask": "Watch the glass.",
+ "end": "Ride with Rook tomorrow? Follow.",
+ "x": 0.5,
+ "question": "Would you hide in the dark shed, or run for the back door?",
+ "refs": [
+  {
+   "ref": "Ignore It / Remain Calm",
+   "technique": "USE NEXT 1 ONE DEADLY RULE, AIMED AT YOU",
+   "how_here": "hook = a negative command to the viewer ('Don't look up.'); the short tests it: Rook's 'Don't move. Not a sound.' under the glass, then the glass falls"
+  },
+  {
+   "ref": "Siren Head / Trevor Henderson",
+   "technique": "USE NEXT 3 SCALE AGAINST SOMETHING SMALL",
+   "how_here": "shot 1 = the Hush's face filling the glass roof over Rook's tiny cap at the bottom left; the whole shed under one face"
+  },
+  {
+   "ref": "Lucas the Spider",
+   "technique": "USE NEXT 4 SCARY THING MADE LOVABLE",
+   "how_here": "Rook frozen stiff with both wings tight against the window light (51-53 s) = the 'aww' inside the fear + Rook-voiced Follow end"
+  }
+ ],
+ "voice_lines": [
+  [
+   4.95,
+   6.7,
+   "It's at the last car!"
+  ],
+  [
+   6.95,
+   8.7,
+   "The old engine shed! Get inside!"
+  ],
+  [
+   8.95,
+   10.7,
+   "Close the doors! Walls hide us."
+  ],
+  [
+   10.95,
+   12.7,
+   "Lights out. Every one."
+  ],
+  [
+   12.95,
+   15.3,
+   "It's outside. It can't see in."
+  ],
+  [
+   15.55,
+   17.3,
+   "It's looking in the windows."
+  ],
+  [
+   17.55,
+   19.7,
+   "Don't move. Not a sound."
+  ],
+  [
+   21.95,
+   23.7,
+   "It's going. Wait... wait..."
+  ],
+  [
+   23.95,
+   26.7,
+   "The glass fell! It heard us!"
+  ]
+ ]
+}

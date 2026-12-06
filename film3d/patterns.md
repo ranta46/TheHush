@@ -39,13 +39,15 @@ Hits (>= 5,000): none yet. Lead: Film 30 Two Green Lights IG 1,565 views / reach
 ## Per technique (refs from library.md USE NEXT) - feeds the USE NEXT ranking
 | Technique | Shorts that used it | 48 h best network | 7 d | Follows / shares | Verdict |
 |---|---|---|---|---|---|
-| UN1 SOUND BEFORE SIGHT | Film 37 (12-06 20:33) | | | | pending |
+| UN1 SOUND BEFORE SIGHT | Film 37 (moved to 12-06 19:03) | | | | pending |
 | UN2 ONE DEADLY RULE | Film 37; (pre-refs: Film 30 lead IG 1,668, vcut 27 YT 976 / skip 30.6 %) | | | | pending (pre-refs evidence positive) |
-| UN3 SCALE AGAINST SOMETHING SMALL | vcut 22 (12-06 12:33) | | | | pending |
-| UN4 SCARY THING MADE LOVABLE | vcut 22 | | | | pending |
+| UN3 SCALE AGAINST SOMETHING SMALL | vcut 22 (12-06 12:33); vcut 25 (12-07 10:43, face fills the glass roof) | | | | pending |
+| UN4 SCARY THING MADE LOVABLE | vcut 22; vcut 25 (Rook frozen stiff) | | | | pending |
 | UN6 SIGNATURE EYE CLOSE-UP | Film 37 | | | | pending |
 | UN7 ONE QUOTABLE LINE | vcut 22 | | | | pending |
 | UN6b ROOK'S MOTIF (tick x2 + cap tap on D-F-A) | Film 38 (next) | | | | pending (new 12-06) |
-| UN1 rule as a COMMAND to the viewer | Film 38 (next) | | | | pending (new 12-06) |
+| UN1 rule as a COMMAND to the viewer | vcut 25 Glass Roof (12-07 10:43, "Don't look up. It's on the roof."); Film 38 (next) | | | | pending (new 12-06) |
 2026-12-06 note: USE NEXT re-ranked - RULE is now UN1, SOUND BEFORE SIGHT UN2 (rows above keep the old labels UN1=sound, UN2=rule for Film 37). Weekly table in library.md.
 2026-12-05 note: no posted short carries refs yet (Film 36 tonight has none); first results on 12-08. Pre-refs read: the "rule" hook (Film 30, vcut 27) has the two lowest IG 3 s skips (27.9 / 30.6 %).
+
+2026-12-06 note: new slots 19:03 + 10:43. Hook A/B trial reels now run every short: Film 37 A "Lights out? Not one sound." (rule-question) vs B "It's right above you. Shh." (proximity); vcut 25 A "Don't look up. It's on the roof." (negative command) vs B "The roof is glass. It looks in." (place fact). Read at 48 h (12-08 / 12-09): IG views, avg watch, shares of REEL vs TRIAL_REEL.

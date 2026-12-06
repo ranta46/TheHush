@@ -1,5 +1,21 @@
 # Gloamrun 3D films: insights (newest first)
 
+## 2026-12-06 Sunday (tonight 19:03 = Film 37 Not One Tick, PC vertical, rule hook + COUNT ask, 7 networks + IG trial reel 22:03 (hook B); tomorrow 10:43 = vcut Film 25 The Glass Roof "Don't look up. It's on the roof." + WATCH ask, refs UN1 rule-as-command / UN3 scale / UN4 lovable, 7 networks + trial 13:43)
+| Short | age | YT Shorts views | TikTok views / likes | IG views / avg watch / 3 s skip |
+|---|---|---|---|---|
+| Film 36 The Stone Arches (COUNTDOWN, voice) | 22 h | no row | 27 / 2 | 52 / 12.9 s / **28.2 %** (lowest skip ever) |
+| vcut Film 20 The Sea Road (WATCH, voice) | 30 h | no row | 160 / 7 | 135 / 9.2 s / 36.0 % |
+| Film 35 The Wrong Cave (COUNT) | 46 h | no row | 230 / 6 | 0 (IG row still 0) |
+| vcut Film 27 The Storm (rule + WATCH) | 2.6 d | 976 | 244 / 7 | 134 / 8.0 s / 30.6 % |
+3 pillars: Reach = followers 103 (YT 57 / TT 45 / IG 1, =), week's 3D-short views ~10,300. Revenue = 0 yen (YPP 57/1,000). Love 14 (=): a 1.17 eng/100, b 0.29 follows/1,000, c 0.19 shares+saves/1,000, d 0 (ride opens 21, flat since 12-04), e 0.39.
+- No hit. YouTube Shorts rows lag 2 days (last row 12-04 03:33), so the voice shorts and the first refs shorts can't be judged yet.
+- Rook voice (12-04+), early read: neutral on TikTok views (160 / 27@22h vs 217-294 before) and IG avg watch (9.2 / 12.9 s vs 7.4-12.7 s); Film 36 has the lowest IG 3 s skip so far (28.2 %), the two lowest skips are now a rule hook and a voice short. Likes/follows unchanged.
+- Rule hooks keep the lowest IG skips (vcut 27 30.6 %, Film 36 28.2 %): both shorts posted next use the rule (Film 37 rule-question, vcut 25 negative command).
+- Weekly compilation published 12-06 15:33 (YouTube 4_IolZz-GpE, 377 s). Every short description now links it ("Watch every night in one go") - first long-form for watch hours.
+- Change this run (one lever, platform feature): Instagram TRIAL REEL hook A/B now on every short (Film 37, vcut 25). Read 48 h after each.
+- Stock after tonight: 1 PC vertical short (Film 38 Don't Make a Sound). Tomorrow 19:03 = Film 38.
+
+
 ## 2026-12-05 (tonight 20:33 = Film 36 The Stone Arches, PC vertical P5 + COUNTDOWN ask, first PC film with the Rook-to-viewer end, 7 networks; tomorrow 12:33 = vcut Film 22 The Needle "It's too big to come in. So it climbs." + WATCH ask, refs SCALE / LOVABLE / QUOTABLE, 7 networks)
 | Short | age | YT Shorts views | TikTok views / likes | IG views / avg watch / 3 s skip |
 |---|---|---|---|---|
