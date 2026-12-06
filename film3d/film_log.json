@@ -945,7 +945,7 @@
   "title": "Don't Make a Sound",
   "date_made": "2026-12-06",
   "frames": 660,
-  "status": "rendering",
+  "status": "stock",
   "pattern": "P3 POV + rule as a command to the viewer + Rook's motif (loop)",
   "clever_move": "The Hush's footstep is its only sound, so Rook moves the train only on its steps - the dry-leaf crackle hides inside its thump.",
   "places": [
@@ -960,6 +960,10 @@
   ],
   "render_started": "2026-12-06 11:01 JST 720x1280 vertical (~8 s/frame + 3 s rest, ~11 s/frame incl. rest, done ~13:05-13:20 JST)",
   "vertical": true,
-  "encode_note": "VERTICAL: blender_encode.py sets 1280x720 - set ENC scene to 720x1280 before rendering raw.mp4; post3d.py then takes the vertical path. Folder staging refused this run -> pull raw.mp4 via Blender base64."
+  "encode_note": "VERTICAL: blender_encode.py sets 1280x720 - set ENC scene to 720x1280 before rendering raw.mp4; post3d.py then takes the vertical path. Folder staging refused this run -> pull raw.mp4 via Blender base64.",
+  "video": "gloamrun/films/gloamrun_film38_9x16.mp4",
+  "poster": "gloamrun/films/gloamrun_film38_poster.jpg",
+  "finished": "2026-12-06 15:45 JST (render done 12:52; raw.mp4 encoded 720x1280, pulled via Blender base64 (folder staging refused), md5 ok; 27.5 s vertical 1080x1920, loop, Rook voice)",
+  "duration": 27.5
  }
 ]
