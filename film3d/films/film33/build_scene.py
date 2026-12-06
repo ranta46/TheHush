@@ -123,8 +123,8 @@ def hush_lane(x, y):
     if -30 < x < 30 and 7.5 < y < 16.5: return True                                # walk lane beside the line
     if -6 < x < 40 and -34 < y < -1.5 and (y < -1.5 - 0.0 * x): return True           # exit lane / the other side
     return False
-CAM2 = (tx(4.8) - 6, -10.5, 1.3); CAM7 = (tx(22) - 6, 15.5, 2.0)
-CLEAR = [(CAM2[0], CAM2[1], 4.5), (CAM2[0] + 3, CAM2[1] + 4, 3.0), (CAM7[0], CAM7[1], 4.5), (CAM7[0] + 3, CAM7[1] - 5, 3.5)]
+CAM2 = (tx(4.8) - 6, -16.0, 1.4); CAM7 = (tx(22) - 6, 15.5, 2.0)
+CLEAR = [(CAM2[0], CAM2[1], 4.5), (CAM2[0] + 1.5, CAM2[1] + 5, 3.5), (CAM2[0] + 3, CAM2[1] + 10, 3.0), (CAM7[0], CAM7[1], 4.5), (CAM7[0] + 3, CAM7[1] - 5, 3.5)]
 bmT = bmesh.new(); MARKS = []
 n = 0
 while n < 1100:
@@ -183,8 +183,8 @@ def base_for(mask_w, lean, yaw):
 P0 = ((2.4, 3.6, 5.4), 50, -8)                                                    # shot 1 / loop pose: it bends down over the loco
 HK = [(0, *P0), (2.99, *P0),
       (3.0, (-7, 12.5, 11.4), 6, -15), (6.6, (-5, 11.5, 11.4), 8, -15), (13.0, (0.5, 6.5, 9.4), 24, -8),
-      (14.6, (1.8, 4.0, 5.3), 52, -5), (15.9, (1.6, 3.6, 4.9), 55, -5),
-      (15.91, (1.0, -3.1, 4.8), 55, 180), (20.4, (1.0, -3.1, 4.8), 55, 180),        # in the dark it passed OVER us: now on the other side
+      (14.6, (1.8, 4.0, 5.3), 52, -5), (16.03, (1.6, 3.6, 4.9), 55, -5),
+      (16.04, (1.0, -3.1, 4.8), 55, 180), (20.4, (1.0, -3.1, 4.8), 55, 180),        # in the dark it passed OVER us: now on the other side
       (22.0, (3.5, -9.5, 10.6), 12, 150), (LOOP_T - 0.01, (15, -30, 11.4), 6, 110),
       (LOOP_T, *P0), (27.6, *P0)]
 def hpose(t):
@@ -208,7 +208,7 @@ lin(T); lin(H)
 mask_spot = light("T_MaskLight", "SPOT", 2400, (0.7, 0.85, 1.0), (0, 0, 0)); mask_spot.data.spot_size = math.radians(24)
 c = mask_spot.constraints.new("TRACK_TO"); c.target = O["H_Mask"]; c.track_axis = "TRACK_NEGATIVE_Z"; c.up_axis = "UP_Y"
 c = mask_spot.constraints.new("COPY_LOCATION"); c.target = O["H_Mask"]; c.use_offset = True
-for t, l in ((0, (-5.0, -12.0, -3.0)), (15.9, (-5.0, -12.0, -3.0)), (15.91, (-4.0, 12.0, -3.0)), (LOOP_T - 0.01, (-4.0, 12.0, -3.0)), (LOOP_T, (-5.0, -12.0, -3.0))):
+for t, l in ((0, (-5.0, -12.0, -3.0)), (16.0, (-5.0, -12.0, -3.0)), (16.05, (-4.0, 12.0, -3.0)), (LOOP_T - 0.042, (-4.0, 12.0, -3.0)), (LOOP_T, (-5.0, -12.0, -3.0))):
     key(mask_spot, "location", F(t), Vector(l))
 interp(mask_spot, "CONSTANT")
 rim = light("T_HushRim", "SPOT", 2600, (0.55, 0.7, 1.0), (0, 0, 0)); rim.data.spot_size = math.radians(40)
@@ -222,7 +222,7 @@ def keyE(lt, ks, mode="LINEAR"):
     interp(lt.data, mode)
 DARK0, DARK1 = 16.0, 17.2                                                          # ~1.2 s of black + silence (it passes over)
 # its eyes: dark at frame 0, OPEN at 0.8 s (after the hum); shut in the black; snap open behind Rook at 17.2; loop repeats shot 1
-EYES = [(0, 0), (0.7, 0), (1.0, 14), (15.8, 14), (DARK0, 0), (DARK1 - 0.01, 0), (DARK1, 20), (18.4, 14), (LOOP_T - 0.01, 14), (LOOP_T, 0), (LOOP_T + 0.7, 0), (27.6, 14)]
+EYES = [(0, 0), (0.7, 0), (1.0, 14), (15.8, 14), (DARK0, 0), (DARK1 - 0.042, 0), (DARK1, 20), (18.4, 14), (LOOP_T - 0.042, 14), (LOOP_T, 0), (LOOP_T + 0.7, 0), (27.6, 14)]
 keyE(greenL, [(t, e * 11.5) for t, e in EYES])
 gm = M("H_Green").node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]
 for t, k in EYES: gm.default_value = k; gm.keyframe_insert("default_value", frame=F(t))
@@ -231,13 +231,13 @@ interp(M("H_Green").node_tree)
 def keyval(sock, idb, ks, mode="LINEAR"):
     for t, v in ks: sock.default_value = v; sock.keyframe_insert("default_value", frame=F(t))
     interp(idb, mode)
-keyval(BGS, w.node_tree, [(0, 1.0), (15.6, 1.0), (DARK0, 0.0), (DARK1 - 0.01, 0.0), (DARK1, 0.8), (22.8, 1.0), (27.6, 1.0)])
-keyE(MK, [(0, 3.4), (15.6, 3.4), (DARK0, 0.0), (DARK1 - 0.01, 0.0), (DARK1, 3.0), (27.6, 3.4)])
+keyval(BGS, w.node_tree, [(0, 1.0), (DARK0, 0.0), (DARK1, 0.8), (22.8, 1.0), (27.6, 1.0)], "CONSTANT")
+keyE(MK, [(0, 3.4), (DARK0, 0.0), (DARK1, 3.0), (22.8, 3.4), (27.6, 3.4)], "CONSTANT")
 me_ = moonM.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]
-keyval(me_, moonM.node_tree, [(0, 6), (15.6, 6), (DARK0, 0), (DARK1 - 0.01, 0), (DARK1, 6), (27.6, 6)])
+keyval(me_, moonM.node_tree, [(0, 6), (DARK0, 0), (DARK1, 6), (27.6, 6)], "CONSTANT")
 for lt, e in ((mask_spot, 2400), (rim, 2600)):
-    keyE(lt, [(0, e), (15.6, e), (DARK0, 0), (DARK1 - 0.01, 0), (DARK1, e), (27.6, e)])
-keyE(O["Fill"], [(0, 45), (15.6, 45), (DARK0, 0), (DARK1 - 0.01, 0), (DARK1, 30), (27.6, 45)])
+    keyE(lt, [(0, e), (DARK0, 0), (DARK1, e), (27.6, e)], "CONSTANT")
+keyE(O["Fill"], [(0, 45), (DARK0, 0), (DARK1, 30), (22.8, 45), (27.6, 45)], "CONSTANT")
 # train lights: on at frame 0 (loop); they flicker and die as it bends over (15.0-16.0); back on when it has gone (22.8)
 FLK = [(0, 1), (15.0, 1), (15.2, 0.3), (15.35, 1), (15.55, 0.15), (15.7, 0.7), (DARK0, 0), (22.8, 0), (23.2, 1), (27.6, 1)]
 keyE(HL, [(t, 1100 * k) for t, k in FLK]); keyE(OURS, [(t, 70 * k) for t, k in FLK]); keyE(FIRE, [(t, 25 * max(k, 0.0)) for t, k in FLK])
@@ -259,7 +259,7 @@ for n_ in ("R_KeyLoop-1", "R_KeyLoop1"):
     interp(o, "CONSTANT")
 WR = O["R_Wing-1"]; WL = O["R_Wing1"]                                               # Rook faces -y: his right wing is -x
 WR0 = WR.location.copy(); WRr = WR.rotation_euler.copy()
-TAP_LOC = Vector((-0.27, -0.07, 1.0)); TAP_ROT = Euler((0.15, 0.35, 0.0), "XYZ")
+TAP_LOC = Vector((-0.35, 0.02, 1.0)); TAP_ROT = Euler((0.1, 0.5, 0.0), "XYZ")
 for m0 in MOTIF:
     a = m0 + 0.42                                                                  # after the two ticks: up - tap - tap - down
     for t, up, dip in ((a, 0, 0), (a + 0.12, 1, 0), (a + 0.2, 1, 1), (a + 0.28, 1, 0), (a + 0.36, 1, 1), (a + 0.5, 1, 0), (a + 0.64, 0, 0)):
@@ -274,7 +274,7 @@ for sd, wg in ((-1, WR), (1, WL)):
 lin(WR); lin(WL)
 # Rook head: -10 = to the shot-1 camera (us), 110 = the Hush side (+y), 108 = to the +y close camera, -58 = the -y side, -11 = end camera
 for t, rz_ in ((0, -10), (2.9, -10), (3.2, 110), (6.6, 110), (6.7, -17), (8.4, -17), (8.8, 110), (13.0, 110), (13.6, 95),
-               (15.9, 95), (16.0, 108), (20.4, 108), (21.0, -58), (23.6, -58), (23.8, -11), (LOOP_T - 0.01, -11), (LOOP_T, -10), (27.6, -10)):
+               (15.9, 95), (16.0, 108), (20.4, 108), (21.0, -58), (23.6, -58), (23.8, -11), (LOOP_T - 0.042, -11), (LOOP_T, -10), (27.6, -10)):
     key(HP, "rotation_euler", F(t), math.radians(rz_), 2)
 for t, rx in ((0, 0), (13.6, 0), (14.0, -14), (15.9, -14), (16.0, 8), (20.4, 8), (20.8, 0), (27.6, 0)):   # looks up at its face / bows in the dark
     key(HP, "rotation_euler", F(t), math.radians(rx), 0)
@@ -293,9 +293,9 @@ def cam(name, start_s, loc, look, lens=28, parent=None, world_look=False):
         if parent and not world_look: tgt.parent = parent
     k = c.constraints.new("TRACK_TO"); k.target = tgt; k.track_axis = "TRACK_NEGATIVE_Z"; k.up_axis = "UP_Y"
     m = sc.timeline_markers.new(name, frame=F(start_s)); m.camera = c; return c
-C1 = (1.9, -2.6, 0.7); L1 = (1.7, 1.6, 3.3)
+C1 = (1.55, -2.6, 0.7); L1 = (1.35, 1.6, 3.3)
 cam("Cam_01", 0, C1, L1, 17, T)                                                    # money shot: low by the car, Rook small in front, its mask bending down
-cam("Cam_02", 3.0, CAM2, (tx(4.8) + 2, 10, 6.5), 19)          # wide through the white trunks: the train on dry leaves, it walks beside
+cam("Cam_02", 3.0, CAM2, (tx(4.8) - 1, 10, 6.0), 15)          # wide through the white trunks: the train on dry leaves, it walks beside
 cam("Cam_03", 6.6, (2.3, -1.8, 1.35), (0.5, 0.3, 1.35), 30, T)                     # Rook ahead-side: "Move only when it steps."
 cam("Cam_04", 10.0, (-9.5, -1.9, 0.8), (-1.0, 6.0, 5.0), 18, T)                    # low behind the car: it steps beside us, the train creeps on each step
 cam("Cam_05", 13.0, (6.8, -2.2, 0.55), (1.0, 3.4, 4.2), 17, T)                     # low ahead: it stops stepping and its face comes down over the loco
