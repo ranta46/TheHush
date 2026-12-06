@@ -259,7 +259,7 @@ for n_ in ("R_KeyLoop-1", "R_KeyLoop1"):
     interp(o, "CONSTANT")
 WR = O["R_Wing-1"]; WL = O["R_Wing1"]                                               # Rook faces -y: his right wing is -x
 WR0 = WR.location.copy(); WRr = WR.rotation_euler.copy()
-TAP_LOC = Vector((-0.3, -0.04, 0.95)); TAP_ROT = Euler((0.3, 0.75, 0.0), "XYZ")
+TAP_LOC = Vector((-0.27, -0.07, 1.0)); TAP_ROT = Euler((0.15, 0.35, 0.0), "XYZ")
 for m0 in MOTIF:
     a = m0 + 0.42                                                                  # after the two ticks: up - tap - tap - down
     for t, up, dip in ((a, 0, 0), (a + 0.12, 1, 0), (a + 0.2, 1, 1), (a + 0.28, 1, 0), (a + 0.36, 1, 1), (a + 0.5, 1, 0), (a + 0.64, 0, 0)):
