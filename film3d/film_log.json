@@ -938,5 +938,28 @@
   "finished": "2026-12-05 15:45 JST (render done 13:16; raw.mp4 encoded 720x1280, pulled via Blender base64 (folder not connected), md5 ok; 28 s vertical 1080x1920, loop, Rook voice)",
   "duration": 28.0,
   "video_commit": "c3f77ca99d7b050207c6e32be2c4aa305126fdcc"
+ },
+ {
+  "film_no": 38,
+  "folder": "films/film33",
+  "title": "Don't Make a Sound",
+  "date_made": "2026-12-06",
+  "frames": 660,
+  "status": "rendering",
+  "pattern": "P3 POV + rule as a command to the viewer + Rook's motif (loop)",
+  "clever_move": "The Hush's footstep is its only sound, so Rook moves the train only on its steps - the dry-leaf crackle hides inside its thump.",
+  "places": [
+   "white birch forest at night",
+   "dry-leaf forest floor"
+  ],
+  "hook": "Don't make a sound.",
+  "refs": [
+   "USE NEXT 1 rule as a command to you (Ignore It)",
+   "USE NEXT 6b Rook's motif (Le Poisson Steve)",
+   "USE NEXT 2 sound before sight + UN3 scale (Siren Head)"
+  ],
+  "render_started": "2026-12-06 11:01 JST 720x1280 vertical (~8 s/frame + 3 s rest, ~11 s/frame incl. rest, done ~13:05-13:20 JST)",
+  "vertical": true,
+  "encode_note": "VERTICAL: blender_encode.py sets 1280x720 - set ENC scene to 720x1280 before rendering raw.mp4; post3d.py then takes the vertical path. Folder staging refused this run -> pull raw.mp4 via Blender base64."
  }
 ]

@@ -1,0 +1,31 @@
+{"film_no": 38, "title": "Don't Make a Sound", "pattern": "P3 POV + THE RULE AS A COMMAND TO YOU (Rook talks to the viewer) + ROOK'S MOTIF, LOOP", "loop": true,
+ "hook": "Don't make a sound.",
+ "hook_corner": "top",
+ "ask": "Hold your breath when it stops.",
+ "question": "Would you move on its steps, or stay still?",
+ "synopsis": "The last train rolls through a white birch forest on dry leaves, and every wheel crackles. The Hush walks beside the line. Its only sound is its own footstep, so Rook moves the train only when it steps.",
+ "poster_t": 17.6,
+ "lines": [
+  [0.3, 2.4, "...Don't make a sound."],
+  [3.4, 5.6, "Dry leaves. Every wheel crackles."],
+  [7.0, 9.2, "Move only when it steps."],
+  [13.4, 15.4, "...It stopped stepping."],
+  [17.5, 19.4, "...Did you breathe?"],
+  [23.9, 25.6, "You did it! Ride with me tomorrow?"]
+ ],
+ "refs": [
+  {"ref": "Ignore It (Sam Evenson, 2021; feature deal 2026) - USE NEXT 1 RULE AS A COMMAND TO YOU", "technique": "the title IS the rule, said as a negative command the viewer can obey or break at home; the short tests the viewer",
+   "how_here": "Title and hook = 'Don't make a sound.', whispered by Rook straight into the camera at 0.3 s. At the peak the picture goes black and silent for 1.2 s (the Hush passes over the train; only Rook's dimmed red eye is left), then Rook whispers to us: '...Did you breathe?'. The ask makes it a task: 'Hold your breath when it stops.'"},
+  {"ref": "Le Poisson Steve (Vigz + Tomo, 2025) - USE NEXT 6b ROOK'S MOTIF", "technique": "one repeatable 1 s move + sound = identity in a second",
+   "how_here": "1.25-2.0 s (his first moment, under the hook) and 25.6-26.4 s (the loop seam): two ticks of his back key + one wing tap on his cap brim, on the bell's D-F-A. Same move, same sound, both places; no new parts."},
+  {"ref": "Siren Head - USE NEXT 2 SOUND BEFORE SIGHT + Trevor Henderson UN3 SCALE", "technique": "the monster is heard first; every Hush shot has something small in frame",
+   "how_here": "Frame 0: its hum on a dark-eyed mask, eyes open at 0.8 s; Rook (tiny) beside it. In the wide shots the toy-sized train and thin white trunks give its size."}
+ ],
+ "clever_move": "The Hush's footstep is the only sound it makes, so Rook moves the train only on its steps - the leaf crackle hides inside its own thump.",
+ "love_beat": "Rook's motif (tick-tick + tapping his cap) right after he whispers the rule to us, and in the black his tiny red eye is the only light - then he checks on us: '...Did you breathe?' End: he hops, 'You did it! Ride with me tomorrow?' and does the motif again.",
+ "gate": {
+  "premise": "The rule is don't make a sound, the forest floor is dry leaves, and the only cover is the Hush's own footstep - so the train moves only when it steps, until it stops stepping.",
+  "pattern": "P3 POV / rule as a command to the viewer (last PC film was P4 one deadly rule) + ROOK'S MOTIF",
+  "frame0": "Its lit bone mask fills the top half of the phone among white birch trunks, Rook tiny on the left whispering to us; hum first, green eyes open at 0.8 s; hook 'Don't make a sound.'",
+  "comment_moment": "The 1.2 s of black - did you hold your breath? - and the reveal that it passed over the train and is now right behind Rook."
+ }}
