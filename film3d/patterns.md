@@ -53,3 +53,7 @@ Hits (>= 5,000): none yet. Lead: Film 30 Two Green Lights IG 1,565 views / reach
 2026-12-05 note: no posted short carries refs yet (Film 36 tonight has none); first results on 12-08. Pre-refs read: the "rule" hook (Film 30, vcut 27) has the two lowest IG 3 s skips (27.9 / 30.6 %).
 
 2026-12-06 note: new slots 19:03 + 10:43. Hook A/B trial reels now run every short: Film 37 A "Lights out? Not one sound." (rule-question) vs B "It's right above you. Shh." (proximity); vcut 25 A "Don't look up. It's on the roof." (negative command) vs B "The roof is glass. It looks in." (place fact). Read at 48 h (12-08 / 12-09): IG views, avg watch, shares of REEL vs TRIAL_REEL.
+
+2026-12-07 note: IG TRIAL_REEL is rejected for this account ("does not meet the trial reel follower requirement", 12-06 22:03 and 12-07 13:43 both ERROR) - hook A/B via trial reels is OFF until IG followers grow; hook_b is still written in cut.json. First refs read (24 h): Film 37 (UN1 rule + UN2 sound + eye, voice) IG 231 views / avg 15.6 s of 28 (56 %) / skip 29.2 % / 3 likes = best IG watch of the week; TT 41 @24h (PC films start slow). vcut 22 (UN3 scale + UN4 lovable + quotable) IG 124 / 7.4 s / skip 40.4 %, TT 152 @36h = weaker -> scale-first opener < rule opener on IG.
+| 2026-12-07 19:03 | Film 38 Don't Make a Sound (PC) | UN1 rule as command + UN6b motif + UN2/UN3 | pending |
+| 2026-12-08 10:43 | vcut 04 The Echo Canyon | UN1 rule as command ('Don't whistle.') + UN4 lovable (echo decoy) + UN3 scale | pending |

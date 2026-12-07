@@ -946,7 +946,7 @@
   "title": "Don't Make a Sound",
   "date_made": "2026-12-06",
   "frames": 660,
-  "status": "stock",
+  "status": "posted",
   "pattern": "P3 POV + rule as a command to the viewer + Rook's motif (loop)",
   "clever_move": "The Hush's footstep is its only sound, so Rook moves the train only on its steps - the dry-leaf crackle hides inside its thump.",
   "places": [
@@ -965,7 +965,8 @@
   "video": "gloamrun/films/gloamrun_film38_9x16.mp4",
   "poster": "gloamrun/films/gloamrun_film38_poster.jpg",
   "finished": "2026-12-06 15:45 JST (render done 12:52; raw.mp4 encoded 720x1280, pulled via Blender base64 (folder staging refused), md5 ok; 27.5 s vertical 1080x1920, loop, Rook voice)",
-  "duration": 27.5
+  "duration": 27.5,
+  "posted": "2026-12-07 19:03 JST (vertical, 7 networks; IG trial reel skipped - account not eligible)"
  },
  {
   "film_no": 39,

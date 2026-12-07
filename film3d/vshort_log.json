@@ -1011,6 +1011,128 @@
     "pinterest": 456213506,
     "instagram_trial": 456213447
    }
+  },
+  {
+   "film_no": 38,
+   "date": "2026-12-07 19:03 JST",
+   "source": "PC vertical film (film_log stock)",
+   "video": "gloamrun/films/gloamrun_film38_9x16.mp4",
+   "cover": "gloamrun/shorts/gloamrun_film38_cover.jpg",
+   "length_s": 27.5,
+   "hook": "Don't make a sound.",
+   "hook_b": null,
+   "ask": "Hold your breath when it stops.",
+   "question": "Would you move on its steps, or stay still?",
+   "pattern": "P3 POV + rule as a NEGATIVE COMMAND to the viewer + Rook's motif (loop), Rook voice",
+   "refs": [
+    {
+     "ref": "Ignore It",
+     "technique": "UN1 RULE AS A COMMAND TO YOU",
+     "how_here": "hook = 'Don't make a sound.' whispered by Rook into the camera; 1.2 s black/silent peak then '...Did you breathe?'"
+    },
+    {
+     "ref": "Le Poisson Steve",
+     "technique": "UN6b ROOK'S MOTIF",
+     "how_here": "two key ticks + cap tap at 1.25 s and at the loop seam"
+    },
+    {
+     "ref": "Siren Head / Trevor Henderson",
+     "technique": "UN2 SOUND BEFORE SIGHT + UN3 SCALE",
+     "how_here": "hum on the dark mask at frame 0, tiny Rook beside it"
+    }
+   ],
+   "trial_reel": "skipped - Instagram rejects TRIAL_REEL for this account (follower requirement; both 12-06/12-07 trials ERROR)",
+   "video_commit": "0695aae8d6edde931dc9f52c3c8499c62f179347",
+   "metricool_ids": {
+    "youtube": 457437724,
+    "tiktok": 457437755,
+    "instagram": 457437779,
+    "facebook": 457437811,
+    "threads": 457437836,
+    "bluesky": 457437860,
+    "pinterest": 457437890
+   }
+  },
+  {
+   "film_no": 4,
+   "date": "2026-12-08 10:43 JST",
+   "folder": "films/film03",
+   "video": "gloamrun/shorts/gloamrun_vshort_film04.mp4",
+   "cover": "gloamrun/shorts/gloamrun_vshort_film04_cover.jpg",
+   "cut": "film3d/films/film03/vcut04.json",
+   "segs": [
+    [
+     53.9,
+     55.7
+    ],
+    [
+     15.2,
+     17.6
+    ],
+    [
+     20.5,
+     23.0
+    ],
+    [
+     28.0,
+     31.4
+    ],
+    [
+     32.2,
+     34.2
+    ],
+    [
+     47.1,
+     49.7
+    ],
+    [
+     51.5,
+     54.0
+    ],
+    [
+     55.8,
+     58.0
+    ],
+    [
+     63.5,
+     67.0
+    ]
+   ],
+   "length_s": 22.9,
+   "hook": "Don't whistle. It hears everything.",
+   "hook_b": "It eats sound. Even our echo.",
+   "ask": "Watch where it runs.",
+   "end": "Ride with Rook tomorrow? Follow.",
+   "question": "Would you whistle into the wall, or stay silent?",
+   "pattern": "P4 rule as a NEGATIVE COMMAND (Don't whistle) + WATCH ask + clever decoy (Hush chases the echo); love beat = 'Ha! It's chasing our echo!'; ends on '...It's right above us. Don't move.' cliffhanger; Rook voice (first cut from the oldest films 2-10)",
+   "refs": [
+    {
+     "ref": "Ignore It / Remain Calm",
+     "technique": "USE NEXT 1 ONE DEADLY RULE, AIMED AT YOU",
+     "how_here": "hook = a negative command the viewer can obey at home ('Don't whistle.'); the cut shows the Hush running after a sound that is not the train, Rook's 'Ha! It's chasing our echo!', then ends on 'It's right above us. Don't move.'"
+    },
+    {
+     "ref": "Lucas the Spider",
+     "technique": "USE NEXT 4 SCARY THING MADE LOVABLE",
+     "how_here": "Rook's cheeky 'Ha! It's chasing our echo!' while the huge face turns the wrong way = the warm/funny beat + Rook-voiced lines"
+    },
+    {
+     "ref": "Siren Head / Trevor Henderson",
+     "technique": "USE NEXT 3 SCALE AGAINST SOMETHING SMALL",
+     "how_here": "shot 1 = the Hush's face filling the frame; the rim shot keeps the tiny train under it; it ends standing over the arch Rook hides under"
+    }
+   ],
+   "trial_reel": "skipped (IG follower requirement)",
+   "video_commit": "17caa10e51d9d88f0bbc21214c1869a1f0377963",
+   "metricool_ids": {
+    "youtube": 457443377,
+    "tiktok": 457443406,
+    "instagram": 457443436,
+    "facebook": 457443461,
+    "threads": 457443483,
+    "bluesky": 457443506,
+    "pinterest": 457443517
+   }
   }
  ],
  "weekly": [

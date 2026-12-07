@@ -1,5 +1,21 @@
 # Gloamrun 3D films: insights (newest first)
 
+## 2026-12-07 (tonight 19:03 = Film 38 Don't Make a Sound, PC vertical, rule-as-command hook + motif, 7 networks; tomorrow 10:43 = vcut Film 4 The Echo Canyon "Don't whistle. It hears everything." + WATCH ask, refs UN1 / UN4 / UN3, 7 networks; IG trial reels OFF)
+| Short | age | YT Shorts views | TikTok views / likes | IG views / avg watch / 3 s skip |
+|---|---|---|---|---|
+| Film 37 Not One Tick (rule + eye, voice, 19:03 slot) | 24 h | no row | 41 / 5 | **231 / 15.6 s / 29.2 %** |
+| vcut Film 22 The Needle (scale + lovable) | 30 h | no row | 152 / 5 | 124 / 7.4 s / 40.4 % |
+| Film 36 The Stone Arches (COUNTDOWN, voice) | 2 d | no row | 184 / 13 | 152 / 13.9 s / 30.0 % |
+| vcut Film 20 The Sea Road (WATCH, voice) | 2.5 d | no row | 252 / 12 | 136 / 9.1 s / 35.7 % |
+3 pillars: Reach = followers 111 (YT 65 / TT 45 / IG 1, **+8 YT on 12-06**), known 7-day views ~6,900 (YT rows lag to 12-04). Revenue = 0 yen (YPP 65/1,000 = 6.5 %). Love 18 (+4): a ~1.2 eng/100, b ~0.8 follows/1,000 (was 0.29), c ~0.2 shares+saves/1,000, d 0 (ride opens 21, flat), e ~0.45.
+- YT subs jumped 57 -> 65 on 12-06, the day the weekly compilation (4_IolZz-GpE) went live and the first 19:03 slot ran. Biggest follow gain since November. Keep the Saturday compilation.
+- Rook voice: Film 37 (voice + rule) has the best IG avg watch of the week (15.6 s = 56 % of 28 s) and a low skip (29.2 %). Voice shorts 36/37 avg 14.7 s vs 7.4-9.1 s for cuts. First positive read for the voice on IG.
+- Slot move (12-06): Film 37 at 19:03 = TT 41 @24h vs 27-39 @24h for PC films at 20:33 - same slow start, no harm. Judge at 48 h.
+- Scale-first opener (vcut 22) is weaker than a rule opener on IG (skip 40.4 % vs 29-31 %). Rule hook stays first.
+- Change this run (forced, not a test): IG TRIAL_REEL is rejected for this account (follower requirement), so the hook A/B trial reels stop. hook_b is still written for later.
+- Stock after tonight: 1 PC vertical short (Film 39 Till It Strikes) for 12-08 19:03.
+
+
 ## 2026-12-06 Sunday (tonight 19:03 = Film 37 Not One Tick, PC vertical, rule hook + COUNT ask, 7 networks + IG trial reel 22:03 (hook B); tomorrow 10:43 = vcut Film 25 The Glass Roof "Don't look up. It's on the roof." + WATCH ask, refs UN1 rule-as-command / UN3 scale / UN4 lovable, 7 networks + trial 13:43)
 | Short | age | YT Shorts views | TikTok views / likes | IG views / avg watch / 3 s skip |
 |---|---|---|---|---|

@@ -1,0 +1,100 @@
+{
+ "segs": [
+  [
+   53.9,
+   55.7
+  ],
+  [
+   15.2,
+   17.6
+  ],
+  [
+   20.5,
+   23.0
+  ],
+  [
+   28.0,
+   31.4
+  ],
+  [
+   32.2,
+   34.2
+  ],
+  [
+   47.1,
+   49.7
+  ],
+  [
+   51.5,
+   54.0
+  ],
+  [
+   55.8,
+   58.0
+  ],
+  [
+   63.5,
+   67.0
+  ]
+ ],
+ "hook": "Don't whistle. It hears everything.",
+ "hook_b": "It eats sound. Even our echo.",
+ "ask": "Watch where it runs.",
+ "end": "Ride with Rook tomorrow? Follow.",
+ "x": 0.5,
+ "question": "Would you whistle into the wall, or stay silent?",
+ "refs": [
+  {
+   "ref": "Ignore It / Remain Calm",
+   "technique": "USE NEXT 1 ONE DEADLY RULE, AIMED AT YOU",
+   "how_here": "hook = a negative command the viewer can obey at home ('Don't whistle.'); the cut shows the Hush running after a sound that is not the train, Rook's 'Ha! It's chasing our echo!', then ends on 'It's right above us. Don't move.'"
+  },
+  {
+   "ref": "Lucas the Spider",
+   "technique": "USE NEXT 4 SCARY THING MADE LOVABLE",
+   "how_here": "Rook's cheeky 'Ha! It's chasing our echo!' while the huge face turns the wrong way = the warm/funny beat + Rook-voiced lines"
+  },
+  {
+   "ref": "Siren Head / Trevor Henderson",
+   "technique": "USE NEXT 3 SCALE AGAINST SOMETHING SMALL",
+   "how_here": "shot 1 = the Hush's face filling the frame; the rim shot keeps the tiny train under it; it ends standing over the arch Rook hides under"
+  }
+ ],
+ "voice_lines": [
+  [
+   1.9,
+   4.2,
+   "...The echo stopped. And the lamps."
+  ],
+  [
+   4.3,
+   6.7,
+   "Something up there is eating the sound."
+  ],
+  [
+   7.8,
+   9.7,
+   "...It's on the rim."
+  ],
+  [
+   10.2,
+   12.1,
+   "Full steam! Stay low!"
+  ],
+  [
+   14.8,
+   17.2,
+   "Ha! It's chasing our echo!"
+  ],
+  [
+   17.3,
+   19.4,
+   "Wait... where did it go? Under the arch!"
+  ],
+  [
+   19.5,
+   21.9,
+   "...It's right above us. Don't move."
+  ]
+ ]
+}

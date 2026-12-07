@@ -1,0 +1,178 @@
+{
+ "date": "2026-12-07 18:50 JST",
+ "followers": {
+  "youtube": 65,
+  "tiktok": 45,
+  "instagram": 1,
+  "total": 111,
+  "note": "YT 57 -> 65 on 12-06 (+8, day of weekly compilation + Film 37)"
+ },
+ "views_7d_known": {
+  "total_approx": 6900,
+  "youtube_shorts_rows_to_12_04": 4536,
+  "tiktok_last7": 1398,
+  "ig_last6": 953,
+  "note": "YT Shorts rows lag (last 12-04 03:33)"
+ },
+ "youtube_shorts": {
+  "vcut27": [
+   976,
+   5,
+   3,
+   1,
+   0
+  ],
+  "film34": [
+   803,
+   4,
+   6,
+   1,
+   0
+  ],
+  "vcut19": [
+   343,
+   4,
+   3,
+   1,
+   0
+  ],
+  "film33": [
+   201,
+   2,
+   0,
+   1,
+   0
+  ],
+  "vcut26": [
+   1268,
+   5,
+   10,
+   1,
+   0
+  ],
+  "film32": [
+   945,
+   2,
+   6,
+   1,
+   0
+  ],
+  "vcut11": [
+   417,
+   1,
+   1,
+   0,
+   0
+  ],
+  "_cols": "views, YTVP08, likes, comments(own), shares"
+ },
+ "tiktok": {
+  "film37": [
+   41,
+   5,
+   0,
+   0
+  ],
+  "vcut22": [
+   152,
+   5,
+   0,
+   0
+  ],
+  "film36": [
+   184,
+   13,
+   0,
+   0
+  ],
+  "vcut20": [
+   252,
+   12,
+   0,
+   0
+  ],
+  "film35": [
+   231,
+   6,
+   0,
+   0
+  ],
+  "vcut27": [
+   244,
+   7,
+   0,
+   0
+  ],
+  "film34": [
+   294,
+   3,
+   0,
+   0
+  ],
+  "_cols": "views, likes, comments, shares"
+ },
+ "tiktok_profile_views_TKEV09": null,
+ "ig_reels": {
+  "film37": [
+   231,
+   15.6,
+   3,
+   0,
+   0,
+   29.2
+  ],
+  "vcut22": [
+   124,
+   7.4,
+   0,
+   0,
+   0,
+   40.4
+  ],
+  "film36": [
+   152,
+   13.9,
+   0,
+   1,
+   0,
+   30.0
+  ],
+  "vcut20": [
+   136,
+   9.1,
+   0,
+   0,
+   0,
+   35.7
+  ],
+  "film35": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   null
+  ],
+  "vcut27": [
+   134,
+   8.0,
+   1,
+   0,
+   0,
+   30.6
+  ],
+  "_cols": "views, avg watch s, likes, saves, shares, 3s skip %"
+ },
+ "ig_trial_reels": "ERROR both (follower requirement)",
+ "ride": {
+  "page/open": 21,
+  "ride/again": 2,
+  "note": "flat since 12-04"
+ },
+ "pillars": {
+  "reach_followers": 111,
+  "revenue_yen": 0,
+  "ypp": "65/1000",
+  "love": 18
+ }
+}
