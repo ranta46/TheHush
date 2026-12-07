@@ -206,13 +206,13 @@ MASKL = Vector((0, -0.95, 9.0)) * HS
 def base_for(mask_w, lean, yaw, roll=0.0):
     R3 = Euler((math.radians(lean), math.radians(roll), math.radians(yaw)), "XYZ").to_matrix(); return Vector(mask_w) - R3 @ MASKL
 EAT = CLOCK_W + NRM * 2.0 + Vector((-NRM.y, NRM.x, 0)) * -2.5 + Vector((0, 0, -0.4))  # mask beside the clock face, in profile from the line
-YAW_EAT = 90.0                                                                      # facing +x = the clock face
+YAW_EAT = 58.0                                                                      # facing the clock face, turned a little toward the line
 P0 = ((2.4, 3.6, 5.4), 50, -8, 0)                                                  # shot 1 / loop pose: bends down over the loco
 HK = [(0, *P0), (2.99, *P0),
-      (3.0, (-14.0, 15.0, 13.6), 6, -24, 0), (9.0, (-3.5, 14.0, 13.6), 8, -16, 0),   # walks round the back of the square
+      (3.0, (-14.0, 13.0, 13.6), 6, -30, 0), (9.0, (-3.5, 12.0, 13.6), 8, -18, 0),   # walks round the back of the square
       (13.0, (0.2, 8.0, 10.6), 22, -10, 0), (14.8, (1.8, 4.0, 5.4), 52, -5, 0), (17.45, (1.7, 3.8, 5.1), 54, -5, 0),
       (17.7, (1.7, 3.8, 5.1), 54, -5, 10), (STRIKES[0], (1.7, 3.8, 5.1), 54, -5, 10),   # the tilt (LOOK EXCHANGE beat 2)
-      (21.2, (4.6, 6.8, 12.0), 20, 90, 0), (22.6, tuple(EAT), 14, YAW_EAT, 0), (LOOP_T - 0.01, tuple(EAT + Vector((0, 0, -0.3))), 16, YAW_EAT, 0),
+      (21.2, (4.6, 6.8, 12.0), 20, 70, 0), (22.6, tuple(EAT), 14, YAW_EAT, 0), (LOOP_T - 0.01, tuple(EAT + Vector((0, 0, -0.3))), 16, YAW_EAT, 0),
       (LOOP_T, *P0), (27.6, *P0)]
 def hpose(t):
     for a, b in zip(HK, HK[1:]):
@@ -358,7 +358,7 @@ def cam(name, start_s, loc, look, lens=28, parent=None, world_look=False):
     m = sc.timeline_markers.new(name, frame=F(start_s)); m.camera = c; return c
 C1 = (1.55, -2.6, 0.7); L1 = (1.35, 1.6, 3.3)
 cam("Cam_01", 0, C1, L1, 17, T)                                                    # money shot: its mask bending down between the roofs, clock lit
-cam("Cam_02", 3.0, (-9.0, -15.0, 1.5), (-6.0, 12.0, 8.5), 14)                      # wide: the train still in the square, it walks round over the roofs
+cam("Cam_02", 3.0, (6.0, -8.0, 1.3), (-8.0, 12.0, 8.0), 18)                      # wide: the train still in the square, it walks round over the roofs
 cam("Cam_03", 6.6, (2.3, -1.8, 1.35), (0.5, 0.3, 1.35), 30, T)                     # Rook: "We roll under the bell."
 cam("Cam_04", 10.0, (-9.5, -1.9, 0.8), (-1.0, 6.0, 5.0), 18, T)                    # low behind the car: it comes across the square
 cam("Cam_05", 13.0, (6.8, -2.2, 0.55), (1.0, 3.4, 4.2), 17, T)                     # low ahead: its face comes down over the loco
