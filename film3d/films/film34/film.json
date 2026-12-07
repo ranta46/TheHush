@@ -1,0 +1,33 @@
+{"film_no": 39, "title": "Till It Strikes", "pattern": "P4 THE RULE (as a command to you) + LOOK EXCHANGE + ROOK'S MOTIF, LOOP", "loop": true,
+ "hook": "Don't move till it strikes.",
+ "hook_corner": "top",
+ "ask": "Watch the clock hand.",
+ "question": "Would you wait for the bell, or run now?",
+ "synopsis": "The last train stands still in a sleeping town square at 11:59. The Hush walks round the square over the roofs and every window goes out. It eats sound, and the midnight bell is the loudest sound in town - so Rook waits for the strikes and rolls away under the bell.",
+ "poster_t": 22.6,
+ "lines": [
+  [0.3, 2.4, "...Don't move till it strikes."],
+  [3.4, 5.6, "Midnight bell. Twelve loud strikes."],
+  [7.0, 9.2, "We roll under the bell."],
+  [13.4, 15.4, "...It's looking right at us."],
+  [18.4, 19.9, "...Shh. Yes. Got it."],
+  [23.9, 25.6, "You didn't move! Same time tomorrow?"]
+ ],
+ "refs": [
+  {"ref": "Drill 'Em Down animation meme (Nov-Dec 2026) - USE NEXT 7 LOOK EXCHANGE", "technique": "two characters, one look, three fast pose beats on one rhythm = the relationship in 1.5 s",
+   "how_here": "Right after the 1 s of black and silence (16.0-17.0), three clock ticks of 0.5 s: 17.0 close-up of Rook looking UP (signal eye dimmed to 0.35), 17.5 the Hush's lit face tilts 10 degrees, finger at its mouth, nothing else moves, 18.0 Rook copies it - same head tilt, wing to beak - and whispers '...Shh. Yes. Got it.'. The Hush never touches him; no motive shown."},
+  {"ref": "Ignore It / Remain Calm - USE NEXT 1 ONE DEADLY RULE, AIMED AT YOU", "technique": "the title IS the rule, said as a negative command the viewer can obey at home",
+   "how_here": "Title and hook = 'Don't move till it strikes.', whispered by Rook into the camera at 0.3 s. The ask gives the viewer the job: 'Watch the clock hand.' - the minute hand sits at 11:59 and clicks to 12 on the first BONG (20.0 s), which is when the train finally moves."},
+  {"ref": "Siren Head - USE NEXT 2 SOUND BEFORE SIGHT + UN3 SCALE", "technique": "the monster is heard first; something small in every Hush shot",
+   "how_here": "Frame 0: its hum on a dark-eyed mask between steep roofs, eyes open at 0.8 s; Rook tiny in front. Wide shots keep the toy-sized loco, the house windows and the 25 m clock tower next to it."},
+  {"ref": "Le Poisson Steve - USE NEXT 6b ROOK'S MOTIF", "technique": "one repeatable 1 s move + sound = identity",
+   "how_here": "1.25 s (under the hook) and 25.6 s (the loop seam): two ticks of his back key + a wing tap on his cap brim, on the bell's D-F-A."}
+ ],
+ "clever_move": "The Hush eats sound, and the midnight bell is the loudest sound in town - so Rook waits, and on the twelve strikes it turns to eat the bell while the wheels roll away under it.",
+ "love_beat": "The look exchange: in the dark Rook looks up at the giant face, it tilts its head with its finger at its mouth, and he copies it exactly - head tilt, wing to beak - '...Shh. Yes. Got it.' End: a hop, 'You didn't move! Same time tomorrow?' + his motif.",
+ "gate": {
+  "premise": "The rule is don't move till the clock strikes; the Hush eats sound, so the midnight bell pulls it to the tower and the train rolls away under the strikes.",
+  "pattern": "P4 one rule (last PC film was P3 POV) + LOOK EXCHANGE (new USE NEXT 7) + motif",
+  "frame0": "Its lit bone mask fills the top half of the phone, bending down between steep roofs over the little red loco, Rook small on the left whispering to us; hum first, green eyes open at 0.8 s; hook 'Don't move till it strikes.'",
+  "comment_moment": "Rook copying its shh and head tilt ('Shh. Yes. Got it.') - and watching the minute hand click to 12 on the BONG."
+ }}

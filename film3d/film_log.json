@@ -966,5 +966,29 @@
   "poster": "gloamrun/films/gloamrun_film38_poster.jpg",
   "finished": "2026-12-06 15:45 JST (render done 12:52; raw.mp4 encoded 720x1280, pulled via Blender base64 (folder staging refused), md5 ok; 27.5 s vertical 1080x1920, loop, Rook voice)",
   "duration": 27.5
+ },
+ {
+  "film_no": 39,
+  "folder": "films/film34",
+  "title": "Till It Strikes",
+  "date_made": "2026-12-07",
+  "frames": 660,
+  "status": "rendering",
+  "pattern": "P4 the rule as a command to you + LOOK EXCHANGE + Rook's motif (loop)",
+  "clever_move": "The Hush eats sound and the midnight bell is the loudest sound in town, so Rook waits still in the square; on the twelve strikes it turns to eat the bell and the train rolls away under it.",
+  "places": [
+   "a sleeping town square with steep roofs",
+   "the clock tower at midnight"
+  ],
+  "hook": "Don't move till it strikes.",
+  "refs": [
+   "USE NEXT 7 LOOK EXCHANGE (Drill 'Em Down meme)",
+   "USE NEXT 1 rule as a command to you (Ignore It / Remain Calm)",
+   "USE NEXT 2 sound before sight + UN3 scale (Siren Head)",
+   "USE NEXT 6b Rook's motif (Le Poisson Steve)"
+  ],
+  "render_started": "2026-12-07 10:59 JST 720x1280 vertical (~15.8 s/frame + 3 s rest, ~19 s/frame incl. rest, done ~14:30-14:50 JST)",
+  "vertical": true,
+  "encode_note": "VERTICAL: blender_encode.py sets 1280x720 - set ENC scene to 720x1280 before rendering raw.mp4; post3d.py then takes the vertical path. Folder staging refused again this run (previews pulled via Blender base64) -> pull raw.mp4 via Blender base64."
  }
 ]
