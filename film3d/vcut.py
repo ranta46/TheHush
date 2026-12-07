@@ -59,6 +59,10 @@ def main():
             tmpo = os.path.join(tmp, "voiced.mp4"); rook_voice.mix_over(out, vw, tmpo); os.replace(tmpo, out)
         except Exception as e:
             print("VOICE FAILED (cut stays without voice):", e)
+    try:   # LANTERNFOLD STUDIO watermark + 1 s ident (2026-12-07), never blocks the post
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import lanternfold; lanternfold.safe_brand(out); dur += lanternfold.IDENT
+    except Exception as e:
+        print("BRAND FAILED:", e)
     print(out, round(dur, 1), "s")
 if __name__ == "__main__":
     main()

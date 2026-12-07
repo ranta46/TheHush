@@ -98,3 +98,6 @@
 - 「乗客（あなた）」は何者か。なぜ Hush はあなたの顔を覚えたのか。
 - Hush が嫌うもの・越えられないもの（例：鐘の音？水？朝日？）。
 - 他の列車・他の車掌はいるのか。
+
+- 2026-12-07: Gloamrun is a LANTERNFOLD STUDIO original (shared studio of all our IPs). Every film hides one tiny folded-paper
+  lantern somewhere (the studio's easter egg). In-world it is just a lantern someone left behind - Rook never points at it.

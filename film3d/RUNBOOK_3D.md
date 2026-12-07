@@ -22,6 +22,18 @@ Fetch repo files inside Blender with the GitHub API (no cache):
   urllib Request("https://api.github.com/repos/ranta46/TheHush/contents/<path>", headers {Accept: application/vnd.github.raw})
 Open the base file in one execute_blender_code call, run the build in the NEXT call (context is empty right after open).
 
+## LANTERNFOLD STUDIO (from 2026-12-07, owner approved) - every video of every IP
+All our IPs (Gloamrun, Ranta, MIRO, future ones) are "Lanternfold Studio" originals. Channels stay separate (each IP keeps its
+own audience); the studio is the endorsement layer, like Pixar under Disney.
+1. post3d.py / vcut.py call film3d/lanternfold.py automatically: small lantern watermark (60 %) + a 1.0 s ident at the very end
+   (logo + paper-fold rustle + 3-note chime). Never change its look, length or sound. Never put it at the START (kills retention).
+2. Hidden easter egg: every build_scene.py adds ONE tiny folded-paper lantern with film3d/lantern_egg.py
+   (exec it, add_lantern_egg(sc, loc, size~0.3)) in a NEW place each film, on screen >= 1.5 s, never the subject. Log it in
+   film.json "egg": "on the station roof, 6-9 s". When a commenter finds it, reply (LOVE beat) - never say where it is first.
+3. Descriptions / captions end with: "A Lanternfold Studio original." (+ #lanternfold). Keep the IP's own hook first.
+4. Review: watch completion / loop rate vs the 2 weeks before 2026-12-07. If the 1 s ident clearly hurts shorts loop rate,
+   shorten it (never remove the 3-note sound) and log it in "Current rules".
+
 ## REFERENCE ANALYSIS (from 2026-12-04) - THE MOST IMPORTANT STEP, do it before writing any film or cut
 Owner's order: analyse excellent works and build them in; ideas have no copyright; put the most effort here.
 1. Read film3d/references/library.md (USE NEXT list + entries + latest research log). It is refreshed every day by the research run.

@@ -58,9 +58,10 @@ def main_v(fd, raw, meta):
     except Exception as e:
         print("VOICE FAILED (posting without voice):", e)
         run(["ffmpeg", "-y", "-loglevel", "error", "-i", nov, "-c", "copy", "-movflags", "+faststart", final])
+    import lanternfold; lanternfold.safe_brand(final)   # LANTERNFOLD STUDIO watermark + 1 s ident (2026-12-07)
     poster = os.path.join(out, f"{tag}_poster.jpg")
     run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(min(1.0, dur / 2)), "-i", final, "-frames:v", "1", "-q:v", "3", poster])
-    info = dict(meta, duration=round(dur, 1), video=os.path.basename(final), poster=os.path.basename(poster), vertical=True, size_mb=round(os.path.getsize(final) / 1e6, 1))
+    info = dict(meta, duration=round(dur + lanternfold.IDENT, 1), video=os.path.basename(final), poster=os.path.basename(poster), vertical=True, size_mb=round(os.path.getsize(final) / 1e6, 1))
     info.pop("lines", None); json.dump(info, open(os.path.join(out, f"{tag}_meta.json"), "w"), indent=1); print(json.dumps(info))
 def main():
     fd, raw = sys.argv[1], sys.argv[2]; meta = json.load(open(os.path.join(fd, "film.json")))
@@ -112,6 +113,7 @@ def main():
         vid, wav, total = vid2, wav2, total + cl
     tag = f"gloamrun_film{meta['film_no']:02d}"; final = os.path.join(out, f"{tag}_16x9.mp4")
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", vid, "-i", wav, "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", final])
+    sys.path.insert(0, HERE); import lanternfold; lanternfold.safe_brand(final); total += lanternfold.IDENT
     poster = os.path.join(out, f"{tag}_poster.jpg")
     run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(meta.get("poster_t", 30)), "-i", raw, "-frames:v", "1", "-q:v", "3", poster])
     if meta.get("hook"): burn_hook(poster, meta["hook"], meta.get("hook_corner", "left"))
