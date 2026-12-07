@@ -4,10 +4,11 @@ Rule of law: copy IDEAS, STRUCTURE, TECHNIQUE, PACING. Never copy characters, de
 sound files, dialogue lines or a scene shot-for-shot. Our characters stay Rook and the Hush (CANON.md, approved models).
 
 ## USE NEXT (top techniques, ranked by evidence x fit x our results; the daily research run re-ranks this list)
-Re-ranked 2026-12-06. Our own results per technique: still none (first refs shorts = vcut 22 today 12:33 and Film 37 tonight 20:33; 48 h reads 12-08).
-Changes: ONE DEADLY RULE 2 -> 1 (now 3 rule shorts with 3-12M views + 2 feature deals in 2026, and our two lowest IG skips are rule hooks);
-SOUND BEFORE SIGHT 1 -> 2; 6 widened to SIGNATURE EYE + TICK MOTIF (Le Poisson Steve: one repeatable move+sound = identity in 1 s);
-5 now counts DOWN to a payoff we can really show (sunrise) (Polar Bear 2026: a dated, withheld payoff kept people posting for years).
+Re-ranked 2026-12-07. Our own results per technique: still none (first refs shorts vcut 22 12-06 12:33, Film 37 12-06 19:03, vcut 25 12-07 10:43; 48 h reads 12-08/09).
+Changes 12-07 (evidence only, no own data yet): NEW 7 LOOK EXCHANGE (Drill 'Em Down animation meme, fresh: 9.1M views / 234 videos in 16 days -
+two characters, one look, fast pose beats on one rhythm; our biggest gap is LOVE and the Rook<->Hush relationship is our only pair);
+QUOTABLE LINE 7 -> 8; NEAR-MISS 8 -> bench (unused for 3 days, needs a new camera set-up; evidence stays strong). RIDE-REAL CASCADE added to bench.
+Previous (12-06): RULE 2 -> 1, SOUND BEFORE SIGHT 1 -> 2, motif added to 6, countdown into 5, found-footage dropped.
 1. ONE DEADLY RULE, AIMED AT YOU (Remain Calm ~12M/month; Ignore It 12M+ -> feature 2026-09; Trick or Treat 2026 porch-light rule; our Film 30
    lead + vcut 27 skip 30.6 %) - the hook states one canon rule with a death stake in 4-7 words ("Lights out? Not one sound."), the short tests
    it on Rook AND the viewer. Best form = a NEGATIVE command the viewer can obey or fail at home ("Don't make a sound." / "Don't look at the lamp.").
@@ -21,11 +22,15 @@ SOUND BEFORE SIGHT 1 -> 2; 6 widened to SIGNATURE EYE + TICK MOTIF (Le Poisson S
 6. SIGNATURE EYE + TICK MOTIF (eye-trend animation Nov 2026; Le Poisson Steve) - two brand pieces in every short: (a) the macro of Rook's red
    signal-lamp eye at the peak (danger inside the glass, lamp 1.0 -> 0.35); (b) ROOK'S MOTIF = the same 1 s move+sound each time: two ticks of
    his back key + one wing tap on his cap brim, on the bell's first 3 THEME notes (D F A). Same place every short (his first moment + the loop seam).
-7. ONE QUOTABLE LINE + CLIP-ABLE LAST SHOT (Amazing Digital Circus) - each short has one short line people repeat in comments and a final
+7. LOOK EXCHANGE - THE PAIR IN THREE BEATS (Drill 'Em Down animation meme Nov-Dec 2026; Chikn Nuggit cast gags) - once per short, Rook and the
+   Hush LOOK AT EACH OTHER in a fixed 3-beat cut on three clock ticks (0.5 s each): (1) close-up of Rook looking up (signal eye in frame), (2) the
+   Hush's face tilts a little, finger at its mouth, (3) Rook copies the gesture - wing to beak, shh pose. Fear + respect + a joke in 1.5 s = the
+   relationship people redraw. Never explain the Hush's motive; the Hush never touches or harms Rook in it.
+8. ONE QUOTABLE LINE + CLIP-ABLE LAST SHOT (Amazing Digital Circus) - each short has one short line people repeat in comments and a final
    frame that works alone as a meme/thumbnail.
-8. NEAR-MISS ANGLE (Leeds ride illusion clip, 114.7M) - a camera angle that hides depth so the Hush's finger seems to sweep THROUGH Rook / the
-   lamp, then a side angle shows the gap. "I knew it would miss and I still panicked" = comments + rewatch.
-Bench (proven elsewhere, lower fit or not yet scheduled): LORE IN FRAGMENTS (Backrooms, Siren Head), EASY TO DRAW (Siren Head, Digital Circus).
+Bench (proven elsewhere, lower fit or not yet scheduled): NEAR-MISS ANGLE (Leeds ride clip 114.7M; was 8 - long lens straight on, the finger seems to
+sweep through Rook, side angle shows the gap), RIDE-REAL CASCADE (Universal Studio Tour clip passed as a real LA quake, 2026-12-01 - one event every
+~2 s in a POV ride shot), LORE IN FRAGMENTS (Backrooms, Siren Head), EASY TO DRAW (Siren Head, Digital Circus), 15-20 s SLICE GAGS (Chikn Nuggit).
 Dropped 2026-12-06: FOUND-FOOTAGE REALISM (clashes with our rule "frame 0 = the Hush's LIT face"; dark shaky frames were our worst openers).
 
 ## Entries (evidence first)
@@ -134,6 +139,36 @@ Gloamrun use: USE NEXT 5 - count down to a payoff we CAN deliver: "Night 6. Sunr
 part shows the sunrise and the Hush sinking (canon). Never date a reveal of the Hush's motive or origin (canon: not decided).
 Do not copy: the bear, the song, the caption, "Remember November".
 
+### Drill 'Em Down animation meme (TikTok, first seen 2026-11-20) - a two-character animation format, FRESH
+Evidence: Virlo (updated 2026-12-06): 234 TikTok videos from 231 creators, 9.1M views total, top video 2M, examples 828K (@shondoii) / 771K (@marchirou) /
+695K (@amyahue); 172 creators in the last 7 days vs 0 the week before; stage "Fresh" (daily creators peaked 37 on 12-02). One original sound by meolix1.
+Format: two (or more) characters from a fandom or the animator's own OCs; opens on a close-up of one character LOOKING at the other, then a run of
+fast, stylized poses on the beat. Characters/art change, the look + rhythm stay.
+What it does: the hook is a RELATIONSHIP, not an event - one look between two characters says who they are to each other in under a second, and the
+pose beats on a fixed rhythm make it satisfying to rewatch. Fans use it for their favourite PAIRS -> the pair is what people love and redraw.
+(Analysis from the description; we could not watch the clips.)
+Gloamrun use: USE NEXT 7 LOOK EXCHANGE. Our pair = Rook and the Hush (fear + respect, CANON). Three beats on three clock ticks: Rook's eye-line up,
+the Hush's slight head tilt with the finger at its mouth, Rook copies the shh. Place it at the silent peak (it doubles as the warm beat).
+Do not copy: the meolix1 sound, the pose set, any fandom's characters, other creators' animation.
+
+### Universal Studios Hollywood "Studio Tour" earthquake scene passed as a real LA quake (X/Facebook/Threads, 2026-11-28; AFP fact-check 2026-12-01)
+Evidence: AFP (Yahoo News, 2026-12-01): after a real M5.0 quake off Manhattan Beach on 2026-11-28, an X post shared the ride clip as "Footage Shows
+Another Earthquake Shaking Los Angeles"; similar posts spread on X, Facebook and Threads. Sequence: a metro station shakes, lights flicker, a tanker drops
+and burns, a train crashes, flood water pours down the stairs. No view counts given (size unknown). The same clip was passed off as real in 2023 too.
+What it does: a ride scene built as ONE escalating chain - a new physical event every ~2 s, seen from the rider's seat - reads as real on a phone.
+Lights failing first, then the big events, is exactly how it starts.
+Gloamrun use: bench RIDE-REAL CASCADE (and proof that our VR-ride POV can feel real): in a P3 POV short, the lamps die one by one toward the camera,
+then one new event every 2 s. Never caption our shorts as real news or real footage (honesty; Rook never lies).
+Do not copy: Universal footage, the subway set, the tanker/flood gags.
+
+### Chikn Nuggit (Kyra Kupetsky, TikTok 2020-) - NEW FACT 2026 + format evidence
+Evidence (Wikipedia): 300+ shorts of 15-20 s; "over 9 million followers and a billion views" (Genius Brands); series deal with Frederator 2023;
+2026-03-05 the creator said she might quit because BuzzFeed fed the characters to AI; 2026-03-11 resolved, BuzzFeed agreed not to use them in AI.
+What it does: a small recurring cast in "sweet, spooky and often surreal" 15-20 s gags, posted in volume; love comes from the cast's habits repeating.
+The 2026 dispute shows fans attach to the creator's own voice/hand - an AI-feeling character loses trust.
+Gloamrun use: supports USE NEXT 4/6/7 (repeat small habits: Rook's motif, the shh copy) and our 18-26 s length. Bench: 15-20 s slice gags.
+Do not copy: the dog, the cast, names, art, lines.
+
 ## Weekly technique report (every Sunday)
 ### 2026-12-06 (week 1 of the library)
 | Technique | Our shorts with refs | 48 h best | 7 d | Follows / shares | Verdict |
@@ -155,6 +190,11 @@ The gate fails (fix before render) if: no sound-before-sight or scale reference 
 expression instead of a technique.
 
 ## Research log (daily research run appends here, newest first)
+- 2026-12-07: added Drill 'Em Down animation meme (9.1M / 234 videos since 11-20, fresh), Universal Studio Tour quake clip passed as real (AFP
+  12-01, no view count), Chikn Nuggit (9M followers / 1B views, 15-20 s shorts, 2026 AI dispute). Angle today: character PAIRS, ride realism, fast-
+  growing Shorts channels. Re-ranked: new 7 LOOK EXCHANGE, QUOTABLE -> 8, NEAR-MISS -> bench. Checked, not added: Tubefilter Top 50 (weeks 11-01 and
+  11-29: 36-41 of 50 are Shorts-first channels, no animation channel named among fast risers); "cursed" don't-scroll chain videos (USA Today 2024 -
+  manipulative threat bait, NEVER use); Remain Calm (no new facts); Digital Circus finale (theatrical record June 2026, older than 30 days).
 - 2026-12-06: added Ignore It (12M+, feature deal 2026-09; + Trick or Treat 2026 rule short, 3.4M claimed), Le Poisson Steve (8.5M/week, 95M in 8
   months), Polar Bear 2026 (dated withheld payoff, revival Aug-Nov 2026; weak sources). Angle today: rule shorts -> features, character identity in 1 s,
   countdown memes. Re-ranked (RULE -> 1, motif added to 6, countdown into 5, found-footage dropped). Weekly table started. Checked, not added: Bread Will

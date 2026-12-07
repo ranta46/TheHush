@@ -47,6 +47,8 @@ Hits (>= 5,000): none yet. Lead: Film 30 Two Green Lights IG 1,565 views / reach
 | UN7 ONE QUOTABLE LINE | vcut 22 | | | | pending |
 | UN6b ROOK'S MOTIF (tick x2 + cap tap on D-F-A) | Film 38 (next) | | | | pending (new 12-06) |
 | UN1 rule as a COMMAND to the viewer | vcut 25 Glass Roof (12-07 10:43, "Don't look up. It's on the roof."); Film 38 (next) | | | | pending (new 12-06) |
+| UN7 LOOK EXCHANGE (Rook looks up / Hush tilts / Rook copies the shh, 3 ticks) | Film 39 (next) | | | | pending (new 12-07) |
+2026-12-07 note: USE NEXT re-ranked (research only, no own data yet) - new UN7 LOOK EXCHANGE, QUOTABLE -> UN8, NEAR-MISS -> bench.
 2026-12-06 note: USE NEXT re-ranked - RULE is now UN1, SOUND BEFORE SIGHT UN2 (rows above keep the old labels UN1=sound, UN2=rule for Film 37). Weekly table in library.md.
 2026-12-05 note: no posted short carries refs yet (Film 36 tonight has none); first results on 12-08. Pre-refs read: the "rule" hook (Film 30, vcut 27) has the two lowest IG 3 s skips (27.9 / 30.6 %).
 
