@@ -205,8 +205,8 @@ for c in list(H.constraints): H.constraints.remove(c)
 MASKL = Vector((0, -0.95, 9.0)) * HS
 def base_for(mask_w, lean, yaw, roll=0.0):
     R3 = Euler((math.radians(lean), math.radians(roll), math.radians(yaw)), "XYZ").to_matrix(); return Vector(mask_w) - R3 @ MASKL
-EAT = CLOCK_W + NRM * 3.4 + Vector((0, 0, -0.6))                                   # mask right in front of the clock face
-YAW_EAT = 143.0                                                                     # facing the clock (opposite to its normal)
+EAT = CLOCK_W + NRM * 2.0 + Vector((-NRM.y, NRM.x, 0)) * -2.5 + Vector((0, 0, -0.4))  # mask beside the clock face, in profile from the line
+YAW_EAT = 90.0                                                                      # facing +x = the clock face
 P0 = ((2.4, 3.6, 5.4), 50, -8, 0)                                                  # shot 1 / loop pose: bends down over the loco
 HK = [(0, *P0), (2.99, *P0),
       (3.0, (-14.0, 15.0, 13.6), 6, -24, 0), (9.0, (-3.5, 14.0, 13.6), 8, -16, 0),   # walks round the back of the square
@@ -234,7 +234,7 @@ lin(T); lin(H)
 mask_spot = light("T_MaskLight", "SPOT", 2400, (0.7, 0.85, 1.0), (0, 0, 0)); mask_spot.data.spot_size = math.radians(24)
 c = mask_spot.constraints.new("TRACK_TO"); c.target = O["H_Mask"]; c.track_axis = "TRACK_NEGATIVE_Z"; c.up_axis = "UP_Y"
 c = mask_spot.constraints.new("COPY_LOCATION"); c.target = O["H_Mask"]; c.use_offset = True
-for t, l in ((0, (-5.0, -12.0, -3.0)), (21.0, (-5.0, -12.0, -3.0)), (21.05, (3.0, 0.5, -3.5)), (LOOP_T - 0.042, (3.0, 0.5, -3.5)), (LOOP_T, (-5.0, -12.0, -3.0))):
+for t, l in ((0, (-5.0, -12.0, -3.0)), (21.0, (-5.0, -12.0, -3.0)), (21.05, (3.0, -2.0, -3.0)), (LOOP_T - 0.042, (3.0, -2.0, -3.0)), (LOOP_T, (-5.0, -12.0, -3.0))):
     key(mask_spot, "location", F(t), Vector(l))
 interp(mask_spot, "CONSTANT")
 rim = light("T_HushRim", "SPOT", 2600, (0.55, 0.7, 1.0), (0, 0, 0)); rim.data.spot_size = math.radians(40)
@@ -358,14 +358,14 @@ def cam(name, start_s, loc, look, lens=28, parent=None, world_look=False):
     m = sc.timeline_markers.new(name, frame=F(start_s)); m.camera = c; return c
 C1 = (1.55, -2.6, 0.7); L1 = (1.35, 1.6, 3.3)
 cam("Cam_01", 0, C1, L1, 17, T)                                                    # money shot: its mask bending down between the roofs, clock lit
-cam("Cam_02", 3.0, (-3.5, -15.5, 1.6), (-2.0, 10.0, 7.5), 15)                      # wide: the train still in the square, it walks round over the roofs
+cam("Cam_02", 3.0, (-9.0, -15.0, 1.5), (-6.0, 12.0, 8.5), 14)                      # wide: the train still in the square, it walks round over the roofs
 cam("Cam_03", 6.6, (2.3, -1.8, 1.35), (0.5, 0.3, 1.35), 30, T)                     # Rook: "We roll under the bell."
 cam("Cam_04", 10.0, (-9.5, -1.9, 0.8), (-1.0, 6.0, 5.0), 18, T)                    # low behind the car: it comes across the square
 cam("Cam_05", 13.0, (6.8, -2.2, 0.55), (1.0, 3.4, 4.2), 17, T)                     # low ahead: its face comes down over the loco
 cam("Cam_06", DARK0, (0.95, 1.45, 2.35), (0.6, 0.0, 1.55), 40, T)                  # black... tick 1: Rook looks up (signal eye 0.35)
-cam("Cam_07", LX[1], (0.8, 0.35, 1.75), (1.7, 3.8, 5.1), 30, T)                     # tick 2: its lit face tilts, finger at its mouth
+cam("Cam_07", LX[1], (1.1, -0.5, 1.4), (1.7, 3.8, 5.1), 17, T)                     # tick 2: its lit face tilts, finger at its mouth
 cam("Cam_08", LX[2], (0.95, 1.75, 2.05), (0.6, 0.0, 1.4), 32, T)                    # tick 3: Rook copies it - tilt + wing to beak
-cam("Cam_09", STRIKES[0], (14.5, 4.0, 6.5), (5.5, 7.5, 8.5), 17)                    # BONG: it turns to the tower and eats the bell; the train rolls
+cam("Cam_09", STRIKES[0], (6.0, -9.0, 1.0), (6.5, 8.0, 9.5), 15)                    # BONG: it turns to the tower and eats the bell; the train rolls
 cam("Cam_10", 23.8, (2.5, -1.75, 1.25), (0.6, 0, 1.4), 32, T)                       # Rook to us: "You didn't move! Same time tomorrow?" + motif
 cam("Cam_11", LOOP_T, C1, L1, 17, T)                                                # LOOP: back to shot 1
 sc.camera = O["Cam_01"]
