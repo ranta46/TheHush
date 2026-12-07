@@ -206,10 +206,10 @@ MASKL = Vector((0, -0.95, 9.0)) * HS
 def base_for(mask_w, lean, yaw, roll=0.0):
     R3 = Euler((math.radians(lean), math.radians(roll), math.radians(yaw)), "XYZ").to_matrix(); return Vector(mask_w) - R3 @ MASKL
 EAT = CLOCK_W + NRM * 2.0 + Vector((-NRM.y, NRM.x, 0)) * -2.5 + Vector((0, 0, -0.4))  # mask beside the clock face, in profile from the line
-YAW_EAT = 58.0                                                                      # facing the clock face, turned a little toward the line
+YAW_EAT = 46.0                                                                      # facing the clock face, turned a little toward the line
 P0 = ((2.4, 3.6, 5.4), 50, -8, 0)                                                  # shot 1 / loop pose: bends down over the loco
 HK = [(0, *P0), (2.99, *P0),
-      (3.0, (-14.0, 13.0, 13.6), 6, -30, 0), (9.0, (-3.5, 12.0, 13.6), 8, -18, 0),   # walks round the back of the square
+      (3.0, (-14.0, 13.0, 13.6), 6, 35, 0), (9.0, (-3.5, 12.0, 13.6), 8, 22, 0),   # walks round the back of the square
       (13.0, (0.2, 8.0, 10.6), 22, -10, 0), (14.8, (1.8, 4.0, 5.4), 52, -5, 0), (17.45, (1.7, 3.8, 5.1), 54, -5, 0),
       (17.7, (1.7, 3.8, 5.1), 54, -5, 10), (STRIKES[0], (1.7, 3.8, 5.1), 54, -5, 10),   # the tilt (LOOK EXCHANGE beat 2)
       (21.2, (4.6, 6.8, 12.0), 20, 70, 0), (22.6, tuple(EAT), 14, YAW_EAT, 0), (LOOP_T - 0.01, tuple(EAT + Vector((0, 0, -0.3))), 16, YAW_EAT, 0),
