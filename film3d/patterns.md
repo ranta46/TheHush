@@ -39,15 +39,16 @@ Hits (>= 5,000): none yet. Lead: Film 30 Two Green Lights IG 1,565 views / reach
 ## Per technique (refs from library.md USE NEXT) - feeds the USE NEXT ranking
 | Technique | Shorts that used it | 48 h best network | 7 d | Follows / shares | Verdict |
 |---|---|---|---|---|---|
-| UN1 SOUND BEFORE SIGHT | Film 37 (moved to 12-06 19:03) | | | | pending |
-| UN2 ONE DEADLY RULE | Film 37; (pre-refs: Film 30 lead IG 1,668, vcut 27 YT 976 / skip 30.6 %) | | | | pending (pre-refs evidence positive) |
-| UN3 SCALE AGAINST SOMETHING SMALL | vcut 22 (12-06 12:33); vcut 25 (12-07 10:43, face fills the glass roof) | | | | pending |
-| UN4 SCARY THING MADE LOVABLE | vcut 22; vcut 25 (Rook frozen stiff) | | | | pending |
-| UN6 SIGNATURE EYE CLOSE-UP | Film 37 | | | | pending |
-| UN7 ONE QUOTABLE LINE | vcut 22 | | | | pending |
+| UN1 SOUND BEFORE SIGHT | Film 37 (12-06 19:04) | IG 671 @~46h (16.3 s, skip 26.4 %) | | IG 9 likes, 0 shares | WORKED (with rule + eye + voice) |
+| UN2 ONE DEADLY RULE | Film 37; (pre-refs: Film 30 lead IG 1,668, vcut 27 YT 976 / skip 30.6 %) | Film 37 IG 671 @~46h | | IG 9 likes | WORKED in a PC voice film |
+| UN3 SCALE AGAINST SOMETHING SMALL | vcut 22 (12-06 12:33); vcut 25 (12-07 10:43, face fills the glass roof) | vcut 22 IG 126 (skip 40.0 %), YT 207 @2d; vcut 25 IG 127 @30h (skip 43.8 %) | | 0 likes | MISS x2 (as opener) |
+| UN4 SCARY THING MADE LOVABLE | vcut 22; vcut 25 (Rook frozen stiff); Film 37 key-hold beat | cuts weak (126 / 127); Film 37 671 | | Film 37 9 likes | mixed: works when Rook does it with his body (Film 37) |
+| UN6 SIGNATURE EYE CLOSE-UP | Film 37 | IG 671 @~46h | | 9 likes | WORKED (part of Film 37) |
+| UN7 ONE QUOTABLE LINE | vcut 22 | IG 126, YT 207 | | 0 | MISS x1 -> bench |
 | UN6b ROOK'S MOTIF (tick x2 + cap tap on D-F-A) | Film 38 (next) | | | | pending (new 12-06) |
-| UN1 rule as a COMMAND to the viewer | vcut 25 Glass Roof (12-07 10:43, "Don't look up. It's on the roof."); Film 38 (next) | | | | pending (new 12-06) |
+| UN1 rule as a COMMAND to the viewer | vcut 25 Glass Roof (12-07 10:43, "Don't look up. It's on the roof."); Film 38 (12-07 19:03) | vcut 25 IG 127 @30h (skip 43.8 %); Film 38 IG 137 @22h (skip 38.8 %) | | 0 / 2 likes | MISS x1 in a cut; Film 38 pending 48 h |
 | UN7 LOOK EXCHANGE (Rook looks up / Hush tilts / Rook copies the shh, 3 ticks) | Film 39 (next) | | | | pending (new 12-07) |
+2026-12-08 note (research run, Metricool IG read 12-08): first refs results above. Film 37 = 2nd best IG ever; scale-first cuts weak. USE NEXT re-ranked (EYE+MOTIF 3, LOOK EXCHANGE 5, SCALE 7, new 8 BRAVE HUM, QUOTABLE bench).
 2026-12-07 note: USE NEXT re-ranked (research only, no own data yet) - new UN7 LOOK EXCHANGE, QUOTABLE -> UN8, NEAR-MISS -> bench.
 2026-12-06 note: USE NEXT re-ranked - RULE is now UN1, SOUND BEFORE SIGHT UN2 (rows above keep the old labels UN1=sound, UN2=rule for Film 37). Weekly table in library.md.
 2026-12-05 note: no posted short carries refs yet (Film 36 tonight has none); first results on 12-08. Pre-refs read: the "rule" hook (Film 30, vcut 27) has the two lowest IG 3 s skips (27.9 / 30.6 %).

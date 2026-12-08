@@ -4,33 +4,38 @@ Rule of law: copy IDEAS, STRUCTURE, TECHNIQUE, PACING. Never copy characters, de
 sound files, dialogue lines or a scene shot-for-shot. Our characters stay Rook and the Hush (CANON.md, approved models).
 
 ## USE NEXT (top techniques, ranked by evidence x fit x our results; the daily research run re-ranks this list)
-Re-ranked 2026-12-07. Our own results per technique: still none (first refs shorts vcut 22 12-06 12:33, Film 37 12-06 19:03, vcut 25 12-07 10:43; 48 h reads 12-08/09).
-Changes 12-07 (evidence only, no own data yet): NEW 7 LOOK EXCHANGE (Drill 'Em Down animation meme, fresh: 9.1M views / 234 videos in 16 days -
-two characters, one look, fast pose beats on one rhythm; our biggest gap is LOVE and the Rook<->Hush relationship is our only pair);
-QUOTABLE LINE 7 -> 8; NEAR-MISS 8 -> bench (unused for 3 days, needs a new camera set-up; evidence stays strong). RIDE-REAL CASCADE added to bench.
-Previous (12-06): RULE 2 -> 1, SOUND BEFORE SIGHT 1 -> 2, motif added to 6, countdown into 5, found-footage dropped.
-1. ONE DEADLY RULE, AIMED AT YOU (Remain Calm ~12M/month; Ignore It 12M+ -> feature 2026-09; Trick or Treat 2026 porch-light rule; our Film 30
-   lead + vcut 27 skip 30.6 %) - the hook states one canon rule with a death stake in 4-7 words ("Lights out? Not one sound."), the short tests
-   it on Rook AND the viewer. Best form = a NEGATIVE command the viewer can obey or fail at home ("Don't make a sound." / "Don't look at the lamp.").
-2. SOUND BEFORE SIGHT (Siren Head) - the Hush is HEARD first (its own signature low hum + a silence drop), seen 1-2 s later.
-3. SCALE AGAINST SOMETHING SMALL (Siren Head, Trevor Henderson) - every Hush shot has a size reference (train lamp, Rook, a door) in frame.
-4. SCARY THING MADE LOVABLE (Lucas the Spider) - one warm or funny beat per short (Rook's tiny bow, the Hush tilting its head at a moth,
-   the finger at its mouth); goal = the viewer says "aww" once, inside the fear. This is the LOVE pillar.
-5. YOU-ARE-THERE NUMBERED PARTS THAT COUNT DOWN (Zombie survival stories Dec 2026, Skibidi Toilet, Polar Bear 2026) - second person, a PLACE
-   as the hook, "Night N" on screen counting DOWN to a payoff canon allows ("6 nights to sunrise"); each part ends on a cliffhanger the next answers
-   in 2 s; the last part pays it off (sunrise -> the Hush sinks). Never promise a reveal canon forbids (the Hush's motive).
-6. SIGNATURE EYE + TICK MOTIF (eye-trend animation Nov 2026; Le Poisson Steve) - two brand pieces in every short: (a) the macro of Rook's red
-   signal-lamp eye at the peak (danger inside the glass, lamp 1.0 -> 0.35); (b) ROOK'S MOTIF = the same 1 s move+sound each time: two ticks of
-   his back key + one wing tap on his cap brim, on the bell's first 3 THEME notes (D F A). Same place every short (his first moment + the loop seam).
-7. LOOK EXCHANGE - THE PAIR IN THREE BEATS (Drill 'Em Down animation meme Nov-Dec 2026; Chikn Nuggit cast gags) - once per short, Rook and the
-   Hush LOOK AT EACH OTHER in a fixed 3-beat cut on three clock ticks (0.5 s each): (1) close-up of Rook looking up (signal eye in frame), (2) the
-   Hush's face tilts a little, finger at its mouth, (3) Rook copies the gesture - wing to beak, shh pose. Fear + respect + a joke in 1.5 s = the
-   relationship people redraw. Never explain the Hush's motive; the Hush never touches or harms Rook in it.
-8. ONE QUOTABLE LINE + CLIP-ABLE LAST SHOT (Amazing Digital Circus) - each short has one short line people repeat in comments and a final
-   frame that works alone as a meme/thumbnail.
-Bench (proven elsewhere, lower fit or not yet scheduled): NEAR-MISS ANGLE (Leeds ride clip 114.7M; was 8 - long lens straight on, the finger seems to
-sweep through Rook, side angle shows the gap), RIDE-REAL CASCADE (Universal Studio Tour clip passed as a real LA quake, 2026-12-01 - one event every
-~2 s in a POV ride shot), LORE IN FRAGMENTS (Backrooms, Siren Head), EASY TO DRAW (Siren Head, Digital Circus), 15-20 s SLICE GAGS (Chikn Nuggit).
+Re-ranked 2026-12-08 - FIRST OWN DATA (Metricool IG reels, read 12-08):
+  Film 37 Not One Tick (PC, voice; refs RULE + SOUND BEFORE SIGHT + SIGNATURE EYE, warm beat = Rook holds his key) IG 671 views @~46h /
+  avg 16.3 s of 28 / 3 s skip 26.4 % / 9 likes = 2nd best short ever (after Film 30 1,668) and the most IG likes since the switch.
+  vcut 22 The Needle (cut; refs SCALE + LOVABLE + QUOTABLE) IG 126 / 7.6 s / skip 40.0 %, YT 207 @2 d = weak.
+  vcut 25 The Glass Roof (cut; RULE as command + SCALE) IG 127 @~30 h / 8.4 s / skip 43.8 % = weak -> the rule works in PC voice films, NOT in
+  cuts of old footage (old cuts lack the voice-first rule test). Film 38 IG 137 @~22 h / 10.9 s / 38.8 % (too early).
+Changes 12-08: SIGNATURE EYE + MOTIF 6 -> 3 (part of the Film 37 win); LOOK EXCHANGE 7 -> 5 (untested, Film 39 tonight); COUNTDOWN 5 -> 6;
+SCALE 3 -> 7 (vcut 22 weak, Film 29 weak before); NEW 8 ROOK'S BRAVE HUM (My Moon My Meow cat trend); QUOTABLE LINE 8 -> bench (vcut 22 weak).
+Previous (12-07): new LOOK EXCHANGE, NEAR-MISS -> bench. (12-06): RULE -> 1, motif added, countdown added, found-footage dropped.
+1. ONE DEADLY RULE, AIMED AT YOU (Remain Calm ~12M/month; Ignore It 12M+ -> feature; OUR Film 37 IG 671 / 16.3 s / skip 26.4 %, Film 30 lead) -
+   the hook states one canon rule with a death stake in 4-7 words, tested on Rook AND the viewer; best as a NEGATIVE command ("Don't make a sound.").
+   Works best in PC films where Rook's VOICE tests the rule at the peak; in old-footage cuts it did not lift (vcut 25).
+2. SOUND BEFORE SIGHT (Siren Head; in the Film 37 win) - the Hush is HEARD first (its own low hum + a silence drop), seen 1-2 s later.
+3. SIGNATURE EYE + TICK MOTIF (eye trend 32.7M; Le Poisson Steve; in the Film 37 win) - (a) macro of Rook's red signal-lamp eye at the peak
+   (lamp 1.0 -> 0.35, the Hush reflected in the glass); (b) ROOK'S MOTIF = two ticks of his back key + one wing tap on his cap brim on the bell's
+   D-F-A, at his first moment and at the loop seam.
+4. SCARY THING MADE LOVABLE (Lucas the Spider; Film 37's key-holding beat = 9 likes) - one warm/funny beat per short; the viewer says "aww" once
+   inside the fear. The warm beat must come from Rook DOING something small with his own body (holding his key), not from a caption.
+5. LOOK EXCHANGE - THE PAIR IN THREE BEATS (Drill 'Em Down 9.1M / 234 videos) - at the silent peak, 3 cuts on 3 ticks: Rook looks up / the Hush
+   tilts, finger at its mouth / Rook copies the shh. Never a touch, never a motive. First test = Film 39 (12-08 19:03).
+6. YOU-ARE-THERE NUMBERED PARTS THAT COUNT DOWN (zombie survival stories Dec 2026, Skibidi Toilet, Polar Bear 2026) - second person, a PLACE
+   hook, "Night N" counting down to a payoff canon allows (sunrise -> the Hush sinks); each part ends on a cliffhanger the next answers in 2 s.
+7. SCALE AGAINST SOMETHING SMALL (Siren Head) - keep a size reference in every Hush shot, but NOT as the opener (scale-first openers: vcut 22
+   skip 40.0 %, Film 29 TT 255 / IG 128). Use it inside the short, after the rule hook.
+8. ROOK'S BRAVE HUM (My Moon My Meow cat trend, top clip 6M, Nov-Dec 2026; Lucas the Spider) - a tiny, earnest little voice doing a tune is
+   instantly cute. Rook hums his own bell notes D-F-A very softly to keep brave in the dark; the Hush arrives and SWALLOWS the hum mid-note
+   (the A never comes) = the canon rule shown as sound, and a cute beat inside the fear. The loop seam completes the missing note.
+Bench (proven elsewhere, lower fit or not yet scheduled): ONE QUOTABLE LINE + CLIP-ABLE LAST SHOT (Digital Circus; was 8, vcut 22 weak),
+STORY CONTINUES ON THE PROFILE (Kensyouen_Y Blender girl - the last beat sends you to the profile where the story goes on; needs pinned short /
+banner work by the posting run), REACTION-READY POSE (Wizard Cat Typing 127.9M / 566 videos - one still, readable character pose people reuse
+for their own captions), NEAR-MISS ANGLE (Leeds ride clip 114.7M), RIDE-REAL CASCADE (Universal Studio Tour clip), LORE IN FRAGMENTS (Backrooms,
+Siren Head), EASY TO DRAW (Siren Head, Digital Circus), 15-20 s SLICE GAGS (Chikn Nuggit).
 Dropped 2026-12-06: FOUND-FOOTAGE REALISM (clashes with our rule "frame 0 = the Hush's LIT face"; dark shaky frames were our worst openers).
 
 ## Entries (evidence first)
@@ -169,6 +174,36 @@ The 2026 dispute shows fans attach to the creator's own voice/hand - an AI-feeli
 Gloamrun use: supports USE NEXT 4/6/7 (repeat small habits: Rook's motif, the shh copy) and our 18-26 s length. Bench: 15-20 s slice gags.
 Do not copy: the dog, the cast, names, art, lines.
 
+### "My Moon My Meow" cat trend (TikTok, first seen 2026-11-14) - a tiny high voice singing makes anything cute
+Evidence: Virlo trends page (updated 2026-12-07): stage "Peaking", 184 creators this week (-26 %), top examples 6M (@bodieprints) / 4.2M (@luckythebebe)
+/ 2M (@sleepy.eepy); busiest day 163 creators on 11-28. Format: a video/montage of your cat over a high-pitched MEOWED cover of a pop love song.
+Same family as "AI cat stories / sad meow meow song" (KYM: one 2024 clip 136.2M views in 4 days) - an earnest tune in a tiny animal voice.
+What it does: a small creature voice doing something sincere (singing a love song) = instant "aww"; the joke needs no language. (Analysis from
+the description; we could not watch the clips.)
+Gloamrun use: USE NEXT 8 ROOK'S BRAVE HUM - Rook hums his own bell notes D-F-A in his small voice to stay brave; the Hush swallows the hum
+mid-note (canon: it eats sound). Cute + the rule in one beat; fits "jokes when scared" (CANON) and his motif.
+Do not copy: the song or the meowed cover, any cat clip, the AI cat characters.
+
+### Kensyouen_Y's Blender girl that won't let you close Blender (X, 2024 -> sequel 2025-12-04) - a character who knows she is on your screen
+Evidence: Creative Bloq (2025-12-06): the first one "went viral back in September last year, gaining millions of views on X"; the sequel (X, 2025-12-04)
+ends with the girl trapped in the creator's X banner, and he changed his real banner to match, "extending the story outside of the animation itself";
+people "are now starting to feel sorry for" her. Shazoo (2025-12-11): she "will do everything to stay alive" (hides the close-warning window).
+80.lv: earlier parts 2024-2025 (camera-shy model, two characters throwing UI at each other). Older than 30 days, new to this library; no exact counts.
+What it does: the character fights for her own life against the person watching/closing = instant sympathy; the story ENDS ON THE PROFILE, so the
+viewer has to visit the profile to see the last beat = profile visits and follows; a recurring creator-character relationship makes it a series.
+Gloamrun use: bench STORY CONTINUES ON THE PROFILE (our follow gap: IG 1 follower). Option for the posting run: the end line points to the next
+part that is already pinned/at the top of the profile ("Part 2 is waiting on our page."). Never fake app UI or a platform's look in-picture.
+Do not copy: the girl, Blender UI gags, the banner gag itself, any footage.
+
+### Wizard Cat Typing at a Computer (TikTok green-screen meme, first seen 2026-10-10) - one reusable character pose
+Evidence: Virlo (copy 2026-12-07): 566 videos / 530 creators, 127.9M total views, top examples 2.9M / 1.8M / 1.6M; sound "Original sound -
+greenscreenmemes.com"; now archived (0 creators/day 12-01..07). Format: a cut-out of a chubby orange cat in a wizard hat typing furiously over any
+background + a caption about a frustrating situation (credited to "Chonk The Fat Wizard Cat").
+What it does: one character, one readable pose, one emotion -> everyone puts their own caption on it, so the character spreads as a reaction.
+Gloamrun use: bench REACTION-READY POSE (supports the bench clip-able last shot): one clean, still, centred frame of Rook in the shh pose holding
+his key, eye dimmed, readable as a sticker at thumbnail size, as the last frame before the loop.
+Do not copy: the cat, the wizard hat, the green-screen sound, captions.
+
 ## Weekly technique report (every Sunday)
 ### 2026-12-06 (week 1 of the library)
 | Technique | Our shorts with refs | 48 h best | 7 d | Follows / shares | Verdict |
@@ -190,6 +225,13 @@ The gate fails (fix before render) if: no sound-before-sight or scale reference 
 expression instead of a technique.
 
 ## Research log (daily research run appends here, newest first)
+- 2026-12-08: FIRST OWN REFS DATA: Film 37 (RULE + SOUND + EYE, voice) IG 671 / 16.3 s / skip 26.4 % / 9 likes; vcut 22 (SCALE + LOVABLE + QUOTABLE)
+  IG 126 / skip 40.0 %, YT 207; vcut 25 (rule as command, old footage) IG 127 / skip 43.8 %. Added My Moon My Meow cat trend (top 6M, peaking),
+  Kensyouen_Y Blender girl (story ends on the creator's profile; older, new to library), Wizard Cat Typing (127.9M / 566 videos). Angle today: cute
+  voices, fourth wall / profile, reusable poses. Re-ranked: EYE+MOTIF -> 3, LOOK EXCHANGE -> 5, SCALE -> 7, new 8 BRAVE HUM, QUOTABLE -> bench.
+  Checked, not added: Trench Dogs / The God Man (animated mockumentary horror, Bloody Disgusting list, no view counts); Bread Will Walk (no new facts);
+  Six Flags "Come Out and Play" (park-made horror short, 2025, no views); Pinkooland (animated theme-park mascot horror trailer, Cartoon Brew X post,
+  unreadable); Virlo "Nostalgic POV - The Night We Met" (24.1M top, format not described); Glorb / Vexbolts / Land of Boggs (old, no 2026 facts).
 - 2026-12-07: added Drill 'Em Down animation meme (9.1M / 234 videos since 11-20, fresh), Universal Studio Tour quake clip passed as real (AFP
   12-01, no view count), Chikn Nuggit (9M followers / 1B views, 15-20 s shorts, 2026 AI dispute). Angle today: character PAIRS, ride realism, fast-
   growing Shorts channels. Re-ranked: new 7 LOOK EXCHANGE, QUOTABLE -> 8, NEAR-MISS -> bench. Checked, not added: Tubefilter Top 50 (weeks 11-01 and
