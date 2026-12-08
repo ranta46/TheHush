@@ -62,11 +62,41 @@ def _say(text):
     return a
 
 
-def voice_track(lines, total, out_wav):
+def _hum(semi, length, cut=False):
+    """ROOK'S BRAVE HUM (RUNBOOK 2026-12-08): a soft whispered "Hm." take, pitched by `semi` semitones (D-F-A = 0, +3, +7
+    relative to his own hum), trimmed to `length` s. cut=True = the Hush swallows it: no fade-out, it just stops."""
+    a = _say("...Hm.")
+    nz = np.nonzero(np.abs(a) > 0.02 * max(1e-6, float(np.abs(a).max())))[0]
+    if len(nz): a = a[nz[0]:nz[-1] + 1]
+    if semi:
+        d = tempfile.mkdtemp(); i_ = os.path.join(d, "i.wav"); o_ = os.path.join(d, "o.wav")
+        with wave.open(i_, "wb") as w:
+            w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(a, -1, 1) * 32767).astype(np.int16).tobytes())
+        k = 2 ** (semi / 12)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", i_, "-af", f"asetrate={int(SR * k)},aresample={SR},atempo={1 / k:.5f}",
+                        "-ac", "1", "-ar", str(SR), o_], check=True)
+        with wave.open(o_) as w:
+            a = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768
+    n = int(length * SR)
+    if len(a) < n:   # hold the hum: loop the middle of the take softly
+        mid = a[len(a) // 4: 3 * len(a) // 4] if len(a) > 400 else a
+        while len(a) < n: a = np.concatenate([a, mid])
+    a = a[:n].copy(); fi = min(len(a), int(0.03 * SR)); a[:fi] *= np.linspace(0, 1, fi)
+    if not cut:
+        fo = min(len(a), int(0.08 * SR)); a[-fo:] *= np.linspace(1, 0, fo)
+    return a * 0.8
+
+
+def voice_track(lines, total, out_wav, hums=None):
+    """hums (optional, film.json "hums"): [[t0, semitones, length_s, cut(0/1)], ...] = Rook's brave hum notes."""
     buf = np.zeros(int(total * SR) + SR, np.float32)
     for t0, t1, text in lines:
         a = _say(text)
         i = int(max(0, t0) * SR); j = min(len(buf), i + len(a))
+        buf[i:j] += a[: j - i]
+    for h in (hums or []):
+        a = _hum(h[1], h[2], bool(h[3]) if len(h) > 3 else False)
+        i = int(max(0, h[0]) * SR); j = min(len(buf), i + len(a))
         buf[i:j] += a[: j - i]
     peak = max(1e-6, float(np.abs(buf).max())); buf = buf / peak * 0.89
     with wave.open(out_wav, "wb") as w:

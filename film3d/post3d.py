@@ -52,7 +52,7 @@ def main_v(fd, raw, meta):
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", body, "-i", wav, "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", nov])
     try:   # Rook's voice (CANON 2026-12-04): every line spoken, music ducks under it
         import rook_voice
-        vw = rook_voice.voice_track(meta["lines"], dur, os.path.join(tmp, "voice.wav"))
+        vw = rook_voice.voice_track(meta["lines"], dur, os.path.join(tmp, "voice.wav"), meta.get("hums"))
         rook_voice.mix_over(nov, vw, os.path.join(tmp, "voiced.mp4"))
         run(["ffmpeg", "-y", "-loglevel", "error", "-i", os.path.join(tmp, "voiced.mp4"), "-c", "copy", "-movflags", "+faststart", final])
     except Exception as e:
