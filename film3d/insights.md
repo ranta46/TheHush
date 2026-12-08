@@ -1,5 +1,22 @@
 # Gloamrun 3D films: insights (newest first)
 
+## 2026-12-08 (tonight 19:03 = Film 39 Till It Strikes, PC vertical, rule-as-command + LOOK EXCHANGE first test, 7 networks; tomorrow 10:43 = vcut Film 9 The Sleeping City "Lights off. Let it eat." + WATCH ask, refs UN1 / UN4 / UN7, 7 networks; IG trial reels skipped - follower requirement)
+| Short | age | YT Shorts views | TikTok views / likes | IG views / avg watch / 3 s skip |
+|---|---|---|---|---|
+| Film 38 Don't Make a Sound (POV + rule cmd, motif) | 24 h | no row | 61 / 5 | 137 / 10.9 s / 38.8 % |
+| vcut Film 25 The Glass Roof (old-ish footage, rule cmd) | 32 h | no row | 149 / 5 | 127 / 8.4 s / 43.8 % |
+| Film 37 Not One Tick (rule + eye, voice) | 2 d | no row | **284 / 13** | **671 / 16.3 s / 26.4 %** |
+| vcut Film 22 The Needle (old footage, scale) | 2.6 d | 207 | 218 / 5 | 126 / 7.6 s / 40.0 % |
+| Film 36 The Stone Arches (voice) | 3 d | **1,029** | 186 / 13 | 153 / 13.7 s / 30.6 % |
+| vcut Film 20 The Sea Road (old footage) | 3.5 d | 224 | 252 / 12 | 136 / 9.1 s / 35.7 % |
+| Film 35 The Wrong Cave (voice) | 4 d | **1,003** | 231 / 6 | (0 row) |
+3 pillars: Reach = followers 109 (YT 63 / TT 45 / IG 1, -2: YT 65 -> 63 on 12-07), 7-day known views ~10,700 (YT 6,174 to 12-06 / TT 2,685 / IG 1,808). Revenue = 0 yen (YPP 63/1,000). Love 18 (=): a 1.40 eng/100, b 0.84 follows/1,000, c 0.09 shares+saves/1,000, d 0 (ride opens 21, flat since 12-04), e ~0.41.
+- No hit. YT rows for 12-04..06 arrived: PC voice films ~1,000 each, old-footage cuts ~200 (5x less). Same split as IG. -> lever: morning slot = alt cut of a proven PC film (Current rules 12-08).
+- Rook voice (12-04+) vs before: follows up (YT +8-10 in 4 days vs +2), IG watch neutral overall, IG/TT likes best on Film 37 (13 TT / 9 IG). Logged in CANON.
+- Slot move (12-06): too early - TikTok 19:03 Film 37 284 @2d (best TT since 12-01), 10:43 vcut 25 149, Film 38 61 @1d. YT rows for 12-06+ not in yet.
+- Fixed a missed rule: captions now end with 'A Lanternfold Studio original.' + #lanternfold.
+- Stock after tonight: 1 PC vertical short (Film 40 Not One Note) for 12-09 19:03.
+
 ## 2026-12-07 (tonight 19:03 = Film 38 Don't Make a Sound, PC vertical, rule-as-command hook + motif, 7 networks; tomorrow 10:43 = vcut Film 4 The Echo Canyon "Don't whistle. It hears everything." + WATCH ask, refs UN1 / UN4 / UN3, 7 networks; IG trial reels OFF)
 | Short | age | YT Shorts views | TikTok views / likes | IG views / avg watch / 3 s skip |
 |---|---|---|---|---|

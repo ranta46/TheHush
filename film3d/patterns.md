@@ -2,6 +2,8 @@
 Hit = >= 5,000 views on one network within 7 days. Baseline (Nov 2026): vertical 2D Shorts 1,000-1,400 YT views; 3D 108 s films 10-160.
 YouTube Shorts views ARE in Metricool YTVP rows (YTVP06; checked 2026-12-01: vcut 18 = 1,106, vcut 16 = 554, vcut 17 = 331, Film 29 = 185). Fill the YT column.
 
+YT Shorts rows read 12-08 (2-4 d): PC voice films Film 36 1,029 / Film 35 1,003; cut of newer footage vcut 27 1,182; cuts of OLD footage vcut 20 224 / vcut 22 207. => on YouTube too, old-footage cuts are ~1/5 of PC films. TikTok 48 h: Film 37 284 (best since 12-01).
+
 ## Per pattern (48 h, best network)
 | Pattern | Shorts | Median 48 h (TT / IG) | Best | Misses in a row (<1,000 everywhere) |
 |---|---|---|---|---|
@@ -17,6 +19,8 @@ Hits (>= 5,000): none yet. Lead: Film 30 Two Green Lights IG 1,565 views / reach
 
 | Date | Short | Source | Pattern | Hook | YT 48h | TikTok 48h | IG 48h | Hit? |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-09 10:43 | vcut Film 9 The Sleeping City | vertical cut of old film (25.8 s) | P4 rule as command (Rook's voiced 'Lights off. Let it eat.') + WATCH ask + decoy city; refs: UN1 RULE + UN4 LOVABLE ('Wake up, old city!') + UN7 SCALE inside | Lights off. Let it eat. | | | | |
+| 2026-12-08 19:03 | Film 39 Till It Strikes | PC vertical film (27.5 s loop, voice) | P4 rule as command + LOOK EXCHANGE (first test) + motif; refs: UN5 LOOK EXCHANGE + UN1 RULE + UN2 SOUND BEFORE SIGHT + UN3 MOTIF | Don't move till it strikes. | | | | |
 | 2026-12-06 12:33 | vcut Film 22 The Needle | vertical cut, shot 1 = Hush face over Rook (scale) | P1 scale (too big for the gorge) + WATCH ask, Rook-voiced Follow end; refs: SCALE (UN3) + LOVABLE (UN4) + QUOTABLE LINE (UN7) | It's too big to come in. So it climbs. | | | | |
 | 2026-12-05 20:33 | Film 36 The Stone Arches | PC vertical film (26 s loop) | P5 close call + COUNTDOWN ask; first PC film with the Rook-to-viewer end (12-03 love lever); refs: none | It can't reach under stone. Yet. | | | | |
 | 2026-12-05 12:33 | vcut Film 20 The Sea Road | vertical cut, zoomed face shot 1 | P5 close call (sea closes behind) + WATCH ask, Rook-voiced Follow end | The sea is rising. It's right behind. | | | | |

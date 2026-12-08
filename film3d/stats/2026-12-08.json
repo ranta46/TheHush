@@ -1,0 +1,213 @@
+{
+ "date": "2026-12-08 18:55 JST",
+ "followers": {
+  "youtube": 63,
+  "tiktok": 45,
+  "instagram": 1,
+  "total": 109,
+  "note": "YTEV01 row 12-07 = 63 (12-06 = 65): -2"
+ },
+ "views_7d_known": {
+  "total_approx": 10700,
+  "youtube_shorts_12_02_to_12_06": 6174,
+  "tiktok_12_02_to_12_07": 2685,
+  "ig_12_03_to_12_07": 1808,
+  "note": "YT rows lag to 12-06 03:33; IG rows unchanged since 12-08 morning"
+ },
+ "youtube_shorts": {
+  "_cols": "views, YTVP08, likes, comments(own incl.), shares",
+  "film36": [
+   1029,
+   5,
+   9,
+   2,
+   0
+  ],
+  "film35": [
+   1003,
+   4,
+   7,
+   1,
+   0
+  ],
+  "vcut27": [
+   1182,
+   5,
+   6,
+   1,
+   0
+  ],
+  "vcut20": [
+   224,
+   7,
+   1,
+   1,
+   0
+  ],
+  "vcut22": [
+   207,
+   3,
+   3,
+   2,
+   0
+  ],
+  "film34": [
+   800,
+   4,
+   5,
+   1,
+   0
+  ],
+  "vcut19": [
+   306,
+   4,
+   3,
+   1,
+   0
+  ],
+  "film33": [
+   201,
+   2,
+   0,
+   1,
+   0
+  ],
+  "vcut26": [
+   1222,
+   5,
+   10,
+   1,
+   0
+  ],
+  "film32": [
+   933,
+   2,
+   6,
+   1,
+   0
+  ],
+  "weekly_4_IolZz-GpE": [
+   0,
+   null,
+   0,
+   1,
+   0
+  ]
+ },
+ "tiktok": {
+  "_cols": "views, likes, comments, shares",
+  "film38": [
+   61,
+   5,
+   0,
+   0
+  ],
+  "vcut25": [
+   149,
+   5,
+   0,
+   0
+  ],
+  "film37": [
+   284,
+   13,
+   0,
+   0
+  ],
+  "vcut22": [
+   218,
+   5,
+   0,
+   0
+  ],
+  "film36": [
+   186,
+   13,
+   0,
+   0
+  ],
+  "vcut20": [
+   252,
+   12,
+   0,
+   0
+  ],
+  "film35": [
+   231,
+   6,
+   0,
+   0
+  ],
+  "vcut27": [
+   244,
+   7,
+   0,
+   0
+  ]
+ },
+ "ig_reels": {
+  "_cols": "views, avg watch s, likes, saves, shares, 3s skip %",
+  "film38": [
+   137,
+   10.9,
+   2,
+   0,
+   0,
+   38.8
+  ],
+  "vcut25": [
+   127,
+   8.4,
+   0,
+   0,
+   0,
+   43.8
+  ],
+  "film37": [
+   671,
+   16.3,
+   9,
+   0,
+   0,
+   26.4
+  ],
+  "vcut22": [
+   126,
+   7.6,
+   0,
+   0,
+   0,
+   40.0
+  ],
+  "film36": [
+   153,
+   13.7,
+   0,
+   1,
+   0,
+   30.6
+  ],
+  "vcut20": [
+   136,
+   9.1,
+   0,
+   0,
+   0,
+   35.7
+  ]
+ },
+ "ride": {
+  "page/open": 21,
+  "ride/again": 2,
+  "note": "flat since 12-04 (vr_2026-12-07.json)"
+ },
+ "voice_effect": "since 12-04: YT subs 55 -> 63-65 (+8..10 in 4 days vs +2 in the 4 days before); IG avg watch neutral overall (PC voice films 10.9-16.3 s, old-footage cuts 7.6-9.1 s); likes up only on Film 37",
+ "slot_shift_12_06": "too early: TikTok 19:03 Film 37 284 @2d (vs PC 20:33 films 186-231), 10:43 vcut 25 149, 19:03 Film 38 61 @1d; YT rows for 12-06+ not in yet",
+ "pillars": {
+  "reach_followers": 109,
+  "revenue_yen": 0,
+  "ypp": "63/1000",
+  "love": 18,
+  "love_parts": "a 1.40 eng/100, b 0.84 follows/1,000, c 0.09 shares+saves/1,000, d 0, e ~0.41"
+ }
+}

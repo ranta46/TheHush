@@ -1133,6 +1133,138 @@
     "bluesky": 457443506,
     "pinterest": 457443517
    }
+  },
+  {
+   "film_no": 39,
+   "date": "2026-12-08 19:03 JST",
+   "source": "PC vertical film (film_log stock)",
+   "video": "gloamrun/films/gloamrun_film39_9x16.mp4",
+   "cover": "gloamrun/shorts/gloamrun_film39_cover.jpg",
+   "length_s": 27.5,
+   "hook": "Don't move till it strikes.",
+   "hook_b": "Twelve strikes. Then we run.",
+   "ask": "Watch the clock hand.",
+   "question": "Would you wait for the bell, or run now?",
+   "pattern": "P4 rule as a command to you + LOOK EXCHANGE (first test) + Rook's motif (loop), Rook voice + Rook-to-viewer end",
+   "refs": [
+    {
+     "ref": "Drill 'Em Down meme",
+     "technique": "UN5 LOOK EXCHANGE",
+     "how_here": "in the dark Rook looks up, the Hush tilts with its finger at its mouth, Rook copies: '...Shh. Yes. Got it.'"
+    },
+    {
+     "ref": "Ignore It / Remain Calm",
+     "technique": "UN1 RULE AS A COMMAND TO YOU",
+     "how_here": "hook 'Don't move till it strikes.'"
+    },
+    {
+     "ref": "Siren Head",
+     "technique": "UN2 SOUND BEFORE SIGHT + UN7 scale",
+     "how_here": "Hush heard then its face over the town square"
+    },
+    {
+     "ref": "Le Poisson Steve",
+     "technique": "UN3 MOTIF",
+     "how_here": "key ticks + cap tap at start and loop seam"
+    }
+   ],
+   "media_sha": "d0a27a85def24038a6ab0de8a4e63626a6281c77",
+   "metricool_ids": {
+    "youtube": 459050633,
+    "tiktok": 459050655,
+    "instagram": 459050679,
+    "facebook": 459050702,
+    "threads": 459050731,
+    "bluesky": 459050750,
+    "pinterest": 459050772
+   },
+   "trial_reel": "skipped (IG follower requirement)",
+   "captions": "first posts with 'A Lanternfold Studio original.' + #lanternfold (RUNBOOK LANTERNFOLD 3)"
+  },
+  {
+   "film_no": 9,
+   "date": "2026-12-09 10:43 JST",
+   "folder": "films/film08",
+   "video": "gloamrun/shorts/gloamrun_vshort_film09.mp4",
+   "cover": "gloamrun/shorts/gloamrun_vshort_film09_cover.jpg",
+   "cut": "film3d/films/film08/vcut09.json",
+   "length_s": 25.8,
+   "segs": [
+    [
+     52.0,
+     55.0
+    ],
+    [
+     32.0,
+     34.0
+    ],
+    [
+     38.0,
+     40.0
+    ],
+    [
+     56.0,
+     58.6
+    ],
+    [
+     60.0,
+     62.0
+    ],
+    [
+     62.0,
+     64.0
+    ],
+    [
+     66.5,
+     70.0
+    ],
+    [
+     70.0,
+     72.0
+    ],
+    [
+     79.0,
+     82.5
+    ],
+    [
+     84.0,
+     86.2
+    ]
+   ],
+   "hook": "Lights off. Let it eat.",
+   "hook_b": "It ate the whole city. Now us?",
+   "ask": "Watch the windows go out.",
+   "end": "Ride with Rook tomorrow? Follow.",
+   "question": "Would you light up the city, or hide in the dark?",
+   "pattern": "P4 rule as a command (Rook's own voiced line 'Lights off. Let it eat.') + WATCH ask + clever decoy (lit city) + scale inside; love beat = 'Wake up, old city!'; ends on 'The river bridge! Go, go!' chase; Rook voice",
+   "refs": [
+    {
+     "ref": "Ignore It / Remain Calm",
+     "technique": "USE NEXT 1 ONE DEADLY RULE, AIMED AT YOU",
+     "how_here": "hook = Rook's own voiced command 'Lights off. Let it eat.' - the rule (it eats light) said as an order, and the short tests it: the city goes dark window by window, then 'It sees us!'"
+    },
+    {
+     "ref": "Lucas the Spider",
+     "technique": "USE NEXT 4 SCARY THING MADE LOVABLE (warm beat from Rook's action)",
+     "how_here": "2nd shot: Rook pulls the big switch and cheers 'Wake up, old city!' - cheeky, brave, small against the giant plan"
+    },
+    {
+     "ref": "Siren Head / Trevor Henderson",
+     "technique": "USE NEXT 7 SCALE AGAINST SOMETHING SMALL (inside, not as the hook)",
+     "how_here": "the Hush stands taller than the city blocks while their windows go out; the rule hook comes first, the scale sells it"
+    }
+   ],
+   "media_sha": "363ea6b68659526e0a9f6476df5d78a7a3cba02f",
+   "metricool_ids": {
+    "youtube": 459054158,
+    "tiktok": 459054174,
+    "instagram": 459054187,
+    "facebook": 459054209,
+    "threads": 459054228,
+    "bluesky": 459054247,
+    "pinterest": 459054255
+   },
+   "trial_reel": "skipped (IG follower requirement)"
   }
  ],
  "weekly": [

@@ -974,7 +974,7 @@
   "title": "Till It Strikes",
   "date_made": "2026-12-07",
   "frames": 660,
-  "status": "stock",
+  "status": "posted",
   "pattern": "P4 the rule as a command to you + LOOK EXCHANGE + Rook's motif (loop)",
   "clever_move": "The Hush eats sound and the midnight bell is the loudest sound in town, so Rook waits still in the square; on the twelve strikes it turns to eat the bell and the train rolls away under it.",
   "places": [
@@ -994,7 +994,8 @@
   "video": "gloamrun/films/gloamrun_film39_9x16.mp4",
   "poster": "gloamrun/films/gloamrun_film39_poster.jpg",
   "duration": 27.5,
-  "finished": "2026-12-07 15:45 JST (render done 14:25; raw.mp4 encoded 720x1280, pulled via Blender base64 (folder staging refused), md5 ok; 27.5 s vertical 1080x1920, loop, Rook voice)"
+  "finished": "2026-12-07 15:45 JST (render done 14:25; raw.mp4 encoded 720x1280, pulled via Blender base64 (folder staging refused), md5 ok; 27.5 s vertical 1080x1920, loop, Rook voice)",
+  "posted": "2026-12-08 19:03 JST (7 networks)"
  },
  {
   "film_no": 40,

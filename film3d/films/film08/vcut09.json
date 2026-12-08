@@ -1,0 +1,9 @@
+{"film_no": 9, "segs": [[52.0,55.0],[32.0,34.0],[38.0,40.0],[56.0,58.6],[60.0,62.0],[62.0,64.0],[66.5,70.0],[70.0,72.0],[79.0,82.5],[84.0,86.2]],
+ "hook": "Lights off. Let it eat.", "hook_b": "It ate the whole city. Now us?",
+ "ask": "Watch the windows go out.", "end": "Ride with Rook tomorrow? Follow.", "x": 0.5,
+ "question": "Would you light up the city, or hide in the dark?",
+ "refs": [
+  {"ref": "Ignore It / Remain Calm", "technique": "USE NEXT 1 ONE DEADLY RULE, AIMED AT YOU", "how_here": "hook = Rook's own voiced command 'Lights off. Let it eat.' - the rule (it eats light) said as an order, and the short tests it: the city goes dark window by window, then 'It sees us!'"},
+  {"ref": "Lucas the Spider", "technique": "USE NEXT 4 SCARY THING MADE LOVABLE (warm beat from Rook's action)", "how_here": "2nd shot: Rook pulls the big switch and cheers 'Wake up, old city!' - cheeky, brave, small against the giant plan"},
+  {"ref": "Siren Head / Trevor Henderson", "technique": "USE NEXT 7 SCALE AGAINST SOMETHING SMALL (inside, not as the hook)", "how_here": "the Hush stands taller than the city blocks while their windows go out; the rule hook comes first, the scale sells it"}],
+ "voice_lines": [[3.0,5.0,"Wake up, old city!"],[5.0,7.0,"Now lights off. Let it eat."],[9.6,11.6,"It's going. Slowly now... slowly."],[14.0,16.6,"It ate the whole city. It sees us!"],[17.1,19.0,"Lights on! Full steam!"],[22.6,24.4,"The river bridge! Go, go!"]]}
