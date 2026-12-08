@@ -1002,7 +1002,7 @@
   "title": "Not One Note",
   "date_made": "2026-12-08",
   "frames": 660,
-  "status": "rendering",
+  "status": "stock",
   "pattern": "P4 the rule as a command to you + ROOK'S BRAVE HUM + signature eye + Rook's motif (loop)",
   "clever_move": "Sunflowers sleep with their heads down, so Rook bows his head, puts the lamp out and dims his signal eye; the dark train becomes one more sleeping flower and the Hush searches for the hum and walks on.",
   "places": [
@@ -1019,6 +1019,10 @@
   "egg": "on the back corner of Rook's car",
   "render_started": "2026-12-08 10:55 JST 720x1280 vertical (~10.4 s/frame + 3 s rest, ~13.4 s/frame incl. rest, done ~13:25-13:45 JST)",
   "vertical": true,
-  "encode_note": "VERTICAL: blender_encode.py sets 1280x720 - set ENC scene to 720x1280 before rendering raw.mp4. Folder staging refused again this run (previews pulled via Blender base64) -> pull raw.mp4 via Blender base64. post3d.py/rook_voice.py now voice film.json 'hums' (Rook's brave hum)."
+  "encode_note": "VERTICAL: blender_encode.py sets 1280x720 - set ENC scene to 720x1280 before rendering raw.mp4. Folder staging refused again this run (previews pulled via Blender base64) -> pull raw.mp4 via Blender base64. post3d.py/rook_voice.py now voice film.json 'hums' (Rook's brave hum).",
+  "video": "gloamrun/films/gloamrun_film40_9x16.mp4",
+  "poster": "gloamrun/films/gloamrun_film40_poster.jpg",
+  "duration": 28.5,
+  "finished": "2026-12-08 15:45 JST (render done 13:18; raw.mp4 encoded 720x1280, pulled via Blender base64 (folder staging refused), md5 ok; 28.5 s vertical 1080x1920, loop, Rook voice + hums)"
  }
 ]
