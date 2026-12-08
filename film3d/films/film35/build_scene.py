@@ -324,8 +324,8 @@ lin(BK)
 for t, rz_ in ((0, -10), (2.9, -10), (3.2, 110), (5.9, 110), (6.1, -17), (DARK1 - 0.01, -17), (DARK1, -15), (12.8, -15), (13.0, 105),
                (15.0, 105), (15.2, -17), (BOW1, -17), (BOW1 + 0.4, 60), (23.2, 60), (23.4, -11), (LOOP_T - 0.042, -11), (LOOP_T, -10), (27.6, -10)):
     key(HP, "rotation_euler", F(t), math.radians(rz_), 2)
-for t, rx in ((0, 0), (8.7, 0), (8.85, 6), (DARK0, 6), (DARK1, -4), (12.8, -4), (13.0, -16), (15.0, -16), (15.2, 0), (BOW0, 0), (BOW0 + 0.6, 26),   # bows like a flower
-              (BOW1, 26), (BOW1 + 0.4, 0), (27.6, 0)):
+for t, rx in ((0, 0), (8.7, 0), (8.85, 6), (DARK0, 6), (DARK1, -4), (12.8, -4), (13.0, -16), (15.0, -16), (15.2, 0), (BOW0, 0), (BOW0 + 0.6, 40),   # bows like a flower
+              (BOW1, 40), (BOW1 + 0.4, 0), (27.6, 0)):
     key(HP, "rotation_euler", F(t), math.radians(rx), 0)
 interp(HP)
 for f in range(1, END, 12):
@@ -345,13 +345,13 @@ def cam(name, start_s, loc, look, lens=28, parent=None, world_look=False):
     m = sc.timeline_markers.new(name, frame=F(start_s)); m.camera = c; return c
 C1 = (1.55, -2.6, 0.7); L1 = (1.35, 1.6, 3.3)
 cam("Cam_01", 0, C1, L1, 17, T)                                                    # money shot: its mask over the sleeping sunflowers
-cam("Cam_02", 3.0, (8.0, -14.0, 5.5), (-6.0, 14.0, 4.0), 18)                      # wide: the flower sea, the train creeping, it walks far off
+cam("Cam_02", 3.0, (9.0, -9.0, 4.2), (-4.0, 10.0, 3.6), 18)                      # wide: the flower sea, the train creeping, it walks far off
 cam("Cam_03", 6.0, (2.3, -1.8, 1.35), (0.5, 0.3, 1.35), 30, T)                     # Rook: "Slow... and quiet now."
 cam("Cam_04", 8.6, (1.75, -1.3, 1.3), (0.6, 0.0, 1.55), 40, T)                     # close: the brave hum D-F-(A)
 cam("Cam_05", DARK0, (1.3, -1.7, 0.85), (1.0, 1.2, 3.0), 18, T)                    # black... lights: its face right above, "...Not one note."
 cam("Cam_06", 12.9, (-3.0, -2.45, 0.5), (2.5, 5.0, 6.0), 16, T)                    # low in the flowers: it searches the field
 cam("Cam_07", 15.0, (2.0, -1.7, 1.2), (0.6, 0.0, 1.25), 32, T)                     # Rook bows: "Heads down. Be a flower."
-EYEC = cam("Cam_08", 16.9, (-0.2, -0.6, 0.0), (-0.11, -0.2, 0.08), 34, HP)         # SIGNATURE EYE macro: 1.0 -> 0.35
+EYEC = cam("Cam_08", 16.9, (-0.35, -1.25, 0.1), (-0.11, -0.2, 0.08), 40, HP)         # SIGNATURE EYE macro: 1.0 -> 0.35
 cam("Cam_09", 18.6, (XA + 12.0, -16.0, 7.0), (XA - 2.0, 4.0, 4.0), 18)             # wide high: it walks past the bowed train and on
 cam("Cam_10", 21.6, (31.0, -3.4, 1.0), (16.0, 1.0, 2.2), 20)                       # ahead: the train glides out of the flowers, lamps on
 cam("Cam_11", 23.4, (2.5, -1.75, 1.25), (0.6, 0, 1.4), 32, T)                      # Rook to us + motif + the missing A

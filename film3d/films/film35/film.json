@@ -1,0 +1,35 @@
+{"film_no": 40, "title": "Not One Note", "pattern": "P4 THE RULE (as a command to you) + ROOK'S BRAVE HUM + SIGNATURE EYE + ROOK'S MOTIF, LOOP", "loop": true,
+ "hook": "Don't hum. Not one note.",
+ "hook_corner": "top",
+ "ask": "Count his hum notes.",
+ "question": "Would you hum to stay brave, or stay silent?",
+ "synopsis": "The last train creeps through a sea of giant sleeping sunflowers. Rook is scared, so he hums his bell notes very softly - and the Hush swallows the third note. Its face is right above. Sunflowers sleep with their heads down, so Rook bows his head and lowers the lamp like one more sleeping flower, and it walks on.",
+ "poster_t": 11.6,
+ "lines": [
+  [0.3, 2.5, "...Don't hum. Not one note."],
+  [3.3, 5.4, "Sunflowers sleep with heads down."],
+  [6.1, 7.9, "Slow... and quiet now."],
+  [11.2, 12.8, "...Not one note."],
+  [15.1, 16.8, "Heads down. Be a flower."],
+  [23.5, 25.3, "You didn't hum! Ride again tomorrow?"]
+ ],
+ "hums": [[8.9, 0, 0.35, 0], [9.35, 3, 0.35, 0], [9.8, 7, 0.15, 1], [26.25, 7, 0.33, 0]],
+ "refs": [
+  {"ref": "My Moon My Meow cat trend (Nov-Dec 2026) - USE NEXT 8 ROOK'S BRAVE HUM", "technique": "a tiny earnest voice doing a little tune is instantly cute; the monster swallows the tune mid-note",
+   "how_here": "Close-up 8.6-9.95 s: beak just opening, Rook hums three soft 'Hm.' notes D (8.9) / F (9.35) / A (9.8) under the quiet wheels (rook_voice whisper takes pitched 0 / +3 / +7 semitones, film.json 'hums'). The Hush's low hum joins on the F, its eyes flare; the A is cut off after 0.15 s and picture + sound go black for 1.05 s (it eats sound). Then beak shut tight, wings wrapped over his ticking key: '...Not one note.' At the loop seam (26.25 s, right after his motif) he finally hums the missing A - the joke right after 'You didn't hum!' - so the loop finishes his song. No caption explains it. No trend song, no meowing."},
+  {"ref": "Ignore It / Remain Calm - USE NEXT 1 ONE DEADLY RULE, AIMED AT YOU", "technique": "the title IS the rule, said as a negative command the viewer can obey at home",
+   "how_here": "Title 'Not One Note', hook 'Don't hum. Not one note.' whispered by Rook into the camera at 0.3 s; the rule is tested by Rook himself (his brave hum) and the viewer's task is to count the notes (2 and a half - comments)."},
+  {"ref": "Siren Head - USE NEXT 2 SOUND BEFORE SIGHT", "technique": "the monster is heard first",
+   "how_here": "Frame 0: its low hum on a dark-eyed bone mask bending over the sunflower heads; green eyes open at 0.8 s. Every Hush shot keeps the 3 m sunflowers / the toy-sized loco as scale."},
+  {"ref": "eye trend + Le Poisson Steve - USE NEXT 3 SIGNATURE EYE + TICK MOTIF", "technique": "macro of Rook's signal eye at the peak; his 1 s motif at his first moment and at the loop seam",
+   "how_here": "16.9-18.6 s: Rook's signal-lamp eye fills the frame (bowed head, the Hush's mask edge in the corner) and dims 1.0 -> 0.35. Motif (two key ticks + cap tap on D-F-A) at 1.25 s and 25.6 s."}
+ ],
+ "clever_move": "Sunflowers sleep with their heads down, so Rook bows his head, puts the lamp out and dims his signal eye, and the dark little train becomes one more sleeping flower in the rows; the Hush searches the field for the hum and walks on past.",
+ "love_beat": "Rook humming his own bell notes very softly to keep brave (beak barely open), then shutting his beak tight and wrapping his wings over his ticking key; at the end 'You didn't hum!' - and he hums the missing note himself.",
+ "egg": "LANTERNFOLD lantern on the back corner of Rook's car, behind him in the Rook shots (6-10 s, 15-17 s, 23.4-26.6 s)",
+ "gate": {
+  "premise": "The rule is not one note; scared Rook hums to keep brave, the Hush swallows the third note and comes, and he hides the train as one more bowed sleeping sunflower.",
+  "pattern": "P4 one rule (Film 39 was also P4 but the RULE hook is the proven lead; new technique = BRAVE HUM) + signature eye + motif",
+  "frame0": "Its lit bone mask fills the top half of the phone, bending down over giant bowed sunflower heads and the little train, Rook small on the left whispering to us; hum first, green eyes open at 0.8 s; hook 'Don't hum. Not one note.'",
+  "comment_moment": "The swallowed third note (counting: 2 and a half) - and Rook humming it anyway right after 'You didn't hum!'."
+ }}
