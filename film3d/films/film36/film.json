@@ -1,0 +1,34 @@
+{"film_no": 41, "title": "Not One Flame", "pattern": "P4 THE RULE (statement + find task) + THE SMALL THING HE PROTECTS + THE WARNING YOU MISSED + SIGNATURE EYE, LOOP", "loop": true,
+ "hook": "Lights out? Not one flame.",
+ "hook_corner": "top",
+ "ask": "Spot the first warning.",
+ "question": "Would you hide the flame, or blow it out?",
+ "synopsis": "The last train creeps through an old bare apple orchard hung with lanterns. One far lantern blinks out - nobody sees it. Then the lanterns die row by row and the head lamp goes black. Rook has one tiny candle for the passengers, so he shuts it inside his wings. The Hush looks for light, finds none and walks on - and the little flame lights the lamps again.",
+ "poster_t": 11.8,
+ "lines": [
+  [0.3, 2.5, "...Lights out? Not one flame."],
+  [3.3, 5.4, "Lanterns going out. Far to near."],
+  [6.1, 8.0, "One small flame. For you."],
+  [11.2, 12.8, "...That was the warning."],
+  [15.1, 16.8, "Wings shut. Not one flame."],
+  [23.5, 25.4, "Still lit! Ride again tomorrow?"]
+ ],
+ "refs": [
+  {"ref": "Le Mal-Aime 2 (2025-26) - USE NEXT 4 THE SMALL THING HE PROTECTS", "technique": "the one in danger shields something smaller than himself with his body; the warm beat is an act, never a caption",
+   "how_here": "Rook carries a tiny candle stub on a brass dish for the passengers (a prop, not a new part of his model). When every light dies he closes both wings round it (9.6 s) and keeps them shut while the Hush searches (a faint warm glow between the feathers). After it walks on he opens his wings (21.8 s): the flame is still alive, and the dead head lamp is relit from it (22.7 s)."},
+  {"ref": "They're Gonna Kill Everyone Warning Us trend (TikTok, 53.9M / 224 videos) - USE NEXT 5 THE WARNING YOU MISSED + FIND ask", "technique": "the first small sign of danger is in the picture at second 0-1 and nobody reacts; the ask sends people back to find it",
+   "how_here": "Shot 1, behind the Hush's mask on the left: ONE far orchard lantern flickers and goes out at 0.45 s; Rook keeps talking. The other lanterns die row by row from 4.4 s. 'That was the warning.' at 11.2 s. Ask 'Spot the first warning.'; at the loop seam (26.6 s) shot 1 returns and the same lantern goes out again, so the rewatch finds it."},
+  {"ref": "Remain Calm / Ignore It + our Film 37 and Film 30 - USE NEXT 1 ONE RULE AS ROOK'S OWN PROBLEM + A TASK", "technique": "the canon rule as a statement/question about something small of Rook's, plus a find task - no 'Don't...' command",
+   "how_here": "Hook 'Lights out? Not one flame.' (the Hush eats every light; Rook's own little flame breaks the rule). Rook whispers it at 0.3 s and again with his wings shut at 15.1 s."},
+  {"ref": "Siren Head + eye trend - USE NEXT 2-3 SOUND BEFORE SIGHT + SIGNATURE EYE", "technique": "the monster is heard first; macro of Rook's signal eye at the peak",
+   "how_here": "Frame 0: its low hum, eyes open at 0.8 s. 16.9-18.6 s: Rook's signal-lamp eye fills the frame and dims 1.0 -> 0.35 while it stands over the dark train."}
+ ],
+ "clever_move": "The Hush eats every light it sees, so Rook hides the train's last fire - one tiny candle - inside his closed wings; it searches the dark orchard, finds no light and walks on, and the little flame relights the head lamp.",
+ "love_beat": "Rook shielding a tiny candle flame with both wings, head bowed over it, while the Hush stands right above; then opening his wings - 'Still lit!' - with a small 'yes!' wing pop.",
+ "egg": "LANTERNFOLD lantern half hidden in an apple crate on the far front corner of Rook's car (shot 1 at the bottom, 0-3 s; Rook shots 6-9 s, 23.4-26.6 s)",
+ "gate": {
+  "premise": "Lights out means not one flame; Rook hides his one tiny candle in his wings while the Hush stands over the dark train, and the hidden flame relights the lamps.",
+  "pattern": "P4 one rule (new wording: statement + find task, not a 'Don't' command) + THE WARNING YOU MISSED + THE SMALL THING HE PROTECTS",
+  "frame0": "Its lit bone mask fills the top half of the phone, bending over bare orchard trees and the little train; Rook small at the bottom-left holding a candle; its hum first, green eyes open at 0.8 s; one far lantern on the left blinks out at 0.45 s; hook 'Lights out? Not one flame.'",
+  "comment_moment": "Finding the first warning (the far lantern that went out at 0.45 s, before anyone noticed) - and the flame still alive in Rook's wings."
+ }}

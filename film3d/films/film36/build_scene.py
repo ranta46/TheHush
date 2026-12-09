@@ -150,11 +150,12 @@ for i, (hx, hy, s, hz) in enumerate(((-120, 180, 90, 22), (10, 230, 120, 30), (1
 # hanging orchard lanterns (emission only - no light objects): 5 groups die row by row; ONE far lantern is the warning
 LGM = [newM("S_Lant%d" % g, (1.0, 0.7, 0.32), emit=6.0, rough=0.5) for g in range(5)]
 WARNM = newM("S_LantWarn", (1.0, 0.7, 0.32), emit=9.0, rough=0.5)
+for m_ in LGM + [WARNM]:
+    m_.node_tree.nodes["Principled BSDF"].inputs["Base Color"].default_value = (0.2, 0.13, 0.06, 1)   # a dead lantern is dark paper
 capM = newM("S_LantCap", (0.08, 0.07, 0.06), rough=0.8)
 groups = [[] for _ in range(5)]
-for p in HANG:
-    if -20 < p.x < 44:
-        g = min(4, int(max(0.0, 24.0 - p.y) / 4.4)); groups[g].append(p)             # far rows first
+HV = sorted([p for p in HANG if -20 < p.x < 44], key=lambda p: -p.y)
+for i, p in enumerate(HV): groups[min(4, i * 5 // max(1, len(HV)))].append(p)   # far rows first
 for g, pts in enumerate(groups):
     if pts:
         pboxes("S_Lanterns%d" % g, LGM[g], [((p.x, p.y, p.z), (0.42, 0.42, 0.56), (0, 0)) for p in pts])
