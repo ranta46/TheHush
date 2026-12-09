@@ -1032,7 +1032,7 @@
   "title": "Not One Flame",
   "date_made": "2026-12-09",
   "frames": 660,
-  "status": "rendering",
+  "status": "stock",
   "pattern": "P4 the rule as a statement + find task + THE SMALL THING HE PROTECTS + THE WARNING YOU MISSED + signature eye (loop)",
   "clever_move": "The Hush eats every light it sees, so Rook hides the train's last fire - one tiny candle - inside his closed wings; it searches the dark orchard, finds no light and walks on, and the little flame relights the head lamp.",
   "places": [
@@ -1049,6 +1049,10 @@
   "egg": "half hidden in an apple crate on the far front corner of Rook's car",
   "render_started": "2026-12-09 11:02 JST 720x1280 vertical (~12.3 s/frame + 3 s rest, ~15.5 s/frame incl. rest, done ~13:55-14:15 JST)",
   "vertical": true,
-  "encode_note": "VERTICAL: blender_encode.py sets 1280x720 - set ENC scene to 720x1280 before rendering raw.mp4. Folder staging refused this run too (previews pulled via Blender base64) -> pull raw.mp4 via Blender base64."
+  "encode_note": "VERTICAL: blender_encode.py sets 1280x720 - set ENC scene to 720x1280 before rendering raw.mp4. Folder staging refused this run too (previews pulled via Blender base64) -> pull raw.mp4 via Blender base64.",
+  "video": "gloamrun/films/gloamrun_film41_9x16.mp4",
+  "poster": "gloamrun/films/gloamrun_film41_poster.jpg",
+  "finished": "2026-12-09 15:45 JST (render done 13:53; raw 720x1280 660 frames pulled via Blender base64; post3d 28.5 s with Rook voice; ranta-videos 535ab71)",
+  "video_commit": "535ab71b931c6a755053e4f87198fd5e3c218920"
  }
 ]
