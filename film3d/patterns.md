@@ -49,9 +49,10 @@ Hits (>= 5,000): none yet. Lead: Film 30 Two Green Lights IG 1,565 views / reach
 | UN4 SCARY THING MADE LOVABLE | vcut 22; vcut 25 (Rook frozen stiff); Film 37 key-hold beat | cuts weak (126 / 127); Film 37 671 | | Film 37 9 likes | mixed: works when Rook does it with his body (Film 37) |
 | UN6 SIGNATURE EYE CLOSE-UP | Film 37 | IG 671 @~46h | | 9 likes | WORKED (part of Film 37) |
 | UN7 ONE QUOTABLE LINE | vcut 22 | IG 126, YT 207 | | 0 | MISS x1 -> bench |
-| UN6b ROOK'S MOTIF (tick x2 + cap tap on D-F-A) | Film 38 (next) | | | | pending (new 12-06) |
-| UN1 rule as a COMMAND to the viewer | vcut 25 Glass Roof (12-07 10:43, "Don't look up. It's on the roof."); Film 38 (12-07 19:03) | vcut 25 IG 127 @30h (skip 43.8 %); Film 38 IG 137 @22h (skip 38.8 %) | | 0 / 2 likes | MISS x1 in a cut; Film 38 pending 48 h |
-| UN7 LOOK EXCHANGE (Rook looks up / Hush tilts / Rook copies the shh, 3 ticks) | Film 39 (next) | | | | pending (new 12-07) |
+| UN6b ROOK'S MOTIF (tick x2 + cap tap on D-F-A) | Film 38 (12-07 19:03); Film 39 (12-08 19:03) | Film 38 IG 141 @48h (10.9 s, skip 39.0 %); Film 39 IG 132 @15h (9.6 s, skip 42.2 %) | | 2 / 1 likes | MISS x1 (+1 provisional) -> bench 12-09 |
+| UN1 rule as a COMMAND to the viewer ("Don't ...") | vcut 25 Glass Roof (12-07 10:43); Film 38 (12-07 19:03); vcut 04 Echo Canyon (12-08 10:43); Film 39 (12-08 19:03) | vcut 25 IG 127 (43.8 %); Film 38 IG 141 @48h (39.0 %); vcut 04 IG 122 @23h (35.9 %); Film 39 IG 132 @15h (42.2 %) | | 0-2 likes | MISS x3 in a row -> wording dropped 12-09 (rule stays, phrased as statement/question + count/find task, like Film 37/30) |
+| UN7 LOOK EXCHANGE (Rook looks up / Hush tilts / Rook copies the shh, 3 ticks) | Film 39 (12-08 19:03) | IG 132 @15h (9.6 s, skip 42.2 %) | | 1 like | provisional weak; not clean (hook was a "Don't" command); judge at 48 h |
+2026-12-09 note (research run, Metricool IG read 12-09 09:56 JST): "Don't X" command hooks MISS x3 (vcut 25, Film 38, vcut 04) -> RULE wording back to statement/question + task; MOTIF -> bench; new UN4 SMALL THING HE PROTECTS, UN5 WARNING YOU MISSED + FIND ask.
 2026-12-08 note (research run, Metricool IG read 12-08): first refs results above. Film 37 = 2nd best IG ever; scale-first cuts weak. USE NEXT re-ranked (EYE+MOTIF 3, LOOK EXCHANGE 5, SCALE 7, new 8 BRAVE HUM, QUOTABLE bench).
 2026-12-07 note: USE NEXT re-ranked (research only, no own data yet) - new UN7 LOOK EXCHANGE, QUOTABLE -> UN8, NEAR-MISS -> bench.
 2026-12-06 note: USE NEXT re-ranked - RULE is now UN1, SOUND BEFORE SIGHT UN2 (rows above keep the old labels UN1=sound, UN2=rule for Film 37). Weekly table in library.md.

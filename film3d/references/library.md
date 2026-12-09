@@ -4,38 +4,42 @@ Rule of law: copy IDEAS, STRUCTURE, TECHNIQUE, PACING. Never copy characters, de
 sound files, dialogue lines or a scene shot-for-shot. Our characters stay Rook and the Hush (CANON.md, approved models).
 
 ## USE NEXT (top techniques, ranked by evidence x fit x our results; the daily research run re-ranks this list)
-Re-ranked 2026-12-08 - FIRST OWN DATA (Metricool IG reels, read 12-08):
-  Film 37 Not One Tick (PC, voice; refs RULE + SOUND BEFORE SIGHT + SIGNATURE EYE, warm beat = Rook holds his key) IG 671 views @~46h /
-  avg 16.3 s of 28 / 3 s skip 26.4 % / 9 likes = 2nd best short ever (after Film 30 1,668) and the most IG likes since the switch.
-  vcut 22 The Needle (cut; refs SCALE + LOVABLE + QUOTABLE) IG 126 / 7.6 s / skip 40.0 %, YT 207 @2 d = weak.
-  vcut 25 The Glass Roof (cut; RULE as command + SCALE) IG 127 @~30 h / 8.4 s / skip 43.8 % = weak -> the rule works in PC voice films, NOT in
-  cuts of old footage (old cuts lack the voice-first rule test). Film 38 IG 137 @~22 h / 10.9 s / 38.8 % (too early).
-Changes 12-08: SIGNATURE EYE + MOTIF 6 -> 3 (part of the Film 37 win); LOOK EXCHANGE 7 -> 5 (untested, Film 39 tonight); COUNTDOWN 5 -> 6;
-SCALE 3 -> 7 (vcut 22 weak, Film 29 weak before); NEW 8 ROOK'S BRAVE HUM (My Moon My Meow cat trend); QUOTABLE LINE 8 -> bench (vcut 22 weak).
-Previous (12-07): new LOOK EXCHANGE, NEAR-MISS -> bench. (12-06): RULE -> 1, motif added, countdown added, found-footage dropped.
-1. ONE DEADLY RULE, AIMED AT YOU (Remain Calm ~12M/month; Ignore It 12M+ -> feature; OUR Film 37 IG 671 / 16.3 s / skip 26.4 %, Film 30 lead) -
-   the hook states one canon rule with a death stake in 4-7 words, tested on Rook AND the viewer; best as a NEGATIVE command ("Don't make a sound.").
-   Works best in PC films where Rook's VOICE tests the rule at the peak; in old-footage cuts it did not lift (vcut 25).
+Re-ranked 2026-12-09 - OWN DATA (Metricool IG reels, read 12-09 09:56 JST):
+  Film 38 Don't Make a Sound (PC, rule as "Don't..." command + MOTIF) IG 141 @48h / 10.9 s / skip 39.0 % / 2 likes = weak.
+  vcut 04 Echo Canyon ("Don't whistle.") IG 122 @23h / 7.4 s / 35.9 %. Film 39 Till It Strikes ("Don't move till it strikes." + LOOK
+  EXCHANGE + MOTIF) IG 132 @15h / 9.6 s / skip 42.2 % (early, but worst skip of the PC voice films). Film 37 stays 671 / 16.3 s / 26.4 % / 9 likes.
+  READ: the "Don't X" NEGATIVE-COMMAND hook has now missed 3x in a row (vcut 25 127, Film 38 141, vcut 04 122; Film 39 heading the same way).
+  The two hooks that worked were a RULE + A TASK ABOUT SOMETHING SMALL OF ROOK'S ("Lights out? Not one sound. Count the ticks." Film 37;
+  "Green means go. Count the lights." Film 30) - the rule is framed as a problem Rook has, and the viewer gets something to count/find.
+Changes 12-09: RULE stays 1 but the "Don't..." command wording is DROPPED (3 misses); MOTIF split from EYE -> bench (no lift in Film 38/39);
+NEW 4 THE SMALL THING HE PROTECTS (Le Mal-Aime 2, merged into LOVABLE); NEW 5 THE WARNING YOU MISSED + FIND ask ("They're Gonna Kill Everyone
+Warning Us" 53.9M / 224 videos, fresh); BRAVE HUM 8 -> 6 (Film 40 tonight); LOOK EXCHANGE 5 -> 7 (Film 39 weak so far); COUNTDOWN 6 -> 8;
+SCALE 7 -> bench (2 misses as opener).
+Previous (12-08): EYE+MOTIF -> 3, LOOK EXCHANGE -> 5, SCALE -> 7, new BRAVE HUM, QUOTABLE -> bench. (12-07): new LOOK EXCHANGE. (12-06): RULE -> 1.
+1. ONE DEADLY RULE, AS ROOK'S OWN PROBLEM + A TASK (Remain Calm ~12M/month; Ignore It 12M+ -> feature; OUR Film 37 IG 671 / skip 26.4 %,
+   Film 30 IG 1,668) - hook = the canon rule in 4-7 words as a statement or question ("Lights out? Not one sound.") + a count/find task aimed
+   at something small of Rook's that breaks the rule (his ticking key, his lamp eye, a tiny flame). NOT a "Don't ..." command (3 misses 12-07..09).
 2. SOUND BEFORE SIGHT (Siren Head; in the Film 37 win) - the Hush is HEARD first (its own low hum + a silence drop), seen 1-2 s later.
-3. SIGNATURE EYE + TICK MOTIF (eye trend 32.7M; Le Poisson Steve; in the Film 37 win) - (a) macro of Rook's red signal-lamp eye at the peak
-   (lamp 1.0 -> 0.35, the Hush reflected in the glass); (b) ROOK'S MOTIF = two ticks of his back key + one wing tap on his cap brim on the bell's
-   D-F-A, at his first moment and at the loop seam.
-4. SCARY THING MADE LOVABLE (Lucas the Spider; Film 37's key-holding beat = 9 likes) - one warm/funny beat per short; the viewer says "aww" once
-   inside the fear. The warm beat must come from Rook DOING something small with his own body (holding his key), not from a caption.
-5. LOOK EXCHANGE - THE PAIR IN THREE BEATS (Drill 'Em Down 9.1M / 234 videos) - at the silent peak, 3 cuts on 3 ticks: Rook looks up / the Hush
-   tilts, finger at its mouth / Rook copies the shh. Never a touch, never a motive. First test = Film 39 (12-08 19:03).
-6. YOU-ARE-THERE NUMBERED PARTS THAT COUNT DOWN (zombie survival stories Dec 2026, Skibidi Toilet, Polar Bear 2026) - second person, a PLACE
-   hook, "Night N" counting down to a payoff canon allows (sunrise -> the Hush sinks); each part ends on a cliffhanger the next answers in 2 s.
-7. SCALE AGAINST SOMETHING SMALL (Siren Head) - keep a size reference in every Hush shot, but NOT as the opener (scale-first openers: vcut 22
-   skip 40.0 %, Film 29 TT 255 / IG 128). Use it inside the short, after the rule hook.
-8. ROOK'S BRAVE HUM (My Moon My Meow cat trend, top clip 6M, Nov-Dec 2026; Lucas the Spider) - a tiny, earnest little voice doing a tune is
-   instantly cute. Rook hums his own bell notes D-F-A very softly to keep brave in the dark; the Hush arrives and SWALLOWS the hum mid-note
-   (the A never comes) = the canon rule shown as sound, and a cute beat inside the fear. The loop seam completes the missing note.
-Bench (proven elsewhere, lower fit or not yet scheduled): ONE QUOTABLE LINE + CLIP-ABLE LAST SHOT (Digital Circus; was 8, vcut 22 weak),
-STORY CONTINUES ON THE PROFILE (Kensyouen_Y Blender girl - the last beat sends you to the profile where the story goes on; needs pinned short /
-banner work by the posting run), REACTION-READY POSE (Wizard Cat Typing 127.9M / 566 videos - one still, readable character pose people reuse
-for their own captions), NEAR-MISS ANGLE (Leeds ride clip 114.7M), RIDE-REAL CASCADE (Universal Studio Tour clip), LORE IN FRAGMENTS (Backrooms,
-Siren Head), EASY TO DRAW (Siren Head, Digital Circus), 15-20 s SLICE GAGS (Chikn Nuggit).
+3. SIGNATURE EYE (eye trend 32.7M; in the Film 37 win) - macro of Rook's red signal-lamp eye at the peak (lamp 1.0 -> 0.35, the Hush
+   reflected in the glass).
+4. SCARY THING MADE LOVABLE BY A SMALL BRAVE ACT (Lucas the Spider; Le Mal-Aime 1+2: 5.5M YT + ~4M TT, sequel teaser "20M in days";
+   our Film 37 key-hold = 9 likes) - one warm beat per short, done by Rook's BODY on something SMALLER than him that he protects: holds his key
+   still, cups a tiny flame under his wings, shields a passenger's dropped ticket. Never a caption.
+5. THE WARNING YOU MISSED + FIND ASK ("They're Gonna Kill Everyone Warning Us" TikTok trend, 53.9M / 224 videos since 11-22, fresh;
+   our best asks were COUNT/FIND = Film 30, Film 32) - a small first sign of the Hush is in the picture at 0-1 s (one far lamp blinks out,
+   a bell rope stops swinging); nobody reacts; it pays off later; the ask is "Spot the first warning." so people rewatch from the loop.
+6. ROOK'S BRAVE HUM (My Moon My Meow cat trend, top 6M, now fading) - Rook hums D-F-A softly to stay brave; the Hush swallows the A.
+   First test = Film 40 (12-09 19:03).
+7. LOOK EXCHANGE - THE PAIR IN THREE BEATS (Drill 'Em Down 11.4M / 247 videos, still fresh) - Rook looks up / the Hush tilts, finger at its
+   mouth / Rook copies the shh. Film 39 IG 132 @15h / skip 42.2 % (early; its hook was a "Don't" command, so not a clean test). Judge at 48 h.
+8. YOU-ARE-THERE NUMBERED PARTS THAT COUNT DOWN (zombie survival stories Dec 2026, Skibidi Toilet, Polar Bear 2026) - "Night N" counting down
+   to sunrise (the Hush sinks); each part ends on a cliffhanger the next answers in 2 s.
+Bench (proven elsewhere, lower fit or not yet scheduled): ROOK'S MOTIF (two key ticks + cap tap on D-F-A; Le Poisson Steve) - no lift in Film 38
+(141) / Film 39 (132): keep it only as a cheap loop-seam sound, not as a selling point; SCALE AGAINST SOMETHING SMALL (Siren Head) - inside the
+short only, never the opener (vcut 22 / vcut 25 / Film 29 weak); ONE QUOTABLE LINE + CLIP-ABLE LAST SHOT (Digital Circus; vcut 22 weak),
+STORY CONTINUES ON THE PROFILE (Kensyouen_Y Blender girl), REACTION-READY POSE (Wizard Cat Typing 127.9M / 566 videos), NEAR-MISS ANGLE (Leeds
+ride clip 114.7M), RIDE-REAL CASCADE (Universal Studio Tour clip), LORE IN FRAGMENTS (Backrooms, Siren Head), EASY TO DRAW (Siren Head, Digital
+Circus), 15-20 s SLICE GAGS (Chikn Nuggit).
 Dropped 2026-12-06: FOUND-FOOTAGE REALISM (clashes with our rule "frame 0 = the Hush's LIT face"; dark shaky frames were our worst openers).
 
 ## Entries (evidence first)
@@ -204,6 +208,30 @@ Gloamrun use: bench REACTION-READY POSE (supports the bench clip-able last shot)
 his key, eye dimmed, readable as a sticker at thumbnail size, as the last frame before the loop.
 Do not copy: the cat, the wizard hat, the green-screen sound, captions.
 
+### Le Mal-Aime / Le Mal-Aime 2 (Intermarche holiday films, Romance agency + Illogic Studios, 2025 -> sequel 2026-12-05) - the feared wolf made lovable
+Evidence: Creative Bloq (2026-12-08): the 2025 film "racked up over 5.5 million views on YouTube, almost 4 million on TikTok and over 250K likes" on
+Instagram; won two D&AD pencils, a Webby and a Clio; painterly 3D (character design Wiebke Rauers), ~80 people, ~a year, no AI. Sequel premiered on TV
+and online 2026-12-05 (Particle news summary): 2 min 30, its teaser "reportedly topping 20 million views in days" (unverified aggregator); merch sold
+fast (Le Parisien headline: 110,000 keychains + 310,000 chocolate animals in two days - from the URL only, unverified).
+What it does: the animal everyone fears (a wolf) becomes loved through small, earnest acts: in film 1 he stops eating his neighbours and cooks
+vegetables; in film 2 he cares for a pup and struggles to get it to eat his food. Love comes from the big scary one being gentle with something
+SMALLER and trying hard (and a bit failing = funny). The sequel keeps the same look and adds a dependent -> the bond is the new story.
+Gloamrun use: USE NEXT 4 (THE SMALL THING HE PROTECTS). The Hush stays unexplained (canon: no motive), so the gentle act is ROOK's: he protects
+something smaller than himself with his body at the peak - cups a tiny flame (a match / lamp wick) under both wings so the Hush can't take it,
+eye dimmed 0.35; at the loop seam he opens his wings and the flame is still alive. Same family as Film 37's key-hold (our best likes).
+Do not copy: the wolf, the pup, the village, the song (Claude Francois), the vegetable gag, any shot or the painterly look.
+
+### "They're Gonna Kill Everyone Warning Us" (TikTok lip-sync trend, first seen 2026-11-22) - a warning understood too late
+Evidence: Virlo (updated 2026-12-08): 224 TikTok videos, 53.9M total views, top examples 5.4M (@its.yazzzy) / 2.6M (@kimora_swain) / 847K
+(@medievalpeasantcore); 142 creators in the last 7 days vs 0 the week before; stage "Fresh". Sound = a film line used as an original sound by
+_j4205 ("...He's warning us." / "That was a warning?"). People apply it to anything coming at them (a test, a job, a relationship).
+What it does: the joke is the moment you realise a small sign WAS a warning - so viewers think back to the sign. A warning sign is a reason to
+rewatch and a ready comment ("the bell stopped first!"). (Analysis from the description; we could not watch the clips; live action, not animation.)
+Gloamrun use: USE NEXT 5 THE WARNING YOU MISSED. In the first second, one small canon sign of the Hush happens in the background (a far lamp blinks
+out, the bell rope stops, the steam goes silent) and nobody reacts; the ask is a FIND task "Spot the first warning."; at the peak Rook whispers
+"...That was the warning." The loop returns to the sign, so the rewatch finds it. Never use the film audio or its lines.
+Do not copy: the sound / film line, Hunger Games anything, the lip-sync format itself.
+
 ## Weekly technique report (every Sunday)
 ### 2026-12-06 (week 1 of the library)
 | Technique | Our shorts with refs | 48 h best | 7 d | Follows / shares | Verdict |
@@ -225,6 +253,15 @@ The gate fails (fix before render) if: no sound-before-sight or scale reference 
 expression instead of a technique.
 
 ## Research log (daily research run appends here, newest first)
+- 2026-12-09: OWN DATA: "Don't X" command hooks missed 3x (vcut 25 IG 127, Film 38 141 @48h, vcut 04 122) + Film 39 132 @15h / skip 42.2 %; Film 37
+  (rule + count task on Rook's key) still the PC lead (671). Added Le Mal-Aime 1+2 (5.5M YT + ~4M TT; sequel 12-05, teaser ~20M claimed) and "They're
+  Gonna Kill Everyone Warning Us" (53.9M / 224 videos, fresh). Angle today: lovable "scary" characters in holiday films, warning/realisation formats,
+  indie animated horror. Re-ranked: RULE wording -> statement + task (no "Don't"), MOTIF + SCALE -> bench, new 4 SMALL THING HE PROTECTS (in LOVABLE),
+  new 5 WARNING YOU MISSED, BRAVE HUM -> 6, LOOK EXCHANGE -> 7, COUNTDOWN -> 8. Checked, not added: Monitor (Michael Berardini, 2-min Blender/2D
+  horror about a parent watching a baby monitor, opened Annecy 2026, Oscar-qualified, online in full ~10-16; no view counts found); Teacher Don't Be
+  Angry Because I Am So Cute (34.4M / 339 videos, fading, child-voice lip-sync - cute voice evidence, already covered by BRAVE HUM); Nostalgic POV
+  'The Night We Met' (1,349 videos, top 2.2M, no format); Drill 'Em Down new fact: 11.4M / 247 videos, still fresh; Dark Ride: Sweet Dreams VR update
+  (no view data); Bread Will Walk (no new facts).
 - 2026-12-08: FIRST OWN REFS DATA: Film 37 (RULE + SOUND + EYE, voice) IG 671 / 16.3 s / skip 26.4 % / 9 likes; vcut 22 (SCALE + LOVABLE + QUOTABLE)
   IG 126 / skip 40.0 %, YT 207; vcut 25 (rule as command, old footage) IG 127 / skip 43.8 %. Added My Moon My Meow cat trend (top 6M, peaking),
   Kensyouen_Y Blender girl (story ends on the creator's profile; older, new to library), Wizard Cat Typing (127.9M / 566 videos). Angle today: cute
