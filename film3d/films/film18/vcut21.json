@@ -1,0 +1,97 @@
+{
+ "film_no": 21,
+ "segs": [
+  [
+   6.0,
+   11.0
+  ],
+  [
+   19.2,
+   21.8
+  ],
+  [
+   23.5,
+   25.5
+  ],
+  [
+   34.0,
+   36.8
+  ],
+  [
+   53.5,
+   57.5
+  ],
+  [
+   66.0,
+   68.8
+  ],
+  [
+   75.0,
+   78.0
+  ],
+  [
+   87.6,
+   90.0
+  ],
+  [
+   93.0,
+   96.0
+  ]
+ ],
+ "hook": "It's faster. But not uphill.",
+ "hook_b": "It can't stand on loose stone.",
+ "ask": "Watch the stones slide.",
+ "end": "Ride with Rook tomorrow? Follow.",
+ "x": 0.5,
+ "question": "Would you climb the mountain, or hide in the valley?",
+ "refs": [
+  {
+   "ref": "Ignore It / Remain Calm",
+   "technique": "USE NEXT 1 ONE DEADLY RULE, AS ROOK'S OWN PROBLEM + A TASK",
+   "how_here": "hook states the problem as a rule ('It's faster. But not uphill.'), no 'Don't' command; ask is a WATCH task (the stones slide under it at 10 s)"
+  },
+  {
+   "ref": "They're Gonna Kill Everyone Warning Us (TikTok trend)",
+   "technique": "USE NEXT 5 THE WARNING YOU MISSED",
+   "how_here": "0-3 s: the Hush is only a far dark shape on the valley floor and nobody reacts yet (the warning you missed); Rook's 'It's faster down here. Hold the bar!' comes at 3 s (also USE NEXT 2 sign before sight)"
+  },
+  {
+   "ref": "Lucas the Spider / Le Mal-Aime",
+   "technique": "USE NEXT 4 SCARY THING MADE LOVABLE BY A SMALL BRAVE ACT",
+   "how_here": "his clever save is small and his own: sand on the wet rails ('Sand on the rails! Full steam!'), then a quiet beat of the little train pulling into warm, lit High Gate before the cliffhanger 'It's still looking up. It will be back.'"
+  }
+ ],
+ "voice_lines": [
+  [
+   3.0,
+   5.0,
+   "It's faster down here. Hold the bar!"
+  ],
+  [
+   5.0,
+   7.5,
+   "Rails go where feet can't. Up we go!"
+  ],
+  [
+   9.6,
+   12.3,
+   "Look! The stones slide under it!"
+  ],
+  [
+   16.4,
+   19.1,
+   "Sand on the rails! Full steam!"
+  ],
+  [
+   19.2,
+   22.0,
+   "It slid all the way down!"
+  ],
+  [
+   24.6,
+   27.5,
+   "It's still looking up. It will be back."
+  ]
+ ],
+ "note": "2nd version: shots whose burned-in subtitles were clipped by the square crop (valley lamps, Iron Mountain, Switch one, slipping back, High Gate) were removed"
+}

@@ -1003,7 +1003,7 @@
   "title": "Not One Note",
   "date_made": "2026-12-08",
   "frames": 660,
-  "status": "stock",
+  "status": "posted",
   "pattern": "P4 the rule as a command to you + ROOK'S BRAVE HUM + signature eye + Rook's motif (loop)",
   "clever_move": "Sunflowers sleep with their heads down, so Rook bows his head, puts the lamp out and dims his signal eye; the dark train becomes one more sleeping flower and the Hush searches for the hum and walks on.",
   "places": [
@@ -1024,7 +1024,8 @@
   "video": "gloamrun/films/gloamrun_film40_9x16.mp4",
   "poster": "gloamrun/films/gloamrun_film40_poster.jpg",
   "duration": 28.5,
-  "finished": "2026-12-08 15:45 JST (render done 13:18; raw.mp4 encoded 720x1280, pulled via Blender base64 (folder staging refused), md5 ok; 28.5 s vertical 1080x1920, loop, Rook voice + hums)"
+  "finished": "2026-12-08 15:45 JST (render done 13:18; raw.mp4 encoded 720x1280, pulled via Blender base64 (folder staging refused), md5 ok; 28.5 s vertical 1080x1920, loop, Rook voice + hums)",
+  "posted": "2026-12-09 19:03 JST (Metricool 460542806..460542944)"
  },
  {
   "film_no": 41,

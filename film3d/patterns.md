@@ -19,6 +19,8 @@ Hits (>= 5,000): none yet. Lead: Film 30 Two Green Lights IG 1,565 views / reach
 
 | Date | Short | Source | Pattern | Hook | YT 48h | TikTok 48h | IG 48h | Hit? |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-10 10:43 | vcut Film 21 The Zigzag | vertical cut of old film (28.6 s) | P4 rule as Rook's problem (statement, no 'Don't') + WATCH ask + cliffhanger; refs: UN1 RULE+TASK + UN5 WARNING YOU MISSED + UN4 LOVABLE | It's faster. But not uphill. | | | | |
+| 2026-12-09 19:03 | Film 40 Not One Note | PC vertical film (28.5 s loop, voice + hums) | P4 'Don't' rule (baked in) + COUNT ask + BRAVE HUM first test; refs: UN6 BRAVE HUM + UN1 + UN2 | Don't hum. Not one note. | | | | |
 | 2026-12-09 10:43 | vcut Film 9 The Sleeping City | vertical cut of old film (25.8 s) | P4 rule as command (Rook's voiced 'Lights off. Let it eat.') + WATCH ask + decoy city; refs: UN1 RULE + UN4 LOVABLE ('Wake up, old city!') + UN7 SCALE inside | Lights off. Let it eat. | | | | |
 | 2026-12-08 19:03 | Film 39 Till It Strikes | PC vertical film (27.5 s loop, voice) | P4 rule as command + LOOK EXCHANGE (first test) + motif; refs: UN5 LOOK EXCHANGE + UN1 RULE + UN2 SOUND BEFORE SIGHT + UN3 MOTIF | Don't move till it strikes. | | | | |
 | 2026-12-06 12:33 | vcut Film 22 The Needle | vertical cut, shot 1 = Hush face over Rook (scale) | P1 scale (too big for the gorge) + WATCH ask, Rook-voiced Follow end; refs: SCALE (UN3) + LOVABLE (UN4) + QUOTABLE LINE (UN7) | It's too big to come in. So it climbs. | | | | |

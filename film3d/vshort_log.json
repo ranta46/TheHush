@@ -1275,6 +1275,128 @@
     "pinterest": 459054255
    },
    "trial_reel": "skipped (IG follower requirement)"
+  },
+  {
+   "film_no": 40,
+   "date": "2026-12-09 19:03 JST",
+   "source": "PC vertical film (film_log stock)",
+   "video": "gloamrun/films/gloamrun_film40_9x16.mp4",
+   "cover": "gloamrun/shorts/gloamrun_film40_cover.jpg",
+   "length_s": 28.5,
+   "hook": "Don't hum. Not one note.",
+   "hook_b": null,
+   "ask": "Count his hum notes.",
+   "question": "Would you hum to stay brave, or hold your breath?",
+   "pattern": "P4 rule (baked-in 'Don't' command, made before the 12-09 drop) + COUNT ask + ROOK'S BRAVE HUM (first test) + signature eye + motif loop, Rook voice + hums",
+   "refs": [
+    {
+     "ref": "My Moon My Meow cat trend",
+     "technique": "UN6 ROOK'S BRAVE HUM",
+     "how_here": "Rook hums softly to stay brave in the sunflower sea; ask = count his hum notes"
+    },
+    {
+     "ref": "Ignore It / Remain Calm",
+     "technique": "UN1 RULE + TASK",
+     "how_here": "rule on screen + COUNT task ask"
+    },
+    {
+     "ref": "Siren Head",
+     "technique": "UN2 SOUND BEFORE SIGHT",
+     "how_here": "as built on the PC"
+    }
+   ],
+   "media_sha": "e3beead679d6f2002e4d8859b240dcfa005e62ce",
+   "metricool_ids": {
+    "youtube": 460542806,
+    "tiktok": 460542837,
+    "instagram": 460542861,
+    "facebook": 460542885,
+    "threads": 460542905,
+    "bluesky": 460542925,
+    "pinterest": 460542944
+   },
+   "trial_reel": "skipped (IG follower requirement, as 12-08)"
+  },
+  {
+   "film_no": 21,
+   "date": "2026-12-10 10:43 JST",
+   "folder": "films/film18",
+   "video": "gloamrun/shorts/gloamrun_vshort_film21.mp4",
+   "cover": "gloamrun/shorts/gloamrun_vshort_film21_cover.jpg",
+   "cut": "film3d/films/film18/vcut21.json",
+   "segs": [
+    [
+     6.0,
+     11.0
+    ],
+    [
+     19.2,
+     21.8
+    ],
+    [
+     23.5,
+     25.5
+    ],
+    [
+     34.0,
+     36.8
+    ],
+    [
+     53.5,
+     57.5
+    ],
+    [
+     66.0,
+     68.8
+    ],
+    [
+     75.0,
+     78.0
+    ],
+    [
+     87.6,
+     90.0
+    ],
+    [
+     93.0,
+     96.0
+    ]
+   ],
+   "length_s": 28.6,
+   "hook": "It's faster. But not uphill.",
+   "hook_b": "It can't stand on loose stone.",
+   "ask": "Watch the stones slide.",
+   "end": "Ride with Rook tomorrow? Follow.",
+   "question": "Would you climb the mountain, or hide in the valley?",
+   "pattern": "P4 rule as Rook's problem (statement, no 'Don't') + WATCH ask + clever save (sand on the rails) + cliffhanger 'It's still looking up. It will be back.'; Rook voice",
+   "refs": [
+    {
+     "ref": "Ignore It / Remain Calm",
+     "technique": "USE NEXT 1 ONE DEADLY RULE, AS ROOK'S OWN PROBLEM + A TASK",
+     "how_here": "hook states the problem as a rule ('It's faster. But not uphill.'), no 'Don't' command; ask is a WATCH task (the stones slide under it at 10 s)"
+    },
+    {
+     "ref": "They're Gonna Kill Everyone Warning Us (TikTok trend)",
+     "technique": "USE NEXT 5 THE WARNING YOU MISSED",
+     "how_here": "0-3 s: the Hush is only a far dark shape on the valley floor and nobody reacts yet (the warning you missed); Rook's 'It's faster down here. Hold the bar!' comes at 3 s (also USE NEXT 2 sign before sight)"
+    },
+    {
+     "ref": "Lucas the Spider / Le Mal-Aime",
+     "technique": "USE NEXT 4 SCARY THING MADE LOVABLE BY A SMALL BRAVE ACT",
+     "how_here": "his clever save is small and his own: sand on the wet rails ('Sand on the rails! Full steam!'), then a quiet beat of the little train pulling into warm, lit High Gate before the cliffhanger 'It's still looking up. It will be back.'"
+    }
+   ],
+   "media_sha": "62076331079dea8ba97b4681cc82babbb288f385",
+   "metricool_ids": {
+    "youtube": 460547397,
+    "tiktok": 460547414,
+    "instagram": 460547436,
+    "facebook": 460547460,
+    "threads": 460547476,
+    "bluesky": 460547498,
+    "pinterest": 460547546
+   },
+   "trial_reel": "skipped (IG follower requirement)"
   }
  ],
  "weekly": [

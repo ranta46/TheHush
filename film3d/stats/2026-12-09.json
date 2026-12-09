@@ -1,0 +1,83 @@
+{
+ "date": "2026-12-09",
+ "read_at": "18:45 JST",
+ "followers": {
+  "youtube": 63,
+  "tiktok": 45,
+  "instagram": 1,
+  "total": 109,
+  "note": "no change vs 12-08"
+ },
+ "youtube_channel_rows": "YTEV rows for 12-06+ have no views yet (lag)",
+ "tiktok_7d_views_12_03_12_09": 2670,
+ "tiktok": {
+  "_cols": "views, likes",
+  "film39": [
+   36,
+   3
+  ],
+  "vcut04": [
+   153,
+   3
+  ],
+  "film38": [
+   184,
+   5
+  ],
+  "vcut25": [
+   196,
+   9
+  ],
+  "film37": [
+   285,
+   13
+  ]
+ },
+ "ig_reels": {
+  "_cols": "views, avg watch s, likes, saves, shares, 3s skip %",
+  "film39": [
+   132,
+   9.6,
+   1,
+   0,
+   0,
+   42.2
+  ],
+  "vcut04": [
+   122,
+   7.4,
+   0,
+   0,
+   0,
+   35.9
+  ],
+  "film38": [
+   141,
+   10.9,
+   2,
+   0,
+   0,
+   39.0
+  ],
+  "film37": [
+   671,
+   16.3,
+   9,
+   0,
+   0,
+   26.4
+  ]
+ },
+ "youtube_shorts": "rows still end at 12-06 03:33 (same as 12-08 read)",
+ "ride": {
+  "page/open": 22,
+  "ride/again": 2,
+  "file": "vr_2026-12-08.json"
+ },
+ "pillars": {
+  "reach_followers": 109,
+  "revenue_yen": 0,
+  "ypp": "63/1000",
+  "love": 18
+ }
+}

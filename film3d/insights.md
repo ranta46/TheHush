@@ -1,3 +1,12 @@
+## 2026-12-09 19:00 JST (posting run)
+| | YT subs | TT | IG | total | TT 7-d views | Love |
+|---|---|---|---|---|---|---|
+| 12-09 | 63 | 45 | 1 | 109 (+0) | ~2,670 | 18 (=) |
+- Film 39 (12-08 19:03, "Don't move till it strikes.") TT 36 / IG 132 skip 42.2 % = 4th "Don't" miss. vcut 04 TT 153. YT Shorts rows still end at 12-06 (lag), IG rows for 12-09 not in yet.
+- Tonight 19:03: Film 40 Not One Note (PC, last baked-in "Don't" hook, first BRAVE HUM test). Tomorrow 10:43: vcut 21 The Zigzag, hook as a plain rule statement "It's faster. But not uphill." (UN1 + UN5 + UN4).
+- Change (one lever): PC films from 42 must not burn a "Don't" hook; vcut subtitle-clip check added to Current rules. Stock after tonight: 1 vertical (Film 41).
+- Ride page/open 22 (+1), ride/again 2.
+
 # Gloamrun 3D films: insights (newest first)
 
 ## 2026-12-08 (tonight 19:03 = Film 39 Till It Strikes, PC vertical, rule-as-command + LOOK EXCHANGE first test, 7 networks; tomorrow 10:43 = vcut Film 9 The Sleeping City "Lights off. Let it eat." + WATCH ask, refs UN1 / UN4 / UN7, 7 networks; IG trial reels skipped - follower requirement)
