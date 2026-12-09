@@ -140,7 +140,7 @@ NT = 0
 for x in axis(-56.0, 70.0, 4.6):
     for sd in (-1, 1):
         for row, y in enumerate(axis(4.6, 40.0, 4.4)):
-            if sd < 0 and y < 13.0: continue                                        # keep the camera side of the line open (wide cameras stand there)
+            if (sd < 0 and y < 13.0) or (sd > 0 and y < 7.0): continue                                        # keep the camera side of the line open (wide cameras stand there)
             tree(x + rr.uniform(-0.6, 0.6), sd * (y + rr.uniform(-0.5, 0.5)), rr.uniform(1.15, 1.5), hang=(sd > 0 and row < 5 and rr.random() < 0.55)); NT += 1
 mk("S_Trees", bmT, barkM); mk("S_Apples", bmA, appleM)
 hillM = newM("S_Hill", (0.035, 0.04, 0.06), rough=1)
@@ -183,7 +183,7 @@ FIRE = light("T_FireGlow", "POINT", 25, (1, 0.45, 0.15), (2.2, 0, 0.7), T)
 brassM = newM("T_CandleDish", (0.75, 0.55, 0.2), rough=0.35, metal=0.9)
 waxM = newM("T_Wax", (0.92, 0.88, 0.78), emit=0.4, rough=0.6)
 FLM = newM("T_Flame", (1.0, 0.62, 0.2), emit=40)
-CP = Vector((0, -0.37, 0.40))
+CP = Vector((0, -0.33, 0.40))
 mk("T_CandleDish", cyl(0.07, 0.06, 0.015, 16), brassM, CP, parent=R)
 mk("T_Candle", cyl(0.022, 0.022, 0.08, 12), waxM, CP + Vector((0, 0, 0.045)), parent=R)
 bmF = bmesh.new(); bmesh.ops.create_uvsphere(bmF, u_segments=10, v_segments=6, radius=0.02)
@@ -325,7 +325,7 @@ for n_ in ("R_KeyLoop-1", "R_KeyLoop1"):
 WR = O["R_Wing-1"]; WL_ = O["R_Wing1"]                                              # Rook faces -y: his right wing is -x
 W0 = {-1: (WR.location.copy(), WR.rotation_euler.copy()), 1: (WL_.location.copy(), WL_.rotation_euler.copy())}
 def hold(sd): return W0[sd][0] + Vector((-sd * 0.04, -0.1, 0.0)), Vector(W0[sd][1])                       # wings a little forward, round the dish
-def cup(sd): return Vector((sd * 0.12, -0.34, 0.5)), Vector((W0[sd][1][0], W0[sd][1][1], -sd * math.radians(72)))   # a closed shell in front of the flame
+def cup(sd): return Vector((sd * 0.11, -0.47, 0.48)), Vector((W0[sd][1][0], W0[sd][1][1], -sd * math.radians(72)))   # a closed shell in front of the flame
 def wkey(sd, t, lr):
     wg = WR if sd < 0 else WL_
     key(wg, "location", F(t), Vector(lr[0])); key(wg, "rotation_euler", F(t), Euler(tuple(lr[1]), "XYZ"))
@@ -366,7 +366,7 @@ C1 = (1.55, -2.6, 0.7); L1 = (1.1, 1.6, 3.3)
 cam("Cam_01", 0, C1, L1, 17, T)                                                    # money shot: its mask over the orchard; far lantern blinks out
 cam("Cam_02", 3.0, (9.0, -4.0, 5.0), (-4.0, 12.0, 4.0), 18)                      # wide: the orchard lanterns, the train creeping, it walks far off
 cam("Cam_03", 6.0, (2.1, -2.0, 1.3), (0.6, 0.1, 1.15), 28, T)                     # Rook with his tiny flame: "One small flame. For you."
-cam("Cam_04", 8.6, (1.6, -1.35, 1.15), (0.6, 0.0, 1.05), 38, T)                    # close: last lanterns die, the head lamp dies, he cups the flame
+cam("Cam_04", 8.6, (1.95, -1.65, 1.3), (0.6, 0.0, 1.12), 30, T)                    # close: last lanterns die, the head lamp dies, he cups the flame
 cam("Cam_05", DARK0, (1.3, -1.7, 0.85), (1.0, 1.2, 3.0), 18, T)                    # black... light: its face right above, "...That was the warning."
 cam("Cam_06", 12.9, (-3.0, -2.45, 0.5), (2.5, 5.0, 6.0), 16, T)                    # low under the trees: it searches for light
 cam("Cam_07", 15.0, (1.8, -1.6, 1.1), (0.6, 0.0, 1.0), 32, T)                      # Rook, wings shut round the flame: "Wings shut. Not one flame."
