@@ -1025,5 +1025,30 @@
   "poster": "gloamrun/films/gloamrun_film40_poster.jpg",
   "duration": 28.5,
   "finished": "2026-12-08 15:45 JST (render done 13:18; raw.mp4 encoded 720x1280, pulled via Blender base64 (folder staging refused), md5 ok; 28.5 s vertical 1080x1920, loop, Rook voice + hums)"
+ },
+ {
+  "film_no": 41,
+  "folder": "films/film36",
+  "title": "Not One Flame",
+  "date_made": "2026-12-09",
+  "frames": 660,
+  "status": "rendering",
+  "pattern": "P4 the rule as a statement + find task + THE SMALL THING HE PROTECTS + THE WARNING YOU MISSED + signature eye (loop)",
+  "clever_move": "The Hush eats every light it sees, so Rook hides the train's last fire - one tiny candle - inside his closed wings; it searches the dark orchard, finds no light and walks on, and the little flame relights the head lamp.",
+  "places": [
+   "an old bare apple orchard with hanging lanterns along the line"
+  ],
+  "hook": "Lights out? Not one flame.",
+  "ask": "Spot the first warning.",
+  "refs": [
+   "USE NEXT 4 THE SMALL THING HE PROTECTS (Le Mal-Aime 2)",
+   "USE NEXT 5 THE WARNING YOU MISSED + FIND ask (They're Gonna Kill Everyone Warning Us trend)",
+   "USE NEXT 1 rule as Rook's own problem + task (no 'Don't')",
+   "USE NEXT 2-3 sound before sight + signature eye"
+  ],
+  "egg": "half hidden in an apple crate on the far front corner of Rook's car",
+  "render_started": "2026-12-09 11:02 JST 720x1280 vertical (~12.3 s/frame + 3 s rest, ~15.5 s/frame incl. rest, done ~13:55-14:15 JST)",
+  "vertical": true,
+  "encode_note": "VERTICAL: blender_encode.py sets 1280x720 - set ENC scene to 720x1280 before rendering raw.mp4. Folder staging refused this run too (previews pulled via Blender base64) -> pull raw.mp4 via Blender base64."
  }
 ]
