@@ -141,7 +141,7 @@ for x in axis(-56.0, 70.0, 4.6):
     for sd in (-1, 1):
         for row, y in enumerate(axis(4.6, 40.0, 4.4)):
             if (sd < 0 and y < 13.0) or (sd > 0 and y < 7.0): continue                                        # keep the camera side of the line open (wide cameras stand there)
-            tree(x + rr.uniform(-0.6, 0.6), sd * (y + rr.uniform(-0.5, 0.5)), rr.uniform(1.15, 1.5), hang=(sd > 0 and row < 5 and rr.random() < 0.55)); NT += 1
+            tree(x + rr.uniform(-0.6, 0.6), sd * (y + rr.uniform(-0.5, 0.5)), rr.uniform(1.15, 1.5), hang=(sd > 0 and row < 6 and rr.random() < 0.85)); NT += 1
 mk("S_Trees", bmT, barkM); mk("S_Apples", bmA, appleM)
 hillM = newM("S_Hill", (0.035, 0.04, 0.06), rough=1)
 for i, (hx, hy, s, hz) in enumerate(((-120, 180, 90, 22), (10, 230, 120, 30), (150, 190, 80, 20), (90, -200, 110, 26), (-60, -220, 90, 22))):
@@ -153,12 +153,12 @@ WARNM = newM("S_LantWarn", (1.0, 0.7, 0.32), emit=9.0, rough=0.5)
 capM = newM("S_LantCap", (0.08, 0.07, 0.06), rough=0.8)
 groups = [[] for _ in range(5)]
 for p in HANG:
-    if -14 < p.x < 40:
+    if -20 < p.x < 44:
         g = min(4, int(max(0.0, 24.0 - p.y) / 4.4)); groups[g].append(p)             # far rows first
 for g, pts in enumerate(groups):
     if pts:
-        pboxes("S_Lanterns%d" % g, LGM[g], [((p.x, p.y, p.z), (0.26, 0.26, 0.36), (0, 0)) for p in pts])
-        pboxes("S_LantCaps%d" % g, capM, [((p.x, p.y, p.z + 0.24), (0.3, 0.3, 0.08), (0, 0)) for p in pts])
+        pboxes("S_Lanterns%d" % g, LGM[g], [((p.x, p.y, p.z), (0.42, 0.42, 0.56), (0, 0)) for p in pts])
+        pboxes("S_LantCaps%d" % g, capM, [((p.x, p.y, p.z + 0.35), (0.48, 0.48, 0.1), (0, 0)) for p in pts])
 WL = Vector((-3.2, 13.0, 3.2))                                                      # the warning lantern (visible in shot 1 and shot 2)
 pboxes("S_LantWarn", WARNM, [((WL.x, WL.y, WL.z), (0.36, 0.36, 0.5), (0, 0))])
 pboxes("S_LantWarnCap", capM, [((WL.x, WL.y, WL.z + 0.32), (0.42, 0.42, 0.1), (0, 0)), ((WL.x, WL.y, WL.z + 1.6), (0.04, 0.04, 2.6), (0, 0))])
@@ -364,15 +364,15 @@ def cam(name, start_s, loc, look, lens=28, parent=None, world_look=False):
     m = sc.timeline_markers.new(name, frame=F(start_s)); m.camera = c; return c
 C1 = (1.55, -2.6, 0.7); L1 = (1.1, 1.6, 3.3)
 cam("Cam_01", 0, C1, L1, 17, T)                                                    # money shot: its mask over the orchard; far lantern blinks out
-cam("Cam_02", 3.0, (9.0, -4.0, 5.0), (-4.0, 12.0, 4.0), 18)                      # wide: the orchard lanterns, the train creeping, it walks far off
+cam("Cam_02", 3.0, (8.0, -4.0, 3.6), (-4.0, 12.0, 4.2), 18)                      # wide: the orchard lanterns, the train creeping, it walks far off
 cam("Cam_03", 6.0, (2.1, -2.0, 1.3), (0.6, 0.1, 1.15), 28, T)                     # Rook with his tiny flame: "One small flame. For you."
 cam("Cam_04", 8.6, (1.95, -1.65, 1.3), (0.6, 0.0, 1.12), 30, T)                    # close: last lanterns die, the head lamp dies, he cups the flame
 cam("Cam_05", DARK0, (1.3, -1.7, 0.85), (1.0, 1.2, 3.0), 18, T)                    # black... light: its face right above, "...That was the warning."
 cam("Cam_06", 12.9, (-3.0, -2.45, 0.5), (2.5, 5.0, 6.0), 16, T)                    # low under the trees: it searches for light
-cam("Cam_07", 15.0, (1.8, -1.6, 1.1), (0.6, 0.0, 1.0), 32, T)                      # Rook, wings shut round the flame: "Wings shut. Not one flame."
+cam("Cam_07", 15.0, (2.0, -1.75, 1.25), (0.6, 0.0, 1.12), 28, T)                      # Rook, wings shut round the flame: "Wings shut. Not one flame."
 EYEC = cam("Cam_08", 16.9, (-0.35, -1.25, 0.1), (-0.11, -0.2, 0.08), 40, HP)         # SIGNATURE EYE macro: 1.0 -> 0.35
 cam("Cam_09", 18.6, (XA + 11.0, -8.0, 7.5), (XA - 2.0, 5.0, 4.0), 18)             # wide high: it walks past the dark train and on
-cam("Cam_10", 21.6, (1.75, -1.45, 1.05), (0.6, 0.0, 0.95), 36, T)                   # wings open: the flame is alive; lamps relit
+cam("Cam_10", 21.6, (2.0, -1.75, 1.25), (0.6, 0.0, 1.1), 28, T)                   # wings open: the flame is alive; lamps relit
 cam("Cam_11", 23.4, (2.5, -1.75, 1.25), (0.6, 0, 1.25), 32, T)                     # Rook to us: "Still lit! Ride again tomorrow?"
 cam("Cam_12", LOOP_T, C1, L1, 17, T)                                                # LOOP: back to shot 1 (the warning again)
 sc.camera = O["Cam_01"]
