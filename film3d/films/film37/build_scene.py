@@ -181,7 +181,7 @@ for g in range(5):
     am, rd = [], []
     for i in SG[g]:
         for k, p in enumerate(STR[i][1:-1]):
-            (rd if k % 3 == 1 else am).append(((p.x, p.y, p.z - 0.1), (0.16, 0.16, 0.2), (0, 0)))
+            (rd if k % 3 == 1 else am).append(((p.x, p.y, p.z - 0.12), (0.26, 0.26, 0.3), (0, 0)))
     if am: pboxes("S_Bulbs%d" % g, LGM[g], am)
     if rd: pboxes("S_BulbsR%d" % g, RGM[g], rd)
 wd = sorted(WIN, key=lambda w_: -(Vector((w_[0].x, w_[0].y)) - CAM2).length)
