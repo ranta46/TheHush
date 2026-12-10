@@ -1062,7 +1062,7 @@
   "title": "Not Ours",
   "date_made": "2026-12-10",
   "frames": 660,
-  "status": "rendering",
+  "status": "stock",
   "pattern": "P4 THE RULE (statement + count task) + THE LIT NIGHT EVERYONE ELSE GETS + THE HUSH'S ONE CREEPY MOVE ON THE BEAT + SIGNATURE EYE, LOOP",
   "clever_move": "On the winter light night the Hush takes every light in town on the beat; Rook hides the passengers' last small lamp in the iron coal box and shuts the lid, the Hush finds no light and walks out of town, and the lamp is still there - one light left, ours.",
   "places": [
@@ -1080,6 +1080,10 @@
   "egg": "LANTERNFOLD lantern on the snowy front step of the house at the left edge of the square (wide shot 3-6 s, small)",
   "render_started": "2026-12-10 10:57 JST 720x1280 vertical (~14.8 s/frame + rest, ~18 s/frame incl. rest, done ~14:15-14:30 JST)",
   "vertical": true,
-  "encode_note": "VERTICAL: blender_encode.py sets 1280x720 - set ENC scene to 720x1280 before rendering raw.mp4. If folder staging is refused, pull raw.mp4 via Blender base64."
+  "encode_note": "VERTICAL: blender_encode.py sets 1280x720 - set ENC scene to 720x1280 before rendering raw.mp4. If folder staging is refused, pull raw.mp4 via Blender base64.",
+  "video": "gloamrun/films/gloamrun_film42_9x16.mp4",
+  "poster": "gloamrun/films/gloamrun_film42_poster.jpg",
+  "finished": "2026-12-10 15:45 JST (render done 14:27; raw 720x1280 660 frames pulled via Blender base64, md5 ok; post3d 28.5 s with Rook voice; ranta-videos a5690db)",
+  "duration": 28.5
  }
 ]
