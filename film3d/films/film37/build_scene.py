@@ -159,6 +159,12 @@ for x in (-3.8, 0.5, 5.0, 11.0, 17.0):                                          
     for k in range(15):
         u = k / 14; p = a_.lerp(b_, u); p.z -= 1.0 * 4 * u * (1 - u); pts.append(p)
     STR.append(pts)
+MAST = Vector((-1.6, 12.5, 7.6))                                                     # festival mast left of the square: strings fan out (seen beside it at frame 0)
+for e_ in ((-9.0, 9.6, 4.6), (-9.0, 16.5, 4.8), (-6.0, 22.5, 6.0), (4.0, 9.0, 5.0), (3.0, 22.0, 6.2)):
+    b_ = Vector(e_); pts = []
+    for k in range(15):
+        u = k / 14; p = MAST.lerp(b_, u); p.z -= 0.8 * 4 * u * (1 - u); pts.append(p)
+    STR.append(pts)
 WIRES = []
 for pts in STR:
     for p, q in zip(pts, pts[1:]):
@@ -167,7 +173,7 @@ for pts in STR:
         WIRES.append((((p + q) / 2), (0.03, d.length, 0.03), (math.atan2(d.z, math.hypot(d.x, d.y)), math.atan2(-d.x, d.y))))
 pboxes("S_Wires", wireM, WIRES)
 poleM = newM("S_Pole", (0.06, 0.05, 0.05), rough=0.8)
-pboxes("S_Poles", poleM, [((pts[-1].x, pts[-1].y, 2.2), (0.12, 0.12, 4.4), (0, 0)) for pts in STR] + [((pts[-1].x, pts[-1].y, 2.5), (0.12, 0.12, 5.0), (0, 0)) for pts in STR if pts[-1].y > 8.0] + [((pts[0].x, pts[0].y, 3.1), (0.12, 0.12, 6.2), (0, 0)) for pts in STR if pts[0].y > 20.0])
+pboxes("S_Poles", poleM, [((MAST.x, MAST.y, MAST.z / 2), (0.16, 0.16, MAST.z), (0, 0))] + [((pts[-1].x, pts[-1].y, 2.2), (0.12, 0.12, 4.4), (0, 0)) for pts in STR] + [((pts[-1].x, pts[-1].y, 2.5), (0.12, 0.12, 5.0), (0, 0)) for pts in STR if pts[-1].y > 8.0] + [((pts[0].x, pts[0].y, 3.1), (0.12, 0.12, 6.2), (0, 0)) for pts in STR if pts[0].y > 20.0])
 strd = sorted(range(len(STR)), key=lambda i: -(Vector((STR[i][7].x, STR[i][7].y)) - CAM2).length)
 SG = [[] for _ in range(5)]
 for n, i in enumerate(strd): SG[min(4, n * 5 // len(strd))].append(i)
