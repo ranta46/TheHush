@@ -146,14 +146,14 @@ for m_ in LGM + RGM + WGM:
     m_.node_tree.nodes["Principled BSDF"].inputs["Base Color"].default_value = (0.12, 0.09, 0.06, 1)   # a dead bulb / window is dark
 wireM = newM("S_Wire", (0.03, 0.03, 0.03), rough=0.8)
 STR = []
-for x in axis(-40.0, 46.0, 4.3):
-    if -2.0 < x < 12.0: continue                                                    # keep strings out of the shot-1 face and the wide-camera lens
+for x in axis(-40.0, 46.0, 4.3) + [-3.2]:
+    if -2.0 < x < 12.0 or abs(x + 5.6) < 0.1: continue                                                    # keep strings out of the shot-1 face and the wide-camera lens
     a_ = Vector((x, 9.0 if -8.0 < x < 22.0 else 7.3, 4.6)); b_ = Vector((x + rr.uniform(-1.5, 1.5), -6.0, 4.2))
     pts = []
     for k in range(15):
         u = k / 14; p = a_.lerp(b_, u); p.z -= 1.1 * 4 * u * (1 - u); pts.append(p)
     STR.append(pts)
-for x in (-6.5, -1.0, 5.0, 11.0, 17.0):                                               # strings across the square, behind it (lit frame 0)
+for x in (-3.8, 0.5, 5.0, 11.0, 17.0):                                               # strings across the square, behind it (lit frame 0)
     a_ = Vector((x, 22.0, 6.2)); b_ = Vector((x + rr.uniform(-1.0, 1.0), 9.0, 5.0))
     pts = []
     for k in range(15):
