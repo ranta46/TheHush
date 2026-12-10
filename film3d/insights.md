@@ -9,6 +9,15 @@
 
 # Gloamrun 3D films: insights (newest first)
 
+## 2026-12-10 19:00 JST (posting run)
+| | YT subs | TT | IG | total | Love |
+|---|---|---|---|---|---|
+| 12-10 | 64 | 46 | 1 | 111 (+2) | 18 (=) |
+- YT Shorts rows (to 12-08) confirm the slot split again: 19:03 PC films 1,002-1,067 each, 10:43 old-footage cuts 272-549. No hit; IG all 114-142 since Film 37 (671).
+- The 12-08 rule (10:43 = ALT CUT of a proven PC film) was not applied on 12-09/12-10 (old cuts vcut 09 / vcut 21 went out). Fixed now: tomorrow 10:43 = first alt cut (Film 30 Two Green Lights, new hook "The signal turned green. Then it blinked." + count ask). vcut 05 Sleeping Yard was made and kept as reserve.
+- Tonight 19:03: Film 41 Not One Flame (PC, voice, UN4 + UN5 + UN1 question hook). First run of SPREAD ENGINE in captions: ritual comment (S4) + #dontmove.
+- One lever this run: morning source -> alt cut (judge 48 h vs vcut 09 / vcut 21 and vs PC films). Stock after tonight: 1 (Film 42 Not Ours). Ride page/open 22 (flat).
+
 ## 2026-12-08 (tonight 19:03 = Film 39 Till It Strikes, PC vertical, rule-as-command + LOOK EXCHANGE first test, 7 networks; tomorrow 10:43 = vcut Film 9 The Sleeping City "Lights off. Let it eat." + WATCH ask, refs UN1 / UN4 / UN7, 7 networks; IG trial reels skipped - follower requirement)
 | Short | age | YT Shorts views | TikTok views / likes | IG views / avg watch / 3 s skip |
 |---|---|---|---|---|

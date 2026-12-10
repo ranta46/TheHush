@@ -1,0 +1,117 @@
+{
+ "date": "2026-12-10",
+ "read_at": "18:45 JST",
+ "followers": {
+  "youtube": 64,
+  "tiktok": 46,
+  "instagram": 1,
+  "total": 111,
+  "note": "+2 vs 12-09 (YT 63->64, TT 45->46)"
+ },
+ "youtube_shorts_views": {
+  "film37_1206": 1067,
+  "film38_1207": 1026,
+  "vcut25_1207": 460,
+  "vcut04_1208": 549,
+  "vcut22_1206": 288,
+  "film36_1205": 1030,
+  "vcut20_1205": 272,
+  "film35_1204": 1002,
+  "vcut27_1204": 1181,
+  "weekly_long": 41,
+  "_note": "YT rows end 12-08 01:44; 19:03 PC films ~1,000-1,070, 10:43 old-footage cuts 270-550"
+ },
+ "tiktok": {
+  "_cols": "views, likes",
+  "film40": [
+   59,
+   7
+  ],
+  "vcut09": [
+   202,
+   5
+  ],
+  "film39": [
+   244,
+   5
+  ],
+  "vcut04": [
+   214,
+   5
+  ],
+  "film38": [
+   185,
+   5
+  ],
+  "vcut25": [
+   196,
+   9
+  ],
+  "film37": [
+   285,
+   13
+  ]
+ },
+ "ig_reels": {
+  "_cols": "views, avg watch s, likes, saves, shares, 3s skip %",
+  "film40": [
+   114,
+   9.5,
+   0,
+   0,
+   0,
+   37.9
+  ],
+  "vcut09": [
+   132,
+   8.6,
+   1,
+   0,
+   0,
+   45.8
+  ],
+  "film39": [
+   134,
+   9.5,
+   1,
+   0,
+   0,
+   42.7
+  ],
+  "vcut04": [
+   122,
+   7.4,
+   0,
+   0,
+   0,
+   35.9
+  ],
+  "film38": [
+   142,
+   10.9,
+   2,
+   0,
+   0,
+   38.7
+  ],
+  "film37": [
+   671,
+   16.3,
+   9,
+   0,
+   0,
+   26.4
+  ]
+ },
+ "ride": {
+  "page/open": 22,
+  "ride/again": 2,
+  "file": "vr_2026-12-09.json"
+ },
+ "pillars": {
+  "reach_followers": 111,
+  "revenue_yen": 0,
+  "ypp": "64/1000",
+  "love": 18
+ }
+}

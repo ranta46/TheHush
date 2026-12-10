@@ -1,0 +1,110 @@
+{
+ "film_no": 5,
+ "segs": [
+  [
+   26.0,
+   28.2,
+   {
+    "x": 0.5,
+    "y": 0.42,
+    "s": 480
+   }
+  ],
+  [
+   28.2,
+   30.5
+  ],
+  [
+   32.0,
+   34.5
+  ],
+  [
+   36.0,
+   39.0
+  ],
+  [
+   47.0,
+   49.5
+  ],
+  [
+   52.0,
+   55.0
+  ],
+  [
+   56.0,
+   57.5
+  ],
+  [
+   66.0,
+   69.0
+  ],
+  [
+   72.5,
+   76.0
+  ],
+  [
+   80.0,
+   82.5
+  ],
+  [
+   88.95,
+   90.9
+  ]
+ ],
+ "hook": "Every train here is asleep. But not ours.",
+ "hook_b": "It's too close to outrun. So we hide.",
+ "ask": "Find us before it does.",
+ "end": "It will come again. Follow.",
+ "x": 0.5,
+ "question": "Would you hide with the sleeping trains, or run for the harbor?",
+ "refs": [
+  {
+   "ref": "Sweater trend ('everyone gets a sweater... but not me') + Ignore It / Remain Calm",
+   "technique": "USE NEXT 1 ONE DEADLY RULE AS ROOK'S OWN PROBLEM + A TASK (exclusion wording option)",
+   "how_here": "hook is a statement with the new exclusion line 'Every train here is asleep. But not ours.' (no 'Don't'); ask is a FIND task: spot our dark train among the rows of dead trains before the Hush does"
+  },
+  {
+   "ref": "Lucas the Spider / Le Mal-Aime",
+   "technique": "USE NEXT 4 SCARY THING MADE LOVABLE BY A SMALL BRAVE ACT",
+   "how_here": "warm beat 20-23 s: Rook talks to the old dead engine next to him ('Old Nine? You still have steam?') - kind to something smaller and forgotten, in the middle of the danger"
+  },
+  {
+   "ref": "Reference gate (scale reference)",
+   "technique": "SCALE REFERENCE at 0 s",
+   "how_here": "0-2 s zoom: the Hush rising out of the sea next to the lighthouse, so its size reads instantly"
+  }
+ ],
+ "voice_lines": [
+  [
+   2.3,
+   4.3,
+   "...There. Out of the sea."
+  ],
+  [
+   4.6,
+   6.5,
+   "Full steam! Hold on tight!"
+  ],
+  [
+   7.1,
+   9.8,
+   "It's too close! We can't outrun it."
+  ],
+  [
+   12.6,
+   15.3,
+   "...Be still. Like an old train."
+  ],
+  [
+   20.5,
+   23.3,
+   "Old Nine? You still have steam?"
+  ],
+  [
+   26.1,
+   28.3,
+   "It will come again. We'll be ready."
+  ]
+ ],
+ "note": "shots whose burned-in subtitles are clipped by the 720 px square (old yard, 'Lights off. Now we are one of them.', 'It's looking right at us...', 'Thank you, old friend...') were left out; last shot = the Hush after its subtitle (that subtitle is clipped), Rook's line is voice only"
+}

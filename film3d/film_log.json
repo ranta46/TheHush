@@ -1033,7 +1033,7 @@
   "title": "Not One Flame",
   "date_made": "2026-12-09",
   "frames": 660,
-  "status": "stock",
+  "status": "posted",
   "pattern": "P4 the rule as a statement + find task + THE SMALL THING HE PROTECTS + THE WARNING YOU MISSED + signature eye (loop)",
   "clever_move": "The Hush eats every light it sees, so Rook hides the train's last fire - one tiny candle - inside his closed wings; it searches the dark orchard, finds no light and walks on, and the little flame relights the head lamp.",
   "places": [
@@ -1054,7 +1054,8 @@
   "video": "gloamrun/films/gloamrun_film41_9x16.mp4",
   "poster": "gloamrun/films/gloamrun_film41_poster.jpg",
   "finished": "2026-12-09 15:45 JST (render done 13:53; raw 720x1280 660 frames pulled via Blender base64; post3d 28.5 s with Rook voice; ranta-videos 535ab71)",
-  "video_commit": "535ab71b931c6a755053e4f87198fd5e3c218920"
+  "video_commit": "535ab71b931c6a755053e4f87198fd5e3c218920",
+  "posted": "2026-12-10 19:03 JST (Metricool 462111044..462111432, 7 networks)"
  },
  {
   "film_no": 42,

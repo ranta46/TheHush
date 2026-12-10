@@ -1397,6 +1397,117 @@
     "pinterest": 460547546
    },
    "trial_reel": "skipped (IG follower requirement)"
+  },
+  {
+   "film_no": 41,
+   "date": "2026-12-10 19:03 JST",
+   "source": "PC vertical film (film_log stock)",
+   "video": "gloamrun/films/gloamrun_film41_9x16.mp4",
+   "cover": "gloamrun/shorts/gloamrun_film41_cover.jpg",
+   "length_s": 28.5,
+   "hook": "Lights out? Not one flame.",
+   "hook_b": null,
+   "ask": "Spot the first warning.",
+   "question": "Would you hide the flame, or blow it out?",
+   "ritual": "Type FLAME if you spotted the first warning.",
+   "pattern": "P4 rule as statement/question + FIND ask + SMALL THING HE PROTECTS (tiny candle in his wings) + WARNING YOU MISSED + signature eye, Rook voice, loop",
+   "refs": [
+    {
+     "ref": "Le Mal-Aime 2",
+     "technique": "UN4 SMALL THING HE PROTECTS",
+     "how_here": "Rook shuts the train's last tiny candle inside his wings"
+    },
+    {
+     "ref": "They're Gonna Kill Everyone Warning Us trend",
+     "technique": "UN5 WARNING YOU MISSED + FIND ask",
+     "how_here": "far lantern blinks out first; ask 'Spot the first warning.'"
+    },
+    {
+     "ref": "Ignore It / Remain Calm",
+     "technique": "UN1 RULE AS ROOK'S PROBLEM",
+     "how_here": "'Lights out? Not one flame.' (question, no 'Don't')"
+    }
+   ],
+   "media_sha": "535ab71b931c6a755053e4f87198fd5e3c218920",
+   "metricool_ids": {
+    "youtube": 462111044,
+    "tiktok": 462111076,
+    "instagram": 462111295,
+    "facebook": 462111314,
+    "threads": 462111343,
+    "bluesky": 462111407,
+    "pinterest": 462111432
+   },
+   "trial_reel": "skipped (PC film, no hook_b version; IG trial reels rejected - follower requirement)",
+   "spread": "S4 ritual comment + #dontmove added to captions (first run of SPREAD ENGINE)"
+  },
+  {
+   "film_no": 30,
+   "kind": "altcut",
+   "date": "2026-12-11 10:43 JST",
+   "source": "ALT CUT of PC vertical Film 30 Two Green Lights (IG 1,668, best ever; RUNBOOK 12-08 morning-slot rule)",
+   "video": "gloamrun/shorts/gloamrun_altcut_film30.mp4",
+   "trial_video": "gloamrun/shorts/gloamrun_altcut_film30_trial.mp4",
+   "cover": "gloamrun/shorts/gloamrun_altcut_film30_cover.jpg",
+   "segs": [
+    [
+     9.0,
+     25.0
+    ],
+    [
+     0.5,
+     8.9
+    ]
+   ],
+   "length_s": 25.4,
+   "how": "starts on the Hush + red signal (9 s) instead of the original first shot, loops back into 'Green means go. That's the rule.'; old top text covered by a 400 px band, new hook + ask burned; Rook's original lines; Lanternfold ident added",
+   "hook": "The signal turned green. Then it blinked.",
+   "hook_b": "Red means stop. So why is it smiling?",
+   "ask": "How many green lights do you see?",
+   "question": "Would you wait at the red signal, or run past it?",
+   "ritual": "Type the number of green lights you counted.",
+   "refs": [
+    {
+     "ref": "Ignore It / Remain Calm",
+     "technique": "UN1 RULE AS ROOK'S PROBLEM + COUNT TASK",
+     "how_here": "statement hook about the rule's signal + count ask (Film 30's proven count task)"
+    },
+    {
+     "ref": "They're Gonna Kill Everyone Warning Us trend",
+     "technique": "UN5 WARNING YOU MISSED",
+     "how_here": "0-3 s: the 'signal' is already the Hush's face above it; nobody has noticed yet"
+    },
+    {
+     "ref": "Siren Head",
+     "technique": "UN2 SCALE / SIGHT",
+     "how_here": "frame 0 = the Hush towering over the tiny signal"
+    }
+   ],
+   "media_sha": "0154872d2ac50f638dbc5c10895b0bd5ff582090",
+   "metricool_ids": {
+    "youtube": 462118082,
+    "tiktok": 462118105,
+    "instagram": 462118129,
+    "facebook": 462118154,
+    "threads": 462118185,
+    "bluesky": 462118203,
+    "pinterest": 462118224,
+    "instagram_trial_13_43": 462118259
+   },
+   "note": "first scheduled as vcut 05 (old footage), switched to this alt cut the same run to follow the 12-08 rule"
+  },
+  {
+   "film_no": 5,
+   "kind": "reserve (made, NOT posted)",
+   "date": null,
+   "folder": "films/film04",
+   "video": "gloamrun/shorts/gloamrun_vshort_film05.mp4",
+   "trial_video": "gloamrun/shorts/gloamrun_vshort_film05_trial.mp4",
+   "cut": "film3d/films/film04/vcut05.json",
+   "hook": "Every train here is asleep. But not ours.",
+   "hook_b": "It's too close to outrun. So we hide.",
+   "media_sha": "7bff40d7901313944626c652987df4c1e8c2a42e",
+   "note": "old footage; use only if no PC film / alt cut is available"
   }
  ],
  "weekly": [
