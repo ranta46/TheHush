@@ -147,6 +147,7 @@ for m_ in LGM + RGM + WGM:
 wireM = newM("S_Wire", (0.03, 0.03, 0.03), rough=0.8)
 STR = []
 for x in axis(-40.0, 46.0, 4.3):
+    if -2.0 < x < 12.0: continue                                                    # keep strings out of the shot-1 face and the wide-camera lens
     a_ = Vector((x, 9.0 if -8.0 < x < 22.0 else 7.3, 4.6)); b_ = Vector((x + rr.uniform(-1.5, 1.5), -6.0, 4.2))
     pts = []
     for k in range(15):
@@ -195,7 +196,7 @@ FIRE = light("T_FireGlow", "POINT", 25, (1, 0.45, 0.15), (2.2, 0, 0.7), T)
 # the small thing he protects: a small brass lamp (a PROP, not part of his model); he hides it in a little iron coal box with a lid
 brassM = newM("T_LampBrass", (0.75, 0.55, 0.2), rough=0.35, metal=0.9)
 FLM = newM("T_Flame", (1.0, 0.66, 0.28), emit=40)
-CP = Vector((0, -0.33, 0.40))
+CP = Vector((0, -0.56, 0.42))
 CPT = (R.matrix_basis @ CP)                                                         # chest hold point in train space
 BOXP = Vector((1.18, -0.42, 0.62))                                                  # box base on the car floor, camera side
 ironM = newM("T_Iron", (0.07, 0.07, 0.08), rough=0.5, metal=0.6)
