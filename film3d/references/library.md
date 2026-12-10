@@ -4,37 +4,42 @@ Rule of law: copy IDEAS, STRUCTURE, TECHNIQUE, PACING. Never copy characters, de
 sound files, dialogue lines or a scene shot-for-shot. Our characters stay Rook and the Hush (CANON.md, approved models).
 
 ## USE NEXT (top techniques, ranked by evidence x fit x our results; the daily research run re-ranks this list)
-Re-ranked 2026-12-09 - OWN DATA (Metricool IG reels, read 12-09 09:56 JST):
-  Film 38 Don't Make a Sound (PC, rule as "Don't..." command + MOTIF) IG 141 @48h / 10.9 s / skip 39.0 % / 2 likes = weak.
-  vcut 04 Echo Canyon ("Don't whistle.") IG 122 @23h / 7.4 s / 35.9 %. Film 39 Till It Strikes ("Don't move till it strikes." + LOOK
-  EXCHANGE + MOTIF) IG 132 @15h / 9.6 s / skip 42.2 % (early, but worst skip of the PC voice films). Film 37 stays 671 / 16.3 s / 26.4 % / 9 likes.
-  READ: the "Don't X" NEGATIVE-COMMAND hook has now missed 3x in a row (vcut 25 127, Film 38 141, vcut 04 122; Film 39 heading the same way).
-  The two hooks that worked were a RULE + A TASK ABOUT SOMETHING SMALL OF ROOK'S ("Lights out? Not one sound. Count the ticks." Film 37;
-  "Green means go. Count the lights." Film 30) - the rule is framed as a problem Rook has, and the viewer gets something to count/find.
-Changes 12-09: RULE stays 1 but the "Don't..." command wording is DROPPED (3 misses); MOTIF split from EYE -> bench (no lift in Film 38/39);
-NEW 4 THE SMALL THING HE PROTECTS (Le Mal-Aime 2, merged into LOVABLE); NEW 5 THE WARNING YOU MISSED + FIND ask ("They're Gonna Kill Everyone
-Warning Us" 53.9M / 224 videos, fresh); BRAVE HUM 8 -> 6 (Film 40 tonight); LOOK EXCHANGE 5 -> 7 (Film 39 weak so far); COUNTDOWN 6 -> 8;
-SCALE 7 -> bench (2 misses as opener).
-Previous (12-08): EYE+MOTIF -> 3, LOOK EXCHANGE -> 5, SCALE -> 7, new BRAVE HUM, QUOTABLE -> bench. (12-07): new LOOK EXCHANGE. (12-06): RULE -> 1.
-1. ONE DEADLY RULE, AS ROOK'S OWN PROBLEM + A TASK (Remain Calm ~12M/month; Ignore It 12M+ -> feature; OUR Film 37 IG 671 / skip 26.4 %,
-   Film 30 IG 1,668) - hook = the canon rule in 4-7 words as a statement or question ("Lights out? Not one sound.") + a count/find task aimed
-   at something small of Rook's that breaks the rule (his ticking key, his lamp eye, a tiny flame). NOT a "Don't ..." command (3 misses 12-07..09).
+Re-ranked 2026-12-10 - OWN DATA (Metricool IG reels, read 12-10 09:50 JST):
+  Film 40 Not One Note (PC, "Don't hum." + BRAVE HUM first test) IG 114 @~15h / 9.5 s / skip 37.9 % / 0 likes = weak start (but the hook
+  was the 5th "Don't" command, so not a clean hum test). Film 39 (LOOK EXCHANGE + "Don't" hook) settled at IG 134 @~39h / 9.5 s / skip 42.7 % /
+  1 like = MISS. vcut 09 Sleeping City (rule as a command "Lights off. Let it eat.") IG 132 @~23h / 8.6 s / skip 45.8 % = worst skip of the week.
+  Film 37 (rule as Rook's problem + count task) is still the only refs short with likes (9). Nothing posted since 12-07 has beaten 142.
+  READ: commands aimed at the viewer keep losing; what works is a STATE the viewer can feel ("Lights out? Not one sound.") + a small thing to track.
+Changes 12-10: NEW 6 THE HUSH'S ONE CREEPY MOVE ON THE BEAT (Circle Bug Dance animation meme, 24M / 326 videos, fresh); NEW 7 THE LIT NIGHT
+EVERYONE ELSE GETS (holiday twin: The Cat and the Hatchet 1.6M in 4 days + "everyone gets a sweater... but not me" 38M / 240 videos, fresh);
+RULE 1 gets the "Everyone ... But not us." wording option; BRAVE HUM 6 -> 8 (1 provisional miss, confounded); LOOK EXCHANGE 7 -> bench (Film 39
+miss, Drill 'Em Down slowing -12 %); COUNTDOWN 8 -> bench.
+Previous (12-09): "Don't" wording dropped, MOTIF + SCALE -> bench, new SMALL THING HE PROTECTS, new WARNING YOU MISSED. (12-08): EYE+MOTIF -> 3,
+new BRAVE HUM. (12-07): new LOOK EXCHANGE. (12-06): RULE -> 1.
+1. ONE DEADLY RULE, AS ROOK'S OWN PROBLEM + A TASK (Remain Calm ~12M/month; Ignore It 12M+ -> feature; OUR Film 37 IG 671 / skip 26.4 % /
+   9 likes, Film 30 IG 1,668) - hook = the canon rule in 4-7 words as a STATEMENT or QUESTION ("Lights out? Not one sound.") + a count/find
+   task on something small of Rook's. NOT a command to the viewer ("Don't...", "Lights off...": 5 misses 12-07..10). New wording option
+   (sweater trend, 38M): "Every town is lit tonight. But not ours." = an exclusion line, the viewer feels for Rook before anything happens.
 2. SOUND BEFORE SIGHT (Siren Head; in the Film 37 win) - the Hush is HEARD first (its own low hum + a silence drop), seen 1-2 s later.
-3. SIGNATURE EYE (eye trend 32.7M; in the Film 37 win) - macro of Rook's red signal-lamp eye at the peak (lamp 1.0 -> 0.35, the Hush
-   reflected in the glass).
-4. SCARY THING MADE LOVABLE BY A SMALL BRAVE ACT (Lucas the Spider; Le Mal-Aime 1+2: 5.5M YT + ~4M TT, sequel teaser "20M in days";
-   our Film 37 key-hold = 9 likes) - one warm beat per short, done by Rook's BODY on something SMALLER than him that he protects: holds his key
-   still, cups a tiny flame under his wings, shields a passenger's dropped ticket. Never a caption.
-5. THE WARNING YOU MISSED + FIND ASK ("They're Gonna Kill Everyone Warning Us" TikTok trend, 53.9M / 224 videos since 11-22, fresh;
-   our best asks were COUNT/FIND = Film 30, Film 32) - a small first sign of the Hush is in the picture at 0-1 s (one far lamp blinks out,
-   a bell rope stops swinging); nobody reacts; it pays off later; the ask is "Spot the first warning." so people rewatch from the loop.
-6. ROOK'S BRAVE HUM (My Moon My Meow cat trend, top 6M, now fading) - Rook hums D-F-A softly to stay brave; the Hush swallows the A.
-   First test = Film 40 (12-09 19:03).
-7. LOOK EXCHANGE - THE PAIR IN THREE BEATS (Drill 'Em Down 11.4M / 247 videos, still fresh) - Rook looks up / the Hush tilts, finger at its
-   mouth / Rook copies the shh. Film 39 IG 132 @15h / skip 42.2 % (early; its hook was a "Don't" command, so not a clean test). Judge at 48 h.
-8. YOU-ARE-THERE NUMBERED PARTS THAT COUNT DOWN (zombie survival stories Dec 2026, Skibidi Toilet, Polar Bear 2026) - "Night N" counting down
-   to sunrise (the Hush sinks); each part ends on a cliffhanger the next answers in 2 s.
-Bench (proven elsewhere, lower fit or not yet scheduled): ROOK'S MOTIF (two key ticks + cap tap on D-F-A; Le Poisson Steve) - no lift in Film 38
+3. SIGNATURE EYE (eye trend 32.8M, now archived; in the Film 37 win) - macro of Rook's red signal-lamp eye at the peak (lamp 1.0 -> 0.35,
+   the Hush reflected in the glass).
+4. SCARY THING MADE LOVABLE BY A SMALL BRAVE ACT (Lucas the Spider; Le Mal-Aime 1+2: 5.5M YT + ~4M TT; our Film 37 key-hold = 9 likes) -
+   one warm beat per short, done by Rook's BODY on something SMALLER than him that he protects (key, tiny flame, a passenger's ticket).
+   First full test = Film 41 Not One Flame (stock). Never a caption.
+5. THE WARNING YOU MISSED + FIND ASK ("They're Gonna Kill Everyone Warning Us" 53.9M / 224 videos) - a small first sign of the Hush in the
+   picture at 0-1 s, nobody reacts, it pays off later; ask "Spot the first warning." Tests: vcut 21 (12-10 10:43), Film 41.
+6. THE HUSH'S ONE CREEPY MOVE ON THE BEAT (Circle Bug Dance animation meme, 24M / 326 videos, 214 creators in 7 days, fresh) - the Hush's
+   reveal is ALWAYS the same slow 2-beat move timed to two clock ticks: (tick 1) its head tips DOWN to look at the train/camera, (tick 2) the
+   long finger rises to its mouth (shh). Same timing, same angle every short = a creepy signature people can recognise and redraw.
+7. THE LIT NIGHT EVERYONE ELSE GETS - HOLIDAY TWIN (The Cat and the Hatchet: 1.6M in 4 days by riding the week a family film opened; Le
+   Mal-Aime 2 holiday release; December "everyone gets a sweater" 38M) - in December, set the short on the one night every town hangs extra
+   lights (an in-world winter light festival, our own design, no Christmas brands/characters/songs). Lights = exactly what the Hush eats, so
+   the season itself is the threat; the warm beat keeps one small light alive.
+8. ROOK'S BRAVE HUM (My Moon My Meow cat trend, fading) - Rook hums D-F-A softly; the Hush swallows the A. Film 40 IG 114 @15h / 0 likes,
+   but its hook was a "Don't" command -> one more clean try before benching (only inside a film whose hook follows UN1).
+Bench (proven elsewhere, lower fit or not yet scheduled): LOOK EXCHANGE (Drill 'Em Down 13.9M / 259 videos, slowing -12 %; Film 39 IG 134 @39h
+/ skip 42.7 % = miss x1 - keep only as a 1.5 s beat inside the peak, never the selling point); YOU-ARE-THERE NUMBERED PARTS THAT COUNT DOWN (zombie
+survival stories, Skibidi Toilet, Polar Bear 2026 - Film 36 countdown ask was average); ROOK'S MOTIF (two key ticks + cap tap on D-F-A; Le Poisson Steve) - no lift in Film 38
 (141) / Film 39 (132): keep it only as a cheap loop-seam sound, not as a selling point; SCALE AGAINST SOMETHING SMALL (Siren Head) - inside the
 short only, never the opener (vcut 22 / vcut 25 / Film 29 weak); ONE QUOTABLE LINE + CLIP-ABLE LAST SHOT (Digital Circus; vcut 22 weak),
 STORY CONTINUES ON THE PROFILE (Kensyouen_Y Blender girl), REACTION-READY POSE (Wizard Cat Typing 127.9M / 566 videos), NEAR-MISS ANGLE (Leeds
@@ -232,6 +237,42 @@ out, the bell rope stops, the steam goes silent) and nobody reacts; the ask is a
 "...That was the warning." The loop returns to the sign, so the rewatch finds it. Never use the film audio or its lines.
 Do not copy: the sound / film line, Hunger Games anything, the lip-sync format itself.
 
+### Circle Bug Dance animation meme (TikTok/IG, first seen 2026-10-21) - one creepy rhythmic move, FRESH
+Evidence: Virlo (updated 2026-12-09): 326 videos (298 TikTok / 28 IG) from 253 creators, 24M views total, top examples 2M (@yunashom) / 1.2M
+(@evilritz) / 1.1M (@cerayt_97) (stats table says top 3.8M - not reconciled); 214 creators in the last 7 days vs 43 the week before; peak 90
+creators/day on 12-03; stage "Fresh". Format (Virlo): "animate a character looking down and then raising their hands to their face or chest
+in a rhythmic, creepy way", "often with a dark or glitchy aesthetic"; the move stays, the character/fandom changes. No sound credit given.
+What it does: ONE slow, readable, slightly wrong body move on a beat is creepy on its own - no story needed - and because the move is fixed,
+any character can be put into it, so fans spread it (same engine as the eye trend and Drill 'Em Down: a fixed shape + rhythm). The creep
+comes from the pause before the hands rise. (Analysis from the description; we could not watch the clips.)
+Gloamrun use: USE NEXT 6. The Hush already has its signature (finger always at its mouth, CANON). Make its REVEAL a fixed 2-beat move on two
+clock ticks, 0.6 s apart, every short: (1) the head tips down ~15 degrees to look straight at the train/camera (eyes catch the light), (2) the
+long finger lifts to the mouth into the shh. Hold 0.4 s, then the lights go. Shoot it the same way each time (low angle, face >= 1/2 frame).
+Do not copy: the trend's audio, other creators' characters or animation, the hands-to-chest pose set, the glitch look.
+
+### The Cat and the Hatchet (Cameron Dodd / Six Side Studios, YouTube, premiered 2026-10-31) - a dark twin released in the same week
+Evidence: Comic Basics (2026-11-04): the short "passed 1.6 million views in just 4 days", its teaser "more than 2.2 million views on YouTube";
+an "unofficial horror short" / "unauthorized parody" of a children's icon, released as Warner Bros.' animated The Cat in the Hat opened, so
+people got "both the wholesome and the wicked versions" at once; $75,000 Kickstarter for a feature (ran to 11-30, result not checked).
+Live action (inferred from the cast). Kept for the TIMING technique only.
+What it does: rides attention that already exists that week - the wholesome thing everyone is seeing - and offers its dark side. The contrast
+is the hook; the calendar does the marketing.
+Gloamrun use: USE NEXT 7 (with the sweater trend). Our honest version: December is the season of lights everywhere, and lights are what the
+Hush eats. A short set on the one night every town hangs extra lights (our own winter light festival) is "the dark side of this week" without
+touching anyone's character. We NEVER parody or name an existing property (that film's legal risk is exactly what we avoid).
+Do not copy: the Cat or any children's icon, its story, cast, footage, title wording; no parody of any brand or film.
+
+### "In this town everyone gets a sweater on December 3rd, but not me" (TikTok lip-sync, first seen 2026-11-18) - the exclusion line, FRESH
+Evidence: Virlo (updated 2026-12-09): 240 TikTok videos from 238 creators, 38M views total, top examples 4.8M (@user24678865430) / 2.7M
+(@rachelke02) / 1.6M (@itsjustteo); 236 creators in the last 7 days vs 0 the week before; stage "Fresh". Audio "Huss huss" (no creator credit).
+Format: lip-sync to the line, then rhythmic "huss" sounds, shown alone or in your own sweater; a joke about everyone else getting something
+this season. Live action, lip-sync - kept for the LINE STRUCTURE only.
+What it does: "Everyone ... but not me" makes the speaker the lonely underdog in one sentence; the viewer sides with them instantly and the
+seasonal detail makes it feel like now. (Analysis from the description; we could not watch the clips.)
+Gloamrun use: USE NEXT 1 wording option + 7. Hook as Rook's problem: "Every town is lit tonight. But not ours." (statement, no command),
+then a task on screen ("Count the lights it leaves."). Rook says it with a small joke in his voice (CANON: jokes when scared).
+Do not copy: the audio/"huss" sounds, the sweater or December 3rd line, lip-sync format, any creator's clip.
+
 ## Weekly technique report (every Sunday)
 ### 2026-12-06 (week 1 of the library)
 | Technique | Our shorts with refs | 48 h best | 7 d | Follows / shares | Verdict |
@@ -253,6 +294,15 @@ The gate fails (fix before render) if: no sound-before-sight or scale reference 
 expression instead of a technique.
 
 ## Research log (daily research run appends here, newest first)
+- 2026-12-10: OWN DATA: Film 40 (BRAVE HUM + 5th "Don't" hook) IG 114 @15h / skip 37.9 % / 0 likes; Film 39 (LOOK EXCHANGE) settled IG 134 @39h
+  / skip 42.7 % = miss; vcut 09 (command "Lights off. Let it eat.") IG 132 / skip 45.8 %. Added Circle Bug Dance animation meme (24M / 326 videos,
+  fresh, one creepy rhythmic move), The Cat and the Hatchet (1.6M in 4 days, dark twin released in the week of a family film; live action),
+  "everyone gets a sweater... but not me" (38M / 240 videos, fresh, exclusion line). Angle today: fixed creepy movement memes, seasonal
+  counter-programming, December line templates. Re-ranked: new 6 HUSH'S ONE CREEPY MOVE, new 7 LIT NIGHT (holiday twin), BRAVE HUM -> 8, LOOK
+  EXCHANGE + COUNTDOWN -> bench. Checked, not added: Studio Jadu (animation studio channel passed 3M subs, Advanced Television 11-17; company PR,
+  no view counts; growth credited to a 3-episode Halloween special "The Sentinels" = supports short serial specials); Drill 'Em Down new fact
+  13.9M / 259 videos, -12 %, slowing; eye trend archived 32.8M; VR / theme-park angle: no new viral ride clip with numbers found (only the AFP
+  Universal clip already in the library).
 - 2026-12-09: OWN DATA: "Don't X" command hooks missed 3x (vcut 25 IG 127, Film 38 141 @48h, vcut 04 122) + Film 39 132 @15h / skip 42.2 %; Film 37
   (rule + count task on Rook's key) still the PC lead (671). Added Le Mal-Aime 1+2 (5.5M YT + ~4M TT; sequel 12-05, teaser ~20M claimed) and "They're
   Gonna Kill Everyone Warning Us" (53.9M / 224 videos, fresh). Angle today: lovable "scary" characters in holiday films, warning/realisation formats,
