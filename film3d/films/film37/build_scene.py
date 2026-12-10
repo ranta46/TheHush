@@ -87,7 +87,7 @@ def axis(a, b, step):
 
 # ---------------- timing ----------------
 TICK1, TICK2 = 1.2, 1.8                                                             # THE HUSH'S ONE CREEPY MOVE: head-down tick, finger tick
-LGRP = [3.0, 3.6, 4.2, 4.8, 5.4]                                                    # light strings die one by one ON the ticks, far -> near (toward camera)
+LGRP = [3.6, 4.2, 4.8, 5.4, 6.0]                                                    # light strings die one by one ON the ticks, far -> near (toward camera)
 WGRP = [6.6, 7.2, 7.8, 8.4, 9.0]                                                    # then the windows, on the same ticks
 LAMP_OUT = 9.35                                                                     # the head lamp + fire die; only Rook's small lamp is left
 CUP = 9.6                                                                           # Rook slips the lamp into the iron box, lid shuts
@@ -153,6 +153,12 @@ for x in axis(-40.0, 46.0, 4.3):
     for k in range(15):
         u = k / 14; p = a_.lerp(b_, u); p.z -= 1.1 * 4 * u * (1 - u); pts.append(p)
     STR.append(pts)
+for x in (-6.5, -1.0, 5.0, 11.0, 17.0):                                               # strings across the square, behind it (lit frame 0)
+    a_ = Vector((x, 22.0, 6.2)); b_ = Vector((x + rr.uniform(-1.0, 1.0), 9.0, 5.0))
+    pts = []
+    for k in range(15):
+        u = k / 14; p = a_.lerp(b_, u); p.z -= 1.0 * 4 * u * (1 - u); pts.append(p)
+    STR.append(pts)
 WIRES = []
 for pts in STR:
     for p, q in zip(pts, pts[1:]):
@@ -161,7 +167,7 @@ for pts in STR:
         WIRES.append((((p + q) / 2), (0.03, d.length, 0.03), (math.atan2(d.z, math.hypot(d.x, d.y)), math.atan2(-d.x, d.y))))
 pboxes("S_Wires", wireM, WIRES)
 poleM = newM("S_Pole", (0.06, 0.05, 0.05), rough=0.8)
-pboxes("S_Poles", poleM, [((pts[-1].x, pts[-1].y, 2.2), (0.12, 0.12, 4.4), (0, 0)) for pts in STR] + [((pts[0].x, pts[0].y, 2.4), (0.12, 0.12, 4.8), (0, 0)) for pts in STR if -8.0 < pts[0].x < 22.0])
+pboxes("S_Poles", poleM, [((pts[-1].x, pts[-1].y, 2.2), (0.12, 0.12, 4.4), (0, 0)) for pts in STR] + [((pts[-1].x, pts[-1].y, 2.5), (0.12, 0.12, 5.0), (0, 0)) for pts in STR if pts[-1].y > 8.0] + [((pts[0].x, pts[0].y, 3.1), (0.12, 0.12, 6.2), (0, 0)) for pts in STR if pts[0].y > 20.0])
 strd = sorted(range(len(STR)), key=lambda i: -(Vector((STR[i][7].x, STR[i][7].y)) - CAM2).length)
 SG = [[] for _ in range(5)]
 for n, i in enumerate(strd): SG[min(4, n * 5 // len(strd))].append(i)
