@@ -22,6 +22,24 @@ Fetch repo files inside Blender with the GitHub API (no cache):
   urllib Request("https://api.github.com/repos/ranta46/TheHush/contents/<path>", headers {Accept: application/vnd.github.raw})
 Open the base file in one execute_blender_code call, run the build in the NEXT call (context is empty right after open).
 
+## SPREAD ENGINE (from 2026-12-10, owner's order: "one scene / one word goes viral - build systems that make it spread, don't just wait")
+Every short is built so ONE piece of it can travel without the rest. Do all 7, every time (no permission needed):
+S1 SIGNATURE (fixed, consistent forever): Rook's whispered "...Don't move." + the Hush's finger at its mouth, in EVERY short,
+   same voice settings, same 2-note hum after it. It is the line people quote. Hashtag #dontmove on every post.
+S2 THE MOMENT: design ONE 3-6 s beat that makes sense with zero context (scale shock, the finger-to-mouth, a cute Rook joke,
+   a twist). Write it in film.json "moment": {"t0":..,"t1":..,"word":"1-4 easy words"}. post3d.py then also makes
+   out/<tag>_moment.mp4 (clean picture, same sound, the word big, watermark, loops). The reference gate checks it exists.
+S3 POST THE MOMENT: 2 days after the main short, post the moment clip to X, Threads, Bluesky, Pinterest, FB/IG Stories
+   (+ TikTok/YT/IG only if the +-2 h / max-4-shorts-a-day rule still holds). Text = the word + "Full short on our page." + #dontmove.
+S4 ONE-TAP COMMENT: every caption ends with a ritual comment, not a vague question - "Type STILL if you didn't move."
+   Put it as the first comment too where Metricool allows it (Instagram, Facebook).
+S5 SOUND TO REUSE: once a week post a 6-10 s "sound" video: Rook's "...Don't move." + the hum, title "Use this sound when
+   someone moves." so TikTok/IG make it a reusable original sound. (Owner can rename the sound in the app; Claude cannot.)
+S6 TREND JACK: the daily reference research also lists this week's top short formats/sounds/meme templates. At least one short
+   a week puts our characters into a live trend format within 48 h (the format only - never copy footage, music or lines).
+S7 SPREAD SCORE (review): per post spread = (shares + saves) / views, and comments / views. Rank moments and words by it.
+   The best word/moment of the week gets a follow-up (escalating series, same word). Log in ip_scorecard.md.
+
 ## LANTERNFOLD STUDIO (from 2026-12-07, owner approved) - every video of every IP
 All our IPs (Gloamrun, Ranta, MIRO, future ones) are "Lanternfold Studio" originals. Channels stay separate (each IP keeps its
 own audience); the studio is the endorsement layer, like Pixar under Disney.

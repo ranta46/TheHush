@@ -62,6 +62,17 @@ def main_v(fd, raw, meta):
     poster = os.path.join(out, f"{tag}_poster.jpg")
     run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(min(1.0, dur / 2)), "-i", final, "-frames:v", "1", "-q:v", "3", poster])
     info = dict(meta, duration=round(dur + lanternfold.IDENT, 1), video=os.path.basename(final), poster=os.path.basename(poster), vertical=True, size_mb=round(os.path.getsize(final) / 1e6, 1))
+    mo = meta.get("moment")   # SPREAD ENGINE (2026-12-10): {"t0":..,"t1":..,"word":".."} -> out/<tag>_moment.mp4 (clean picture + same sound)
+    if mo:
+        try:
+            import microclip
+            clean = os.path.join(tmp, "clean.mp4")
+            run(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-i", final, "-map", "0:v", "-map", "1:a", "-t", str(dur),
+                 "-vf", "scale=1080:1920:flags=lanczos", "-c:v", "libx264", "-crf", "18", "-c:a", "aac", clean])
+            mp = os.path.join(out, f"{tag}_moment.mp4"); microclip.make(clean, mo["t0"], mo["t1"], mo["word"], mp)
+            info["moment_video"] = os.path.basename(mp)
+        except Exception as e:
+            print("MOMENT CLIP FAILED (main short unaffected):", e)
     info.pop("lines", None); json.dump(info, open(os.path.join(out, f"{tag}_meta.json"), "w"), indent=1); print(json.dumps(info))
 def main():
     fd, raw = sys.argv[1], sys.argv[2]; meta = json.load(open(os.path.join(fd, "film.json")))

@@ -46,3 +46,6 @@ A short that gets views but no Love is a weak win; a short that grows Love on fe
 ## Revenue log (hand-written by the owner's word only)
 | Date | Source | Yen | Note |
 |---|---|---|---|
+
+## Spread (from 2026-12-10)
+Per post: spread = (shares + saves) / views; talk = comments / views. Weekly: top moment / word by spread -> follow-up short.
