@@ -1,0 +1,34 @@
+{"film_no": 42, "title": "Not Ours", "pattern": "P4 THE RULE (statement + count task) + THE LIT NIGHT EVERYONE ELSE GETS + THE HUSH'S ONE CREEPY MOVE ON THE BEAT + SIGNATURE EYE, LOOP", "loop": true,
+ "hook": "Every town is lit tonight. But not ours.",
+ "hook_corner": "top",
+ "ask": "Count the lights it leaves.",
+ "question": "Would you hide the last lamp, or run with it?",
+ "synopsis": "It is the winter light night in a snowy Gloamrun town: warm strings of lamps over the square, every window lit. Then the Hush looks down - tick - and lifts its finger to its mouth - tick. On every tick a string of lights goes out, then the windows, then the train's head lamp. Rook has one small lamp for the passengers. He hides it in the little iron coal box and shuts the lid. The Hush searches the dark square, finds nothing and walks out of town. The lid opens: one light left. Ours.",
+ "poster_t": 2.3,
+ "hush_reveal": "head-down tick (1.2 s), finger tick (1.8 s)",
+ "lines": [
+  [2.6, 4.8, "Every town's lit. We got a guest."],
+  [6.2, 8.1, "One small lamp. Just for you."],
+  [11.2, 12.8, "...It takes them. One by one."],
+  [15.1, 16.8, "Lid shut. Stay dark, little lamp."],
+  [23.5, 25.6, "One. Ours. Ride again tomorrow?"]
+ ],
+ "refs": [
+  {"ref": "Circle Bug Dance animation meme (24M / 326 videos) - USE NEXT 6", "technique": "THE HUSH'S ONE CREEPY MOVE: one fixed move locked to the beat",
+   "how_here": "Shot 1 reveal on two clock ticks 0.6 s apart: tick 1 (1.2 s) its head tips down ~15 degrees to look straight at us (face > 1/2 frame, low angle), tick 2 (1.8 s) the long finger lifts to its mouth, hold. Then the light strings go out one by one ON the same 0.6 s ticks (3.6-6.0 s), then the windows (6.6-9.0 s). Same 2-beat move again at the loop seam."},
+  {"ref": "The Cat and the Hatchet + 'everyone gets a sweater... but not me' trend - USE NEXT 7", "technique": "THE LIT NIGHT EVERYONE ELSE GETS",
+   "how_here": "Place = a snowy Gloamrun town on its winter light night (our own design: warm light strings, a festival mast, lit windows; no trees with stars, no Santa, no carols, no brands). Hook 'Every town is lit tonight. But not ours.'; Rook's first line jokes 'Every town's lit. We got a guest.'"},
+  {"ref": "Le Mal-Aime 2 / our Film 37 and 41 - THE SMALL THING HE PROTECTS (count payoff)", "technique": "Rook keeps something smaller than himself safe; the count task is paid off by it",
+   "how_here": "Rook carries one small brass lamp (prop). New move: he slips it into the little iron coal box and shuts the lid (9.6 s) instead of using his wings; the lid opens at 21.8 s and the lamp is alive. 'Count the lights it leaves.' -> 'One. Ours.'"},
+  {"ref": "Siren Head + eye trend - SOUND BEFORE SIGHT + SIGNATURE EYE", "technique": "the monster is heard first; macro of Rook's signal eye at the peak",
+   "how_here": "0-1 s its low hum under the festival lights before its eyes open (0.8 s). 16.9-18.6 s: signal-eye macro dims 1.0 -> 0.35."}
+ ],
+ "clever_move": "On the winter light night the Hush takes every light in town on the beat; Rook hides the passengers' last small lamp in the iron coal box and shuts the lid, the Hush finds no light and walks out of town, and the lamp is still there - one light left, ours.",
+ "love_beat": "Rook giving the passengers their one small lamp ('Just for you.'), then hiding it in the coal box and whispering to it 'Stay dark, little lamp.'; the lid opens - 'One. Ours.' - with a small 'yes!' wing pop, to camera.",
+ "egg": "LANTERNFOLD lantern on the snowy front step of the house at the left edge of the square (wide shot 3-6 s, small)",
+ "gate": {
+  "premise": "Every town is lit tonight but ours: the Hush takes the town's lights on the beat, and Rook hides one small lamp in a coal box so one light is left.",
+  "pattern": "P4 rule as a statement + count task, LIT NIGHT EVERYONE ELSE GETS, 2-beat creepy move on the ticks",
+  "frame0": "Its lit bone mask fills the top half of the phone, low angle over the little train; Rook bottom-left with a small lamp, festival bulbs beside it; its hum first, eyes open at 0.8 s; head-down tick 1.2 s, finger tick 1.8 s; hook 'Every town is lit tonight. But not ours.'",
+  "comment_moment": "Counting the lights it leaves (answer: one - Rook's lamp in the box) and the two-tick head-down / shh move."
+ }}

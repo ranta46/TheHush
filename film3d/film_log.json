@@ -1055,5 +1055,31 @@
   "poster": "gloamrun/films/gloamrun_film41_poster.jpg",
   "finished": "2026-12-09 15:45 JST (render done 13:53; raw 720x1280 660 frames pulled via Blender base64; post3d 28.5 s with Rook voice; ranta-videos 535ab71)",
   "video_commit": "535ab71b931c6a755053e4f87198fd5e3c218920"
+ },
+ {
+  "film_no": 42,
+  "folder": "films/film37",
+  "title": "Not Ours",
+  "date_made": "2026-12-10",
+  "frames": 660,
+  "status": "rendering",
+  "pattern": "P4 THE RULE (statement + count task) + THE LIT NIGHT EVERYONE ELSE GETS + THE HUSH'S ONE CREEPY MOVE ON THE BEAT + SIGNATURE EYE, LOOP",
+  "clever_move": "On the winter light night the Hush takes every light in town on the beat; Rook hides the passengers' last small lamp in the iron coal box and shuts the lid, the Hush finds no light and walks out of town, and the lamp is still there - one light left, ours.",
+  "places": [
+   "a snowy Gloamrun town square on its winter light night (light strings, festival mast, lit windows)"
+  ],
+  "hook": "Every town is lit tonight. But not ours.",
+  "ask": "Count the lights it leaves.",
+  "hush_reveal": "head-down tick (1.2 s), finger tick (1.8 s)",
+  "refs": [
+   "USE NEXT 6 THE HUSH'S ONE CREEPY MOVE (Circle Bug Dance)",
+   "USE NEXT 7 THE LIT NIGHT EVERYONE ELSE GETS (Cat and the Hatchet + sweater trend)",
+   "small thing he protects -> coal box (new twist)",
+   "sound before sight + signature eye"
+  ],
+  "egg": "LANTERNFOLD lantern on the snowy front step of the house at the left edge of the square (wide shot 3-6 s, small)",
+  "render_started": "2026-12-10 10:57 JST 720x1280 vertical (~14.8 s/frame + rest, ~18 s/frame incl. rest, done ~14:15-14:30 JST)",
+  "vertical": true,
+  "encode_note": "VERTICAL: blender_encode.py sets 1280x720 - set ENC scene to 720x1280 before rendering raw.mp4. If folder staging is refused, pull raw.mp4 via Blender base64."
  }
 ]
