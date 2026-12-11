@@ -75,3 +75,5 @@ Hits (>= 5,000): none yet. Lead: Film 30 Two Green Lights IG 1,565 views / reach
 | 2026-12-08 10:43 | vcut 04 The Echo Canyon | UN1 rule as command ('Don't whistle.') + UN4 lovable (echo decoy) + UN3 scale | pending |
 | 2026-12-10 19:03 | Film 41 Not One Flame (PC) | UN1 rule as question ('Lights out? Not one flame.') + UN4 small thing he protects + UN5 warning you missed + FIND ask; S4 ritual 'Type FLAME' | pending |
 | 2026-12-11 10:43 | ALT CUT Film 30 Two Green Lights (first alt cut) | UN1 statement + COUNT ask + UN5 warning (signal = Hush) ; ritual 'Type the number' | pending |
+| 2026-12-11 19:03 | Film 42 Not Ours (PC) | UN1 statement 'But not ours.' + LIVE COUNT ask + LIT NIGHT EVERYONE ELSE GETS + HUSH'S ONE CREEPY MOVE; ritual 'Type the number' | pending |
+| 2026-12-12 10:43 | ALTCUT15 Film 37 Not One Tick (first 15 s cut) | 15 s CUT (hook->peak->payoff->loop) + UN1 statement + LIVE COUNT + signature eye | pending |

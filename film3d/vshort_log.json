@@ -1508,6 +1508,114 @@
    "hook_b": "It's too close to outrun. So we hide.",
    "media_sha": "7bff40d7901313944626c652987df4c1e8c2a42e",
    "note": "old footage; use only if no PC film / alt cut is available"
+  },
+  {
+   "film_no": 42,
+   "date": "2026-12-11 19:03 JST",
+   "source": "PC vertical film (film_log stock)",
+   "video": "gloamrun/films/gloamrun_film42_9x16.mp4",
+   "cover": "gloamrun/shorts/gloamrun_film42_cover.jpg",
+   "length_s": 28.5,
+   "hook": "Every town is lit tonight. But not ours.",
+   "hook_b": null,
+   "ask": "Count the lights it leaves.",
+   "question": "Would you hide the lamp in the box, or blow it out?",
+   "ritual": "Type the number of lights you counted.",
+   "pattern": "P4 THE RULE statement + live COUNT ask + LIT NIGHT EVERYONE ELSE GETS + HUSH'S ONE CREEPY MOVE + signature eye, voice, loop",
+   "refs": [
+    {
+     "ref": "Circle Bug Dance",
+     "technique": "USE NEXT 6 THE HUSH'S ONE CREEPY MOVE",
+     "how_here": "head-down tick / finger tick as it takes the lights"
+    },
+    {
+     "ref": "Cat and the Hatchet + sweater trend",
+     "technique": "USE NEXT 7 THE LIT NIGHT EVERYONE ELSE GETS",
+     "how_here": "town's winter light night; 'But not ours.'"
+    },
+    {
+     "ref": "Ignore It / Remain Calm",
+     "technique": "UN1 RULE + LIVE COUNT",
+     "how_here": "statement hook + 'Count the lights it leaves.' (live count from 0 s)"
+    }
+   ],
+   "media_sha": "75c8bf2526d9b31519647c3c285d993d086da0d8",
+   "metricool_ids": {
+    "youtube": 463646005,
+    "tiktok": 463646055,
+    "instagram": 463646072,
+    "facebook": 463646097,
+    "threads": 463646113,
+    "bluesky": 463646138,
+    "pinterest": 463646159
+   },
+   "trial_reel": "skipped (IG rejects trial reels: follower requirement)"
+  },
+  {
+   "film_no": 37,
+   "kind": "altcut15",
+   "date": "2026-12-12 10:43 JST",
+   "source": "15 s ALT CUT of PC vertical Film 37 Not One Tick (IG 671 / 16.3 s / skip 26.4 %, TT 285 / 13, YT 1,069)",
+   "video": "gloamrun/shorts/gloamrun_altcut15_film37.mp4",
+   "cover": "gloamrun/shorts/gloamrun_altcut15_film37_cover.jpg",
+   "cut": "film3d/films/film32/altcut15.json",
+   "segs": [
+    [
+     12.6,
+     15.0
+    ],
+    [
+     10.0,
+     12.0
+    ],
+    [
+     15.0,
+     21.5
+    ],
+    [
+     22.0,
+     24.0
+    ],
+    [
+     27.0,
+     28.0
+    ]
+   ],
+   "length_s": 14.9,
+   "how": "frame 0 = the Hush's face over the loco -> 'Uh oh. My key ticks!' -> Rook holds the key + eye macro (silent peak) -> 'It's going. Breathe.' -> loop back to its face; 400 px opaque band, hook 0-3.2 s then gold ask; safe_brand",
+   "hook": "One tick and it finds us.",
+   "hook_b": null,
+   "ask": "Count the ticks.",
+   "question": "Would you hold your breath, or hold the key?",
+   "ritual": "Type the number of ticks you counted.",
+   "refs": [
+    {
+     "ref": "14 s Shorts data (research 12-11)",
+     "technique": "USE NEXT 7 15 s CUT (hook -> peak -> payoff -> loop)",
+     "how_here": "28 s film cut to 14.9 s, ends on the face that opens it"
+    },
+    {
+     "ref": "Ignore It / Remain Calm",
+     "technique": "UN1 RULE AS ROOK'S PROBLEM + LIVE COUNT",
+     "how_here": "'One tick and it finds us.' + 'Count the ticks.'"
+    },
+    {
+     "ref": "eye trend",
+     "technique": "SIGNATURE EYE CLOSE-UP",
+     "how_here": "silent eye macro as the peak (8-10.5 s)"
+    }
+   ],
+   "media_sha": "a902d23f7b0cbde2b62ae7858a6ce117c25cfe67",
+   "metricool_ids": {
+    "youtube": 463648652,
+    "tiktok": 463648672,
+    "instagram": 463648692,
+    "facebook": 463648713,
+    "threads": 463648741,
+    "bluesky": 463648759,
+    "pinterest": 463648782
+   },
+   "trial_reel": "skipped (IG follower requirement)"
   }
  ],
  "weekly": [

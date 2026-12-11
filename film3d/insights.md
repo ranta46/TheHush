@@ -9,6 +9,16 @@
 
 # Gloamrun 3D films: insights (newest first)
 
+## 2026-12-11 18:45 JST (posting run)
+| | YT subs | TT | IG | total | Love |
+|---|---|---|---|---|---|
+| 12-11 | 65 | 46 | 1 | 112 (+1) | ~18 (=) |
+- Film 41 Not One Flame (past-tense FIND ask) is the weakest PC film yet: TT 40 / 4 likes, IG 87 / 7.7 s / skip 49.3 % @~1 d. vcut 21 plain statement hook did TT 269 / IG 117 (skip 36.8 %) - plain statement beats 'Spot the first ...'. Confirms the 12-11 research rule: ask = live count.
+- YT rows to 12-09: Film 39 825, vcut 04 782, vcut 09 381. Alt cut Film 30 (12-11 10:43): no rows yet, judge at 48 h.
+- Tonight 19:03: Film 42 Not Ours (PC, statement hook + live count). Tomorrow 10:43: first 15 s cut (ALTCUT15 Film 37, 14.9 s, hook 'One tick and it finds us.' + 'Count the ticks.').
+- One lever: length (15 s vs 25-28 s alt cuts) on the morning slot; judge vs alt cut Film 30 at 48 h (IG 3 s skip, avg watch as %, YT views).
+- PC film task is suspended (device_absent) and this run could not re-enable it (scheduled runs may not change tasks). Stock after tonight: 0 vertical films. Ride page/open 22 (flat since 12-04).
+
 ## 2026-12-10 19:00 JST (posting run)
 | | YT subs | TT | IG | total | Love |
 |---|---|---|---|---|---|

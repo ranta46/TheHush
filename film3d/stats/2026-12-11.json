@@ -1,0 +1,137 @@
+{
+ "date": "2026-12-11",
+ "read_at": "18:40 JST",
+ "followers": {
+  "youtube": 65,
+  "tiktok": 46,
+  "instagram": 1,
+  "total": 112,
+  "note": "+1 vs 12-10 (YT 64->65)"
+ },
+ "youtube_shorts_views": {
+  "film37_1206": 1069,
+  "film38_1207": 1029,
+  "vcut25_1207": 489,
+  "vcut04_1208": 782,
+  "film39_1208": 825,
+  "vcut09_1209": 381,
+  "film36_1205": 1030,
+  "vcut20_1205": 154,
+  "vcut22_1206": 288,
+  "weekly_long": 41,
+  "_note": "YT rows end 12-09 01:43; Film 39 (Don't hook) still 825; old-footage cuts 154-782"
+ },
+ "youtube_channel": {
+  "YTEV02_views_12-07": 1675,
+  "note": "YTEV rows end 12-07"
+ },
+ "tiktok": {
+  "_cols": "views, likes",
+  "film41_1210": [
+   40,
+   4
+  ],
+  "vcut21_1210": [
+   269,
+   9
+  ],
+  "film40_1209": [
+   285,
+   15
+  ],
+  "vcut09_1209": [
+   226,
+   5
+  ],
+  "film39_1208": [
+   245,
+   5
+  ],
+  "vcut04_1208": [
+   214,
+   5
+  ],
+  "film38_1207": [
+   185,
+   5
+  ],
+  "vcut25_1207": [
+   196,
+   9
+  ],
+  "film37_1206": [
+   285,
+   13
+  ]
+ },
+ "ig_reels": {
+  "_cols": "views, avg watch s, likes, shares, saves, comments, 3s skip %",
+  "film41_1210": [
+   87,
+   7.7,
+   0,
+   0,
+   0,
+   1,
+   49.3
+  ],
+  "vcut21_1210": [
+   117,
+   6.4,
+   1,
+   0,
+   0,
+   1,
+   36.8
+  ],
+  "film40_1209": [
+   115,
+   9.4,
+   0,
+   0,
+   0,
+   1,
+   37.5
+  ],
+  "vcut09_1209": [
+   132,
+   8.6,
+   1,
+   0,
+   0,
+   1,
+   45.8
+  ],
+  "film39_1208": [
+   134,
+   9.5,
+   1,
+   0,
+   0,
+   1,
+   42.7
+  ],
+  "vcut04_1208": [
+   122,
+   7.4,
+   0,
+   0,
+   0,
+   1,
+   35.9
+  ],
+  "altcut30_1211": "no row yet"
+ },
+ "ride": {
+  "page/open": 22,
+  "ride/again": 2,
+  "file": "vr_2026-12-10.json"
+ },
+ "pillars": {
+  "reach_followers": 112,
+  "views_7d_known": "YT ~6,100 (to 12-09) / TT ~2,650 / IG ~1,000",
+  "revenue_yen": 0,
+  "ypp": "65/1000",
+  "love": "~18 (=, IG comments are our own first comments only)"
+ }
+}

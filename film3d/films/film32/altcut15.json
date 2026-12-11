@@ -1,0 +1,34 @@
+{
+ "source": "gloamrun/films/gloamrun_film37_9x16.mp4",
+ "segs": [
+  [
+   12.6,
+   15.0
+  ],
+  [
+   10.0,
+   12.0
+  ],
+  [
+   15.0,
+   21.5
+  ],
+  [
+   22.0,
+   24.0
+  ],
+  [
+   27.0,
+   28.0
+  ]
+ ],
+ "hook": [
+  "One tick and",
+  "it finds us."
+ ],
+ "ask": "Count the ticks.",
+ "band_px": 400,
+ "hook_until_s": 3.2,
+ "brand": "lanternfold.safe_brand",
+ "kind": "altcut15"
+}

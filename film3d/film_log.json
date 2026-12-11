@@ -1063,7 +1063,7 @@
   "title": "Not Ours",
   "date_made": "2026-12-10",
   "frames": 660,
-  "status": "stock",
+  "status": "posted",
   "pattern": "P4 THE RULE (statement + count task) + THE LIT NIGHT EVERYONE ELSE GETS + THE HUSH'S ONE CREEPY MOVE ON THE BEAT + SIGNATURE EYE, LOOP",
   "clever_move": "On the winter light night the Hush takes every light in town on the beat; Rook hides the passengers' last small lamp in the iron coal box and shuts the lid, the Hush finds no light and walks out of town, and the lamp is still there - one light left, ours.",
   "places": [
@@ -1085,6 +1085,7 @@
   "video": "gloamrun/films/gloamrun_film42_9x16.mp4",
   "poster": "gloamrun/films/gloamrun_film42_poster.jpg",
   "finished": "2026-12-10 15:45 JST (render done 14:27; raw 720x1280 660 frames pulled via Blender base64, md5 ok; post3d 28.5 s with Rook voice; ranta-videos a5690db)",
-  "duration": 28.5
+  "duration": 28.5,
+  "posted": "2026-12-11 19:03 JST"
  }
 ]
