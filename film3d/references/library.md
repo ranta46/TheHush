@@ -4,47 +4,52 @@ Rule of law: copy IDEAS, STRUCTURE, TECHNIQUE, PACING. Never copy characters, de
 sound files, dialogue lines or a scene shot-for-shot. Our characters stay Rook and the Hush (CANON.md, approved models).
 
 ## USE NEXT (top techniques, ranked by evidence x fit x our results; the daily research run re-ranks this list)
-Re-ranked 2026-12-10 - OWN DATA (Metricool IG reels, read 12-10 09:50 JST):
-  Film 40 Not One Note (PC, "Don't hum." + BRAVE HUM first test) IG 114 @~15h / 9.5 s / skip 37.9 % / 0 likes = weak start (but the hook
-  was the 5th "Don't" command, so not a clean hum test). Film 39 (LOOK EXCHANGE + "Don't" hook) settled at IG 134 @~39h / 9.5 s / skip 42.7 % /
-  1 like = MISS. vcut 09 Sleeping City (rule as a command "Lights off. Let it eat.") IG 132 @~23h / 8.6 s / skip 45.8 % = worst skip of the week.
-  Film 37 (rule as Rook's problem + count task) is still the only refs short with likes (9). Nothing posted since 12-07 has beaten 142.
-  READ: commands aimed at the viewer keep losing; what works is a STATE the viewer can feel ("Lights out? Not one sound.") + a small thing to track.
-Changes 12-10: NEW 6 THE HUSH'S ONE CREEPY MOVE ON THE BEAT (Circle Bug Dance animation meme, 24M / 326 videos, fresh); NEW 7 THE LIT NIGHT
-EVERYONE ELSE GETS (holiday twin: The Cat and the Hatchet 1.6M in 4 days + "everyone gets a sweater... but not me" 38M / 240 videos, fresh);
-RULE 1 gets the "Everyone ... But not us." wording option; BRAVE HUM 6 -> 8 (1 provisional miss, confounded); LOOK EXCHANGE 7 -> bench (Film 39
-miss, Drill 'Em Down slowing -12 %); COUNTDOWN 8 -> bench.
-Previous (12-09): "Don't" wording dropped, MOTIF + SCALE -> bench, new SMALL THING HE PROTECTS, new WARNING YOU MISSED. (12-08): EYE+MOTIF -> 3,
-new BRAVE HUM. (12-07): new LOOK EXCHANGE. (12-06): RULE -> 1.
-1. ONE DEADLY RULE, AS ROOK'S OWN PROBLEM + A TASK (Remain Calm ~12M/month; Ignore It 12M+ -> feature; OUR Film 37 IG 671 / skip 26.4 % /
-   9 likes, Film 30 IG 1,668) - hook = the canon rule in 4-7 words as a STATEMENT or QUESTION ("Lights out? Not one sound.") + a count/find
-   task on something small of Rook's. NOT a command to the viewer ("Don't...", "Lights off...": 5 misses 12-07..10). New wording option
-   (sweater trend, 38M): "Every town is lit tonight. But not ours." = an exclusion line, the viewer feels for Rook before anything happens.
+Re-ranked 2026-12-11 - OWN DATA (Metricool IG reels, read 12-11 ~10:00 JST):
+  Film 41 Not One Flame (PC; hook "Lights out? Not one flame." = same STATEMENT/QUESTION shape as Film 37, + SMALL THING HE PROTECTS + WARNING
+  YOU MISSED, ask "Spot the first warning.") IG 87 @~15h / 7.7 s / skip 49.3 % (worst skip ever) / 0 likes / 1 comment. vcut 21 Zigzag (statement hook
+  + WARNING) IG 117 @~32h / 6.4 s / skip 36.8 % / 1 like. Film 40 settled 115 / 9.4 s / 37.5 %. Nothing since Film 37 (671) has passed 142.
+  READ: Film 41 had Film 37's hook shape AND its frame 0 (lit mask over the train), so the wording is not the whole story. The clear difference is the
+  ASK: Film 37/30 asked for a count you can do RIGHT NOW from second 1 (ticks you hear, lights you see); Film 41 asked you to have spotted something
+  that already happened at 0.45 s (a past-tense find) - you have already failed it, so you swipe (estimate, 1 film; judge Film 42 "Count the lights
+  it leaves." tonight). Also: IG gives every short ~110-140 views of test pool; only a low 3 s skip (< 30 %) unlocks more (Film 37 26.4 %, Film 30 28 %).
+Changes 12-11: NEW 4 MONSTER-MOVIE BREACH OPENING (Levi's "Let's Get Fuzzy" claymation yeti, 6.19M YT in a month, +3.5M in one week); NEW 7 THE
+15-SECOND CUT (Grandma Dong 1.18M subs in 25 days on 14 s Shorts averaging 71K; our viewers watch 6-11 s of 26-29 s); NEW 8 ROOK'S "HMPH" (Tsundere
+Natsuki dance 41.4M / 285 videos, top 10.8M, fresh); RULE 1 sharpened (count task must be live from second 1); SMALL THING HE PROTECTS -> folded into 1
+(the thing Rook protects IS the count object, as in Film 37's key) and benched as a separate technique (Film 41 miss x1 provisional); WARNING YOU
+MISSED -> bench (vcut 21 + Film 41 = 2 weak); BRAVE HUM -> bench (out of top 8; the one clean try is still owed, low priority).
+Previous (12-10): new HUSH'S ONE CREEPY MOVE, new LIT NIGHT, LOOK EXCHANGE + COUNTDOWN -> bench. (12-09): "Don't" wording dropped, new SMALL THING,
+new WARNING. (12-08): EYE+MOTIF -> 3, new BRAVE HUM. (12-07): new LOOK EXCHANGE. (12-06): RULE -> 1.
+1. ONE DEADLY RULE AS ROOK'S OWN PROBLEM + A LIVE COUNT TASK (Remain Calm ~12M/month; Ignore It 12M+ -> feature; OUR Film 37 IG 671 / skip 26.4 % /
+   9 likes, Film 30 IG 1,668; Film 41 with a past-tense FIND ask = 87 / skip 49.3 %) - hook = the canon rule in 4-7 words as a STATEMENT or QUESTION;
+   ask = a COUNT the viewer can start at 0 s and keep doing (ticks heard, lights going out, its steps) on something small of Rook's that he must protect
+   (Film 37: his own ticking key). Pay the count off at the loop. Never a command to the viewer ("Don't...": 5 misses), never "spot what you missed".
+   Wording option (sweater trend, 38M): "Every town is lit tonight. But not ours." (Film 42 tonight tests it).
 2. SOUND BEFORE SIGHT (Siren Head; in the Film 37 win) - the Hush is HEARD first (its own low hum + a silence drop), seen 1-2 s later.
-3. SIGNATURE EYE (eye trend 32.8M, now archived; in the Film 37 win) - macro of Rook's red signal-lamp eye at the peak (lamp 1.0 -> 0.35,
-   the Hush reflected in the glass).
-4. SCARY THING MADE LOVABLE BY A SMALL BRAVE ACT (Lucas the Spider; Le Mal-Aime 1+2: 5.5M YT + ~4M TT; our Film 37 key-hold = 9 likes) -
-   one warm beat per short, done by Rook's BODY on something SMALLER than him that he protects (key, tiny flame, a passenger's ticket).
-   First full test = Film 41 Not One Flame (stock). Never a caption.
-5. THE WARNING YOU MISSED + FIND ASK ("They're Gonna Kill Everyone Warning Us" 53.9M / 224 videos) - a small first sign of the Hush in the
-   picture at 0-1 s, nobody reacts, it pays off later; ask "Spot the first warning." Tests: vcut 21 (12-10 10:43), Film 41.
-6. THE HUSH'S ONE CREEPY MOVE ON THE BEAT (Circle Bug Dance animation meme, 24M / 326 videos, 214 creators in 7 days, fresh) - the Hush's
-   reveal is ALWAYS the same slow 2-beat move timed to two clock ticks: (tick 1) its head tips DOWN to look at the train/camera, (tick 2) the
-   long finger rises to its mouth (shh). Same timing, same angle every short = a creepy signature people can recognise and redraw.
-7. THE LIT NIGHT EVERYONE ELSE GETS - HOLIDAY TWIN (The Cat and the Hatchet: 1.6M in 4 days by riding the week a family film opened; Le
-   Mal-Aime 2 holiday release; December "everyone gets a sweater" 38M) - in December, set the short on the one night every town hangs extra
-   lights (an in-world winter light festival, our own design, no Christmas brands/characters/songs). Lights = exactly what the Hush eats, so
-   the season itself is the threat; the warm beat keeps one small light alive.
-8. ROOK'S BRAVE HUM (My Moon My Meow cat trend, fading) - Rook hums D-F-A softly; the Hush swallows the A. Film 40 IG 114 @15h / 0 likes,
-   but its hook was a "Don't" command -> one more clean try before benching (only inside a film whose hook follows UN1).
-Bench (proven elsewhere, lower fit or not yet scheduled): LOOK EXCHANGE (Drill 'Em Down 13.9M / 259 videos, slowing -12 %; Film 39 IG 134 @39h
-/ skip 42.7 % = miss x1 - keep only as a 1.5 s beat inside the peak, never the selling point); YOU-ARE-THERE NUMBERED PARTS THAT COUNT DOWN (zombie
-survival stories, Skibidi Toilet, Polar Bear 2026 - Film 36 countdown ask was average); ROOK'S MOTIF (two key ticks + cap tap on D-F-A; Le Poisson Steve) - no lift in Film 38
-(141) / Film 39 (132): keep it only as a cheap loop-seam sound, not as a selling point; SCALE AGAINST SOMETHING SMALL (Siren Head) - inside the
-short only, never the opener (vcut 22 / vcut 25 / Film 29 weak); ONE QUOTABLE LINE + CLIP-ABLE LAST SHOT (Digital Circus; vcut 22 weak),
-STORY CONTINUES ON THE PROFILE (Kensyouen_Y Blender girl), REACTION-READY POSE (Wizard Cat Typing 127.9M / 566 videos), NEAR-MISS ANGLE (Leeds
-ride clip 114.7M), RIDE-REAL CASCADE (Universal Studio Tour clip), LORE IN FRAGMENTS (Backrooms, Siren Head), EASY TO DRAW (Siren Head, Digital
-Circus), 15-20 s SLICE GAGS (Chikn Nuggit).
+3. SIGNATURE EYE (eye trend 32.8M, archived; in the Film 37 win) - macro of Rook's red signal-lamp eye at the peak (lamp 1.0 -> 0.35, the Hush
+   reflected in the glass).
+4. MONSTER-MOVIE BREACH OPENING (Levi's "Let's Get Fuzzy", Blinkink stop-motion, launched 2026-11-02: 6,188,825 YT views to 12-04, +3,525,506 in one week,
+   #4 of 39 tracked Christmas ads, paid+organic) - open with horror-film grammar everyone already knows: a WARM SAFE ROOM (people inside), the windows
+   RATTLE, something huge is outside the glass. The scare is readable in 1 s with no words; the comedy/warmth comes after. Ours: inside the lit
+   passenger car, the Hush's lit mask fills a window from outside, each of its footsteps rattles the glass (canon: only its footsteps make sound;
+   it NEVER breaks in, never touches anyone). The count task = its steps. The warm turn is Rook's, the Hush never turns cute (canon: no motive).
+5. THE LIT NIGHT EVERYONE ELSE GETS - HOLIDAY TWIN (The Cat and the Hatchet 1.6M in 4 days; sweater trend 38.6M; Levi's/Disney/Aldi December ads
+   = the season wants a creature + warmth) - December shorts set on the winter light night (our own design, no Christmas brands/characters/songs).
+   Lights = what the Hush eats. Test = Film 42 Not Ours (tonight 19:03).
+6. THE HUSH'S ONE CREEPY MOVE ON THE BEAT (Circle Bug Dance 24M / 326 videos, fresh) - the reveal is ALWAYS the same 2 beats on two clock ticks:
+   head tips DOWN to look at the train/camera, then the finger rises to its mouth. Test = Film 42 tonight; keep it in every PC film until judged.
+7. THE 15-SECOND CUT (Grandma Dong: +1.18M subs in 25 days, 145 uploads, Shorts average 71,000 views at 14 s - creatordb 2026-09-04; Chikn Nuggit 15-20 s;
+   our IG avg watch is 6.4-10.9 s of 26-29 s = viewers leave before the payoff) - from a finished PC film, cut a 14-16 s version: hook shot (0-2 s) ->
+   the peak (silence + eye) -> the payoff -> loop. Same voice, same count task, smaller count (3 not 7). Posting-run test on one alt-cut slot.
+8. ROOK'S "HMPH" (Tsundere Natsuki dance, TikTok, first seen 2026-10-20: 41.4M views / 285 videos, top 10.8M, "Fresh" 12-10) - a tiny proud pout:
+   arms crossed, turn away, one kick. A small character with fake bravado is instantly lovable and funny. Ours: right after the escape, Rook crosses
+   both wings over his chest, beak up, turns his head away from the leaving Hush, one foot kick, voiced "Hmph. Too slow." (then the shaky truth in a
+   whisper: "...Was it too slow?"). Fits CANON (jokes when scared, brave, fast mouth). Never the trend's audio.
+Bench (proven elsewhere, lower fit or our misses): SMALL THING HE PROTECTS as its own beat (Le Mal-Aime; Film 41 87 / skip 49 % - now only as the count
+object inside 1); THE WARNING YOU MISSED (53.9M trend; vcut 21 117 + Film 41 87 = weak, and a past-tense ask); ROOK'S BRAVE HUM (cat trend, fading; Film 40
+115, one clean try owed); LOOK EXCHANGE (Drill 'Em Down; Film 39 miss); COUNTDOWN parts; ROOK'S MOTIF (Film 38/39 no lift - loop-seam sound only); SCALE
+(inside only, never the opener); ONE QUOTABLE LINE + CLIP-ABLE LAST SHOT; STORY CONTINUES ON THE PROFILE; REACTION-READY POSE; NEAR-MISS ANGLE (Leeds 114.7M);
+RIDE-REAL CASCADE; LORE IN FRAGMENTS; EASY TO DRAW; 15-20 s SLICE GAGS (now promoted as 7 for cuts); PROOF OF WORK (Levi's making-of: show the hand-made
+Blender work once a week to answer "is this AI?" - posting-run option, not a film technique).
 Dropped 2026-12-06: FOUND-FOOTAGE REALISM (clashes with our rule "frame 0 = the Hush's LIT face"; dark shaky frames were our worst openers).
 
 ## Entries (evidence first)
@@ -273,6 +278,45 @@ Gloamrun use: USE NEXT 1 wording option + 7. Hook as Rook's problem: "Every town
 then a task on screen ("Count the lights it leaves."). Rook says it with a small joke in his voice (CANON: jokes when scared).
 Do not copy: the audio/"huss" sounds, the sweater or December 3rd line, lip-sync format, any creator's clip.
 
+### Levi's "Let's Get Fuzzy" / "A Frighteningly Fuzzy Holiday" (Blinkink stop-motion, launched 2026-11-02) - a monster movie that turns warm
+Evidence: Navigate Video Christmas-ads leaderboard (data to 2026-12-04, paid + organic): 6,188,825 YouTube views, +3,525,506 since the previous weekly
+update = the fastest climber in the top 5, #4 of 39 ads (only Argos 29.7M / Boots 19.0M / Sports Direct 8.5M above it, all live action). Made by Blinkink
+(directors Stevie Gee and Essy May per ContentGrip), six people, 2,000+ hours in 6.5 weeks, 400 miniature trees, three cabins at different scales, "four hours
+of filming for each second of animation" (Adweek 11-02); refs The Evil Dead and Gremlins; 14 scripts explored (ContentGrip 11-03, branded-content site).
+What it does: friends in a cosy cabin; the windows rattle, a towering yeti ("Gus") growls through the glass, bangs on the door, breaks in baring its teeth
+- "It looks like the beginning of a monster movie" (ContentGrip). Someone throws it a red sweater and it instantly chills out and joins the party. The
+opening borrows horror grammar the whole audience already knows (safe room + rattling window + huge thing outside) so it reads in a second with no
+words; the turn to warmth is one small object. Released right after Halloween = "a fun segue" (Creative Bloq 11-04). Handmade craft is itself the
+selling point against AI-made ads ("proof of work": a making-of video ran with it). (Analysis from articles; we could not watch the film.)
+Gloamrun use: USE NEXT 4 MONSTER-MOVIE BREACH OPENING. Frame 0 inside the warm lit passenger car; the Hush's lit mask fills a window from outside; each of
+its footsteps rattles the glass and the hanging lamps (its footsteps are the only sound it makes - CANON); ask "Count its steps." The warm/comic turn
+is done by ROOK (he puts the car's lamps out one by one to hide the passengers, then "Hmph. Too slow."). The Hush never breaks in, never touches anyone,
+never turns friendly (CANON: no motive). Bench: PROOF OF WORK (a short Blender making-of once a week).
+Do not copy: the yeti / Gus, the cabin and friends, the sweater gag, the wall-break, claymation look, any shot, music, Levi's anything.
+
+### Tsundere Natsuki Dance (TikTok, first seen 2026-10-20) - a proud little "hmph" that people put on any character, FRESH
+Evidence: Virlo (updated 2026-12-10): 41.4M views / 285 TikTok videos from 245 creators, top 10.8M (@nataliireynoldss), 2.8M (@the.wahab.familyy), 683K
+(@brodyjboling); "7.5x last week"; 30 creators in the last 7 days (daily counts on the page add up to 21 - not reconciled); sound "Original sound -
+chizuru308". Format: cross your arms in a "hmph" pose, turn away, kick a leg out to a high rhythmic audio; versions are real people, Roblox avatars or
+animation. Also on Virlo 12-10: the sweater line trend grew to 38.6M (top 4.9M).
+What it does: a fake-tough pout (arms crossed, nose up, turn away) is the oldest "cute because he pretends not to care" beat; it is a POSE, so anyone
+can put their own character in it -> spreads as a character format. (Analysis from the description; we could not watch the clips.)
+Gloamrun use: USE NEXT 8 ROOK'S "HMPH" - a 1 s comic pride beat right after the escape (wings crossed, beak up, head turned away from the leaving Hush,
+one foot kick, "Hmph. Too slow.") then the honest whisper "...Was it too slow?" (Rook never lies - CANON). Also the week's S6 TREND JACK candidate
+(format only, our own clock-tick rhythm, never the trend's audio).
+Do not copy: the audio, the "Natsuki" character or name, the exact dance, any creator's clip.
+
+### Grandma Dong + the 2026 fastest-growing channels (creatordb, 2026-09-04; vidIQ fastest-growing list updated 2026-12-10) - length and cadence data
+Evidence: creatordb analysed 417 fast-growing 500K+ channels (data to 2026-09-03): Grandma Dong gained 1.18M subscribers in 25 days on 145 uploads; her
+Shorts average 71,000 views at 14 seconds (long-form median 840). Median subs gained per upload: under 8 uploads/month ~98,800, 8-29 ~16,100, 30-59 ~6,100,
+60+ ~1,900 ("Volume buys growth. It cannot buy attention."). vidIQ 30-day list (12-10): animated/kids channels among the top 100 (Pokemon Kids TV +1.8M,
+Ninja Skunks vs. Oniball +1M) - no format data. Live action - kept for the LENGTH technique only. Older than 30 days, new to this library.
+What it does: a 14 s short is watched to the end and looped, so the platform keeps testing it on new viewers; the channel grows on quality per upload,
+not raw volume. Our numbers say the same thing from the other side: IG viewers stay 6.4-10.9 s on our 26-29 s shorts and never reach the payoff.
+Gloamrun use: USE NEXT 7 THE 15-SECOND CUT - a 14-16 s alt cut of a finished PC film (hook -> peak -> payoff -> loop), count task shrunk to fit.
+Keep 2 posts a day (quality per upload beats volume).
+Do not copy: anything of the creator (people, format, footage).
+
 ## Weekly technique report (every Sunday)
 ### 2026-12-06 (week 1 of the library)
 | Technique | Our shorts with refs | 48 h best | 7 d | Follows / shares | Verdict |
@@ -294,6 +338,15 @@ The gate fails (fix before render) if: no sound-before-sight or scale reference 
 expression instead of a technique.
 
 ## Research log (daily research run appends here, newest first)
+- 2026-12-11: OWN DATA: Film 41 Not One Flame (Film 37's hook shape + SMALL THING + WARNING, past-tense ask "Spot the first warning.") IG 87 @15h / 7.7 s /
+  skip 49.3 % (worst ever); vcut 21 (statement + WARNING) IG 117 / skip 36.8 %. Read: the ask must be a count you can do live from 0 s (Film 30/37), not a
+  find of something already missed (estimate, judge Film 42). Added Levi's "Let's Get Fuzzy" claymation yeti (6.19M YT to 12-04, +3.5M in a week, #4 of 39
+  Christmas ads), Tsundere Natsuki dance (41.4M / 285 videos, top 10.8M, fresh), Grandma Dong / creatordb (1.18M subs in 25 days on 14 s Shorts averaging
+  71K). Angle today: December creature ads, pose-format character memes, length data. Re-ranked: new 4 MONSTER-MOVIE BREACH, new 7 15-SECOND CUT, new 8 ROOK'S
+  HMPH; RULE 1 sharpened (live count); SMALL THING + WARNING + BRAVE HUM -> bench. Checked, not added: Disney UK "The Invisible Horse" (2.52M, format not
+  stated), Aldi Kevin the Carrot 11th year (1.94M), Barbour x Wallace & Gromit (1.89M) - protected characters / not enough detail; Wimpy Kid Christmas dance
+  clip meme (page not readable); anijam "YouTube Shorts trends Dec 2026" (marketing blog, unsourced numbers); VR / ride angle: no new viral ride clip with
+  numbers (Leeds 114.7M already in the library).
 - 2026-12-10: OWN DATA: Film 40 (BRAVE HUM + 5th "Don't" hook) IG 114 @15h / skip 37.9 % / 0 likes; Film 39 (LOOK EXCHANGE) settled IG 134 @39h
   / skip 42.7 % = miss; vcut 09 (command "Lights off. Let it eat.") IG 132 / skip 45.8 %. Added Circle Bug Dance animation meme (24M / 326 videos,
   fresh, one creepy rhythmic move), The Cat and the Hatchet (1.6M in 4 days, dark twin released in the week of a family film; live action),
