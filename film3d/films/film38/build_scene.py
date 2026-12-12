@@ -337,13 +337,13 @@ interp(WR, "BEZIER"); interp(WL_, "BEZIER")
 FT = O["R_Foot1"]; FT0 = FT.rotation_euler[0]                                        # one small foot kick on "Hmph"
 for t, a in ((0, 0), (15.6, 0), (15.72, -35), (15.9, 0), (27.6, 0)): key(FT, "rotation_euler", F(t), FT0 + math.radians(a), 0)
 # body yaw: 180 = faces the window; 0 = faces us (camera side); 150 = hmph (turned away, side-on to us)
-for t, rz_ in ((0, 180), (12.95, 180), (13.1, 180), (15.2, 180), (15.35, 230), (17.7, 230), (17.9, 200), (20.8, 200), (21.0, 0),
+for t, rz_ in ((0, 180), (12.95, 180), (13.1, 180), (15.2, 180), (15.35, 100), (20.8, 100), (21.0, 0),
                (LOOP_T - 0.01, 0), (LOOP_T, 180), (27.6, 180)):
     key(R, "rotation_euler", F(t), math.radians(rz_), 2)
 interp(R, "BEZIER")
 # head: yaw (deg, + = his left); pitch (+ = down, - = up)
 HY = [(0, 0), (1.2, 0), (1.45, 120), (2.9, 120), (3.1, 0), (3.6, 0), (4.0, 60), (5.8, 60), (6.0, 0), (6.5, 0), (6.7, 140), (8.0, 140), (8.2, 0),
-      (11.0, 0), (11.2, 150), (12.9, 150), (13.1, 0), (15.3, 0), (15.5, 25), (17.7, 25), (17.9, -60), (19.8, -60), (20.0, 0),
+      (11.0, 0), (11.2, 178), (12.9, 178), (13.1, 0), (15.3, 0), (15.5, -35), (17.7, -35), (17.9, 80), (19.8, 80), (20.0, 0),
       (LOOP_T - 0.01, 0), (LOOP_T, 0), (27.6, 0)]
 HPt = [(0, -10), (1.2, -10), (1.45, 0), (2.9, 0), (3.1, -10), (5.6, -10), (5.8, -25), (6.4, 0), (11.0, 0), (11.2, -6), (12.9, -6), (13.1, -12),
        (15.3, -12), (15.5, -28), (17.7, -28), (17.9, 4), (19.8, 4), (20.0, -6), (21.0, 0), (LOOP_T - 0.01, 0), (LOOP_T, -10), (27.6, -10)]
@@ -367,11 +367,11 @@ def cam(name, start_s, loc, look, lens=28):
 L1 = (-0.05, 1.6, 2.0)
 cam("Cam_01", 0, tuple(C1), L1, 22)                                                 # money shot: the mask fills the window; Rook small in front
 cam("Cam_02", 3.6, (7.1, -0.15, 1.75), (-2.0, 0.7, 1.35), 18)                          # wide down the warm car: lamps, windows, it at the glass; egg far end
-cam("Cam_03", 6.4, (1.2, -0.6, 0.9), (-0.32, 0.95, 1.15), 26)                        # Rook side-on, the window + it behind: "My eye keeps blinking!"
+cam("Cam_03", 6.4, (-0.05, -0.95, 1.05), (-0.36, 1.2, 1.55), 26)                        # Rook side-on, the window + it behind: "My eye keeps blinking!"
 cam("Cam_04", 8.0, (0.95, -1.5, 0.95), (-0.45, 3.5, 2.55), 30)                          # from the aisle: it closer, last lamp out
-cam("Cam_05", DARK1, (-0.05, 0.4, 1.3), (-0.4, 1.6, 1.9), 30)                     # SIGNATURE EYE: over his lamp-eye (0.35) - the mask at the glass
+cam("Cam_05", DARK1, (-0.38, 0.4, 0.98), (-0.5, 1.6, 1.8), 24)                     # SIGNATURE EYE: over his lamp-eye (0.35) - the mask at the glass
 cam("Cam_06", 13.1, tuple(C1), L1, 24)                                              # the window: one last blink -> empty
-cam("Cam_07", 15.2, (0.5, -1.0, 0.95), (-0.32, 0.95, 1.0), 30)                       # Rook: "Hmph. Too slow." ... "Was it too slow?"
+cam("Cam_07", 15.2, (0.75, -0.6, 0.95), (-0.32, 0.95, 1.05), 28)                       # Rook: "Hmph. Too slow." ... "Was it too slow?"
 cam("Cam_08", 21.0, (-0.32, -0.7, 1.1), (-0.32, 0.95, 1.2), 32)                     # Rook to us, lamps on: "Seven steps. Did you get seven?"
 cam("Cam_09", LOOP_T, tuple(C1), L1, 24)                                            # LOOP: back to shot 1
 sc.camera = O["Cam_01"]
