@@ -356,12 +356,12 @@ for s in ALLSTEP:                                                               
     key(R, "location", F(s), RP.z + 0.05, 2); key(R, "location", F(s) + 3, RP.z, 2)
 
 # ---------------- cameras (VERTICAL 720x1280; one per shot, bound to markers; all on the shaking rig) ----------------
-def cam(name, start_s, loc, look, lens=28):
+def cam(name, start_s, loc, look, lens=28, parent=None):
     cd = bpy.data.cameras.new(name); cd.lens = lens; cd.clip_end = 3000; cd.clip_start = 0.02; cd.sensor_fit = "VERTICAL"
-    c = bpy.data.objects.new(name, cd); sc.collection.objects.link(c); c.location = loc; c.parent = RIG
+    c = bpy.data.objects.new(name, cd); sc.collection.objects.link(c); c.location = loc; c.parent = parent or RIG
     if isinstance(look, str): tgt = O[look]
     else:
-        tgt = bpy.data.objects.new(name + "_T", None); sc.collection.objects.link(tgt); tgt.location = look; tgt.name = "Cam_T_" + name; tgt.parent = RIG
+        tgt = bpy.data.objects.new(name + "_T", None); sc.collection.objects.link(tgt); tgt.location = look; tgt.name = "Cam_T_" + name; tgt.parent = parent or RIG
     k = c.constraints.new("TRACK_TO"); k.target = tgt; k.track_axis = "TRACK_NEGATIVE_Z"; k.up_axis = "UP_Y"
     m = sc.timeline_markers.new(name, frame=F(start_s)); m.camera = c; return c
 L1 = (-0.05, 1.6, 2.0)
@@ -369,7 +369,7 @@ cam("Cam_01", 0, tuple(C1), L1, 22)                                             
 cam("Cam_02", 3.6, (7.1, -0.15, 1.75), (-2.0, 0.7, 1.35), 18)                          # wide down the warm car: lamps, windows, it at the glass; egg far end
 cam("Cam_03", 6.4, (-0.05, -0.95, 1.05), (-0.36, 1.2, 1.55), 26)                        # Rook side-on, the window + it behind: "My eye keeps blinking!"
 cam("Cam_04", 8.0, (0.95, -1.5, 0.95), (-0.45, 3.5, 2.55), 30)                          # from the aisle: it closer, last lamp out
-cam("Cam_05", DARK1, (-0.38, 0.4, 0.98), (-0.5, 1.6, 1.8), 24)                     # SIGNATURE EYE: over his lamp-eye (0.35) - the mask at the glass
+cam("Cam_05", DARK1, (-0.3, -1.25, 0.25), (-0.11, -0.2, 0.12), 40, HP)                     # SIGNATURE EYE: over his lamp-eye (0.35) - the mask at the glass
 cam("Cam_06", 13.1, tuple(C1), L1, 24)                                              # the window: one last blink -> empty
 cam("Cam_07", 15.2, (0.75, -0.6, 0.95), (-0.32, 0.95, 1.05), 28)                       # Rook: "Hmph. Too slow." ... "Was it too slow?"
 cam("Cam_08", 21.0, (-0.32, -0.7, 1.1), (-0.32, 0.95, 1.2), 32)                     # Rook to us, lamps on: "Seven steps. Did you get seven?"
