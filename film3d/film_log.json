@@ -1094,7 +1094,7 @@
   "title": "Seven Steps",
   "date_made": "2026-12-12",
   "frames": 660,
-  "status": "stock",
+  "status": "posted",
   "pattern": "P4 THE RULE (it moves only when the lamp blinks) + MONSTER-MOVIE BREACH OPENING + LIVE COUNT + ROOK'S HMPH + SIGNATURE EYE, LOOP",
   "clever_move": "Rook works out the rule live - the Hush only moves when his signal lamp blinks - puts the car lamps out to hide the passengers and holds his lamp dark until it loses them; one last blink and the window is empty.",
   "places": [
@@ -1117,6 +1117,7 @@
   "moment_video": "gloamrun/films/gloamrun_film43_moment.mp4",
   "duration": 28.5,
   "finished": "2026-12-12 18:30 JST (render done 18:23; raw 720x1280 660 frames pulled via Blender base64, md5 ok; post3d 28.5 s with Rook voice + moment clip; ranta-videos c02b4cf)",
-  "media_sha": "c02b4cfdde20cef80eed19a6b5c5900ea12101ed"
+  "media_sha": "c02b4cfdde20cef80eed19a6b5c5900ea12101ed",
+  "posted": "2026-12-12 19:03 JST (Metricool 465008690..465008753, 7 networks)"
  }
 ]

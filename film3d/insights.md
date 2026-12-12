@@ -9,6 +9,17 @@
 
 # Gloamrun 3D films: insights (newest first)
 
+## 2026-12-12 18:50 JST (posting run, Saturday)
+| | YT subs | TT | IG | total | TT 7-d views | IG 7-d views | Love |
+|---|---|---|---|---|---|---|---|
+| 12-12 | 65 | 46 | 1 | 112 (+0) | ~2,710 | ~2,080 | 18 (=) |
+- No hit. Film 42 Not Ours TT 42 / IG 133 (skip 36.8 %, 0 likes) at 24 h. Film 41 TikTok went 40 (24 h) -> 287 (48 h): TikTok day 1 understates PC films, judge TT only at 48 h+. Alt cut Film 30 TT 259 / IG 139 (skip 36.5 %) - far below the original (IG 1,668).
+- IG 3 s skip < 31 % only for Film 37 (26.4 %) and Film 36 (30.6 %): both open with the count already running / the Hush over Rook. Everything else 36-46 %.
+- Voice (12-04+) vs before: reach neutral, likes/follows unchanged (Love 18 vs 19 baseline). Slot move (12-06): PC films on YT unchanged (~1,000); morning old cuts better at 10:43 than 12:33 (381-782 vs 154-288; footage differs too).
+- Tonight 19:03: Film 43 Seven Steps (PC stock; IT MOVES WHEN THE LAMP BLINKS + BREACH + HMPH + live count), 7 networks. Tomorrow 10:43: ALT CUT Film 36 that OPENS on the running countdown ("Count with me. Three...") with a new statement hook "The stones end here. It doesn't." (USE NEXT 1: first count item before 1 s).
+- Weekly compilation Nights 1-14 (12-06..12-12, 6:31) scheduled Sun 12-13 15:33 YouTube (long) + Facebook.
+- Change (one lever): alt cuts must START on a beat where the count is already running (cut point, not just a new hook) - written in Current rules. Stock after tonight: 0 vertical (PC run made Film 43 today; the 12-13 PC runs must make Film 44).
+
 ## 2026-12-11 18:45 JST (posting run)
 | | YT subs | TT | IG | total | Love |
 |---|---|---|---|---|---|

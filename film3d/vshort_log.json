@@ -1616,6 +1616,101 @@
     "pinterest": 463648782
    },
    "trial_reel": "skipped (IG follower requirement)"
+  },
+  {
+   "film_no": 43,
+   "date": "2026-12-12 19:03 JST",
+   "source": "PC vertical film (film_log stock)",
+   "video": "gloamrun/films/gloamrun_film43_9x16.mp4",
+   "cover": "gloamrun/shorts/gloamrun_vshort_film43_cover.jpg",
+   "length_s": 28.5,
+   "hook": "The window shakes. It's not the wind.",
+   "hook_b": "It only moves when I blink.",
+   "ask": "Count its steps.",
+   "question": "Would you hide under the seats, or watch the window?",
+   "ritual": "Type the number of steps you counted.",
+   "refs": [
+    {
+     "ref": "Elf on the Shelf proof videos (2026)",
+     "technique": "IT MOVES WHEN THE LAMP BLINKS",
+     "how_here": "PC film: the Hush jumps closer only on Rook's lamp blinks; first step ~0.8 s"
+    },
+    {
+     "ref": "Levi's Let's Get Fuzzy (2026)",
+     "technique": "MONSTER-MOVIE BREACH OPENING",
+     "how_here": "mask fills the window of the warm lit car"
+    },
+    {
+     "ref": "Tsundere Natsuki dance",
+     "technique": "ROOK'S HMPH",
+     "how_here": "'Hmph. Too slow.' then '...Was it too slow?'"
+    }
+   ],
+   "media_sha": "c02b4cfdde20cef80eed19a6b5c5900ea12101ed",
+   "metricool_ids": {
+    "youtube": 465008690,
+    "tiktok": 465008703,
+    "instagram": 465008710,
+    "facebook": 465008719,
+    "threads": 465008728,
+    "bluesky": 465008740,
+    "pinterest": 465008753
+   },
+   "trial_reel": "skipped (IG follower requirement)"
+  },
+  {
+   "film_no": 36,
+   "kind": "altcut",
+   "date": "2026-12-13 10:43 JST",
+   "source": "ALT CUT of PC vertical Film 36 The Stone Arches (YT 1,030 / TT 188 / IG 153, 13.7 s, skip 30.6 %; RUNBOOK 12-10 order 30 -> 37 -> 36)",
+   "video": "gloamrun/shorts/gloamrun_altcut_film36.mp4",
+   "cover": "gloamrun/shorts/gloamrun_altcut_film36_cover.jpg",
+   "cut": "film3d/films/film31/altcut.json",
+   "segs": [
+    [
+     14.5,
+     26.0
+    ],
+    [
+     0.0,
+     14.4
+    ]
+   ],
+   "length_s": 26.9,
+   "how": "opens on the Hush bending over Rook in the long gap with 'Count with me. Three... two...' (first count item ~0.3 s), '...One!' + tunnel, Rook's 'You were brave' end, then the original start under the stones; loop seam = far Hush bending -> near Hush bending; 400 px band, hook 0-3.2 s then gold ask; safe_brand",
+   "hook": "The stones end here. It doesn't.",
+   "hook_b": "It can't reach under stone. Yet.",
+   "ask": "Count down with Rook.",
+   "question": "Would you stay under the stones, or run for the tunnel?",
+   "ritual": "Type ONE if you made it.",
+   "refs": [
+    {
+     "ref": "Remain Calm / Ignore It (USE NEXT 1)",
+     "technique": "RULE AS ROOK'S PROBLEM + LIVE COUNT THAT TICKS BEFORE 1 s",
+     "how_here": "cut starts on Rook's 'Count with me. Three...' (first count item ~0.3 s); hook states where the rule ends ('The stones end here. It doesn't.'); count paid off on '...One!' + tunnel"
+    },
+    {
+     "ref": "Siren Head (UN2 sound/scale)",
+     "technique": "SCALE REFERENCE AT FRAME 0",
+     "how_here": "frame 0 = the Hush's huge face bending over tiny Rook in the gap"
+    },
+    {
+     "ref": "14 s Shorts / loop data",
+     "technique": "LOOP SEAM",
+     "how_here": "ends on the far Hush bending into the arcade at 14.4 s, loops into the same Hush bending over Rook"
+    }
+   ],
+   "media_sha": "59c7f0d17ac4e9ca440b9747568145054804c3e6",
+   "metricool_ids": {
+    "youtube": 465008973,
+    "tiktok": 465008979,
+    "instagram": 465008990,
+    "facebook": 465008998,
+    "threads": 465009009,
+    "bluesky": 465009018,
+    "pinterest": 465009029
+   },
+   "trial_reel": "skipped (IG follower requirement)"
   }
  ],
  "weekly": [
@@ -1630,6 +1725,20 @@
    },
    "youtube_url": "https://www.youtube.com/watch?v=4_IolZz-GpE",
    "published": "2026-12-06 15:33 JST (Metricool 455975162 YT / 455975169 FB; ran as 'Nights 1-14')"
+  },
+  {
+   "week": "2026-12-06..12-12",
+   "video": "gloamrun/weekly/gloamrun_week_2026-12-06_12-12.mp4",
+   "duration": 390.9,
+   "nights": 14,
+   "media_sha": "57b0ae811991a16285e0e07164e059a444d48943",
+   "scheduled": "2026-12-13 15:33 JST",
+   "metricool_ids": {
+    "youtube": 465012850,
+    "facebook": 465012867
+   },
+   "youtube_url": null,
+   "note": "next run: fill youtube_url after publish and use it in shorts descriptions (until then keep 4_IolZz-GpE)"
   }
  ]
 }

@@ -1,0 +1,16 @@
+{
+ "source": "gloamrun/films/gloamrun_film36_9x16.mp4",
+ "segs": [[14.5, 26.0], [0.0, 14.4]],
+ "hook": ["The stones end here.", "It doesn't."],
+ "hook_b": ["It can't reach under", "stone. Yet."],
+ "ask": "Count down with Rook.",
+ "band_px": 400,
+ "hook_until_s": 3.2,
+ "brand": "lanternfold.safe_brand",
+ "kind": "altcut",
+ "refs": [
+  {"ref": "Remain Calm / Ignore It (USE NEXT 1)", "technique": "RULE AS ROOK'S PROBLEM + LIVE COUNT THAT TICKS BEFORE 1 s", "how_here": "cut starts on Rook's 'Count with me. Three...' (first count item ~0.3 s); hook states where the rule ends ('The stones end here. It doesn't.'); count paid off on '...One!' + tunnel"},
+  {"ref": "Siren Head (UN2 sound/scale)", "technique": "SCALE REFERENCE AT FRAME 0", "how_here": "frame 0 = the Hush's huge face bending over tiny Rook in the gap"},
+  {"ref": "14 s Shorts / loop data", "technique": "LOOP SEAM", "how_here": "ends on the far Hush bending into the arcade at 14.4 s, loops into the same Hush bending over Rook"}
+ ]
+}

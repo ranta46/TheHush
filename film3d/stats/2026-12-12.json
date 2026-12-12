@@ -1,0 +1,266 @@
+{
+ "date": "2026-12-12",
+ "read_at": "18:50 JST",
+ "followers": {
+  "youtube": 65,
+  "tiktok": 46,
+  "instagram": 1,
+  "total": 112,
+  "note": "= vs 12-11 (YTEV rows end 12-11; IGEV01 1)"
+ },
+ "youtube_shorts_views": {
+  "_note": "YTVP rows end 12-09 01:43 (lag)",
+  "vcut20_1205": 154,
+  "film36_1205": 1030,
+  "vcut22_1206": 288,
+  "film37_1206": 1069,
+  "weekly_long": 41,
+  "vcut25_1207": 489,
+  "film38_1207": 1029,
+  "vcut04_1208": 782,
+  "film39_1208": 825,
+  "vcut09_1209": 381
+ },
+ "youtube_channel": {
+  "YTEV02_views": {
+   "12-04": 1240,
+   "12-05": 1473,
+   "12-06": 1647,
+   "12-07": 1675,
+   "12-08": 1482
+  },
+  "YTEV05_subs_gained": {
+   "12-05": 2,
+   "12-06": 7,
+   "12-08": 1
+  },
+  "YTEV06_subs_lost": {
+   "12-06": 3
+  },
+  "YTEV03_revenue": 0
+ },
+ "tiktok": {
+  "_cols": "views, likes, comments, shares",
+  "film42_1211": [
+   42,
+   5,
+   0,
+   0
+  ],
+  "altcut30_1211": [
+   259,
+   9,
+   1,
+   0
+  ],
+  "film41_1210": [
+   287,
+   9,
+   0,
+   0
+  ],
+  "vcut21_1210": [
+   269,
+   9,
+   1,
+   0
+  ],
+  "film40_1209": [
+   285,
+   15,
+   1,
+   0
+  ],
+  "vcut09_1209": [
+   226,
+   5,
+   0,
+   0
+  ],
+  "film39_1208": [
+   245,
+   5,
+   0,
+   0
+  ],
+  "vcut04_1208": [
+   214,
+   5,
+   0,
+   0
+  ],
+  "film38_1207": [
+   185,
+   5,
+   0,
+   0
+  ],
+  "vcut25_1207": [
+   196,
+   9,
+   0,
+   0
+  ],
+  "film37_1206": [
+   285,
+   13,
+   0,
+   0
+  ],
+  "vcut22_1206": [
+   218,
+   5,
+   0,
+   0
+  ],
+  "film36_1205": [
+   188,
+   13,
+   0,
+   0
+  ],
+  "altcut15_37_1212": "no row yet"
+ },
+ "ig_reels": {
+  "_cols": "views, avg watch s, likes, shares, saves, comments(incl. our first), 3s skip %",
+  "film42_1211": [
+   133,
+   7.7,
+   0,
+   0,
+   0,
+   1,
+   36.8
+  ],
+  "altcut30_1211": [
+   139,
+   9.4,
+   0,
+   0,
+   0,
+   1,
+   36.5
+  ],
+  "film41_1210": [
+   121,
+   8.1,
+   0,
+   0,
+   0,
+   1,
+   42.0
+  ],
+  "vcut21_1210": [
+   117,
+   6.4,
+   1,
+   0,
+   0,
+   1,
+   36.8
+  ],
+  "film40_1209": [
+   115,
+   9.4,
+   0,
+   0,
+   0,
+   1,
+   37.5
+  ],
+  "vcut09_1209": [
+   132,
+   8.6,
+   1,
+   0,
+   0,
+   1,
+   45.8
+  ],
+  "film39_1208": [
+   134,
+   9.5,
+   1,
+   0,
+   0,
+   1,
+   42.7
+  ],
+  "vcut04_1208": [
+   122,
+   7.4,
+   0,
+   0,
+   0,
+   1,
+   35.9
+  ],
+  "film38_1207": [
+   142,
+   10.9,
+   2,
+   0,
+   0,
+   1,
+   38.7
+  ],
+  "vcut25_1207": [
+   127,
+   8.4,
+   0,
+   0,
+   0,
+   1,
+   43.8
+  ],
+  "film37_1206": [
+   671,
+   16.3,
+   9,
+   0,
+   0,
+   1,
+   26.4
+  ],
+  "vcut22_1206": [
+   126,
+   7.6,
+   0,
+   0,
+   0,
+   1,
+   40.0
+  ],
+  "film36_1205": [
+   153,
+   13.7,
+   0,
+   0,
+   1,
+   1,
+   30.6
+  ],
+  "IGEV23_reel_views_daily": {
+   "12-09": 247,
+   "12-10": 238,
+   "12-11": 272
+  },
+  "altcut15_37_1212": "no row yet"
+ },
+ "ride": {
+  "page/open": 24,
+  "ride/again": 2,
+  "finished(11-first-morning)": 3,
+  "file": "vr_2026-12-12.json",
+  "note": "+2 opens since 12-10"
+ },
+ "pillars": {
+  "reach_followers": 112,
+  "views_7d_known": "YT ~4,900 (12-06..09 rows only) / TT ~2,710 (12-06..11) / IG ~2,080 (12-06..11)",
+  "revenue_yen": 0,
+  "ypp": "65/1000 subs (6.5 %); long-form: weekly 4_IolZz-GpE 41 views",
+  "love": "~18 (=): IG likes 0 on the last 4 PC films/cuts, TT 3-4 likes per 100 views, shares ~0, follows 0 this week"
+ },
+ "voice_effect": "after 12-04: PC voice films YT 825-1,069, TT 185-287, IG 115-671; before (11-27..12-03) YT 345-1,165, TT 135-255, IG 113-1,668 -> reach neutral, likes/follows unchanged (Love 18 = baseline 19)",
+ "slot_change_1206": "19:03 PC films YT 825-1,069 vs 20:33 PC films 1,003-1,030 = no change; 10:43 old cuts 381-782 vs 12:33 old cuts 154-288 = better (source/footage also differs)"
+}
