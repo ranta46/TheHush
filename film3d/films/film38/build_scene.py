@@ -190,7 +190,7 @@ except Exception: pass
 # ---------------- ROOK in the aisle, in front of the middle window ----------------
 for n_ in ("Rook",):
     O[n_].parent = None
-R = O["Rook"]; RP = Vector((0.15, 0.55, 0.0)); R.location = RP; R.rotation_euler = (0, 0, math.radians(180))   # faces the window (+y)
+R = O["Rook"]; RP = Vector((-0.32, 0.95, 0.0)); R.location = RP; R.rotation_euler = (0, 0, math.radians(180))   # faces the window (+y)
 HP = empty("R_HeadPivot", (0, -0.02, 0.98), R)
 for n_ in ("R_Head", "R_Beak", "R_EyeL", "R_PupL", "R_EyeR", "R_Ring", "R_Hat", "R_Band", "R_Brim", "R_Badge"):
     o = O[n_]; o.parent = HP; o.location = o.location - Vector((0, -0.02, 0.98))
@@ -203,15 +203,15 @@ for c in list(H.constraints): H.constraints.remove(c)
 MASKL = Vector((0, -0.95, 9.0)) * HS
 def base_for(mask_w, lean, yaw, roll=0.0):
     R3 = Euler((math.radians(lean), math.radians(roll), math.radians(yaw)), "XYZ").to_matrix(); return Vector(mask_w) - R3 @ MASKL
-C1 = Vector((0.35, -0.95, 0.5)); WC = Vector((0.0, W, 1.8))                         # shot-1 camera and window centre
+C1 = Vector((0.55, -1.55, 0.42)); WC = Vector((0.0, W, 1.8))                         # shot-1 camera and window centre
 def mpos(d, dx=0.0, dz=0.0):                                                        # on the camera ray through the window, d metres past the glass
     ray = (WC - C1).normalized(); s = (W + d - C1.y) / ray.y; p = C1 + ray * s; return Vector((p.x + dx, p.y, p.z + dz))
 FAR = (Vector((30.0, 60.0, -14.0)), 10, 0, 0)                                       # gone (out of every window)
-HK = [(0.0, mpos(4.0), 28, 0, 0),                                                   # frame 0: in the window, lit
-      (STEPS[0], mpos(3.3), 30, 0, 0), (STEPS[1], mpos(2.8), 45, -4, 0), (STEPS[2], mpos(2.4), 46, -4, 0),   # 2: head down, 3: finger
-      (STEPS[3], mpos(1.9), 47, -4, 0), (STEPS[4], mpos(1.5), 48, -4, 0), (STEPS[5], mpos(1.15), 50, -4, 0),
-      (STEP7, mpos(0.75, 0.15, -0.05), 52, -6, 4),                                  # right at the glass
-      (GONE, FAR[0], FAR[1], FAR[2], FAR[3]), (LOOP_T, mpos(4.0), 28, 0, 0), (LOOP_T + 0.8, mpos(3.3), 30, 0, 0)]
+HK = [(0.0, mpos(5.6), 24, 0, 0),                                                   # frame 0: in the window, lit
+      (STEPS[0], mpos(4.7), 26, 0, 0), (STEPS[1], mpos(4.0), 40, -4, 0), (STEPS[2], mpos(3.4), 41, -4, 0),   # 2: head down, 3: finger
+      (STEPS[3], mpos(2.8), 42, -4, 0), (STEPS[4], mpos(2.3), 43, -4, 0), (STEPS[5], mpos(1.85), 44, -4, 0),
+      (STEP7, mpos(1.3, 0.1, -0.1), 45, -6, 4),                                  # right at the glass
+      (GONE, FAR[0], FAR[1], FAR[2], FAR[3]), (LOOP_T, mpos(5.6), 24, 0, 0), (LOOP_T + 0.8, mpos(4.7), 26, 0, 0)]
 def hstate(t):                                                                      # it NEVER moves while his lamp is lit: jumps inside the blinks
     cur = HK[0]
     for k in HK:
@@ -228,14 +228,14 @@ for n_ in ("H_Finger", "H_Hand"):
     for t, dz in ((0, -1.3), (STEPS[2] - 0.01, -1.3), (STEPS[2], 0.0), (LOOP_T - 0.01, 0.0), (LOOP_T, -1.3)):
         key(o, "location", F(t), z0 + dz, 2)
     interp(o, "CONSTANT")
-mask_spot = light("T_MaskLight", "SPOT", 900, (1.0, 0.75, 0.45), (0, 0, 0)); mask_spot.data.spot_size = math.radians(30)   # warm car light on its face
+mask_spot = light("T_MaskLight", "SPOT", 260, (1.0, 0.75, 0.45), (0, 0, 0)); mask_spot.data.spot_size = math.radians(30)   # warm car light on its face
 c = mask_spot.constraints.new("TRACK_TO"); c.target = O["H_Mask"]; c.track_axis = "TRACK_NEGATIVE_Z"; c.up_axis = "UP_Y"
 mask_spot.location = (0.2, 0.4, 2.0)
-rim = light("T_HushRim", "SPOT", 2600, (0.55, 0.7, 1.0), (0, 0, 0)); rim.data.spot_size = math.radians(40)
+rim = light("T_HushRim", "SPOT", 1800, (0.55, 0.7, 1.0), (0, 0, 0)); rim.data.spot_size = math.radians(40)
 c = rim.constraints.new("TRACK_TO"); c.target = O["H_Mask"]; c.track_axis = "TRACK_NEGATIVE_Z"; c.up_axis = "UP_Y"
 c = rim.constraints.new("COPY_LOCATION"); c.target = O["H_Mask"]; c.use_offset = True
 rim.location = (5.0, 9.0, 8.0)
-moonF = light("T_MoonFace", "SPOT", 1400, (0.7, 0.82, 1.0), (0, 0, 0)); moonF.data.spot_size = math.radians(30)
+moonF = light("T_MoonFace", "SPOT", 500, (0.7, 0.82, 1.0), (0, 0, 0)); moonF.data.spot_size = math.radians(30)
 c = moonF.constraints.new("TRACK_TO"); c.target = O["H_Mask"]; c.track_axis = "TRACK_NEGATIVE_Z"; c.up_axis = "UP_Y"
 c = moonF.constraints.new("COPY_LOCATION"); c.target = O["H_Mask"]; c.use_offset = True
 moonF.location = (-4.0, -2.5, 3.0)
@@ -270,12 +270,12 @@ def allk(e0, low=0.12, dark=0.0, after=1.0):
     ks += [(DARK0, e0 * dark), (DARK1, e0 * after), (LOOP_T - 0.01, e0 * after), (LOOP_T, e0),
            (LOOP_T + 0.8 - BL, e0), (LOOP_T + 0.8 - BL + 0.01, e0 * low), (LOOP_T + 0.8, e0)]
     return ks
-FACE = [(0, 900)]
-for b in STEPS: FACE += [(b - BL, 900 * (1 - sum(1 for x in LOFF if x < b) / 3.0) + 120), (b - BL + 0.01, 60), (b, 900 * (1 - sum(1 for x in LOFF if x < b) / 3.0) + 120)]
-FACE += [(LOFF[0], 620), (LOFF[1], 360), (LOFF[2], 140), (DARK0, 0), (DARK1, 140), (RELIT, 900), (LOOP_T, 900),
-         (LOOP_T + 0.8 - BL, 900), (LOOP_T + 0.8 - BL + 0.01, 60), (LOOP_T + 0.8, 900)]
+FACE = [(0, 260)]
+for b in STEPS: FACE += [(b - BL, 260 * (1 - sum(1 for x in LOFF if x < b) / 3.0) + 40), (b - BL + 0.01, 20), (b, 260 * (1 - sum(1 for x in LOFF if x < b) / 3.0) + 40)]
+FACE += [(LOFF[0], 190), (LOFF[1], 110), (LOFF[2], 40), (DARK0, 0), (DARK1, 40), (RELIT, 260), (LOOP_T, 260),
+         (LOOP_T + 0.8 - BL, 260), (LOOP_T + 0.8 - BL + 0.01, 20), (LOOP_T + 0.8, 260)]
 keyE(mask_spot, sorted(FACE), "CONSTANT")
-keyE(rim, allk(2600, low=0.3, after=0.8), "CONSTANT"); keyE(moonF, allk(1400, low=0.3, after=0.8), "CONSTANT")
+keyE(rim, allk(1800, low=0.3, after=0.8), "CONSTANT"); keyE(moonF, allk(500, low=0.3, after=0.8), "CONSTANT")
 keyE(O["Fill"], allk(25, after=0.5), "CONSTANT"); keyE(MK, allk(2.5, low=0.5, after=1.0), "CONSTANT")
 keyval(BGS, w.node_tree, allk(1.0, low=0.5, after=0.9), "CONSTANT")
 me_ = moonM.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]; keyval(me_, moonM.node_tree, allk(6, low=0.5), "CONSTANT")
@@ -364,16 +364,16 @@ def cam(name, start_s, loc, look, lens=28):
         tgt = bpy.data.objects.new(name + "_T", None); sc.collection.objects.link(tgt); tgt.location = look; tgt.name = "Cam_T_" + name; tgt.parent = RIG
     k = c.constraints.new("TRACK_TO"); k.target = tgt; k.track_axis = "TRACK_NEGATIVE_Z"; k.up_axis = "UP_Y"
     m = sc.timeline_markers.new(name, frame=F(start_s)); m.camera = c; return c
-L1 = (0.0, 1.6, 2.15)
-cam("Cam_01", 0, tuple(C1), L1, 22)                                                 # money shot: the mask fills the window; Rook small in front
+L1 = (-0.05, 1.6, 2.0)
+cam("Cam_01", 0, tuple(C1), L1, 24)                                                 # money shot: the mask fills the window; Rook small in front
 cam("Cam_02", 3.6, (6.9, -1.1, 1.5), (-2.0, 0.9, 1.3), 18)                          # wide down the warm car: lamps, windows, it at the glass; egg far end
-cam("Cam_03", 6.4, (1.4, -0.9, 0.9), (0.15, 0.55, 1.05), 26)                        # Rook side-on, the window + it behind: "My eye keeps blinking!"
+cam("Cam_03", 6.4, (1.2, -0.6, 0.9), (-0.32, 0.95, 1.15), 26)                        # Rook side-on, the window + it behind: "My eye keeps blinking!"
 cam("Cam_04", 8.0, (-1.6, -1.3, 0.7), (0.1, 1.6, 1.9), 22)                          # from the aisle: it closer, last lamp out
-cam("Cam_05", DARK1, (0.62, -0.25, 1.38), (0.0, 1.5, 1.85), 30)                     # SIGNATURE EYE: over his lamp-eye (0.35) - the mask at the glass
-cam("Cam_06", 13.1, tuple(C1), L1, 22)                                              # the window: one last blink -> empty
-cam("Cam_07", 15.2, (0.9, -1.35, 0.95), (0.15, 0.5, 1.0), 30)                       # Rook: "Hmph. Too slow." ... "Was it too slow?"
-cam("Cam_08", 21.0, (0.15, -1.05, 1.1), (0.15, 0.55, 1.15), 32)                     # Rook to us, lamps on: "Seven steps. Did you get seven?"
-cam("Cam_09", LOOP_T, tuple(C1), L1, 22)                                            # LOOP: back to shot 1
+cam("Cam_05", DARK1, (-0.05, 0.4, 1.3), (-0.4, 1.6, 1.9), 30)                     # SIGNATURE EYE: over his lamp-eye (0.35) - the mask at the glass
+cam("Cam_06", 13.1, tuple(C1), L1, 24)                                              # the window: one last blink -> empty
+cam("Cam_07", 15.2, (0.5, -1.0, 0.95), (-0.32, 0.95, 1.0), 30)                       # Rook: "Hmph. Too slow." ... "Was it too slow?"
+cam("Cam_08", 21.0, (-0.32, -0.7, 1.1), (-0.32, 0.95, 1.2), 32)                     # Rook to us, lamps on: "Seven steps. Did you get seven?"
+cam("Cam_09", LOOP_T, tuple(C1), L1, 24)                                            # LOOP: back to shot 1
 sc.camera = O["Cam_01"]
 sc.render.resolution_x = 720; sc.render.resolution_y = 1280; sc.render.resolution_percentage = 100
 sc.eevee.taa_render_samples = 24
