@@ -198,7 +198,7 @@ SIGL = light("T_SignalGlow", "POINT", 4, (1, 0.08, 0.04), (-0.11, -0.45, 1.04), 
 O["Fill"].parent = None; O["Fill"].location = (0.8, -1.2, 2.2); O["Fill"].data.energy = 25
 
 # ---------------- the Hush OUTSIDE the middle window (approved model; only place / lean / yaw / eye glow animated) ----------------
-H = O["Hush"]; HS = 1.8; H.scale = (HS, HS, HS)
+H = O["Hush"]; HS = 1.6; H.scale = (HS, HS, HS)
 for c in list(H.constraints): H.constraints.remove(c)
 MASKL = Vector((0, -0.95, 9.0)) * HS
 def base_for(mask_w, lean, yaw, roll=0.0):
@@ -207,11 +207,11 @@ C1 = Vector((0.55, -1.55, 0.42)); WC = Vector((0.0, W, 1.8))                    
 def mpos(d, dx=0.0, dz=0.0):                                                        # on the camera ray through the window, d metres past the glass
     ray = (WC - C1).normalized(); s = (W + d - C1.y) / ray.y; p = C1 + ray * s; return Vector((p.x + dx, p.y, p.z + dz))
 FAR = (Vector((30.0, 60.0, -14.0)), 10, 0, 0)                                       # gone (out of every window)
-HK = [(0.0, mpos(5.6), 24, 0, 0),                                                   # frame 0: in the window, lit
-      (STEPS[0], mpos(4.7), 26, 0, 0), (STEPS[1], mpos(4.0), 40, -4, 0), (STEPS[2], mpos(3.4), 41, -4, 0),   # 2: head down, 3: finger
-      (STEPS[3], mpos(2.8), 42, -4, 0), (STEPS[4], mpos(2.3), 43, -4, 0), (STEPS[5], mpos(1.85), 44, -4, 0),
-      (STEP7, mpos(1.3, 0.1, -0.1), 45, -6, 4),                                  # right at the glass
-      (GONE, FAR[0], FAR[1], FAR[2], FAR[3]), (LOOP_T, mpos(5.6), 24, 0, 0), (LOOP_T + 0.8, mpos(4.7), 26, 0, 0)]
+HK = [(0.0, mpos(9.5), 18, 0, 0),                                                   # frame 0: in the window, lit
+      (STEPS[0], mpos(8.0), 20, 0, 0), (STEPS[1], mpos(6.8), 34, -4, 0), (STEPS[2], mpos(5.8), 35, -4, 0),   # 2: head down, 3: finger
+      (STEPS[3], mpos(4.9), 36, -4, 0), (STEPS[4], mpos(4.1), 37, -4, 0), (STEPS[5], mpos(3.4), 38, -4, 0),
+      (STEP7, mpos(2.5, 0.1, -0.1), 40, -6, 4),                                  # right at the glass
+      (GONE, FAR[0], FAR[1], FAR[2], FAR[3]), (LOOP_T, mpos(9.5), 18, 0, 0), (LOOP_T + 0.8, mpos(8.0), 20, 0, 0)]
 def hstate(t):                                                                      # it NEVER moves while his lamp is lit: jumps inside the blinks
     cur = HK[0]
     for k in HK:
@@ -288,7 +288,7 @@ keyE(greenL, [(t, e * 11.5) for t, e in EYES])
 gm = M("H_Green").node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]
 keyval(gm, M("H_Green").node_tree, EYES)
 for mn in ("H_Bone", "H_Pale"):
-    bs = M(mn).node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]; e0 = bs.default_value
+    bs = M(mn).node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]; e0 = bs.default_value * (0.55 if mn == "H_Bone" else 1.0)   # less glow inside the warm car: the face keeps its shape
     keyval(bs, M(mn).node_tree, allk(e0, low=0.4), "CONSTANT")
 for nd in M("H_Smoke").node_tree.nodes:
     if nd.type == "EMISSION":
@@ -365,8 +365,8 @@ def cam(name, start_s, loc, look, lens=28):
     k = c.constraints.new("TRACK_TO"); k.target = tgt; k.track_axis = "TRACK_NEGATIVE_Z"; k.up_axis = "UP_Y"
     m = sc.timeline_markers.new(name, frame=F(start_s)); m.camera = c; return c
 L1 = (-0.05, 1.6, 2.0)
-cam("Cam_01", 0, tuple(C1), L1, 24)                                                 # money shot: the mask fills the window; Rook small in front
-cam("Cam_02", 3.6, (6.9, -1.1, 1.5), (-2.0, 0.9, 1.3), 18)                          # wide down the warm car: lamps, windows, it at the glass; egg far end
+cam("Cam_01", 0, tuple(C1), L1, 22)                                                 # money shot: the mask fills the window; Rook small in front
+cam("Cam_02", 3.6, (7.1, -0.15, 1.75), (-2.0, 0.7, 1.35), 18)                          # wide down the warm car: lamps, windows, it at the glass; egg far end
 cam("Cam_03", 6.4, (1.2, -0.6, 0.9), (-0.32, 0.95, 1.15), 26)                        # Rook side-on, the window + it behind: "My eye keeps blinking!"
 cam("Cam_04", 8.0, (-1.6, -1.3, 0.7), (0.1, 1.6, 1.9), 22)                          # from the aisle: it closer, last lamp out
 cam("Cam_05", DARK1, (-0.05, 0.4, 1.3), (-0.4, 1.6, 1.9), 30)                     # SIGNATURE EYE: over his lamp-eye (0.35) - the mask at the glass
