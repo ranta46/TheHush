@@ -284,9 +284,9 @@ for lo in [o for o in bpy.data.objects if o.type == "LIGHT" and not o.name.start
     keyE(lo, allk(lo.data.energy), "CONSTANT")
 # its eyes: open (lit) from 0.4 s; shut in the black; open again at the glass
 EYES = [(0, 6), (0.4, 14), (DARK0, 0), (DARK1, 16), (GONE, 16), (LOOP_T, 6), (LOOP_T + 0.4, 14)]
-keyE(greenL, [(t, e * 11.5) for t, e in EYES])
+keyE(greenL, [(t, e * 11.5) for t, e in EYES], "CONSTANT")
 gm = M("H_Green").node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]
-keyval(gm, M("H_Green").node_tree, EYES)
+keyval(gm, M("H_Green").node_tree, EYES, "CONSTANT")
 for mn in ("H_Bone", "H_Pale"):
     bs = M(mn).node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]; e0 = bs.default_value * (0.55 if mn == "H_Bone" else 1.0)   # less glow inside the warm car: the face keeps its shape
     keyval(bs, M(mn).node_tree, allk(e0, low=0.4), "CONSTANT")
@@ -369,7 +369,7 @@ cam("Cam_01", 0, tuple(C1), L1, 22)                                             
 cam("Cam_02", 3.6, (7.1, -0.15, 1.75), (-2.0, 0.7, 1.35), 18)                          # wide down the warm car: lamps, windows, it at the glass; egg far end
 cam("Cam_03", 6.4, (-0.05, -0.95, 1.05), (-0.36, 1.2, 1.55), 26)                        # Rook side-on, the window + it behind: "My eye keeps blinking!"
 cam("Cam_04", 8.0, (0.95, -1.5, 0.95), (-0.45, 3.5, 2.55), 30)                          # from the aisle: it closer, last lamp out
-cam("Cam_05", DARK1, (-0.3, -1.25, 0.25), (-0.11, -0.2, 0.12), 40, HP)                     # SIGNATURE EYE: over his lamp-eye (0.35) - the mask at the glass
+cam("Cam_05", DARK1, (-0.3, -1.25, -0.02), (-0.11, -0.2, 0.3), 32, HP)                     # SIGNATURE EYE: over his lamp-eye (0.35) - the mask at the glass
 cam("Cam_06", 13.1, tuple(C1), L1, 24)                                              # the window: one last blink -> empty
 cam("Cam_07", 15.2, (0.75, -0.6, 0.95), (-0.32, 0.95, 1.05), 28)                       # Rook: "Hmph. Too slow." ... "Was it too slow?"
 cam("Cam_08", 21.0, (-0.32, -0.7, 1.1), (-0.32, 0.95, 1.2), 32)                     # Rook to us, lamps on: "Seven steps. Did you get seven?"
