@@ -1,0 +1,39 @@
+{"film_no": 43, "title": "Seven Steps", "pattern": "P4 THE RULE (it moves only when the lamp blinks) + MONSTER-MOVIE BREACH OPENING + LIVE COUNT + ROOK'S HMPH + SIGNATURE EYE, LOOP", "loop": true,
+ "hook": "The window shakes. It's not the wind.",
+ "hook_corner": "top",
+ "ask": "Count its steps.",
+ "question": "Would you keep your eyes open, or shut them?",
+ "synopsis": "Inside the warm passenger car, frost on the glass, the Hush's lit bone mask fills a window from outside. It never moves while Rook's red signal lamp is lit. But his lamp blinks - and every time it is lit again, the Hush is one step closer, and its footstep shakes the glass. Rook puts the car lamps out to hide everyone. His lamp goes dark. Silence. One more step. Light: the mask is right at the glass. '...Don't move.' One last blink - and the window is empty. 'Hmph. Too slow.' ...Was it?",
+ "poster_t": 2.4,
+ "hush_reveal": "blink 2 (2.0 s): head already tipped down; blink 3 (3.0 s): finger already at its mouth",
+ "steps": [0.8, 2.0, 3.0, 6.6, 8.0, 9.2, 10.6],
+ "lines": [
+  [1.2, 2.9, "It only moves when I blink."],
+  [4.0, 5.8, "Lamps out, folks. Hide with me."],
+  [6.7, 8.2, "My eye keeps blinking. Stop it!"],
+  [11.4, 12.8, "...Don't move."],
+  [15.6, 17.0, "Hmph. Too slow."],
+  [18.2, 19.6, "...Was it too slow?"],
+  [22.0, 24.6, "Seven steps. Did you get seven?"]
+ ],
+ "hums": [[13.0, 0, 0.35], [13.4, 3, 0.45]],
+ "moment": {"t0": 9.6, "t1": 13.6, "word": "DON'T MOVE"},
+ "refs": [
+  {"ref": "Elf on the Shelf 'proof' videos (2026, 73.9M / 71 videos) - USE NEXT 4", "technique": "IT MOVES WHEN THE LAMP BLINKS",
+   "how_here": "The Hush never moves while Rook's red signal lamp is lit. 0.8 s: the lamp (and every car light) stutters dark 0.15 s with a clockwork click; lit again, the mask is closer + one footstep boom + glass rattle = step 1 (the count starts before 1 s). Blink 2: head already tipped down; blink 3: finger already at its mouth. Blinks 4-6 come as Rook puts the 3 car lamps out; step 7 in the black. Escape: one last blink and the window is empty. Loop seam = the 0.8 s blink. No new animation: it only jumps between blinks."},
+  {"ref": "Levi's 'Let's Get Fuzzy' (2026) - USE NEXT 4", "technique": "MONSTER-MOVIE BREACH OPENING",
+   "how_here": "Place = INSIDE the warm lit passenger car (seats, swinging hanging lamps, frost in the window corners) = the safe room. Frame 0: its low hum, then its lit bone mask fills a window from OUTSIDE, Rook small in the aisle in front of it. Every footstep shakes the camera, swings the lamps and rattles the glass. It never breaks in or touches the train."},
+  {"ref": "Tsundere Natsuki dance (41.4M / 285 videos) - USE NEXT 8", "technique": "ROOK'S HMPH",
+   "how_here": "Right after the escape: Rook turns side-on, wings crossed in front of his chest, beak up, head turned away from the window, one small foot kick: 'Hmph. Too slow.' Then he looks back at the empty window and whispers the honest '...Was it too slow?' (never lies). Then to camera."},
+  {"ref": "Siren Head + eye trend - SOUND BEFORE SIGHT + SIGNATURE EYE", "technique": "the monster is heard first; macro of Rook's signal eye at the peak",
+   "how_here": "0-0.4 s its low hum before its eyes light. 11.0-13.1 s: macro on his signal eye at 0.35 with the mask right at the glass behind him, finger at its mouth: '...Don't move.' + the 2-note hum."}
+ ],
+ "clever_move": "Rook works out the rule live - the Hush only moves when his signal lamp blinks - puts the car lamps out to hide the passengers, and holds his own lamp dark and still until the Hush loses them; one last blink and the window is empty.",
+ "love_beat": "Rook's HMPH: wings crossed, beak up, foot kick, 'Hmph. Too slow.' - then the honest whisper '...Was it too slow?' and, lamps back on, to camera: 'Seven steps. Did you get seven?'",
+ "egg": "LANTERNFOLD lantern on the luggage rack at the far end of the car (wide shot 3.6-6.4 s, small)",
+ "gate": {
+  "premise": "Inside the last warm car, the Hush outside the window only moves when Rook's signal lamp blinks - count its steps.",
+  "pattern": "P4 rule + live count (first countable step at 0.8 s) + breach opening + hmph love beat, loop",
+  "frame0": "Its lit bone mask and hood fill a frosted window from outside, low angle, a warm hanging lamp above, Rook small in the aisle below; its hum first; hook 'The window shakes. It's not the wind.' then 'Count its steps.'",
+  "comment_moment": "Counting the steps (answer: seven, one per blink) and the jump - the head already down, the finger already at its mouth - plus Rook's 'Hmph. Too slow.'"
+ }}
