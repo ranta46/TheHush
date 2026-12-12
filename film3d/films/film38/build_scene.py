@@ -207,11 +207,11 @@ C1 = Vector((0.55, -1.55, 0.42)); WC = Vector((0.0, W, 1.8))                    
 def mpos(d, dx=0.0, dz=0.0):                                                        # on the camera ray through the window, d metres past the glass
     ray = (WC - C1).normalized(); s = (W + d - C1.y) / ray.y; p = C1 + ray * s; return Vector((p.x + dx, p.y, p.z + dz))
 FAR = (Vector((30.0, 60.0, -14.0)), 10, 0, 0)                                       # gone (out of every window)
-HK = [(0.0, mpos(9.5), 18, 0, 0),                                                   # frame 0: in the window, lit
-      (STEPS[0], mpos(8.0), 20, 0, 0), (STEPS[1], mpos(6.8), 34, -4, 0), (STEPS[2], mpos(5.8), 35, -4, 0),   # 2: head down, 3: finger
-      (STEPS[3], mpos(4.9), 36, -4, 0), (STEPS[4], mpos(4.1), 37, -4, 0), (STEPS[5], mpos(3.4), 38, -4, 0),
-      (STEP7, mpos(2.5, 0.1, -0.1), 40, -6, 4),                                  # right at the glass
-      (GONE, FAR[0], FAR[1], FAR[2], FAR[3]), (LOOP_T, mpos(9.5), 18, 0, 0), (LOOP_T + 0.8, mpos(8.0), 20, 0, 0)]
+HK = [(0.0, mpos(10.0), 18, 0, 0),                                                   # frame 0: in the window, lit
+      (STEPS[0], mpos(7.8), 20, 0, 0), (STEPS[1], mpos(6.4), 34, -4, 0), (STEPS[2], mpos(5.4), 35, -4, 0),   # 2: head down, 3: finger
+      (STEPS[3], mpos(4.5), 36, -4, 0), (STEPS[4], mpos(3.7), 37, -4, 0), (STEPS[5], mpos(3.0), 38, -4, 0),
+      (STEP7, mpos(2.2, 0.1, -0.1), 40, -6, 4),                                  # right at the glass
+      (GONE, FAR[0], FAR[1], FAR[2], FAR[3]), (LOOP_T, mpos(10.0), 18, 0, 0), (LOOP_T + 0.8, mpos(7.8), 20, 0, 0)]
 def hstate(t):                                                                      # it NEVER moves while his lamp is lit: jumps inside the blinks
     cur = HK[0]
     for k in HK:
@@ -368,7 +368,7 @@ L1 = (-0.05, 1.6, 2.0)
 cam("Cam_01", 0, tuple(C1), L1, 22)                                                 # money shot: the mask fills the window; Rook small in front
 cam("Cam_02", 3.6, (7.1, -0.15, 1.75), (-2.0, 0.7, 1.35), 18)                          # wide down the warm car: lamps, windows, it at the glass; egg far end
 cam("Cam_03", 6.4, (1.2, -0.6, 0.9), (-0.32, 0.95, 1.15), 26)                        # Rook side-on, the window + it behind: "My eye keeps blinking!"
-cam("Cam_04", 8.0, (-1.6, -1.3, 0.7), (0.1, 1.6, 1.9), 22)                          # from the aisle: it closer, last lamp out
+cam("Cam_04", 8.0, (0.95, -1.5, 0.95), (-0.45, 3.5, 2.55), 30)                          # from the aisle: it closer, last lamp out
 cam("Cam_05", DARK1, (-0.05, 0.4, 1.3), (-0.4, 1.6, 1.9), 30)                     # SIGNATURE EYE: over his lamp-eye (0.35) - the mask at the glass
 cam("Cam_06", 13.1, tuple(C1), L1, 24)                                              # the window: one last blink -> empty
 cam("Cam_07", 15.2, (0.5, -1.0, 0.95), (-0.32, 0.95, 1.0), 30)                       # Rook: "Hmph. Too slow." ... "Was it too slow?"
