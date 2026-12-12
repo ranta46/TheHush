@@ -1094,7 +1094,7 @@
   "title": "Seven Steps",
   "date_made": "2026-12-12",
   "frames": 660,
-  "status": "rendering",
+  "status": "stock",
   "pattern": "P4 THE RULE (it moves only when the lamp blinks) + MONSTER-MOVIE BREACH OPENING + LIVE COUNT + ROOK'S HMPH + SIGNATURE EYE, LOOP",
   "clever_move": "Rook works out the rule live - the Hush only moves when his signal lamp blinks - puts the car lamps out to hide the passengers and holds his lamp dark until it loses them; one last blink and the window is empty.",
   "places": [
@@ -1109,8 +1109,14 @@
    "sound before sight + signature eye"
   ],
   "egg": "LANTERNFOLD lantern on the luggage rack at the far end of the car (wide shot 3.6-6.4 s)",
-  "render_started": "2026-12-12 17:23 JST 720x1280 vertical (~6 s/frame + 1 s rest, done ~18:45 JST)",
+  "render_started": "2026-12-12 17:23 JST 720x1280 vertical (~5.5 s/frame incl. rest)",
   "vertical": true,
-  "encode_note": "VERTICAL: set ENC scene to 720x1280 before encoding raw.mp4. Folders not connected to the session: pull raw.mp4 via Blender base64."
+  "encode_note": "VERTICAL: set ENC scene to 720x1280 before encoding raw.mp4. Folders not connected to the session: pull raw.mp4 via Blender base64.",
+  "video": "gloamrun/films/gloamrun_film43_9x16.mp4",
+  "poster": "gloamrun/films/gloamrun_film43_poster.jpg",
+  "moment_video": "gloamrun/films/gloamrun_film43_moment.mp4",
+  "duration": 28.5,
+  "finished": "2026-12-12 18:30 JST (render done 18:23; raw 720x1280 660 frames pulled via Blender base64, md5 ok; post3d 28.5 s with Rook voice + moment clip; ranta-videos c02b4cf)",
+  "media_sha": "c02b4cfdde20cef80eed19a6b5c5900ea12101ed"
  }
 ]
