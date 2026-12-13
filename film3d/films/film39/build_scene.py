@@ -141,7 +141,7 @@ for sx in (-1, 1):
             LG.append(((sx * (CL - 0.2), yy, z + 0.15), (0.1, 0.1, 0.2), (0, 0)))
 pboxes("S_Shelves", woodD, SH); pboxes("S_SpareLampBrass", brass, LB); pboxes("S_SpareLampGlass", glassD, LG)
 pboxes("S_Door", woodD, [((CL - 0.04, -0.95, 1.1), (0.06, 0.9, 2.2), (0, 0))]); pboxes("S_DoorKnob", brass, [((CL - 0.1, -0.6, 1.05), (0.06, 0.06, 0.06), (0, 0))])
-pboxes("S_Bench", wood, [((0.0, -W + 0.3, 0.42), (2.4, 0.45, 0.06), (0, 0)), ((-1.0, -W + 0.3, 0.2), (0.08, 0.4, 0.4), (0, 0)), ((1.0, -W + 0.3, 0.2), (0.08, 0.4, 0.4), (0, 0))])
+pboxes("S_Bench", wood, [((-2.3, -W + 0.3, 0.42), (1.4, 0.45, 0.06), (0, 0)), ((-2.9, -W + 0.3, 0.2), (0.08, 0.4, 0.4), (0, 0)), ((-1.7, -W + 0.3, 0.2), (0.08, 0.4, 0.4), (0, 0))])
 pboxes("S_OilCans", newM("S_CanRed", (0.35, 0.05, 0.03), rough=0.5, metal=0.3), [((2.9, 1.15, 0.18), (0.25, 0.25, 0.36), (0, 0.2)), ((3.1, 0.8, 0.14), (0.2, 0.2, 0.28), (0, 0.5))])
 mk("S_Stove", cyl(0.32, 0.32, 0.8, 16), iron, (2.85, -0.85, 0.4)); mk("S_StovePipe", cyl(0.07, 0.07, 2.2, 10), iron, (2.85, -0.85, 1.9))
 stoveM = newM("S_StoveFire", (1.0, 0.35, 0.08), emit=6.0); pboxes("S_StoveDoor", stoveM, [((2.85, -0.52, 0.35), (0.22, 0.03, 0.16), (0, 0))])
@@ -170,7 +170,7 @@ for x, i in SILL:
     LSP.append(sp)
 # outside: snowy platform field, dark pines, moon
 G = O["Ground"]; G.location = (0, 0, -0.6); G.scale = (G.scale[0] * 6, G.scale[1] * 6, G.scale[2])
-snowM = newM("S_Snow", (0.5, 0.55, 0.68), rough=0.9); G.data.materials.clear(); G.data.materials.append(snowM)
+snowM = newM("S_Snow", (0.72, 0.78, 0.92), rough=0.9); G.data.materials.clear(); G.data.materials.append(snowM)
 pineM = newM("S_Pine", (0.02, 0.04, 0.035), rough=1)
 bm = bmesh.new()
 for k in range(70):
@@ -181,15 +181,15 @@ for k in range(70):
         bmesh.ops.translate(bm, vec=(x, yv, -0.6 + h * (0.25 + lv * 0.22)), verts=g)
 mk("S_Pines", bm, pineM)
 # the FOOTPRINTS (huge, sink into the snow one per step, walking toward the window)
-fpM = newM("S_FootPrint", (0.03, 0.045, 0.1), rough=1.0)
-FP_POS = [(1.0, 17.5), (-0.6, 13.6), (0.7, 10.6), (-0.5, 8.1), (0.6, 6.1), (-0.25, 4.7)]
+fpM = newM("S_FootPrint", (0.01, 0.015, 0.04), rough=1.0)
+FP_POS = [(0.9, 11.0), (-0.4, 9.4), (0.7, 8.0), (-0.3, 6.8), (0.6, 5.7), (-0.15, 4.7)]
 FPS_ = []
 for i, (fx, fy) in enumerate(FP_POS):
     bm = bmesh.new()
-    g = bmesh.ops.create_uvsphere(bm, u_segments=16, v_segments=6, radius=1.0)["verts"]; bmesh.ops.scale(bm, vec=(0.7, 1.25, 0.05), verts=g)
+    g = bmesh.ops.create_uvsphere(bm, u_segments=16, v_segments=6, radius=1.0)["verts"]; bmesh.ops.scale(bm, vec=(0.55, 1.0, 0.05), verts=g)
     for tx in (-0.45, 0.0, 0.45):
-        g = bmesh.ops.create_uvsphere(bm, u_segments=10, v_segments=5, radius=1.0)["verts"]; bmesh.ops.scale(bm, vec=(0.2, 0.28, 0.05), verts=g)
-        bmesh.ops.translate(bm, vec=(tx, 1.6, 0), verts=g)
+        g = bmesh.ops.create_uvsphere(bm, u_segments=10, v_segments=5, radius=1.0)["verts"]; bmesh.ops.scale(bm, vec=(0.16, 0.22, 0.05), verts=g)
+        bmesh.ops.translate(bm, vec=(tx * 0.8, 1.3, 0), verts=g)
     o = mk("S_Foot%d" % i, bm, fpM, (fx, fy, -0.585), (0, 0, math.radians(rr.uniform(-8, 8))), smooth=True)
     FPS_.append(o)
     t_on = ALLSTEP[i]
@@ -233,7 +233,7 @@ for c in list(H.constraints): H.constraints.remove(c)
 MASKL = Vector((0, -0.95, 9.0)) * HS
 def base_for(mask_w, lean, yaw, roll=0.0):
     R3 = Euler((math.radians(lean), math.radians(roll), math.radians(yaw)), "XYZ").to_matrix(); return Vector(mask_w) - R3 @ MASKL
-C1 = Vector((0.6, -1.4, 1.72))                                                      # shot 1 (effects): high, looks down through the window at the snow
+C1 = Vector((1.2, -1.35, 2.2))                                                      # shot 1 (effects): high, looks down through the window at the snow
 C2 = Vector((0.55, -1.45, 0.42)); WC = Vector((0.0, W, 1.6))                         # money-shot camera and window centre
 def mpos(d, dx=0.0, dz=0.0):
     ray = (WC - C2).normalized(); s = (W + d - C2.y) / ray.y; p = C2 + ray * s; return Vector((p.x + dx, p.y, p.z + dz))
@@ -390,8 +390,8 @@ def cam(name, start_s, loc, look, lens=28, parent=None):
         tgt = bpy.data.objects.new(name + "_T", None); sc.collection.objects.link(tgt); tgt.location = look; tgt.name = "Cam_T_" + name; tgt.parent = parent or RIG
     k = c.constraints.new("TRACK_TO"); k.target = tgt; k.track_axis = "TRACK_NEGATIVE_Z"; k.up_axis = "UP_Y"
     m = sc.timeline_markers.new(name, frame=F(start_s)); m.camera = c; return c
-L1 = (-0.15, 1.6, 0.95); L2 = (-0.05, 1.6, 2.0)
-cam("Cam_01", 0, tuple(C1), L1, 20)                                                 # EFFECTS ONLY: warm room, Rook, the window, the snow - a footprint sinks
+L1 = (-0.2, 1.6, 0.75); L2 = (-0.05, 1.6, 2.0)
+cam("Cam_01", 0, tuple(C1), L1, 18)                                                 # EFFECTS ONLY: warm room, Rook, the window, the snow - a footprint sinks
 cam("Cam_02", STEPS[0], tuple(C2), L2, 22)                                          # first blink: the lit mask is THERE (money shot)
 cam("Cam_03", 4.9, (-0.05, -0.95, 1.05), (-0.36, 1.2, 1.55), 26)                    # Rook side-on + it behind: "It steps when my eye blinks."
 cam("Cam_04", 6.6, (2.9, -1.2, 1.8), (-1.2, 1.0, 1.25), 18)                         # wide lamp room: shelves of lanterns (egg), Rook lights the sill lanterns, it in the window
@@ -400,7 +400,7 @@ cam("Cam_06", DARK1, (-0.3, -1.25, -0.02), (-0.11, -0.2, 0.3), 32, HP)          
 cam("Cam_07", 13.1, tuple(C2), L2, 24)                                              # FLARE: all 3 lanterns on its face; his eye blinks - it can't move
 cam("Cam_08", 15.6, (0.75, -0.6, 0.95), (-0.32, 0.9, 1.05), 28)                     # "Hmph. Too slow." ... "Was it too slow?" (it, frozen, behind)
 cam("Cam_09", 20.5, (-0.32, -0.75, 1.1), (-0.32, 0.9, 1.25), 30)                    # Rook to us, it frozen in the lanterns behind: "Six steps. Did you get six?"
-cam("Cam_10", LOOP_T, tuple(C1), L1, 20)                                            # LOOP: back to shot 1 (seam = before footprint 1)
+cam("Cam_10", LOOP_T, tuple(C1), L1, 18)                                            # LOOP: back to shot 1 (seam = before footprint 1)
 sc.camera = O["Cam_01"]
 sc.render.resolution_x = 720; sc.render.resolution_y = 1280; sc.render.resolution_percentage = 100
 sc.eevee.taa_render_samples = 24
