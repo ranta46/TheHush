@@ -1,0 +1,42 @@
+{"film_no": 44, "title": "Six Steps", "pattern": "P4 THE RULE (it moves only when the lamp blinks, CANON) + SEEN ONLY BY ITS EFFECTS FIRST + LIVE COUNT + ROOK'S HMPH + SIGNATURE EYE, LOOP", "loop": true,
+ "hook": "Something stepped. It's not a man.",
+ "hook_corner": "top",
+ "ask": "Count its steps.",
+ "question": "Would you keep the lanterns on it, or run for the door?",
+ "synopsis": "A snowbound station lamp room, warm and lit. Outside, one huge footprint sinks into the snow. The lamps lean toward the window. Rook's lamp-eye blinks - and the Hush's lit mask is there. It only moves when his eye blinks. So Rook lights the lanterns on the sill and turns them all on its face. Every light gutters. Black. One more step. Light: it is right at the glass. '...Don't move.' He turns the lanterns up full. His eye blinks. It can't move. 'Blink all I want. It's stuck.' 'Hmph. Too slow.' ...Was it?",
+ "poster_t": 4.7,
+ "hush_reveal": "effects first (footprint 0.6 s, lamps lean 1.2 s); blink 1 (2.5 s): the lit mask is there; blink 2 (3.5 s): head already tipped down; blink 3 (4.4 s): finger already at its mouth",
+ "steps": [0.6, 2.5, 3.5, 4.4, 6.3, 10.4],
+ "lines": [
+  [1.1, 2.4, "Hold still. Something's out there."],
+  [4.9, 6.2, "It steps when my eye blinks."],
+  [6.6, 8.1, "Then every lamp stays on it!"],
+  [11.4, 12.8, "...Don't move."],
+  [14.3, 15.5, "Blink all I want. It's stuck."],
+  [15.9, 17.2, "Hmph. Too slow."],
+  [18.1, 19.5, "...Was it too slow?"],
+  [21.0, 23.4, "Six steps. Did you get six?"]
+ ],
+ "hums": [[13.0, 0, 0.35], [13.4, 3, 0.45]],
+ "moment": {"t0": 9.4, "t1": 13.6, "word": "DON'T MOVE"},
+ "refs": [
+  {"ref": "The Invisible Horse (Disney/Blinkink, 2.52M YT) - USE NEXT 5", "technique": "SEEN ONLY BY ITS EFFECTS FIRST",
+   "how_here": "0-2.5 s the Hush's face is never shown: frame 0 = warm lamp room, Rook frozen at the big frosted window, snow outside. 0.6 s one huge footprint sinks into the snow with the footstep boom (count 1, before 1 s); 1.2 s both hanging lamps lean toward the window as if pulled; Rook freezes, eye 1.6. The face arrives on the first blink (2.5 s). Every later step also leaves a footprint closer to the glass."},
+  {"ref": "Elf on the Shelf 'proof' videos - USE NEXT 2 (CANON 12-13)", "technique": "IT MOVES WHEN THE LAMP BLINKS",
+   "how_here": "The Hush never moves while lit and watched. Each blink of Rook's signal eye (0.15 s dark, clockwork click) = one jump closer + boom (2.5 / 3.5 head down / 4.4 finger / 6.3). New twist: Rook turns 3 lanterns on its face so it stays lit when HIS eye blinks - two blinks at 14.1 / 14.7 and it can't move (proof). Only in the total black (10.4) does it step."},
+  {"ref": "Levi's 'Let's Get Fuzzy' - USE NEXT 3", "technique": "MONSTER-MOVIE BREACH OPENING (new safe room)",
+   "how_here": "The safe room is new: a station lamp room (shelves of spare lanterns, a stove, one big frosted window). Its lit mask fills the window from outside; it never breaks in."},
+  {"ref": "Tsundere Natsuki dance - USE NEXT 6", "technique": "ROOK'S HMPH (2nd test)",
+   "how_here": "After the proof: wings crossed, beak up, head turned away, one foot kick, 'Hmph. Too slow.' then a look back at the frozen mask and the honest whisper '...Was it too slow?'. Then to camera."},
+  {"ref": "eye trend - USE NEXT 4", "technique": "SIGNATURE EYE",
+   "how_here": "10.9-13.1 s macro on his signal eye at 0.35, the mask right at the glass behind him, finger at its mouth: '...Don't move.' + the 2-note hum."}
+ ],
+ "clever_move": "Rook turns the lamp room's own lanterns on the Hush's face, so it stays lit and watched even when his clockwork eye blinks - and it can't take another step.",
+ "love_beat": "Rook blinks on purpose, twice, and grins: 'Blink all I want. It's stuck.' Then the HMPH (wings crossed, beak up, foot kick) and the honest '...Was it too slow?' - and to camera: 'Six steps. Did you get six?'",
+ "egg": "LANTERNFOLD lantern on the top lamp shelf among the spare lanterns, left wall (wide shot 6.6-9.2 s, small)",
+ "gate": {
+  "premise": "In a snowbound lamp room, something huge is stepping toward the window - it only moves when Rook's eye blinks - count its steps.",
+  "pattern": "P4 rule + effects-first (footprint at 0.6 s = first count) + live count + hmph love beat, seamless loop",
+  "frame0": "Warm lit lamp room, Rook frozen in front of a big frosted window, bright moonlit snow outside; its hum first; at 0.6 s a giant footprint sinks into the snow with a boom; hook 'Something stepped. It's not a man.' then 'Count its steps.'",
+  "comment_moment": "Counting (six: one footprint unseen + five blinks) and the proof - his eye blinks and it can't move because the lanterns are on it - plus 'Hmph. Too slow.'"
+ }}
