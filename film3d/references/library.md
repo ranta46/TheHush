@@ -4,51 +4,44 @@ Rule of law: copy IDEAS, STRUCTURE, TECHNIQUE, PACING. Never copy characters, de
 sound files, dialogue lines or a scene shot-for-shot. Our characters stay Rook and the Hush (CANON.md, approved models).
 
 ## USE NEXT (top techniques, ranked by evidence x fit x our results; the daily research run re-ranks this list)
-Re-ranked 2026-12-12 - OWN DATA (Metricool IG reels, read 12-12 ~10:00 JST):
-  Film 42 Not Ours (PC; statement hook "Every town is lit tonight. But not ours." + LIVE COUNT ask "Count the lights it leaves." + LIT NIGHT + HUSH'S
-  CREEPY MOVE) IG 133 @~15h / 7.7 s / skip 36.8 % / 0 likes / 1 comment. ALT CUT Film 30 (new hook + "How many green lights do you see?") IG 139 @~32h /
-  9.4 s / skip 36.5 %. Film 41 (past-tense find) was 87 / 49.3 %.
-  READ: the live count beat the past-tense find by 12.5 skip points (supports 12-11's rule), but neither got under 30 %, so the test pool did not open.
-  Film 37 (26.4 %) and Film 30 (28 %) had the FIRST COUNT ITEM inside 1 s (a tick you hear at 0.3 s; two green lights already lit at frame 0). Film 42's
-  count only starts when the Hush takes a light (after the hook text). Estimate (3 films): the count must tick ONCE before 1.0 s. The alt cut of Film 30
-  lost its first-frame lights under the 400 px band + new hook (estimate). Judge with ALTCUT15 Film 37 (12-12 10:43) and Film 43.
-Changes 12-12: NEW 4 IT MOVES WHEN THE LAMP BLINKS (Elf on the Shelf "proof" trend: 73.9M views / 71 videos, top 21.4M, fresh 12-11) - gives the count a
-first tick at ~0.8 s and joins EYE + COUNT + BREACH in one device; NEW 8 THE EYES IN THE SMOKE (The Littles: ~55M views TT+IG per its creator, Paramount
-feature, Part 2 online 2026-11-18); RULE 1 sharpened (first count item before 1.0 s); LIT NIGHT -> bench (Film 42 neutral, seasonal only); HUSH'S ONE
-CREEPY MOVE folded into 4 (the 2-beat reveal happens on the first blink). Bench add: YOUR OWN NOISE IS THE DANGER (Gilla VR, #gilla "rising").
-Previous (12-11): new MONSTER-MOVIE BREACH, 15-SECOND CUT, ROOK'S HMPH; SMALL THING + WARNING + BRAVE HUM -> bench. (12-10): new CREEPY MOVE, LIT NIGHT.
-(12-09): "Don't" wording dropped. (12-08): EYE+MOTIF -> 3. (12-06): RULE -> 1.
-1. ONE DEADLY RULE AS ROOK'S OWN PROBLEM + A LIVE COUNT THAT TICKS BEFORE 1 s (Remain Calm ~12M/month; Ignore It 12M+ -> feature; OUR Film 37 IG 671 /
-   skip 26.4 %, Film 30 IG 1,668 / 28 %; Film 42 live count but late first item 133 / 36.8 %; Film 41 past-tense find 87 / 49.3 %) - hook = the canon
-   rule in 4-7 words as a STATEMENT or QUESTION; ask = a COUNT the viewer can do from 0 s, and the FIRST countable thing (tick, step, blink, light) must
-   happen or be visible before 1.0 s. Count object = something small of Rook's or the Hush's steps. Pay it off at the loop. Never a command, never a find.
-2. SOUND BEFORE SIGHT (Siren Head; in the Film 37 win) - the Hush is HEARD first (its own low hum + a silence drop), seen 1-2 s later.
-3. SIGNATURE EYE (eye trend 32.8M, archived; in the Film 37 win) - macro of Rook's red signal-lamp eye at the peak (lamp 1.0 -> 0.35, the Hush
-   reflected in the glass).
-4. IT MOVES WHEN THE LAMP BLINKS (Elf on the Shelf "proof" trend, Virlo 12-11: 73.9M views / 71 videos / top 21.4M, 10.7M; 48 creators in 7 days vs 15,
-   fresh) - the scary thing NEVER moves on screen; every time you look back it has moved. Proof-of-movement makes viewers compare frames and rewatch.
-   Ours: the Hush is frozen while Rook's red signal lamp is lit; the lamp flickers dark for 0.15 s (clockwork stutter) and when it comes back the mask is
-   one window / one lamp closer, with one footstep boom. First blink at ~0.8 s = the count's first tick ("Count its steps."). The 2-beat creepy move (head
-   tips down, finger to mouth) happens across the first two blinks. Canon-safe: the Hush always catches up, never touches the train.
-5. MONSTER-MOVIE BREACH OPENING (Levi's "Let's Get Fuzzy" 6.19M YT to 12-04, +3.5M in a week; leaderboard not updated since) - warm safe room (the lit
-   passenger car), the windows rattle, the Hush's lit mask fills a window from outside. It NEVER breaks in. Warm turn = Rook's. (Film 43, owed.)
-6. THE 15-SECOND CUT (Grandma Dong 1.18M subs in 25 days on 14 s Shorts; our IG avg watch 6.4-10.9 s of 26-29 s) - 14-16 s alt cut: hook -> peak ->
-   payoff -> loop, count shrunk to 3. First test ALTCUT15 Film 37 = 12-12 10:43.
-7. ROOK'S "HMPH" (Tsundere Natsuki dance 41.4M / 285 videos) - after the escape: wings crossed, beak up, head turned away, one foot kick, "Hmph. Too
-   slow." then the honest whisper "...Was it too slow?". Untested (Film 43).
-8. THE EYES IN THE SMOKE (The Littles, Andrew Duplessie: "over 100 million views" across TikTok/IG/YT (TheWrap 2026-11-17); creator's own rough split
-   TT ~30M / IG ~25M / YT ~3.1M (Complex 2026-11-18); Paramount feature; Part 2 online 2026-11-18) - SMALL wicked things inside a safe home are scarier
-   than one big thing, and fans keep counting/hunting them. Ours (CANON: the Hush's smoke is full of small pale eyes): in the dark car, tiny pale eyes
-   open one by one in the smoke pressing at the glass - a live count object ("Count the eyes."). Eyes only; they never come inside, never act alone.
-Bench (proven elsewhere, lower fit or our misses): THE LIT NIGHT EVERYONE ELSE GETS (Cat and the Hatchet, sweater 38.6M; Film 42 133 / 36.8 % neutral,
-season-only); HUSH'S ONE CREEPY MOVE as its own technique (Circle Bug 24M; now inside 4); YOUR OWN NOISE IS THE DANGER (Gilla VR, Quest, 2026-11-10,
-monsters hear your voice chat; #gilla "rising" on SocialPilot 12-01..10, no view counts - a comic sound slip at the silent peak, e.g. Rook's key
-hiccups once and the Hush's head turns; one try only when a film has room); SMALL THING HE PROTECTS as its own beat (Film 41 miss; only as the count
-object inside 1); THE WARNING YOU MISSED (vcut 21 + Film 41 weak, past-tense ask); ROOK'S BRAVE HUM (Film 40 115, one clean try owed); LOOK EXCHANGE
-(Film 39 miss); COUNTDOWN parts; ROOK'S MOTIF (Film 38/39 no lift - loop-seam sound only); SCALE (inside only, never the opener); ONE QUOTABLE LINE +
-CLIP-ABLE LAST SHOT; STORY CONTINUES ON THE PROFILE; REACTION-READY POSE; NEAR-MISS ANGLE (Leeds 114.7M); RIDE-REAL CASCADE; LORE IN FRAGMENTS; EASY TO
-DRAW; PROOF OF WORK (show the hand-made Blender work once a week - posting-run option; AI-made "better than Disney" shorts reach 3.6M but fans punish
-AI-feeling characters, Chikn Nuggit 2026).
+Re-ranked 2026-12-13 (Sunday) - OWN DATA (Metricool IG reels + TikTok, read 12-13 ~10:00 JST):
+  FILM 43 SEVEN STEPS WORKED: IG 724 views @~15h / avg 13.7 s / 3 s skip 26.7 % / 9 likes / reach 572 (TT 48 @15h - TikTok day 1 understates, judge 12-14).
+  Already above Film 37 (671 @46h) at a third of the age; 2nd PC film ever under 27 % skip. Hook "The window shakes. It's not the wind. Count its steps."
+  (statement + LIVE COUNT, first step + boom at ~0.8 s) + IT MOVES WHEN THE LAMP BLINKS + MONSTER-MOVIE BREACH (warm car, mask at the window) + ROOK'S HMPH
+  + eye macro. ALTCUT15 Film 37 (15 s cut) IG 138 / 7.3 s / skip 35.8 % / 0 likes, TT 217 = no lift vs 25-28 s alt cuts. Film 42 settled IG 133 / 36.8 %.
+  READ: all 3 shorts with a countable beat before 1.0 s (Film 30 28 %, Film 37 26.4 %, Film 43 26.7 %) are our only PC skips under 29 %; every short
+  without one is 35-49 %. That is now a rule (3 of 3), not an estimate. Likes come back only with a Rook body beat (Film 37 key-hold 9, Film 43 hmph + eye 9).
+Changes 12-13: IT MOVES WHEN THE LAMP BLINKS 4 -> 2 (WORKED x1) and made CANON (the Hush never moves while Rook's lamp is lit); BREACH 5 -> 3 (WORKED x1, part of
+Film 43); SOUND BEFORE SIGHT widened to SEEN ONLY BY ITS EFFECTS FIRST (NEW ref The Invisible Horse, Disney/Blinkink, 2.52M YT to 12-04); HMPH 7 -> 6 (provisional
+positive, 9 likes); NEW 8 PASSENGERS PICK TOMORROW'S NIGHT (Fruit Love Island: 10M+ views on each of the first 21 daily episodes, audience voted the next one);
+15-SECOND CUT -> bench (ALTCUT15 miss x1; Revid 2026 review: storytelling share 40.8 -> 51.4 %, top-100 median length 36.5 s - short is not the lever, the first second is).
+Previous (12-12): new IT MOVES WHEN THE LAMP BLINKS, EYES IN THE SMOKE; LIT NIGHT -> bench. (12-11): new BREACH, 15 s CUT, HMPH. (12-09): "Don't" wording dropped.
+1. ONE DEADLY RULE AS ROOK'S OWN PROBLEM + A LIVE COUNT THAT TICKS BEFORE 1 s (Remain Calm ~12M/month; Ignore It 12M+ -> feature; OUR Film 30 IG 1,668 /
+   28 %, Film 37 671 / 26.4 %, Film 43 724 @15h / 26.7 % - all three tick before 1 s; Film 42 late first item 133 / 36.8 %; Film 41 past-tense find 87 / 49.3 %)
+   - hook = a 2-sentence STATEMENT about the danger (Film 43: "The window shakes. It's not the wind.") + a COUNT the viewer can do from 0 s; the FIRST countable
+   thing (step boom, tick, blink) happens before 1.0 s. Pay it off at the loop. Never a command, never a find.
+2. IT MOVES WHEN THE LAMP BLINKS (Elf on the Shelf "proof" 73.9M / 71 videos, still Fresh on Virlo 12-12, +41 % creators; OUR Film 43 WORKED) - the Hush never
+   moves on screen while Rook's red lamp is lit; the lamp stutters dark 0.15 s and when it is back the mask is one window closer + one footstep boom = one count.
+   CANON from 12-13 (see CANON.md). Every PC film uses it until it misses 3 times.
+3. MONSTER-MOVIE BREACH OPENING (Levi's yeti 6.19M YT to 12-04; OUR Film 43 WORKED) - warm lit passenger car, windows rattle, the Hush's lit mask fills a window
+   from outside. It never breaks in. Vary the safe room next (the guard's van, the lamp room, a station waiting room) so it is not the same shot.
+4. SIGNATURE EYE (eye trend 32.8M, archived; in the Film 37 + Film 43 wins) - macro of Rook's red signal-lamp eye at the peak (lamp 1.0 -> 0.35, the Hush in the glass).
+5. SEEN ONLY BY ITS EFFECTS FIRST (= SOUND BEFORE SIGHT, widened) (Siren Head; NEW The Invisible Horse 2.52M YT / +1.49M in a week, "people can't stop crying"
+   - the horse is never shown, only snow shaped by it, furniture moving, light; Film 37 win) - before the Hush's face, 1-2.5 s of its EFFECTS only: a footprint
+   presses into the snow by the track with the boom, the car's hanging lamps swing toward it, the steam bends. The face arrives on the first blink.
+6. ROOK'S "HMPH" (Tsundere Natsuki 41.4M; OUR Film 43 9 likes, shared with eye + breach = provisional positive) - after the escape: wings crossed, beak up,
+   head turned away, one foot kick, "Hmph. Too slow." then the honest whisper "...Was it too slow?". Repeat in Film 44 to separate it from the rest.
+7. THE EYES IN THE SMOKE (The Littles ~100M across platforms, Paramount feature) - in the dark, small pale eyes open one by one in the smoke at the glass -
+   a count object ("Count the eyes."). Eyes only; never come inside, never act alone. Untested.
+8. PASSENGERS PICK TOMORROW'S NIGHT (Fruit Love Island, 2026-03: WSJ via Gizmodo "each of the first 21 episodes achieved 10 million views"; daily episodes,
+   viewers voted what happens next) - the posting run's first comment / caption last line offers ONE either/or for the next film ("Tunnel or bridge tomorrow?
+   Most replies wins."), and the next PC film uses the winner and says so in the caption. Never on screen (our yes/no on-screen asks lose). Untested.
+Bench (proven elsewhere, lower fit or our misses): THE 15-SECOND CUT (Grandma Dong; ALTCUT15 Film 37 IG 138 / 35.8 % miss x1 - only if a cut keeps the <1 s
+count); THE LIT NIGHT EVERYONE ELSE GETS (Film 42 neutral, season-only); HUSH'S ONE CREEPY MOVE (inside 2); YOUR OWN NOISE IS THE DANGER (Gilla VR; one try when
+a film has room); SMALL THING HE PROTECTS as its own beat (Film 41 miss; only as the count object); THE WARNING YOU MISSED (2 weak); ROOK'S BRAVE HUM (Film 40 115);
+LOOK EXCHANGE (Film 39 miss); COUNTDOWN parts; ROOK'S MOTIF (no lift); SCALE (inside only); ONE QUOTABLE LINE + CLIP-ABLE LAST SHOT; STORY CONTINUES ON THE PROFILE;
+REACTION-READY POSE; NEAR-MISS ANGLE (Leeds 114.7M); RIDE-REAL CASCADE; LORE IN FRAGMENTS; EASY TO DRAW; PROOF OF WORK (fans punish AI-feeling characters:
+Chikn Nuggit 2026, Fruit Love Island mass-reported and deleted 2026-03-28).
 Dropped 2026-12-06: FOUND-FOOTAGE REALISM (clashes with our rule "frame 0 = the Hush's LIT face"; dark shaky frames were our worst openers).
 
 ## Entries (evidence first)
@@ -350,7 +343,63 @@ Gloamrun use: bench YOUR OWN NOISE IS THE DANGER - one comic sound slip at the s
 Also supports the ride: the Last Train VR can sell "it hears you" as the hook (posting-run caption idea, no claim the ride uses the mic unless it does).
 Do not copy: Gilla, its monsters, modes, any clip.
 
+### The Invisible Horse (Disney holiday short, dir. Dougal Wilson, adam&eve\TBWA + Blinkink, launched 2026-11-09) - a character you never see
+Evidence: Navigate Video Christmas leaderboard (data to 2026-12-04, paid + organic): 2,524,878 YouTube views, +1,493,832 since the previous weekly update, #6 of 39
+ads; 3 min; live action (Creative Bloq 11-09: "a live-action holiday short"; headline "people can't stop crying"). ContentGrip (11-10): "the camera never shows" the
+horse - snow takes the shape of something standing in it, furniture shifts, lighting shows where it might be; the boy goes from guarded doubt to delight.
+What it does: the main creature is NEVER on screen, so the viewer builds it in their head from its effects (shape in the snow, things moving, light) - more
+involving than any design; the emotional turn belongs to the human who reacts. (Analysis from articles; we could not watch it.)
+Gloamrun use: USE NEXT 5 SEEN ONLY BY ITS EFFECTS FIRST. Before the Hush's face: one huge footprint sinks into the snow beside the track with the boom (count 1
+at ~0.6 s), the car's hanging lamps swing toward the window, the steam bends round something tall. Rook reacts (eye 1.6, freeze). Face only on the first blink.
+Do not copy: the horse, the boy/school/family story, Disney characters (Woody/Elsa cameos), any shot, music, title wording.
+
+### Fruit Love Island (anonymous TikTok AI series @ai.cinema021, 2026-03-13 -> deleted 2026-03-28) - the audience decides tomorrow's episode (older, new to library)
+Evidence: Gizmodo (2026-03-29) citing the WSJ: "each of the first 21 episodes achieved 10 million views on TikTok"; The Decoder (2026-03-30): over 10M views per
+episode, viewers vote on what happens next through an online form; DesignRush (2026-04-08): daily episodes, fan voting, audience plot ideas, cliffhanger endings,
+"300 million total views in nine days" (only source for 300M), 12 of 22 episodes removed after mass reporting. Revid 2026 review (2026-11-23): "AI fruit
+dramas" still 247 videos in Nov 2026 (812M views across 1,218 videos in 2026). AI-generated = trust risk.
+What it does: a daily episode + a vote on the next one turns viewers into co-writers, so they come back to see if their side won and comment to vote (comments =
+reach). The cliffhanger is the vote itself. Weak spot: AI-made characters drew backlash and removal - the format is good, the method is not ours.
+Gloamrun use: USE NEXT 8 PASSENGERS PICK TOMORROW'S NIGHT. Posting run: first comment / caption last line = one either/or for the next night ("Tunnel or bridge
+tomorrow? Most replies wins."); the next PC film builds on the winner and the caption says "You picked the bridge." Rook's canon "passengers first" makes the viewer
+= the passenger who chooses. Never on screen; never more than 2 options; never a choice that changes canon (no Hush motive, the Hush is never beaten).
+Do not copy: fruit characters, the Love Island villa/dating format, names, any clip; no AI-generated characters (ours are hand-made in Blender).
+
+### TikTok 2026 Year in Review (Revid case study, published 2026-11-23, data to 11-21) - what length and format the year rewarded
+Evidence: 76,889 TikToks / 39,805 creators / 84.3B views (index skews to videos that already performed). Median length 57 s (31 s in 2025); top-100 median 36.5 s;
+storytelling videos 51.4 % of labelled 2026 videos vs 40.8 % in 2025; "AI story animations" 734 videos / 1B views / median 115.8K; top video an AI orange-cat
+cartoon story (1 min 36 s, 532.5M views). Horror only as sounds ("Creepy and simple horror background music" 39 videos / 98.8M views).
+What it does (data, not a work): the feed in 2026 rewarded STORIES (a problem, a turn, a payoff) over ever-shorter clips; length went up, not down.
+Gloamrun use: supports keeping PC films 25-30 s with a full mini story (problem -> turn -> payoff -> loop) and moves THE 15-SECOND CUT to bench (our ALTCUT15
+missed). The lever is the first second (live count), not total length.
+Do not copy: anything of the indexed creators; no AI-generated characters.
+
 ## Weekly technique report (every Sunday)
+### 2026-12-13 (week 2: refs shorts 12-06..12-12; IG = Metricool reels read 12-13 ~10:00 JST, TT = TikTok views, YT from insights.md where rows exist)
+| Technique | Our shorts with refs | 48 h best (IG views / skip) | 7 d | Likes / shares / follows | Verdict |
+|---|---|---|---|---|---|
+| RULE + LIVE COUNT, first item < 1 s | Film 37, Film 43 (+ Film 30 pre-refs) | Film 37 671 / 26.4 %; Film 43 724 @15h / 26.7 % | Film 37 IG 671, TT 285 | 9 + 9 likes, 0 shares, 0 IG follows | WORKED x2 (3 of 3 with Film 30) - TOP |
+| IT MOVES WHEN THE LAMP BLINKS | Film 43 | 724 @15h / 26.7 % | pending | 9 likes | WORKED x1 |
+| MONSTER-MOVIE BREACH | Film 43 | 724 @15h | pending | 9 likes | WORKED x1 (not separable from the blink) |
+| SIGNATURE EYE | Film 37, Film 43 | 671 / 724 | - | 9 / 9 | WORKED x2 (always with the count) |
+| SOUND BEFORE SIGHT | Film 37 | 671 | - | 9 | WORKED x1 |
+| ROOK'S HMPH | Film 43 | 724 @15h | pending | 9 likes | provisional positive - repeat in Film 44 |
+| RULE + LIVE COUNT, first item late | Film 42 | 133 / 36.8 % | TT 231 | 0 | MISS x1 |
+| RULE as a command ("Don't ...", "Lights off") | vcut 25, Film 38, vcut 04, Film 39, Film 40, vcut 09 | best 142 / 38.7 % | Film 38 YT 1,029 | 0-2 | MISS x6 - dropped 12-09 |
+| ROOK'S MOTIF | Film 38, Film 39 | 142 / 38.7 % | - | 2 / 1 | MISS x2 - bench |
+| LOOK EXCHANGE | Film 39 | 134 / 42.7 % | YT 825 | 1 | MISS x1 - bench |
+| BRAVE HUM | Film 40 | 115 / 37.5 % | TT 285 | 0 IG / 15 TT likes | weak x1 (confounded) - bench |
+| SMALL THING HE PROTECTS | Film 41 | 121 / 42.0 % | TT 287 | 0 | MISS x1 - count object only |
+| THE WARNING YOU MISSED (find ask) | vcut 21, Film 41 | 117 / 36.8 % | TT 269 / 287 | 1 / 0 | MISS x2 - bench |
+| LIT NIGHT + CREEPY MOVE | Film 42 | 133 / 36.8 % | TT 231 | 0 | neutral x1 - bench / inside 2 |
+| ALT CUT (new hook over old start) | alt cut Film 30 | 140 / 37.1 % | TT 259 | 0 | MISS x1 |
+| 15-SECOND CUT | ALTCUT15 Film 37 | 138 @23h / 35.8 % | TT 217 | 0 | MISS x1 - bench |
+| SCALE / QUOTABLE (old-footage cuts) | vcut 22 | 126 / 40.0 % | YT 207 | 0 | MISS - bench |
+Top 3 that worked: 1 LIVE COUNT whose first item lands before 1.0 s (3 of 3 under 29 % skip), 2 IT MOVES WHEN THE LAMP BLINKS (+ BREACH set), 3 a Rook BODY beat
+at the peak (key-hold / hmph + eye macro) = the only shorts with likes on IG.
+Dropped this week: commands to the viewer of any wording; LOOK EXCHANGE, MOTIF, BRAVE HUM, WARNING YOU MISSED, LIT NIGHT -> bench; 15-SECOND CUT -> bench.
+Gap: shares 0 and IG follows 0 on every short, even the winners. Next week's experiment for the gap = USE NEXT 8 (vote for tomorrow's night, comments/returns).
+
 ### 2026-12-06 (week 1 of the library)
 | Technique | Our shorts with refs | 48 h best | 7 d | Follows / shares | Verdict |
 |---|---|---|---|---|---|
@@ -371,6 +420,17 @@ The gate fails (fix before render) if: no sound-before-sight or scale reference 
 expression instead of a technique.
 
 ## Research log (daily research run appends here, newest first)
+- 2026-12-13 (Sunday): OWN DATA: Film 43 Seven Steps (blink rule + breach + live count first step ~0.8 s + hmph + eye) IG 724 @15h / 13.7 s / skip 26.7 % / 9 likes
+  = best PC film since Film 30; ALTCUT15 Film 37 IG 138 / 35.8 % (15 s cut no lift); Film 42 settled 133 / 36.8 %. Rule confirmed 3 of 3: a countable beat before
+  1.0 s. Added The Invisible Horse (Disney/Blinkink, 2.52M YT to 12-04, +1.49M in a week; creature never shown, only its effects), Fruit Love Island (Mar 2026, 10M+
+  per episode for 21 daily episodes, audience voted the next; AI, deleted after reports - format only), Revid TikTok 2026 review (76,889 videos / 84.3B views:
+  storytelling 40.8 -> 51.4 %, top-100 median 36.5 s). Angle today: unseen creatures in holiday films, audience-voted series, whole-year format data, VR discovery.
+  Re-ranked: BLINK 4 -> 2 (and CANON), BREACH 5 -> 3, SOUND BEFORE SIGHT -> SEEN ONLY BY ITS EFFECTS (5), HMPH -> 6, new 8 PASSENGERS PICK TOMORROW'S NIGHT, 15 s CUT
+  -> bench. Weekly table written. Checked, not added: Navigate leaderboard still data to 12-04 (Argos 29.7M, Boots 19.0M; McDonald's Home Alone Meal 2.30M and
+  Barbour x Wallace & Gromit 1.89M new - protected characters; Ralph Lauren Polo Bear Chronicles II 243K in <1 day, launched 12-03, brand mascot); Virlo 12-12
+  (12 trends, no animation/creature trend; Elf on the Shelf still Fresh +41 %); Scary Baboon VR (Quest F2P light horror, ~1M MAU, GameDiscover 2026-05-29 -
+  older; growth from friends screaming-and-laughing clips via streamers, no view counts); VRDB viral-clip Quest games (12-02, no view counts; Animal Company
+  "fleeing a monster" co-op); cursed milk cat Blender jump-scare (Vossadova, 2026-08, no counts); McDonald's NL AI ad 2025 (pulled after backlash).
 - 2026-12-12: OWN DATA: Film 42 Not Ours (statement hook + live count "Count the lights it leaves.") IG 133 @15h / 7.7 s / skip 36.8 % / 0 likes; alt cut Film 30
   IG 139 @32h / skip 36.5 %. Live count beat the past-tense find (Film 41 49.3 %) but did not reach < 30 %; Film 37/30 had the first count item before 1 s,
   Film 42 did not (estimate). Added Elf on the Shelf "proof" trend (73.9M / 71 videos, top 21.4M, fresh), The Littles 1+2 (~100M across platforms, Paramount
