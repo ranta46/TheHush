@@ -1,0 +1,42 @@
+{"film_no": 45, "title": "Five Steps", "pattern": "P4 THE RULE (it moves only when the lamp blinks, CANON) + SEEN ONLY BY ITS EFFECTS FIRST + LIVE COUNT + YOU ARE THE WATCHER + ROOK'S HMPH + SIGNATURE EYE, LOOP", "loop": true,
+ "hook": "The train stopped. It didn't.",
+ "hook_corner": "top",
+ "ask": "Count its steps.",
+ "question": "Could you watch it without blinking, or would you look away?",
+ "synopsis": "The last train has stopped in the snow. In the guard's van at the back, one huge footprint sinks into the snow beside the rails. Rook's lamp-eye blinks - and the Hush's lit mask is at the window. It only moves when his eye blinks, and his clockwork eye can't stop. So he turns to you: 'You watch it. Don't look away.' He blinks twice. It can't move - you are watching. The lamp gutters. Black. One more step. Light: it is right at the glass. '...Don't move.' The whistle - the train pulls away, and it stays behind, held by your eyes. 'Hmph. Too slow.'",
+ "poster_t": 4.7,
+ "hush_reveal": "effects first (footprint 0.6 s, lamps lean 1.2 s); blink 1 (2.5 s): the lit mask is there; blink 2 (3.5 s): head already tipped down; blink 3 (4.4 s): finger already at its mouth",
+ "steps": [0.6, 2.5, 3.5, 4.4, 11.2],
+ "lines": [
+  [1.1, 2.4, "Hold still. It's on the tracks."],
+  [4.9, 6.2, "It only steps when I blink."],
+  [6.7, 7.9, "You watch it. Don't look away."],
+  [8.9, 10.2, "See? You're holding it still."],
+  [12.0, 13.4, "...Don't move."],
+  [14.5, 15.9, "Keep watching. We're going!"],
+  [16.9, 18.2, "Hmph. Too slow."],
+  [21.0, 23.4, "Five steps. Did you get five?"]
+ ],
+ "hums": [[13.0, 0, 0.35], [13.4, 3, 0.45]],
+ "moment": {"t0": 6.5, "t1": 10.4, "word": "YOU WATCH IT"},
+ "refs": [
+  {"ref": "Elf on the Shelf 'proof' videos - USE NEXT 2 (CANON 12-13)", "technique": "IT MOVES WHEN THE LAMP BLINKS",
+   "how_here": "The Hush never moves while lit and watched. Each blink of Rook's signal eye (0.15 s dark, clockwork click) = one jump closer + boom (2.5 / 3.5 head down / 4.4 finger). New twist (not lanterns this time): the WATCHER is the viewer. Rook asks you to watch it; two blinks at 8.0 / 8.6 and it can't move (proof). Only in the total black (11.2) does it step, because nobody can see it."},
+  {"ref": "The Invisible Horse (Disney/Blinkink) - USE NEXT 5", "technique": "SEEN ONLY BY ITS EFFECTS FIRST",
+   "how_here": "0-2.5 s no face: frame 0 = warm guard's van, Rook frozen at the big rear window, the snowy track behind the train. 0.6 s one huge footprint sinks into the snow beside the rails with the boom (count 1, before 1 s); 1.2 s the hanging lamps lean toward the window. The face arrives on the first blink."},
+  {"ref": "Levi's 'Let's Get Fuzzy' - USE NEXT 3", "technique": "MONSTER-MOVIE BREACH OPENING (new safe room)",
+   "how_here": "New safe room: the guard's van at the back of the stopped train (brake wheel, flags, stove, a big rear window). Its lit mask fills the window from outside; it never breaks in. Escape = the train pulls away while it stays, held by your eyes."},
+  {"ref": "Tsundere Natsuki dance - USE NEXT 6", "technique": "ROOK'S HMPH (3rd test)",
+   "how_here": "As the van pulls away: wings crossed, beak up, head turned away, one foot kick, 'Hmph. Too slow.' Then to camera."},
+  {"ref": "eye trend - USE NEXT 4", "technique": "SIGNATURE EYE",
+   "how_here": "11.7-13.6 s macro on his signal eye at 0.35, the mask right at the glass behind him, finger at its mouth: '...Don't move.' + the 2-note hum."}
+ ],
+ "clever_move": "Rook's clockwork eye can't stop blinking, so he hands the job to the passenger - you. 'You watch it.' While you watch, it can't take a step, and the train pulls away from it.",
+ "love_beat": "Rook trusts you with the passengers: he turns to camera, 'You watch it. Don't look away.', blinks on purpose and grins 'See? You're holding it still.' - then the HMPH (wings crossed, beak up, foot kick) and 'Five steps. Did you get five?'",
+ "egg": "LANTERNFOLD lantern on top of the guard's brake-wheel post, right of the window (wide shot 13.6-16.6 s, small)",
+ "gate": {
+  "premise": "The last train has stopped in the snow and something huge is walking up the tracks - it only moves when Rook's eye blinks, so he asks YOU to watch it - count its steps.",
+  "pattern": "P4 rule + effects-first (footprint at 0.6 s = first count) + live count + viewer-as-watcher love beat + hmph, seamless loop",
+  "frame0": "Warm lit guard's van, Rook frozen in front of a big rear window, moonlit snow and the rails running back into the night; its hum first; at 0.6 s a giant footprint sinks into the snow beside the rails with a boom; hook 'The train stopped. It didn't.' then 'Count its steps.'",
+  "comment_moment": "Counting (five: one footprint unseen + three blinks + one in the dark) and 'You watch it.' - the viewer keeps it still (ritual reply: STILL / I didn't blink)."
+ }}
