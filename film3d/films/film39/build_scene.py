@@ -186,23 +186,23 @@ FP_POS = [(0.3, 11.5), (-0.6, 9.6), (0.4, 8.2), (-0.5, 7.0), (0.3, 6.0), (-0.3, 
 FPS_ = []
 for i, (fx, fy) in enumerate(FP_POS):
     bm = bmesh.new()
-    g = bmesh.ops.create_uvsphere(bm, u_segments=16, v_segments=6, radius=1.0)["verts"]; bmesh.ops.scale(bm, vec=(0.7, 1.25, 0.05), verts=g)
+    g = bmesh.ops.create_uvsphere(bm, u_segments=16, v_segments=6, radius=1.0)["verts"]; bmesh.ops.scale(bm, vec=(1.1, 1.9, 0.05), verts=g)
     for tx in (-0.45, 0.0, 0.45):
-        g = bmesh.ops.create_uvsphere(bm, u_segments=10, v_segments=5, radius=1.0)["verts"]; bmesh.ops.scale(bm, vec=(0.16, 0.22, 0.05), verts=g)
-        bmesh.ops.translate(bm, vec=(tx * 0.8, 1.3, 0), verts=g)
+        g = bmesh.ops.create_uvsphere(bm, u_segments=10, v_segments=5, radius=1.0)["verts"]; bmesh.ops.scale(bm, vec=(0.26, 0.36, 0.05), verts=g)
+        bmesh.ops.translate(bm, vec=(tx * 1.3, 2.15, 0), verts=g)
     o = mk("S_Foot%d" % i, bm, fpM, (fx, fy, -0.085), (0, 0, math.radians(rr.uniform(-8, 8))), smooth=True)
     FPS_.append(o)
     t_on = ALLSTEP[i]
     for t, s in ((0, 0.001), (t_on - 0.01, 0.001), (t_on, 1.0), (LOOP_T - 0.01, 1.0), (LOOP_T, 0.001)):
         key(o, "scale", F(t), Vector((s, s, s)))
     interp(o, "CONSTANT")
-# LANTERNFOLD egg (new place): on the top lamp shelf among the spare lanterns, left wall (wide shot 6.6-9.2 s, small)
+# LANTERNFOLD egg (new place): on the window sill, right end, next to the station lanterns (wide shot 6.6-9.2 s, small)
 EGG = None
 try:
     src = urllib.request.urlopen(urllib.request.Request("https://api.github.com/repos/ranta46/TheHush/contents/film3d/lantern_egg.py",
                                                         headers={"Accept": "application/vnd.github.raw"}), timeout=20).read().decode()
     exec(src, globals())
-    EGG = add_lantern_egg(sc, (-(CL - 0.2), 0.85, 2.34), size=0.26)
+    EGG = add_lantern_egg(sc, (0.95, W - 0.08, 0.5), size=0.24)
 except Exception as e:
     print("egg failed", e)
 
@@ -390,11 +390,11 @@ def cam(name, start_s, loc, look, lens=28, parent=None):
         tgt = bpy.data.objects.new(name + "_T", None); sc.collection.objects.link(tgt); tgt.location = look; tgt.name = "Cam_T_" + name; tgt.parent = parent or RIG
     k = c.constraints.new("TRACK_TO"); k.target = tgt; k.track_axis = "TRACK_NEGATIVE_Z"; k.up_axis = "UP_Y"
     m = sc.timeline_markers.new(name, frame=F(start_s)); m.camera = c; return c
-L1 = (0.3, 1.6, 0.8); L2 = (-0.05, 1.6, 2.0)
+L1 = (0.15, 1.6, 0.8); L2 = (-0.05, 1.6, 2.0)
 cam("Cam_01", 0, tuple(C1), L1, 18)                                                 # EFFECTS ONLY: warm room, Rook, the window, the snow - a footprint sinks
 cam("Cam_02", STEPS[0], tuple(C2), L2, 22)                                          # first blink: the lit mask is THERE (money shot)
 cam("Cam_03", 4.9, (-0.05, -0.95, 1.05), (-0.36, 1.2, 1.55), 26)                    # Rook side-on + it behind: "It steps when my eye blinks."
-cam("Cam_04", 6.6, (2.9, -1.2, 1.8), (-1.2, 1.0, 1.25), 18)                         # wide lamp room: shelves of lanterns (egg), Rook lights the sill lanterns, it in the window
+cam("Cam_04", 6.6, (1.1, -1.35, 1.2), (-0.4, 3.0, 2.0), 16)                         # wide: lamp room, Rook lights the sill lanterns, it in the window (egg on the sill)
 cam("Cam_05", 9.2, (0.95, -1.4, 0.95), (-0.45, 3.5, 2.45), 30)                      # from the floor: it closer, lanterns on it -> black, step 6 boom
 cam("Cam_06", DARK1, (-0.3, -1.25, -0.02), (-0.11, -0.2, 0.3), 32, HP)              # SIGNATURE EYE macro (0.35) - the mask at the glass behind
 cam("Cam_07", 13.1, tuple(C2), L2, 24)                                              # FLARE: all 3 lanterns on its face; his eye blinks - it can't move

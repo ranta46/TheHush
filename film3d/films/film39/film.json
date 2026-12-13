@@ -33,7 +33,7 @@
  ],
  "clever_move": "Rook turns the lamp room's own lanterns on the Hush's face, so it stays lit and watched even when his clockwork eye blinks - and it can't take another step.",
  "love_beat": "Rook blinks on purpose, twice, and grins: 'Blink all I want. It's stuck.' Then the HMPH (wings crossed, beak up, foot kick) and the honest '...Was it too slow?' - and to camera: 'Six steps. Did you get six?'",
- "egg": "LANTERNFOLD lantern on the top lamp shelf among the spare lanterns, left wall (wide shot 6.6-9.2 s, small)",
+ "egg": "LANTERNFOLD lantern on the lamp-room window sill, right end, beside the station lanterns (wide shot 6.6-9.2 s, small)",
  "gate": {
   "premise": "In a snowbound lamp room, something huge is stepping toward the window - it only moves when Rook's eye blinks - count its steps.",
   "pattern": "P4 rule + effects-first (footprint at 0.6 s = first count) + live count + hmph love beat, seamless loop",
