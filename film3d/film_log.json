@@ -1119,5 +1119,31 @@
   "finished": "2026-12-12 18:30 JST (render done 18:23; raw 720x1280 660 frames pulled via Blender base64, md5 ok; post3d 28.5 s with Rook voice + moment clip; ranta-videos c02b4cf)",
   "media_sha": "c02b4cfdde20cef80eed19a6b5c5900ea12101ed",
   "posted": "2026-12-12 19:03 JST (Metricool 465008690..465008753, 7 networks)"
+ },
+ {
+  "film_no": 44,
+  "folder": "films/film39",
+  "title": "Six Steps",
+  "date_made": "2026-12-13",
+  "frames": 588,
+  "status": "rendering",
+  "pattern": "P4 THE RULE (blink rule, CANON) + SEEN ONLY BY ITS EFFECTS FIRST + LIVE COUNT + ROOK'S HMPH + SIGNATURE EYE, LOOP",
+  "clever_move": "Rook turns the lamp room's own lanterns on the Hush's face, so it stays lit and watched even when his clockwork eye blinks - it can't take another step.",
+  "places": [
+   "a snowbound station lamp room (shelves of spare lanterns, stove, one big frosted window), snow outside"
+  ],
+  "hook": "Something stepped. It's not a man.",
+  "ask": "Count its steps.",
+  "refs": [
+   "USE NEXT 5 SEEN ONLY BY ITS EFFECTS FIRST (The Invisible Horse)",
+   "USE NEXT 2 IT MOVES WHEN THE LAMP BLINKS (CANON)",
+   "BREACH, new safe room (lamp room)",
+   "ROOK'S HMPH 2nd test",
+   "signature eye"
+  ],
+  "egg": "LANTERNFOLD lantern on the lamp-room window sill, right end, beside the station lanterns (wide shot 6.6-9.2 s)",
+  "render_started": "2026-12-13 10:48 JST 720x1280 vertical (~6.8 s/frame + 1 s rest, done ~12:10-12:25 JST)",
+  "vertical": true,
+  "encode_note": "VERTICAL: set ENC scene to 720x1280 before encoding raw.mp4. Folder not connected to the session: pull raw.mp4 via Blender base64."
  }
 ]
