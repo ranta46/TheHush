@@ -1126,7 +1126,7 @@
   "title": "Six Steps",
   "date_made": "2026-12-13",
   "frames": 588,
-  "status": "stock",
+  "status": "posted",
   "pattern": "P4 THE RULE (blink rule, CANON) + SEEN ONLY BY ITS EFFECTS FIRST + LIVE COUNT + ROOK'S HMPH + SIGNATURE EYE, LOOP",
   "clever_move": "Rook turns the lamp room's own lanterns on the Hush's face, so it stays lit and watched even when his clockwork eye blinks - it can't take another step.",
   "places": [
@@ -1150,7 +1150,8 @@
   "moment_video": "gloamrun/films/gloamrun_film44_moment.mp4",
   "finished": "2026-12-13 15:45 JST (render done 12:00; raw 720x1280 588 frames pulled via Blender base64, md5 ok; post3d 25.5 s with Rook voice + moment clip; ranta-videos 24b6a2d)",
   "duration": 25.5,
-  "media_sha": "24b6a2ddef3890d7939521741545bb376121e59b"
+  "media_sha": "24b6a2ddef3890d7939521741545bb376121e59b",
+  "posted": "2026-12-13 19:03 JST (Metricool 466047711-466047803)"
  },
  {
   "film_no": 45,

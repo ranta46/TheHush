@@ -1,0 +1,52 @@
+{
+ "source": "gloamrun/films/gloamrun_film35_9x16.mp4",
+ "segs": [
+  [
+   19.9,
+   24.45,
+   {
+    "crop": [
+     830,
+     1476,
+     235,
+     162
+    ]
+   }
+  ],
+  [
+   0.0,
+   19.9
+  ]
+ ],
+ "hook": [
+  "It blinks.",
+  "That's when we run."
+ ],
+ "hook_b": [
+  "The cave was safe.",
+  "Then it blinked."
+ ],
+ "ask": "Count its blinks.",
+ "band_px": 400,
+ "hook_until_s": 3.2,
+ "brand": "lanternfold.safe_brand",
+ "kind": "altcut",
+ "note": "seg A ends at 24.45 so the clipped zoomed subtitle 'We're out. Did you count?' (24.5) is never shown; blinks (score.py BL 20.2/21.6/23.0/24.3) land at 0.3/1.7/3.1/4.4 s of the cut",
+ "refs": [
+  {
+   "ref": "Remain Calm / Ignore It (USE NEXT 1)",
+   "technique": "STATEMENT HOOK + LIVE COUNT THAT TICKS BEFORE 1 s",
+   "how_here": "cut opens on the dash out of the cave; first blink + click at 0.3 s; 'It blinks. That's when we run.' + 'Count its blinks.'"
+  },
+  {
+   "ref": "Elf on the Shelf proof (USE NEXT 2)",
+   "technique": "IT MOVES WHEN THE LIGHT BLINKS (reversed: Rook moves only on its blinks)",
+   "how_here": "4 blinks = 4 dashes, the count object"
+  },
+  {
+   "ref": "Siren Head (UN2 scale)",
+   "technique": "SCALE AT FRAME 0 (zoomed 1.3x)",
+   "how_here": "frame 0 = the Hush filling the cave mouth over the tiny train; the full-face close-up returns at 4.55 s"
+  }
+ ]
+}

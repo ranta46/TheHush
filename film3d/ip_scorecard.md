@@ -32,6 +32,7 @@ A short that gets views but no Love is a weak win; a short that grows Love on fe
 | Week | Followers total (YT / TT / IG) | 3D-short views (posts of the week, YT / TT / IG) | Revenue (yen) | Love score | Character beats that raised Love | Notes |
 |---|---|---|---|---|---|---|
 | 2026-11-30..12-06 | 103 (57 / 45 / 1), +3 vs 11-29 (~100) | ~10,300 (YT ~7,300 / TT ~2,500 / IG ~1,400; YT rows lag to 12-04) | 0 (YPP 57/1,000 = 5.7 %; long-form watch hours: weekly compilation 4_IolZz-GpE published 12-06, no rows yet) | 14 (baseline 19 on 12-01) | Rook speaking to the viewer at the end (vcut 27: YT subs +2 same day, IG skip 30.6 %). Rook voice (12-04+): neutral so far (TT 160-244, IG avg 8-13 s, same as before) | No hit (best YT 1,268 vcut 26). Shares ~0, follows 0.29/1,000 = Love is the gap. Slots moved to 19:03 / 10:43 on 12-06 (compare from 12-08). |
+| 2026-12-07..12-13 | 112 (66 / 45 / 1), +9 vs 103 | ~11,500 (YT ~6,800 rows to 12-11 / TT ~2,660 / IG ~2,070) | 0 (YPP 66/1,000 = 6.6 %; long-form: weekly 4_IolZz-GpE 43 views, new weekly SXeUzJaFacs published 12-13) | 14 (a 1.3 / b 0.26 / c 0 / d 0.17 / e 0.37) | Rook body beats: key-hold (Film 37) and HMPH + eye (Film 43) = 9 IG likes each, all others 0-2. Film 43 IG 724 / skip 26.7 %. | No hit. Live count before 1 s = only skips < 29 % (3/3). Morning alt cuts weak on YT (alt cut 30 = 228 vs morning new-footage cuts 388-1,047). Facebook posting broken since 12-12 19:03 (token). |
 
 ## Monthly
 | Month | Followers total (YT / TT / IG) | Views (YT, 28 d) | Revenue (yen) | Love score | Notes |

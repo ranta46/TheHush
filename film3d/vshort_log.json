@@ -1711,6 +1711,105 @@
     "pinterest": 465009029
    },
    "trial_reel": "skipped (IG follower requirement)"
+  },
+  {
+   "film_no": 44,
+   "date": "2026-12-13 19:03 JST",
+   "source": "PC vertical film (film_log stock)",
+   "video": "gloamrun/films/gloamrun_film44_9x16.mp4",
+   "cover": "gloamrun/shorts/gloamrun_vshort_film44_cover.jpg",
+   "length_s": 25.5,
+   "hook": "Something stepped. It's not a man.",
+   "hook_b": null,
+   "ask": "Count its steps.",
+   "question": "Would you keep the lanterns on it, or run for the door?",
+   "ritual": "Type the number of steps you counted.",
+   "refs": [
+    {
+     "ref": "The Invisible Horse (Disney/Blinkink)",
+     "technique": "SEEN ONLY BY ITS EFFECTS FIRST",
+     "how_here": "footprint in the snow + lamps lean before the face"
+    },
+    {
+     "ref": "Elf on the Shelf proof",
+     "technique": "IT MOVES WHEN THE LAMP BLINKS (CANON)",
+     "how_here": "one blink = one step"
+    },
+    {
+     "ref": "Levi's yeti",
+     "technique": "BREACH, new safe room (lamp room)",
+     "how_here": "mask at the lamp-room window"
+    },
+    {
+     "ref": "Tsundere Natsuki",
+     "technique": "ROOK'S HMPH 2nd test",
+     "how_here": "'Hmph. Too slow.' / '...Was it too slow?'"
+    }
+   ],
+   "media_sha": "0849f7ef5a22ce95a4539ba4e471d793f10b0c73",
+   "metricool_ids": {
+    "youtube": 466047711,
+    "tiktok": 466047725,
+    "instagram": 466047748,
+    "facebook": 466047763,
+    "threads": 466047776,
+    "bluesky": 466047788,
+    "pinterest": 466047803
+   },
+   "trial_reel": "skipped (IG follower requirement)"
+  },
+  {
+   "film_no": 35,
+   "kind": "altcut",
+   "date": "2026-12-14 10:43 JST",
+   "source": "ALT CUT of PC vertical Film 35 The Wrong Cave (YT 1,003 / TT 231; order 30 -> 37 -> 36 -> 35)",
+   "video": "gloamrun/shorts/gloamrun_altcut_film35.mp4",
+   "cover": "gloamrun/shorts/gloamrun_altcut_film35_cover.jpg",
+   "cut": "film3d/films/film30/altcut.json",
+   "segs": [
+    [
+     19.9,
+     24.45
+    ],
+    [
+     0.0,
+     19.9
+    ]
+   ],
+   "length_s": 25.5,
+   "hook": "It blinks. That's when we run.",
+   "hook_b": "The cave was safe. Then it blinked.",
+   "ask": "Count its blinks.",
+   "question": "Would you hide in the dark cave, or stay out on the line?",
+   "ritual": "Type the number of blinks you counted.",
+   "refs": [
+    {
+     "ref": "Remain Calm / Ignore It (USE NEXT 1)",
+     "technique": "STATEMENT HOOK + LIVE COUNT THAT TICKS BEFORE 1 s",
+     "how_here": "cut opens on the dash out of the cave; first blink + click at 0.3 s; 'It blinks. That's when we run.' + 'Count its blinks.'"
+    },
+    {
+     "ref": "Elf on the Shelf proof (USE NEXT 2)",
+     "technique": "IT MOVES WHEN THE LIGHT BLINKS (reversed: Rook moves only on its blinks)",
+     "how_here": "4 blinks = 4 dashes, the count object"
+    },
+    {
+     "ref": "Siren Head (UN2 scale)",
+     "technique": "SCALE AT FRAME 0 (zoomed 1.3x)",
+     "how_here": "frame 0 = the Hush filling the cave mouth over the tiny train; the full-face close-up returns at 4.55 s"
+    }
+   ],
+   "media_sha": "0849f7ef5a22ce95a4539ba4e471d793f10b0c73",
+   "metricool_ids": {
+    "youtube": 466048093,
+    "tiktok": 466048105,
+    "instagram": 466048116,
+    "facebook": 466048126,
+    "threads": 466048137,
+    "bluesky": 466048144,
+    "pinterest": 466048152
+   },
+   "trial_reel": "skipped (IG follower requirement)"
   }
  ],
  "weekly": [
@@ -1737,8 +1836,9 @@
     "youtube": 465012850,
     "facebook": 465012867
    },
-   "youtube_url": null,
-   "note": "next run: fill youtube_url after publish and use it in shorts descriptions (until then keep 4_IolZz-GpE)"
+   "youtube_url": "https://www.youtube.com/watch?v=SXeUzJaFacs",
+   "note": "next run: fill youtube_url after publish and use it in shorts descriptions (until then keep 4_IolZz-GpE)",
+   "published": "2026-12-13 15:33 JST YouTube OK; Facebook ERROR (Object 1081415088384576 does not exist / missing permissions)"
   }
  ]
 }

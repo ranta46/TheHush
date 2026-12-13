@@ -9,6 +9,18 @@
 
 # Gloamrun 3D films: insights (newest first)
 
+## 2026-12-13 18:50 JST (posting run, Sunday)
+| | YT subs | TT | IG | total | 7-d views (YT / TT / IG) | Love |
+|---|---|---|---|---|---|---|
+| 12-13 | 66 | 45 | 1 | 112 (+0 vs 12-12; +9 week) | ~11,500 (6,800 / 2,660 / 2,070) | 14 (recomputed with the scorecard formula; c shares+saves = 0) |
+- No hit. Best of the week: Film 43 Seven Steps IG 724 / 13.7 s / skip 26.7 % / 9 likes (TT 48 @24h, judge 48 h). ALTCUT15 Film 37: IG 138 / skip 35.8 %, TT 217 = miss.
+- YT rows to 12-11: first morning ALT CUT (Film 30) = 228 YT, weaker than morning new-footage cuts (388-1,047). Two more alt cuts decide it (Current rules 12-13).
+- Voice (12-04+) vs before: Love up only when Rook has a body beat (key-hold, HMPH, eye = 9 likes); shares/saves still 0. Logged in CANON.
+- Slot move (12-06): 19:03 PC films YT 833-1,071 (= before); morning 10:43 cuts 388-1,047 (better than 12:33's 154-288).
+- Tonight 19:03: Film 44 Six Steps (PC; SEEN ONLY BY ITS EFFECTS FIRST + blink rule + lamp-room breach + HMPH 2nd test), 7 networks. Tomorrow 10:43: ALT CUT Film 35 The Wrong Cave opening on the dash out (first blink 0.3 s), hook 'It blinks. That's when we run.' + 'Count its blinks.'.
+- Weekly compilation 12-06..12-12 is live: youtube.com/watch?v=SXeUzJaFacs (now linked in every short). Its Facebook copy failed.
+- Ops: Facebook fails on every post since 12-12 19:03 (Page Access Token) - owner must reconnect. Stock after tonight: 0 vertical (Film 45 rendering).
+
 ## 2026-12-12 18:50 JST (posting run, Saturday)
 | | YT subs | TT | IG | total | TT 7-d views | IG 7-d views | Love |
 |---|---|---|---|---|---|---|---|
