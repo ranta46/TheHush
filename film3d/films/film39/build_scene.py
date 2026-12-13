@@ -182,15 +182,15 @@ for k in range(70):
 mk("S_Pines", bm, pineM)
 # the FOOTPRINTS (huge, sink into the snow one per step, walking toward the window)
 fpM = newM("S_FootPrint", (0.01, 0.015, 0.04), rough=1.0)
-FP_POS = [(0.9, 11.0), (-0.4, 9.4), (0.7, 8.0), (-0.3, 6.8), (0.6, 5.7), (-0.15, 4.7)]
+FP_POS = [(0.3, 11.5), (-0.6, 9.6), (0.4, 8.2), (-0.5, 7.0), (0.3, 6.0), (-0.3, 5.0)]
 FPS_ = []
 for i, (fx, fy) in enumerate(FP_POS):
     bm = bmesh.new()
-    g = bmesh.ops.create_uvsphere(bm, u_segments=16, v_segments=6, radius=1.0)["verts"]; bmesh.ops.scale(bm, vec=(0.55, 1.0, 0.05), verts=g)
+    g = bmesh.ops.create_uvsphere(bm, u_segments=16, v_segments=6, radius=1.0)["verts"]; bmesh.ops.scale(bm, vec=(0.7, 1.25, 0.05), verts=g)
     for tx in (-0.45, 0.0, 0.45):
         g = bmesh.ops.create_uvsphere(bm, u_segments=10, v_segments=5, radius=1.0)["verts"]; bmesh.ops.scale(bm, vec=(0.16, 0.22, 0.05), verts=g)
         bmesh.ops.translate(bm, vec=(tx * 0.8, 1.3, 0), verts=g)
-    o = mk("S_Foot%d" % i, bm, fpM, (fx, fy, -0.585), (0, 0, math.radians(rr.uniform(-8, 8))), smooth=True)
+    o = mk("S_Foot%d" % i, bm, fpM, (fx, fy, -0.085), (0, 0, math.radians(rr.uniform(-8, 8))), smooth=True)
     FPS_.append(o)
     t_on = ALLSTEP[i]
     for t, s in ((0, 0.001), (t_on - 0.01, 0.001), (t_on, 1.0), (LOOP_T - 0.01, 1.0), (LOOP_T, 0.001)):
@@ -233,7 +233,7 @@ for c in list(H.constraints): H.constraints.remove(c)
 MASKL = Vector((0, -0.95, 9.0)) * HS
 def base_for(mask_w, lean, yaw, roll=0.0):
     R3 = Euler((math.radians(lean), math.radians(roll), math.radians(yaw)), "XYZ").to_matrix(); return Vector(mask_w) - R3 @ MASKL
-C1 = Vector((1.2, -1.35, 2.2))                                                      # shot 1 (effects): high, looks down through the window at the snow
+C1 = Vector((0.9, -1.35, 2.2))                                                      # shot 1 (effects): high, looks down through the window at the snow
 C2 = Vector((0.55, -1.45, 0.42)); WC = Vector((0.0, W, 1.6))                         # money-shot camera and window centre
 def mpos(d, dx=0.0, dz=0.0):
     ray = (WC - C2).normalized(); s = (W + d - C2.y) / ray.y; p = C2 + ray * s; return Vector((p.x + dx, p.y, p.z + dz))
@@ -390,7 +390,7 @@ def cam(name, start_s, loc, look, lens=28, parent=None):
         tgt = bpy.data.objects.new(name + "_T", None); sc.collection.objects.link(tgt); tgt.location = look; tgt.name = "Cam_T_" + name; tgt.parent = parent or RIG
     k = c.constraints.new("TRACK_TO"); k.target = tgt; k.track_axis = "TRACK_NEGATIVE_Z"; k.up_axis = "UP_Y"
     m = sc.timeline_markers.new(name, frame=F(start_s)); m.camera = c; return c
-L1 = (-0.2, 1.6, 0.75); L2 = (-0.05, 1.6, 2.0)
+L1 = (0.3, 1.6, 0.8); L2 = (-0.05, 1.6, 2.0)
 cam("Cam_01", 0, tuple(C1), L1, 18)                                                 # EFFECTS ONLY: warm room, Rook, the window, the snow - a footprint sinks
 cam("Cam_02", STEPS[0], tuple(C2), L2, 22)                                          # first blink: the lit mask is THERE (money shot)
 cam("Cam_03", 4.9, (-0.05, -0.95, 1.05), (-0.36, 1.2, 1.55), 26)                    # Rook side-on + it behind: "It steps when my eye blinks."
