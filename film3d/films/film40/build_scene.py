@@ -100,7 +100,7 @@ RELIT = 13.6                                                                    
 GO = 13.9                                                                           # whistle: the train pulls away, it stays behind
 BL = 0.15
 def DIST(t):                                                                        # how far the van has rolled away (m)
-    return 0.0 if (t < GO or t >= LOOP_T) else 2.2 * (t - GO) ** 2
+    return 0.0 if (t < GO or t >= LOOP_T) else 3.2 * (t - GO) ** 2
 
 # ---------------- the guard's van (floor z=0, rear window wall y=+W) ----------------
 W = 1.6; CL = 3.6; CH = 3.0
@@ -178,13 +178,13 @@ for k in range(160):
 pn = mk("S_Pines", bm, pineM); pn.parent = WORLD
 # the FOOTPRINTS (huge, beside the rails, one per step, walking up to the van)
 fpM = newM("S_FootPrint", (0.01, 0.015, 0.04), rough=1.0)
-FP_POS = [(2.0, 11.5), (-2.0, 9.6), (2.0, 8.2), (-1.9, 7.0), (1.4, 4.6)]
+FP_POS = [(2.1, 9.8), (-2.0, 8.4), (2.0, 7.2), (-1.9, 6.1), (1.4, 4.4)]
 for i, (fx, fy) in enumerate(FP_POS):
     bm = bmesh.new()
-    g = bmesh.ops.create_uvsphere(bm, u_segments=16, v_segments=6, radius=1.0)["verts"]; bmesh.ops.scale(bm, vec=(0.8, 1.5, 0.05), verts=g)
+    g = bmesh.ops.create_uvsphere(bm, u_segments=16, v_segments=6, radius=1.0)["verts"]; bmesh.ops.scale(bm, vec=(1.0, 1.8, 0.05), verts=g)
     for tx in (-0.45, 0.0, 0.45):
-        g = bmesh.ops.create_uvsphere(bm, u_segments=10, v_segments=5, radius=1.0)["verts"]; bmesh.ops.scale(bm, vec=(0.2, 0.28, 0.05), verts=g)
-        bmesh.ops.translate(bm, vec=(tx * 1.0, 1.7, 0), verts=g)
+        g = bmesh.ops.create_uvsphere(bm, u_segments=10, v_segments=5, radius=1.0)["verts"]; bmesh.ops.scale(bm, vec=(0.24, 0.33, 0.05), verts=g)
+        bmesh.ops.translate(bm, vec=(tx * 1.25, 2.05, 0), verts=g)
     o = mk("S_Foot%d" % i, bm, fpM, (fx, fy, -0.085), (0, 0, math.radians(rr.uniform(-8, 8))), parent=WORLD, smooth=True)
     t_on = ALLSTEP[i]
     for t, s in ((0, 0.001), (t_on - 0.01, 0.001), (t_on, 1.0), (LOOP_T - 0.01, 1.0), (LOOP_T, 0.001)):
