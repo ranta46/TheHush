@@ -1,0 +1,16 @@
+{
+ "source": "gloamrun/films/gloamrun_film39_9x16.mp4",
+ "segs": [[13.0, 27.45], [3.1, 13.0]],
+ "hook": ["It's looking right at you.", "The bell hasn't rung."],
+ "hook_b": ["It eats every sound.", "Even the midnight bell."],
+ "ask": "Count your heartbeats.",
+ "band_px": 400,
+ "hook_until_s": 3.2,
+ "kind": "altcut",
+ "note": "opens at the peak: the lit mask over the engine, heartbeats at 0.2/0.8/1.4/2.0 s (score 13.2+0.6k) = the count starts before 1 s; dark test, look exchange, the eaten midnight strikes, Rook's hop, the mask; then the steps round the square; ends at 13.0 = loops to frame 0",
+ "refs": [
+  {"ref": "Remain Calm / Ignore It (USE NEXT 1)", "technique": "STATEMENT HOOK + LIVE COUNT THAT TICKS BEFORE 1 s", "how_here": "first heartbeat at 0.2 s under the lit mask; ask 'Count your heartbeats.'"},
+  {"ref": "@317amstoriess 2nd-person horror stories (USE NEXT 5)", "technique": "YOU ARE IN IT (2nd person, present tense)", "how_here": "'It's looking right at you.' - 2nd test after alt cut 38 (12-14)"},
+  {"ref": "Levi's yeti (USE NEXT 3)", "technique": "MASK AT FRAME 0", "how_here": "frame 0 = the lit mask bent over the red engine"}
+ ]
+}

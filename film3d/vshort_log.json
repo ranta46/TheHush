@@ -1810,6 +1810,112 @@
     "pinterest": 466048152
    },
    "trial_reel": "skipped (IG follower requirement)"
+  },
+  {
+   "film_no": 38,
+   "kind": "altcut",
+   "date": "2026-12-14 19:03 JST",
+   "source": "ALT CUT of PC vertical Film 38 Don't Make a Sound (fallback: no vertical stock, Film 45 still rendering, PC task paused)",
+   "video": "gloamrun/shorts/gloamrun_altcut_film38.mp4",
+   "cover": "gloamrun/shorts/gloamrun_altcut_film38_cover.jpg",
+   "cut": "film3d/films/film33/altcut.json",
+   "segs": [
+    [
+     26.75,
+     27.45
+    ],
+    [
+     3.1,
+     26.6
+    ]
+   ],
+   "length_s": 25.2,
+   "hook": "It's right beside you. It hears every leaf.",
+   "hook_b": "Every leaf crackles. It's listening.",
+   "ask": "Count its steps.",
+   "question": "Bridge or tunnel tomorrow night? Most replies wins. (real vote, USE NEXT 8)",
+   "ritual": "Type the number of steps you counted.",
+   "refs": [
+    {
+     "ref": "Remain Calm / Ignore It (USE NEXT 1)",
+     "technique": "STATEMENT HOOK + LIVE COUNT THAT TICKS BEFORE 1 s",
+     "how_here": "cut opens on the mask, first footstep boom at ~1.0 s; ask 'Count its steps.'"
+    },
+    {
+     "ref": "@317amstoriess 2nd-person horror stories (USE NEXT 5)",
+     "technique": "YOU ARE IN IT (2nd person, present tense)",
+     "how_here": "hook A 'It's right beside you. It hears every leaf.' vs hook B 3rd person 'Every leaf crackles. It's listening.'"
+    },
+    {
+     "ref": "Levi's yeti (USE NEXT 3)",
+     "technique": "MASK AT FRAME 0",
+     "how_here": "frame 0 = the lit bone mask filling the right half beside Rook"
+    }
+   ],
+   "media_sha": "b145f5e1a65025ac92ecee3436882cc8ca1bbffa",
+   "metricool_ids": {
+    "youtube": 467356681,
+    "tiktok": 467356710,
+    "instagram": 467356730,
+    "facebook": 467356761,
+    "threads": 467356778,
+    "bluesky": 467356804,
+    "pinterest": 467356831
+   },
+   "trial_reel": "skipped (IG follower requirement); hook_b version pushed as *_trial.mp4"
+  },
+  {
+   "film_no": 39,
+   "kind": "altcut",
+   "date": "2026-12-15 10:43 JST",
+   "source": "ALT CUT of PC vertical Film 39 Till It Strikes (opens at its peak)",
+   "video": "gloamrun/shorts/gloamrun_altcut_film39.mp4",
+   "cover": "gloamrun/shorts/gloamrun_altcut_film39_cover.jpg",
+   "cut": "film3d/films/film34/altcut.json",
+   "segs": [
+    [
+     13.0,
+     27.45
+    ],
+    [
+     3.1,
+     13.0
+    ]
+   ],
+   "length_s": 25.4,
+   "hook": "It's looking right at you. The bell hasn't rung.",
+   "hook_b": "It eats every sound. Even the midnight bell.",
+   "ask": "Count your heartbeats.",
+   "question": "Bridge or tunnel tomorrow night? Most replies wins. (real vote, USE NEXT 8)",
+   "ritual": "Type the number of heartbeats you counted.",
+   "refs": [
+    {
+     "ref": "Remain Calm / Ignore It (USE NEXT 1)",
+     "technique": "STATEMENT HOOK + LIVE COUNT THAT TICKS BEFORE 1 s",
+     "how_here": "first heartbeat at 0.2 s under the lit mask; ask 'Count your heartbeats.'"
+    },
+    {
+     "ref": "@317amstoriess 2nd-person horror stories (USE NEXT 5)",
+     "technique": "YOU ARE IN IT (2nd person, present tense)",
+     "how_here": "'It's looking right at you.' - 2nd test after alt cut 38 (12-14)"
+    },
+    {
+     "ref": "Levi's yeti (USE NEXT 3)",
+     "technique": "MASK AT FRAME 0",
+     "how_here": "frame 0 = the lit mask bent over the red engine"
+    }
+   ],
+   "media_sha": "c0efae04d75965a67f00261cbcf731c5ac3b4029",
+   "metricool_ids": {
+    "youtube": 467360115,
+    "tiktok": 467360149,
+    "instagram": 467360181,
+    "facebook": 467360217,
+    "threads": 467360254,
+    "bluesky": 467360279,
+    "pinterest": 467360301
+   },
+   "trial_reel": "skipped (IG follower requirement); hook_b version pushed as *_trial.mp4"
   }
  ],
  "weekly": [

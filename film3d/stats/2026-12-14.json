@@ -1,0 +1,122 @@
+{
+ "date": "2026-12-14",
+ "read_at": "18:45 JST",
+ "followers": {
+  "youtube": 67,
+  "tiktok": 45,
+  "instagram": 1,
+  "total": 113,
+  "note": "YTEV01 67 (12-13), TKEV07 45 (12-13), IGEV01 1"
+ },
+ "youtube_channel": {
+  "YTEV02_views": {
+   "12-07": 1675,
+   "12-08": 1482,
+   "12-09": 2137,
+   "12-10": 1207
+  },
+  "revenue_YTEV03": 0,
+  "note": "YTEV rows for views end 12-10; YTVP rows still end 12-11 01:43"
+ },
+ "youtube_shorts_views": {
+  "altcut30_1211": 228,
+  "film41_1210": 961,
+  "vcut21_1210": 1047,
+  "film40_1209": 966,
+  "vcut09_1209": 388,
+  "film39_1208": 833,
+  "vcut04_1208": 876,
+  "film38_1207": 1025,
+  "vcut25_1207": 91
+ },
+ "tiktok_views": {
+  "film44_1213": 34,
+  "altcut36_1213": 233,
+  "film43_1212": 250,
+  "altcut15_37_1212": 220,
+  "film42_1211": 232,
+  "altcut30_1211": 259,
+  "film41_1210": 287,
+  "vcut21_1210": 269,
+  "film40_1209": 285,
+  "vcut09_1209": 226,
+  "film39_1208": 245,
+  "vcut04_1208": 214,
+  "film38_1207": 185,
+  "vcut25_1207": 196
+ },
+ "instagram_reels": {
+  "film44_1213": {
+   "views": 355,
+   "reach": 254,
+   "avg_s": 12.66,
+   "skip": 26.9,
+   "likes": 3,
+   "shares": 0
+  },
+  "altcut36_1213": {
+   "views": 175,
+   "reach": 134,
+   "avg_s": 10.28,
+   "skip": 34.1,
+   "likes": 0
+  },
+  "film43_1212": {
+   "views": 915,
+   "reach": 709,
+   "avg_s": 13.74,
+   "skip": 27.7,
+   "likes": 10,
+   "shares": 0
+  },
+  "altcut15_37_1212": {
+   "views": 140,
+   "avg_s": 7.33,
+   "skip": 35.5,
+   "likes": 0
+  },
+  "film42_1211": {
+   "views": 133,
+   "skip": 36.8
+  },
+  "altcut30_1211": {
+   "views": 140,
+   "skip": 37.1
+  },
+  "film41_1210": {
+   "views": 122,
+   "skip": 41.6
+  },
+  "film38_1207": {
+   "views": 142,
+   "avg_s": 10.87,
+   "skip": 38.7,
+   "likes": 2
+  }
+ },
+ "instagram_account": {
+  "IGEV23": {
+   "12-10": 239,
+   "12-11": 383,
+   "12-12": 1055,
+   "12-13": 530
+  }
+ },
+ "ride": {
+  "page/open": 25,
+  "ride/again": 2,
+  "file": "vr_2026-12-13.json",
+  "change": "+1 vs 24"
+ },
+ "views_7d_posts_12_07_13": {
+  "tiktok": 3335,
+  "instagram": 2969,
+  "youtube_channel_12_07_10": 6501
+ },
+ "love": {
+  "score": 14,
+  "note": "unchanged: shares+saves still 0 on every reel, follows ~0.3/1,000; own first comments excluded"
+ },
+ "facebook": "still ERROR 'Error getting Page Access Token' - owner must reconnect the page in Metricool",
+ "pc_task": "'Hush 3Dフィルム 制作と仕上げ（PC）' disabled since 12-14 10:37 (suspension device_absent); this run could not re-enable it (needs owner approval)"
+}

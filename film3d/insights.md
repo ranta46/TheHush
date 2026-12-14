@@ -9,6 +9,16 @@
 
 # Gloamrun 3D films: insights (newest first)
 
+## 2026-12-14 18:50 JST (posting run)
+| | YT subs | TT | IG | total | 7-d views (TT / IG posts 12-07..13; YT channel 12-07..10) | Love |
+|---|---|---|---|---|---|---|
+| 12-14 | 67 | 45 | 1 | 113 (+1) | 3,335 / 2,969; YT 6,501 (4 d, rows lag) | 14 (=) |
+- No hit. Film 43 Seven Steps now IG 915 / 27.7 % / 10 likes, TT 250 / 11 likes (best PC film since Film 30). Film 44 IG 355 @24h / 26.9 %, TT 34. Alt cut 36 IG 175 / 34.1 %, TT 233 (best alt cut on IG, still > 30 %). Shares 0 on every reel.
+- No vertical stock: Film 45 Five Steps is still rendering and the PC task has been paused since 12-14 10:37 (device absent). Tonight 19:03 = ALT CUT Film 38 (frame 0 = its lit-mask loop shot, first step ~1.0 s), hook in the 2nd person (USE NEXT 5): 'It's right beside you. It hears every leaf.' + 'Count its steps.'. Tomorrow 10:43 = ALT CUT Film 39 opening at its peak (heartbeats from 0.2 s): 'It's looking right at you. The bell hasn't rung.' + 'Count your heartbeats.'. Both on 7 networks.
+- Change (one lever): first test of the 2ND-PERSON hook (USE NEXT 5) in cuts, plus the real vote (USE NEXT 8) as the first comment / TikTok caption ('Bridge or tunnel tomorrow night? Most replies wins.'). New tool film3d/altcut.py (alt cut of a 9x16 film from a json: segs, band, hook/hook_b, ask, Lanternfold ident).
+- Trial reel still skipped (IG follower requirement); hook_b versions are pushed as *_trial.mp4 for when it unlocks.
+- Ops: Facebook still fails on every post (Page Access Token). Ride page/open 25 (+1).
+
 ## 2026-12-13 18:50 JST (posting run, Sunday)
 | | YT subs | TT | IG | total | 7-d views (YT / TT / IG) | Love |
 |---|---|---|---|---|---|---|

@@ -1,0 +1,16 @@
+{
+ "source": "gloamrun/films/gloamrun_film38_9x16.mp4",
+ "segs": [[26.75, 27.45], [3.1, 26.6]],
+ "hook": ["It's right beside you.", "It hears every leaf."],
+ "hook_b": ["Every leaf crackles.", "It's listening."],
+ "ask": "Count its steps.",
+ "band_px": 400,
+ "hook_until_s": 3.2,
+ "kind": "altcut",
+ "note": "frame 0 = the lit mask beside Rook (the film's loop shot, no subtitle); cut to the wide field at 3.1 so its first step (score STEPS1 3.4) lands at ~1.0 s; 7 steps to 11.8, it stops, dark, 'Did you breathe?', 3 steps away, Rook's hop; ends as the mask rises in = loops to frame 0",
+ "refs": [
+  {"ref": "Remain Calm / Ignore It (USE NEXT 1)", "technique": "STATEMENT HOOK + LIVE COUNT THAT TICKS BEFORE 1 s", "how_here": "cut opens on the mask, first footstep boom at ~1.0 s; ask 'Count its steps.'"},
+  {"ref": "@317amstoriess 2nd-person horror stories (USE NEXT 5)", "technique": "YOU ARE IN IT (2nd person, present tense)", "how_here": "hook A 'It's right beside you. It hears every leaf.' vs hook B 3rd person 'Every leaf crackles. It's listening.'"},
+  {"ref": "Levi's yeti (USE NEXT 3)", "technique": "MASK AT FRAME 0", "how_here": "frame 0 = the lit bone mask filling the right half beside Rook"}
+ ]
+}
