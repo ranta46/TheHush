@@ -1,0 +1,87 @@
+{
+ "source": "gloamrun/films/gloamrun_film34_9x16.mp4",
+ "segs": [
+  [
+   16.5,
+   17.2,
+   {
+    "crop": [
+     830,
+     1476,
+     150,
+     444
+    ]
+   }
+  ],
+  [
+   17.2,
+   24.4
+  ],
+  [
+   3.0,
+   16.3
+  ],
+  [
+   24.4,
+   26.0
+  ]
+ ],
+ "hook": [
+  "Lamps go out.",
+  "We don't stop."
+ ],
+ "hook_b": [
+  "It eats every lamp.",
+  "Except ours."
+ ],
+ "ask": "Count the lamps.",
+ "band_px": 400,
+ "hook_until_s": 3.2,
+ "brand": "lanternfold.safe_brand",
+ "kind": "altcut",
+ "voice_lines": [
+  [
+   8.3,
+   10.5,
+   "Seven lamps. Count them with me."
+  ],
+  [
+   11.9,
+   14.1,
+   "...One out. Two. Three!"
+  ],
+  [
+   14.9,
+   17.1,
+   "It wants us to stop. We won't."
+  ],
+  [
+   18.5,
+   20.7,
+   "Moving lights don't go out. Go!"
+  ],
+  [
+   21.4,
+   22.7,
+   "...Seven out. Ours is still on."
+  ]
+ ],
+ "note": "Recipe of ALT CUT 35 (12-15 hit): opens mid-action on the Hush's face rising over the bridge rail (1.3x crop) with lamp clack 7 at 0.2 s (score.py 16.7; clack 6 at 16.35 is before the cut - 6 audible, '7' line invites 'I counted 6!' comments), then the wide run where lamps 1-5 clack (6.9-16.7 -> 11.98-21.78 s), payoff 'Seven out. Ours is still on.' Film 34 predates the voice (12-04): voice_lines added from the burned-in subtitles.",
+ "refs": [
+  {
+   "ref": "own ALT CUT Film 35 (IG 1,442 / skip 23.8 %) + Remain Calm / Ignore It (USE NEXT 1)",
+   "technique": "RULE IN ROOK'S 'WE' VOICE + LIVE COUNT WHOSE FIRST BEAT LANDS BY 0.3 s",
+   "how_here": "hook 'Lamps go out. We don't stop.' + 'Count the lamps.'; first lamp clack at 0.2 s"
+  },
+  {
+   "ref": "Levi's yeti / Siren Head (USE NEXT 3)",
+   "technique": "MASK BIG AT FRAME 0 (1.3x zoom)",
+   "how_here": "frame 0 = the Hush's mask rising over the bridge rail, cropped 1.3x; full face fills the frame by 0.6 s"
+  },
+  {
+   "ref": "Elf on the Shelf proof (USE NEXT 2)",
+   "technique": "COUNT THE LIGHTS THAT DIE (blink family)",
+   "how_here": "each lamp out = one clack = one count, 7 total, paid off in Rook's last line"
+  }
+ ]
+}

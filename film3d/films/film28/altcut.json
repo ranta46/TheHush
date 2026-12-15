@@ -1,0 +1,71 @@
+{
+ "source": "gloamrun/films/gloamrun_film33_9x16.mp4",
+ "segs": [
+  [
+   15.9,
+   26.0
+  ],
+  [
+   3.0,
+   15.9
+  ]
+ ],
+ "hook": [
+  "Signals don't blink.",
+  "This one did."
+ ],
+ "hook_b": [
+  "Green means go.",
+  "Unless it blinks."
+ ],
+ "ask": "Count the green lights.",
+ "band_px": 400,
+ "hook_until_s": 3.2,
+ "brand": "lanternfold.safe_brand",
+ "kind": "altcut",
+ "voice_lines": [
+  [
+   0.5,
+   2.5,
+   "It blinked! The low one! Go!"
+  ],
+  [
+   8.9,
+   10.0,
+   "...Now count again."
+  ],
+  [
+   13.8,
+   16.0,
+   "Green! The signal says go."
+  ],
+  [
+   17.0,
+   19.2,
+   "...Wait. Three green lights?"
+  ],
+  [
+   19.9,
+   22.1,
+   "Signals don't blink. Watch."
+  ]
+ ],
+ "note": "Alt cut 35 recipe (2nd use within 2 days of the hit): opens ON the blink (eyes slit at 15.9 = frame 0, lunge + sting 16.25 -> 0.35 s), chase, 'Now count again', then the original setup; the cut ends on 'Signals don't blink. Watch.' at 15.9 and loops into the blink = seamless loop. No crop (a crop pushed the mask under the 400 px band). Film 33 predates the voice: voice_lines from the burned subtitles.",
+ "refs": [
+  {
+   "ref": "own ALT CUT Film 35 (IG 1,442 / skip 23.8 %) + Remain Calm / Ignore It (USE NEXT 1)",
+   "technique": "RULE AS A STATEMENT + LIVE COUNT, FIRST BEAT BY 0.3 s",
+   "how_here": "hook 'Signals don't blink. This one did.' + 'Count the green lights.'; the blink at frame 0, lunge + sting at 0.35 s"
+  },
+  {
+   "ref": "Elf on the Shelf proof (USE NEXT 2)",
+   "technique": "IT MOVES WHEN IT BLINKS",
+   "how_here": "the 'signal' is the Hush's eye: it blinks, then bends down"
+  },
+  {
+   "ref": "VIRAL FORMAT 5",
+   "technique": "SEAMLESS LOOP",
+   "how_here": "last line 'Signals don't blink. Watch.' cuts straight into the blink at 0.25 s"
+  }
+ ]
+}

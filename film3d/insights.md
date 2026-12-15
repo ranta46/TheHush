@@ -9,6 +9,15 @@
 
 # Gloamrun 3D films: insights (newest first)
 
+## 2026-12-15 18:50 JST (posting run)
+| | YT subs | TT | IG | total | 7-d views (IG / TT posts 12-08..14; YT channel 12-08..11) | Love |
+|---|---|---|---|---|---|---|
+| 12-15 | 70 | 45 | 1 | 116 (+3) | ~3,900 / ~3,200; YT ~8,000 (4 d, rows lag) | ~17 (+3: first save, YT +3 subs) |
+- Near-hit: ALT CUT Film 35 IG 1,442 / skip 23.8 % / 11 likes / 1 save (first ever), TT 265. ALT CUT 38 (2nd person, first beat 1.0 s) IG 144 / 42 % = miss. YT rows to 12-13: alt cut 30 grew 228 -> 875, alt cut 15 Film 37 1,029 = morning alt cuts now equal PC films (~1,000) on YT; old-footage alt cuts stay.
+- Hit rule applied (same recipe within 2 days): tonight 19:03 ALT CUT Film 34 The Lamp Bridge ('Lamps go out. We don't stop.' + 'Count the lamps.', mask at frame 0 with 1.3x crop, first lamp clack 0.2 s); tomorrow 10:43 ALT CUT Film 33 Three Green Lights ('Signals don't blink. This one did.' + 'Count the green lights.', opens ON the blink, seamless loop). Both pre-voice films: Rook's voice added from the burned subtitles (rook_voice).
+- Change (one lever, platform feature): Instagram TRIAL REEL finally accepted by Metricool (was skipped for the follower requirement): hook_b versions go out 3 h after each main reel (22:03 / 13:43). Judge at 48 h vs the main reel (views, skip, likes).
+- No vertical stock; both PC tasks disabled since 12-14 (device_absent) and this run may not re-enable them. Facebook still fails (Page token). Ride page/open 25 (no new data file since 12-13).
+
 ## 2026-12-14 18:50 JST (posting run)
 | | YT subs | TT | IG | total | 7-d views (TT / IG posts 12-07..13; YT channel 12-07..10) | Love |
 |---|---|---|---|---|---|---|

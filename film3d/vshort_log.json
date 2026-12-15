@@ -1916,6 +1916,124 @@
     "pinterest": 467360301
    },
    "trial_reel": "skipped (IG follower requirement); hook_b version pushed as *_trial.mp4"
+  },
+  {
+   "film_no": 34,
+   "kind": "altcut",
+   "date": "2026-12-15 19:03 JST",
+   "source": "ALT CUT of PC vertical Film 34 The Lamp Bridge (no vertical stock: Film 45 still rendering, PC task paused since 12-14 10:37)",
+   "video": "gloamrun/shorts/gloamrun_altcut_film34.mp4",
+   "trial_video": "gloamrun/shorts/gloamrun_altcut_film34_trial.mp4",
+   "cover": "gloamrun/shorts/gloamrun_altcut_film34_cover.jpg",
+   "cut": "film3d/films/film29/altcut.json",
+   "media_sha": "a005cd67f954d359a279ef78d73776b23a3b0a77",
+   "segs": [
+    [
+     16.5,
+     17.2
+    ],
+    [
+     17.2,
+     24.4
+    ],
+    [
+     3.0,
+     16.3
+    ],
+    [
+     24.4,
+     26.0
+    ]
+   ],
+   "length_s": 23.9,
+   "hook": "Lamps go out. We don't stop.",
+   "hook_b": "It eats every lamp. Except ours.",
+   "ask": "Count the lamps.",
+   "question": "Would you stop on the bridge, or keep running in the dark?",
+   "ritual": "Type the number of lamps you counted.",
+   "voice": "added (pre-voice film) from the burned-in subtitles",
+   "refs": [
+    {
+     "ref": "own ALT CUT Film 35 (IG 1,442 / skip 23.8 %) + Remain Calm / Ignore It (USE NEXT 1)",
+     "technique": "RULE IN ROOK'S 'WE' VOICE + LIVE COUNT WHOSE FIRST BEAT LANDS BY 0.3 s",
+     "how_here": "hook 'Lamps go out. We don't stop.' + 'Count the lamps.'; first lamp clack at 0.2 s"
+    },
+    {
+     "ref": "Levi's yeti / Siren Head (USE NEXT 3)",
+     "technique": "MASK BIG AT FRAME 0 (1.3x zoom)",
+     "how_here": "frame 0 = the Hush's mask rising over the bridge rail, cropped 1.3x; full face fills the frame by 0.6 s"
+    },
+    {
+     "ref": "Elf on the Shelf proof (USE NEXT 2)",
+     "technique": "COUNT THE LIGHTS THAT DIE (blink family)",
+     "how_here": "each lamp out = one clack = one count, 7 total, paid off in Rook's last line"
+    }
+   ],
+   "post_ids": {
+    "youtube": 469142390,
+    "tiktok": 469142427,
+    "instagram": 469142461,
+    "facebook": 469142549,
+    "threads": 469142602,
+    "bluesky": 469142649,
+    "pinterest": 469142696,
+    "instagram_trial_2203": 469143285
+   }
+  },
+  {
+   "film_no": 33,
+   "kind": "altcut",
+   "date": "2026-12-16 10:43 JST",
+   "source": "ALT CUT of PC vertical Film 33 Three Green Lights",
+   "video": "gloamrun/shorts/gloamrun_altcut_film33.mp4",
+   "trial_video": "gloamrun/shorts/gloamrun_altcut_film33_trial.mp4",
+   "cover": "gloamrun/shorts/gloamrun_altcut_film33_cover.jpg",
+   "cut": "film3d/films/film28/altcut.json",
+   "media_sha": "a005cd67f954d359a279ef78d73776b23a3b0a77",
+   "segs": [
+    [
+     15.9,
+     26.0
+    ],
+    [
+     3.0,
+     15.9
+    ]
+   ],
+   "length_s": 24.0,
+   "hook": "Signals don't blink. This one did.",
+   "hook_b": "Green means go. Unless it blinks.",
+   "ask": "Count the green lights.",
+   "question": "Would you trust the green light, or wait in the dark?",
+   "ritual": "Type the number of green lights you counted.",
+   "voice": "added (pre-voice film)",
+   "refs": [
+    {
+     "ref": "own ALT CUT Film 35 (IG 1,442 / skip 23.8 %) + Remain Calm / Ignore It (USE NEXT 1)",
+     "technique": "RULE AS A STATEMENT + LIVE COUNT, FIRST BEAT BY 0.3 s",
+     "how_here": "hook 'Signals don't blink. This one did.' + 'Count the green lights.'; the blink at frame 0, lunge + sting at 0.35 s"
+    },
+    {
+     "ref": "Elf on the Shelf proof (USE NEXT 2)",
+     "technique": "IT MOVES WHEN IT BLINKS",
+     "how_here": "the 'signal' is the Hush's eye: it blinks, then bends down"
+    },
+    {
+     "ref": "VIRAL FORMAT 5",
+     "technique": "SEAMLESS LOOP",
+     "how_here": "last line 'Signals don't blink. Watch.' cuts straight into the blink at 0.25 s"
+    }
+   ],
+   "post_ids": {
+    "youtube": 469143323,
+    "tiktok": 469143341,
+    "instagram": 469143419,
+    "facebook": 469143460,
+    "threads": 469143484,
+    "bluesky": 469143518,
+    "pinterest": 469143557,
+    "instagram_trial_1343": 469143716
+   }
   }
  ],
  "weekly": [

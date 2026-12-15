@@ -1,0 +1,98 @@
+{
+ "date": "2026-12-15",
+ "read_at": "18:50 JST",
+ "followers": {
+  "youtube": 70,
+  "tiktok": 45,
+  "instagram": 1,
+  "total": 116,
+  "note": "YTEV01 70 (12-14, +3), TKEV07 45, IGEV01 1"
+ },
+ "youtube_channel": {
+  "YTEV02_views": {
+   "12-08": 1482,
+   "12-09": 2137,
+   "12-10": 1207,
+   "12-11": 3209
+  },
+  "revenue": 0
+ },
+ "youtube_shorts_views": {
+  "film43_1212": 1044,
+  "altcut15_37_1212": 1029,
+  "altcut30_1211": 875,
+  "film42_1211": 845,
+  "film41_1210": 981,
+  "vcut21_1210": 14,
+  "altcut36_1213": 0,
+  "weekly_SXeUzJaFacs": 3,
+  "note": "YTVP rows to 12-13; altcut30 228 -> 875, so morning alt cuts reach PC-film level on YT"
+ },
+ "tiktok_views": {
+  "altcut38_1214": 39,
+  "altcut35_1214": 265,
+  "film44_1213": 157,
+  "altcut36_1213": 233,
+  "film43_1212": 251,
+  "altcut15_37_1212": 220,
+  "film42_1211": 232,
+  "altcut30_1211": 259
+ },
+ "instagram_reels": {
+  "altcut38_1214": {
+   "views": 144,
+   "reach": 116,
+   "avg_s": 10.13,
+   "skip": 42.0,
+   "likes": 1
+  },
+  "altcut35_1214": {
+   "views": 1442,
+   "reach": 1036,
+   "avg_s": 15.09,
+   "skip": 23.8,
+   "likes": 11,
+   "saves": 1
+  },
+  "film44_1213": {
+   "views": 421,
+   "reach": 317,
+   "avg_s": 12.48,
+   "skip": 26.9,
+   "likes": 3
+  },
+  "altcut36_1213": {
+   "views": 177,
+   "skip": 34.3
+  },
+  "film43_1212": {
+   "views": 915,
+   "reach": 709,
+   "skip": 27.7,
+   "likes": 10
+  },
+  "altcut15_37_1212": {
+   "views": 140,
+   "skip": 35.5
+  }
+ },
+ "instagram_account": {
+  "IGEV23_reach": {
+   "12-12": 1055,
+   "12-13": 598,
+   "12-14": 1586
+  }
+ },
+ "ride": {
+  "page/open": 25,
+  "ride/again": 2,
+  "file": "vr_2026-12-13.json (no newer file: PC data task paused)"
+ },
+ "love": {
+  "score": 17,
+  "note": "approx: first save (alt cut 35), YT +3 subs 12-14; shares still 0"
+ },
+ "facebook": "still ERROR 'Error getting Page Access Token'",
+ "pc_tasks": "both PC tasks disabled (device_absent since 12-14); re-enable refused in scheduled run (needs owner approval)",
+ "trial_reel": "first TRIAL_REEL accepted by Metricool (12-15 22:03, 12-16 13:43)"
+}
