@@ -4,37 +4,39 @@ Rule of law: copy IDEAS, STRUCTURE, TECHNIQUE, PACING. Never copy characters, de
 sound files, dialogue lines or a scene shot-for-shot. Our characters stay Rook and the Hush (CANON.md, approved models).
 
 ## USE NEXT (top techniques, ranked by evidence x fit x our results; the daily research run re-ranks this list)
-Re-ranked 2026-12-14 - OWN DATA (Metricool IG reels + TikTok, read 12-14 ~10:00 JST):
-  FILM 44 SIX STEPS (effects first + blink + lamp-room breach + hmph 2nd test): IG 355 @~15h / 12.7 s / 3 s skip 26.9 % / 3 likes / reach 254, TT 34 @15h.
-  => the <1 s count rule holds 4 of 4 (Film 30 28 %, 37 26.4 %, 43 26.7 %, 44 26.9 %), but reach is half of Film 43 at the same age (724) and likes 3 vs 9.
-  Film 43 Seven Steps now IG 915 @~39h / 13.7 s / 27.7 % / 10 likes, TT 250 / 11 likes = best PC film since Film 30. ALT CUT Film 36 (opens mid-countdown)
-  IG 175 @~32h / 10.3 s / 34.1 %, TT 233 = best alt cut so far, still > 30 %. Shares 0 and IG follows 0 everywhere = the gap is unchanged.
-Changes 12-14: NEW 5 YOU ARE IN IT, NIGHT N (@317amstoriess animated 2nd-person horror stories: 7M / 5.5M / 2.5M in one month, #1-#4 of TikTok #animation by
-view velocity, Viewlify 12-14); SEEN ONLY BY ITS EFFECTS 5 -> 6 (Film 44 neutral on skip, half the reach - face held back to 2.5 s, estimate); HMPH 6 -> 7 (2nd test 3 likes
-vs 9 = not proven); EYES IN THE SMOKE -> bench (untested, makes room). Bench + READS ON MUTE (Monica Toy, wordless gags, 2.2B claimed / 16.1M subs).
-Previous (12-13): BLINK 4 -> 2 + CANON, BREACH 5 -> 3, effects-first widened, new PASSENGERS PICK, 15 s CUT -> bench. (12-12): new BLINK, EYES IN THE SMOKE.
-1. ONE DEADLY RULE AS ROOK'S OWN PROBLEM + A LIVE COUNT THAT TICKS BEFORE 1 s (Remain Calm ~12M/month; Ignore It 12M+ -> feature; OUR 4 of 4: Film 30 IG 1,668 /
-   28 %, Film 37 671 / 26.4 %, Film 43 915 / 27.7 %, Film 44 355 @15h / 26.9 %; every short without it 34-49 %)
-   - hook = a short STATEMENT about the danger + a COUNT the viewer can do from 0 s; the FIRST countable thing (step boom, tick, blink) happens before 1.0 s.
-   Pay it off at the loop. Never a command, never a find.
-2. IT MOVES WHEN THE LAMP BLINKS (Elf on the Shelf "proof" 73.9M / 71 videos; OUR Film 43 + Film 44 both < 27 % skip) - CANON from 12-13: the Hush never moves while
-   Rook's red lamp is lit; the lamp stutters dark 0.15 s and when it is back the mask is one step closer + one footstep boom = one count.
-3. MONSTER-MOVIE BREACH OPENING (Levi's yeti 6.19M YT to 12-04; OUR Film 43 WORKED, Film 44 lamp room ok on skip) - warm lit safe room, glass rattles, the Hush's lit
-   mask fills a window from outside. It never breaks in. Keep the MASK AT FRAME 0 (Film 43 had it and got twice the reach of Film 44, which held it back).
-4. SIGNATURE EYE (eye trend 32.8M; in the Film 37 / 43 / 44 shorts) - macro of Rook's red signal-lamp eye at the peak (lamp 1.0 -> 0.35, the Hush in the glass).
-5. YOU ARE IN IT, NIGHT N (NEW: @317amstoriess, animated 2nd-person horror stories - "There's a man in your bed. Night nine. And tonight, you're awake." 7M views
-   ~11-28; "Your boyfriend is asleep with his head in your lap... So who just texted" 5.5M ~11-15; "The trucker behind you won't stop flashing his high beams.
-   BRAKE or..." 2.5M ~12-02; Viewlify #animation velocity list 12-14) - hook in the 2nd person, PRESENT tense, the danger already next to YOU, plus a running night
-   number that makes each short an episode. Ours: "It's at your window. Night 46." + the live count; the camera sits in the viewer's seat, Rook beside it talks
-   to "you" (canon: the viewer is the passenger). Untested for us.
-6. SEEN ONLY BY ITS EFFECTS FIRST (The Invisible Horse 2.52M YT; Film 37 win; Film 44 neutral) - 0.5-1 s of its EFFECTS (footprint + boom = count 1) WITH the mask
-   already in frame (dim, behind frost), never 2.5 s without the face (Film 44: half the reach of Film 43 at 15 h, estimate).
-7. ROOK'S "HMPH" (Tsundere Natsuki 41.6M, peaking, creators -26 %; OUR Film 43 9 likes, Film 44 3 likes = not proven) - after the escape: wings crossed, beak up,
-   head turned away, "Hmph. Too slow." then the honest whisper "...Was it too slow?". One more test decides it (12-20 character slot).
-8. PASSENGERS PICK TOMORROW'S NIGHT (Fruit Love Island, 10M+ on each of the first 21 daily episodes, audience voted the next; 317amstoriess captions end on a
-   choice "BRAKE or...") - first comment / caption last line = ONE either/or for the NEXT night ("Tunnel or bridge tomorrow? Most replies wins."), the next PC film
-   uses the winner and says so. TikTok captions already ask "Would you X, or Y?" (hypothetical, 0 effect on comments so far) - make it a real vote. Never on screen.
-Bench (proven elsewhere, lower fit or our misses): THE EYES IN THE SMOKE (The Littles ~100M; untested, count object option); READS ON MUTE
+Re-ranked 2026-12-15 - OWN DATA (Metricool IG reels + TikTok, read 12-15 ~10:00 JST):
+  ALT CUT Film 35 (opens on the dash out, FIRST BLINK AT 0.3 s, Hush 1.3x at frame 0, hook "It blinks. That's when we run." + "Count its blinks.")
+  IG 1,442 @~32h / 15.1 s / 3 s skip 23.8 % (LOWEST EVER) / 11 likes / 1 save (our first) / reach 1,036, TT 265 / 7 likes = best alt cut ever, 2nd best IG ever (Film 30 1,668).
+  ALT CUT Film 38 (2nd person "It's right beside you. It hears every leaf.", first step ~1.0 s) IG 144 @~15h / 42.0 % / 1 like, TT 39, 0 vote replies = MISS x1.
+  Film 44 now IG 421 @~39h / 26.9 % / 3 likes, TT 157. => the <=1 s count rule is 5 of 5 below 28 %, and the EARLIER the first beat the better:
+  0.3 s -> 23.8 %, 0.7-0.8 s -> 26-28 %, ~1.0 s -> 42 % (estimate from 4 shorts, cut points measured by the posting runs).
+Changes 12-15: 1 sharpened (first count beat <= 0.3 s; hook = the rule in Rook's "we" voice, 5-6 words); 2 sharpened (count THE BLINKS themselves);
+NEW 5 SMALL YOU, GIANT ABOVE (Little Nightmares VR: Altered Echoes, The Game Awards 2026 Best VR/AR on 12-10); YOU ARE IN IT 5 -> 6 (miss x1, confounded: first
+beat 1.0 s); PASSENGERS PICK stays 7 (0 replies so far); HMPH 7 -> 8; SEEN ONLY BY ITS EFFECTS -> bench (neutral on skip, half the reach x1).
+Bench + SIDE EPISODE BETWEEN THE BIG ONES (Digital Circus: SIDESHOW), FIRST TO FLINCH (First to React Loses).
+Previous (12-14): new YOU ARE IN IT, EFFECTS 5 -> 6, HMPH 6 -> 7. (12-13): BLINK 4 -> 2 + CANON, BREACH 5 -> 3, new PASSENGERS PICK.
+1. ONE DEADLY RULE AS ROOK'S OWN PROBLEM + A LIVE COUNT WHOSE FIRST BEAT LANDS BY 0.3 s (Remain Calm ~12M/month; Ignore It 12M+ -> feature; OUR 5 of 5 under 28 %:
+   Film 30 IG 1,668 / 28 %, Film 37 671 / 26.4 %, Film 43 915 / 27.7 %, Film 44 421 / 26.9 %, ALT CUT 35 1,442 / 23.8 % (first beat 0.3 s); first beat ~1.0 s = 36-42 %)
+   - hook = the rule in 5-6 words, said as Rook + you together ("It blinks. That's when we run.") + "Count its blinks." The first countable thing (blink +
+   boom) is IN THE FIRST 8 FRAMES. Open the short mid-action (Film 35 cut opened on the dash out). Pay it off at the loop. Never a command, never a find.
+2. IT MOVES WHEN THE LAMP BLINKS - COUNT THE BLINKS (Elf on the Shelf "proof" 73.9M / 71 videos; OUR Film 43, Film 44, ALT CUT 35 all < 27 % skip) - CANON from 12-13:
+   the Hush never moves while Rook's red lamp is lit; the lamp stutters dark 0.15 s and when it is back the mask is one step closer + one boom. The count object is
+   the blink itself (alt cut 35 "Count its blinks." beat every "Count its steps.").
+3. MASK BIG AT FRAME 0 / MONSTER-MOVIE BREACH (Levi's yeti 6.19M YT to 12-04; OUR Film 43 and ALT CUT 35 (1.3x zoom on the Hush at frame 0) = our two best reaches of
+   the month; Film 44 held the face back = half the reach) - the Hush's lit mask fills >= 1/2 of the frame at frame 0, outside a warm lit window. It never breaks in.
+4. SIGNATURE EYE (eye trend 32.8M; in Films 37 / 43 / 44) - macro of Rook's red signal-lamp eye at the peak (lamp 1.0 -> 0.35, the Hush in the glass).
+5. SMALL YOU, GIANT ABOVE (NEW: Little Nightmares VR: Altered Echoes - won Best VR/AR at The Game Awards 2026 on 12-10 as "the smallest game on the ballot, a two-to-four-
+   hour horror game about being very, very small", "the giants are looking down at you" (vr.org 12-10); Steam 81 % of 197 reviews; reviews: "a box of matches ... is nearly
+   the size of Dark Six's body" (UploadVR), "It became a habit to stop at every corner to take a peek" (CGM)) - at the peak the camera drops to the floor under a seat with
+   Rook (the passenger's eye height when hiding), a normal object is huge beside the lens (Rook's lamp-sized ticket punch, a dropped ticket), and the Hush's mask LEANS
+   DOWN into the top of the frame through the window/skylight to peek, looking DOWN at us (one blink = it is lower). Same grammar as our VR ride. Untested for us.
+6. YOU ARE IN IT, NIGHT N (@317amstoriess 2nd-person stories 7M / 5.5M / 2.5M in a month; OUR ALT CUT 38 2nd-person hook MISS x1, confounded by a 1.0 s first beat) -
+   keep the camera in the viewer's seat, Rook looking at you, and the night number in title/caption; the burned hook uses Rook's "we" (it won 12-14), not "you".
+7. PASSENGERS PICK TOMORROW'S NIGHT (Fruit Love Island, 10M+ per episode, audience voted the next) - one either/or for the next night as first comment / caption last
+   line; the next PC film uses the winner and says so. First vote 12-14: 0 replies so far (TT 0 comments) - two more tries before bench.
+8. ROOK'S "HMPH" (Tsundere Natsuki 41.6M; OUR Film 43 9 likes, Film 44 3 likes = not proven) - after the escape: wings crossed, beak up, head turned away,
+   "Hmph. Too slow." then "...Was it too slow?". Decided in the 12-20 character slot.
+Bench (proven elsewhere, lower fit or our misses): SEEN ONLY BY ITS EFFECTS FIRST (The Invisible Horse 2.52M; Film 37 win, Film 44 neutral - only 0.3 s of effect WITH the mask in frame); SIDE EPISODE BETWEEN THE BIG ONES (Digital Circus: SIDESHOW, weekly-compilation idea); FIRST TO FLINCH (First to React Loses, archived); THE EYES IN THE SMOKE (The Littles ~100M; untested, count object option); READS ON MUTE
 (Monica Toy - every beat readable with the sound off; the count could also show as a small ticking digit); THE 15-SECOND CUT (Grandma Dong; ALTCUT15 Film 37 IG 138 / 35.8 % miss x1 - only if a cut keeps the <1 s
 count); THE LIT NIGHT EVERYONE ELSE GETS (Film 42 neutral, season-only); HUSH'S ONE CREEPY MOVE (inside 2); YOUR OWN NOISE IS THE DANGER (Gilla VR; one try when
 a film has room); SMALL THING HE PROTECTS as its own beat (Film 41 miss; only as the count object); THE WARNING YOU MISSED (2 weak); ROOK'S BRAVE HUM (Film 40 115);
@@ -397,6 +399,43 @@ What it does: tiny toy-like characters, one physical gag in seconds, no language
 Gloamrun use: bench READS ON MUTE - check every PC film with the sound off: the count must be visible (glass rattles, lamps swing, a footprint), not only heard.
 Do not copy: the Monica / Turma da Monica characters, toy designs, gags, music.
 
+### Little Nightmares VR: Altered Echoes (Iconik / Bandai Namco, VR, out 2026-04-23/24; Best VR/AR at The Game Awards 2026, 12-10) - you are tiny, the giants look down
+Evidence: vr.org (2026-12-10): won Best VR/AR (jury + fan votes) as "the smallest game on the ballot, a two-to-four-hour horror game about being very, very small";
+"the giants are looking down at you"; Steam "Very Positive" 81 % of 197 reviews; UploadVR 4.5 stars ("the best VR horror game in quite some time"). Wikipedia: Metacritic
+PS5 70 / PC 80, OpenCritic 50 % recommend (21 reviews). UploadVR review (04-23): "a box of matches ... is nearly the size of Dark Six's body"; enemies "several orders of
+magnitude larger"; being spotted = instant game over; "harrowing chase sequences ... the best parts". CGM (04-29): "Looking up at a door, the doorknob out of reach"; "It
+became a habit to stop at every corner to take a peek"; you hide behind chair and table legs. No sales or trailer view counts found. A game, kept for the VR technique.
+What it does: puts the player's EYES at a tiny body's height, so every normal object becomes a landmark and every adult a looming face from above; hiding means
+getting lower, and the scare is a huge face looking DOWN into your hiding place. VR makes scale felt in the body - the same promise as our Last Train ride.
+(Analysis from reviews; we could not play or watch it.)
+Gloamrun use: USE NEXT 5 SMALL YOU, GIANT ABOVE. Peak shot of a PC film: the camera drops under a seat with Rook (floor level, wide lens), one everyday object huge
+beside the lens (a dropped ticket, Rook's ticket punch), and the Hush's lit mask leans DOWN into the top third of the frame through the window / skylight, looking down;
+each blink it is a little lower (CANON blink rule) = the count. Rook's whisper "...Don't move." from under the seat. Also a ride hook for posting captions ("You're small.
+It isn't.") - honest, no claims the ride shrinks you unless it does.
+Do not copy: Six / Dark Six, the Maw / any Little Nightmares location, enemy designs (the long-armed janitor etc.), the yellow raincoat, music, any shot or level.
+
+### The Amazing Digital Circus: SIDESHOW, Episode 1 "The Train One" (GLITCH, YouTube, 2026-12-11) - a short side episode between the big ones
+Evidence: a YouTube community post: "Episode 1 of The Amazing Digital Circus: Sideshow has already reached 1 Million views in 24 minutes!" (poster/date not readable,
+claim unverified); runtime 10 min 19 s (Cartoon Base on X, search snippet); 7-episode mini-series of "the gang's adventures and pastimes before, between, and maybe even
+after the events of the main show", ~10+ min each (GLITCH on X, search snippet; X page not readable). Context (Wikipedia): main series ended 2026-06-19 (ep 9 68M+ views in
+8 days; pilot ~441M), theatrical finale The Last Act opened 2026-06-04 ($36.6M global opening weekend); GLITCH channel 23.2M subs / 3.8B views; producer Jasmine Yang:
+"every time we make a new episode of anything, we can make a big event about it". Ep 1 plot not found (only the title).
+What it does: after the big story ended, the same loved cast comes back in short, low-stakes side episodes about their habits - fans come for the characters, not
+the plot, so a 10-minute side story still does 1M in under half an hour. Each drop is an EVENT (dated announce, countdown posts, reaction videos within a day).
+(Analysis from announcements; we could not watch it.)
+Gloamrun use: bench SIDE EPISODE BETWEEN THE BIG ONES - supports the weekly compilation as an event ("Nights 15-21 tonight") and, when Rook's love beats prove out,
+one calm "between nights" short a week (Rook alone on the train doing a habit: winding his key, checking the lamps). Not before the Hmph/eye beats prove likes.
+Do not copy: Pomni, Caine or any GLITCH character, the circus, the train episode's content, titles, music.
+
+### "First to React Loses" challenge (TikTok/IG, first seen 2026-10-19; archived 12-14) - a stillness contest (older, new to library)
+Evidence: Virlo (updated 2026-12-14): 21.7M views / 118 videos (111 TT, 7 IG) / 51 creators, top 8.7M (@izzy.tube, IG), 3.5M (@piperrockelle, IG), 634K (@aynjul_yt);
+1 creator in the last 7 days vs 9 before = archived; audio "Blue Danube Waltz". Format: two people back to back take turns damaging each other's belongings; first to react
+loses. Presse-citron (2026-08-10) calls it "ultra violente" (normalises destroying a partner's things; some target pets). Live action.
+What it does: a rule anyone gets in one second (don't react) + escalating provocations = the viewer holds still WITH them and waits for the break.
+Gloamrun use: bench FIRST TO FLINCH only as a viewer game inside our canon (the Hush passes; whoever moves first is seen) - our command hooks missed 6x, so never as a
+"Don't..." hook. Never the destruction format (harmful; not our tone).
+Do not copy: the destruction gags, the waltz audio, any creator's clip.
+
 ## Weekly technique report (every Sunday)
 ### 2026-12-13 (week 2: refs shorts 12-06..12-12; IG = Metricool reels read 12-13 ~10:00 JST, TT = TikTok views, YT from insights.md where rows exist)
 | Technique | Our shorts with refs | 48 h best (IG views / skip) | 7 d | Likes / shares / follows | Verdict |
@@ -443,6 +482,15 @@ The gate fails (fix before render) if: no sound-before-sight or scale reference 
 expression instead of a technique.
 
 ## Research log (daily research run appends here, newest first)
+- 2026-12-15: OWN DATA: ALT CUT Film 35 (first blink 0.3 s, "It blinks. That's when we run." + "Count its blinks.", Hush 1.3x at frame 0) IG 1,442 @~32h / 15.1 s / skip
+  23.8 % (lowest ever) / 11 likes / 1 save, TT 265 = best alt cut ever; ALT CUT Film 38 (2nd-person hook, first step ~1.0 s) IG 144 / 42.0 % = miss; Film 44 IG 421 / 26.9 %.
+  Rule now: first count beat <= 0.3 s, the blink is the count. Angle today: VR horror awards (The Game Awards 12-10), a big animated series' side-episode drop, current
+  TikTok/IG trend tables, fastest-growing channels. Added Little Nightmares VR: Altered Echoes (TGA 2026 Best VR/AR; "the giants are looking down at you"), Digital Circus:
+  SIDESHOW ep 1 "The Train One" (12-11, "1M views in 24 minutes" claimed, 10:19), First to React Loses (21.7M / 118 videos, archived). Re-ranked: 1 and 2 sharpened, new 5
+  SMALL YOU, GIANT ABOVE, YOU ARE IN IT 5 -> 6, HMPH 7 -> 8, EFFECTS FIRST -> bench. Checked, not added: Virlo December table (89 trends, top = couple montages, POV
+  'The Night We Met' 24.3M, "In this town everybody goes out partying" 478.9M / 1,736 videos fading - same line family as the sweater entry; none animation); vidIQ 30-day
+  fastest-growing (to 12-13: MrBeast +4M, SASHA SHOW +3.1M, Lucan Pevidor +2.5M - no animation label); Tubefilter top 50 week of 12-13 (37 Shorts channels, no animation
+  climber); UploadVR VR Games Showcase 12-08 (Into the Dead: Crimson Heights builds levels from your scanned room - no release/views); Newsweek Leeds near-miss (already in).
 - 2026-12-14: OWN DATA: Film 44 Six Steps (effects first, face held to 2.5 s + blink + lamp-room breach + hmph 2nd test) IG 355 @~15h / 12.7 s / skip 26.9 % / 3 likes,
   TT 34 = the <1 s count rule holds 4 of 4, but half of Film 43's reach at the same age (724) and 3 likes vs 9; Film 43 now IG 915 / 27.7 % / 10 likes, TT 250 / 11;
   alt cut Film 36 (opens mid-countdown) IG 175 / 34.1 % = best alt cut, still > 30 %. Shares 0 everywhere. Angle today: what is rising right now in TikTok #animation
