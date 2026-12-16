@@ -1,0 +1,88 @@
+{
+ "date": "2026-12-16",
+ "read_at": "18:40 JST",
+ "followers": {
+  "youtube": 70,
+  "tiktok": 45,
+  "instagram": 1,
+  "total": 116,
+  "note": "YTEV01 70 (12-15), TKEV07 45, IGEV01 1 = +0"
+ },
+ "instagram_reels": {
+  "altcut34_1215": {
+   "views": 137,
+   "reach": 113,
+   "avg_s": 9.08,
+   "skip": 33.0,
+   "likes": 1
+  },
+  "altcut39_1215": {
+   "views": 124,
+   "avg_s": 8.09,
+   "skip": 42.6,
+   "likes": 1
+  },
+  "altcut38_1214": {
+   "views": 152,
+   "avg_s": 9.82,
+   "skip": 44.4
+  },
+  "altcut35_1214": {
+   "views": 1446,
+   "reach": 1038,
+   "avg_s": 15.07,
+   "skip": 23.8,
+   "likes": 11,
+   "saves": 1
+  },
+  "film44_1213": {
+   "views": 422,
+   "skip": 27.1,
+   "likes": 3
+  },
+  "altcut36_1213": {
+   "views": 177,
+   "skip": 34.3
+  },
+  "film43_1212": {
+   "views": 915,
+   "skip": 27.7,
+   "likes": 10
+  },
+  "altcut37_1212": {
+   "views": 140,
+   "skip": 35.5
+  }
+ },
+ "tiktok_views": {
+  "altcut34_1215": 68,
+  "altcut39_1215": 217,
+  "altcut38_1214": 239,
+  "altcut35_1214": 265,
+  "film44_1213": 163,
+  "altcut36_1213": 234,
+  "film43_1212": 251,
+  "altcut37_1212": 220
+ },
+ "instagram_account": {
+  "IGEV23_reach": {
+   "12-12": 1055,
+   "12-13": 599,
+   "12-14": 1598,
+   "12-15": 261
+  }
+ },
+ "youtube": {
+  "YTVP": "rows lag (not re-read this run)",
+  "revenue": 0,
+  "ypp": "70/1,000 subs"
+ },
+ "love": {
+  "score": 17,
+  "note": "no change: 0 shares, 0 new followers on IG/TT"
+ },
+ "facebook": "still ERROR 'Error getting Page Access Token' on every reel (12-15, 12-16)",
+ "trial_reel": "both 12-15 22:03 and 12-16 13:43 TRIAL_REEL = ERROR (follower requirement) -> skipped",
+ "pc_tasks": "Hush PC film + VR data tasks disabled (device_absent) since 12-13/14; re-enable refused in scheduled run (needs owner)",
+ "ride": "no new play_data (PC data task stopped)"
+}

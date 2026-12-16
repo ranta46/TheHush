@@ -9,6 +9,14 @@
 
 # Gloamrun 3D films: insights (newest first)
 
+## 2026-12-16 18:40 JST (posting run)
+| | YT subs | TT | IG | total | IG reels 12-12..15 | Love |
+|---|---|---|---|---|---|---|
+| 12-16 | 70 | 45 | 1 | 116 (+0) | 3,513 views / 8 reels | ~17 (=) |
+- Count object confirmed again: Hush steps/blinks 23.8-27.7 % IG skip (alt cut 35, Films 43/44) vs lamps 33.0 %, heartbeats 42.6 %, 2nd-person 'beside you' 44.4 %.
+- Tonight 19:03 ALT CUT Film 40, tomorrow 10:43 ALT CUT Film 41: first UN6 HOW/WHY posting titles + 'Count its steps.' on a step boom at 0.05 s.
+- Blockers: Facebook reels all ERROR (Page Access Token); IG trial reels rejected (follower requirement); both PC tasks disabled since 12-13/14 (device_absent) -> 0 vertical stock, cuts only.
+
 ## 2026-12-15 18:50 JST (posting run)
 | | YT subs | TT | IG | total | 7-d views (IG / TT posts 12-08..14; YT channel 12-08..11) | Love |
 |---|---|---|---|---|---|---|

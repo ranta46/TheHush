@@ -1,0 +1,20 @@
+{
+ "source": "gloamrun/films/gloamrun_film40_9x16.mp4",
+ "segs": [[10.95, 15.0], [3.2, 5.5], [6.0, 8.4], [8.5, 10.9], [15.0, 18.5], [18.5, 23.4], [23.4, 27.25]],
+ "hook": ["One note", "and it finds us."],
+ "hook_b": ["It eats every sound.", "So Rook hums."],
+ "ask": "Count its steps.",
+ "title_howwhy": "How Rook Hides a Whole Train in Sunflowers 😨",
+ "band_px": 400,
+ "hook_until_s": 3.2,
+ "brand": "lanternfold.safe_brand",
+ "kind": "altcut",
+ "voice": "already in film (Film 40 has Rook's voice)",
+ "voice_lines": [[0.25, 2.1, "...Not one note."], [4.15, 6.35, "Sunflowers sleep with heads down."], [6.45, 8.75, "Slow... and quiet now."], [12.85, 14.65, "Heads down. Be a flower."], [23.4, 25.3, "You didn't hum! Ride again tomorrow?"]],
+ "steps_at_s": [0.05, 14.8, 16.1, 17.4, 18.7],
+ "refs": [
+  {"ref": "own data 12-16 + Remain Calm / Ignore It (USE NEXT 1)", "technique": "ONE DEADLY RULE IN ROOK'S 'WE' VOICE + LIVE COUNT OF THE HUSH'S STEPS, FIRST BEAT BY 0.3 s", "how_here": "hook 'One note and it finds us.' + 'Count its steps.'; first step boom at 0.05 s on the mask, then 4 walking booms 14.8-18.7 s (answer 5)"},
+  {"ref": "Levi's yeti (USE NEXT 3)", "technique": "MASK BIG AT FRAME 0", "how_here": "opens on the lit mask filling the upper half, bending over Rook"},
+  {"ref": "Zack D. Films (USE NEXT 6)", "technique": "HOW / WHY TITLE + HARD END INTO THE LOOP", "how_here": "posting title 'How Rook Hides a Whole Train in Sunflowers 😨'; cut ends on the mask's return, loops into the frame-0 mask"}
+ ]
+}

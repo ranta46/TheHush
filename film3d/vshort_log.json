@@ -2034,6 +2034,156 @@
     "pinterest": 469143557,
     "instagram_trial_1343": 469143716
    }
+  },
+  {
+   "kind": "altcut",
+   "length_s": 24.6,
+   "ask": "Count its steps.",
+   "ritual": "Type the number of steps you counted.",
+   "segs": [
+    [
+     10.95,
+     15.0
+    ],
+    [
+     3.2,
+     5.5
+    ],
+    [
+     6.0,
+     8.4
+    ],
+    [
+     8.5,
+     10.9
+    ],
+    [
+     15.0,
+     18.5
+    ],
+    [
+     18.5,
+     23.4
+    ],
+    [
+     23.4,
+     27.25
+    ]
+   ],
+   "voice": "in film (Film >= 40)",
+   "trial_reel": "skipped: IG rejects TRIAL_REEL for this account (follower requirement; both 12-15/12-16 trials ERROR)",
+   "film_no": 40,
+   "date": "2026-12-16 19:03 JST",
+   "source": "ALT CUT of PC vertical Film 40 Not One Note (no stock; PC tasks stopped since 12-13/14)",
+   "video": "gloamrun/shorts/gloamrun_altcut_film40.mp4",
+   "cover": "gloamrun/shorts/gloamrun_altcut_film40_cover.jpg",
+   "cut": "film3d/films/film35/altcut.json",
+   "media_sha": "575f9c8504eb6150056c38980704dfe2d0226f51",
+   "hook": "One note and it finds us.",
+   "hook_b": "It eats every sound. So Rook hums.",
+   "title_howwhy": "How Rook Hides a Whole Train in Sunflowers 😨",
+   "question": "Would you hum to stay brave, or stay silent?",
+   "refs": [
+    {
+     "ref": "own data 12-16 + Remain Calm / Ignore It (USE NEXT 1)",
+     "technique": "ONE DEADLY RULE IN ROOK'S 'WE' VOICE + LIVE COUNT OF THE HUSH'S STEPS, FIRST BEAT BY 0.3 s",
+     "how_here": "hook 'One note and it finds us.' + 'Count its steps.'; first step boom at 0.05 s on the mask, then 4 walking booms 14.8-18.7 s (answer 5)"
+    },
+    {
+     "ref": "Levi's yeti (USE NEXT 3)",
+     "technique": "MASK BIG AT FRAME 0",
+     "how_here": "opens on the lit mask filling the upper half, bending over Rook"
+    },
+    {
+     "ref": "Zack D. Films (USE NEXT 6)",
+     "technique": "HOW / WHY TITLE + HARD END INTO THE LOOP",
+     "how_here": "posting title 'How Rook Hides a Whole Train in Sunflowers 😨'; cut ends on the mask's return, loops into the frame-0 mask"
+    }
+   ],
+   "post_ids": {
+    "youtube": 470834014,
+    "tiktok": 470834040,
+    "instagram": 470834056,
+    "facebook": 470834082,
+    "threads": 470834108,
+    "bluesky": 470834127,
+    "pinterest": 470834156
+   }
+  },
+  {
+   "kind": "altcut",
+   "length_s": 24.6,
+   "ask": "Count its steps.",
+   "ritual": "Type the number of steps you counted.",
+   "segs": [
+    [
+     10.95,
+     15.0
+    ],
+    [
+     3.2,
+     5.5
+    ],
+    [
+     6.0,
+     8.4
+    ],
+    [
+     8.5,
+     10.9
+    ],
+    [
+     15.0,
+     18.5
+    ],
+    [
+     18.5,
+     23.4
+    ],
+    [
+     23.4,
+     27.25
+    ]
+   ],
+   "voice": "in film (Film >= 40)",
+   "trial_reel": "skipped: IG rejects TRIAL_REEL for this account (follower requirement; both 12-15/12-16 trials ERROR)",
+   "film_no": 41,
+   "date": "2026-12-17 10:43 JST",
+   "source": "ALT CUT of PC vertical Film 41 Not One Flame (same recipe as alt cut 40)",
+   "video": "gloamrun/shorts/gloamrun_altcut_film41.mp4",
+   "cover": "gloamrun/shorts/gloamrun_altcut_film41_cover.jpg",
+   "cut": "film3d/films/film36/altcut.json",
+   "media_sha": "9ffac65d1eea4cbe8a3b7db50a46e7fde1b9b0b7",
+   "hook": "One flame and it finds us.",
+   "hook_b": "It eats every light. Except this one.",
+   "title_howwhy": "Why Rook Hides a Candle in His Wings 🕯️",
+   "question": "Would you keep the candle, or blow it out?",
+   "refs": [
+    {
+     "ref": "own data 12-16 + Remain Calm / Ignore It (USE NEXT 1)",
+     "technique": "ONE DEADLY RULE IN ROOK'S 'WE' VOICE + LIVE COUNT OF THE HUSH'S STEPS, FIRST BEAT BY 0.3 s",
+     "how_here": "hook 'One flame and it finds us.' + 'Count its steps.'; first step boom at 0.05 s on the mask, 4 walking booms 14.8-18.7 s (answer 5) - repeat of tonight's alt cut 40 recipe"
+    },
+    {
+     "ref": "Levi's yeti (USE NEXT 3)",
+     "technique": "MASK BIG AT FRAME 0",
+     "how_here": "opens on the lit mask filling the upper half, bending over Rook"
+    },
+    {
+     "ref": "Zack D. Films (USE NEXT 6)",
+     "technique": "HOW / WHY TITLE + HARD END INTO THE LOOP",
+     "how_here": "posting title 'Why Rook Hides a Candle in His Wings 🕯️'; hard end on the mask's return into the loop"
+    }
+   ],
+   "post_ids": {
+    "youtube": 470836193,
+    "tiktok": 470836215,
+    "instagram": 470836242,
+    "facebook": 470836265,
+    "threads": 470836286,
+    "bluesky": 470836313,
+    "pinterest": 470836345
+   }
   }
  ],
  "weekly": [
