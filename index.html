@@ -43,6 +43,7 @@ button:active{transform:scale(.97)}
 button:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
 button.primary{background:var(--signal);border-color:var(--signal);color:#1a0703}
 button.primary:hover{background:#f05a45}
+#btnRide{flex:1 1 100%;font-size:1.4rem;padding:16px 20px;letter-spacing:.08em}/* 2026-12-17: bigger, full-width board button (most people opened the page but did not board) */
 .legal{margin:0;padding-top:10px;border-top:1px dashed var(--line);font-size:.75rem;line-height:1.4;color:var(--muted)}
 .hud{position:fixed;top:calc(14px + env(safe-area-inset-top,0px));right:16px;display:flex;gap:6px;z-index:4}
 .hud button{padding:7px 12px;font-size:.85rem;background:var(--panel)}
@@ -68,7 +69,7 @@ button.primary:hover{background:#f05a45}
   </div>
   <ul class="meta"><li>About 3 min</li><li>Fast ride · heights · darkness</li><li>Phone · PC · VR</li></ul>
   <div class="actions">
-    <button class="primary" id="btnRide" type="button">Board the train</button>
+    <button class="primary" id="btnRide" type="button">&#9654;&#xFE0E; Board the train</button>
     <button id="btnVR" type="button" hidden>Board in VR</button>
     <button id="btnTilt" type="button" hidden>Tilt to look</button>
   </div>
