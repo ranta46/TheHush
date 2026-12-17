@@ -2184,6 +2184,205 @@
     "bluesky": 470836313,
     "pinterest": 470836345
    }
+  },
+  {
+   "kind": "altcut",
+   "film_no": 42,
+   "date": "2026-12-17 19:03 JST",
+   "source": "ALT CUT of PC vertical Film 42 Not Ours (no stock; opens at 0.95 s, 1.3x on the mask, finger move ~0.3 s)",
+   "video": "gloamrun/shorts/gloamrun_altcut_film42.mp4",
+   "cover": "gloamrun/shorts/gloamrun_altcut_film42_cover.jpg",
+   "cut": "film3d/films/film42/altcut.json",
+   "media_sha": "09da5b5351332484b9a932a7dd242379740e4ad5",
+   "length_s": 23.7,
+   "segs": [
+    [
+     0.95,
+     1.95,
+     {
+      "crop": [
+       830,
+       1476,
+       165,
+       112
+      ]
+     }
+    ],
+    [
+     10.85,
+     12.75
+    ],
+    [
+     12.75,
+     14.9
+    ],
+    [
+     5.8,
+     8.4
+    ],
+    [
+     8.4,
+     10.8
+    ],
+    [
+     14.9,
+     18.4
+    ],
+    [
+     18.4,
+     21.7
+    ],
+    [
+     21.7,
+     26.4
+    ],
+    [
+     26.4,
+     27.3
+    ]
+   ],
+   "hook": "It moves in the dark. We don't.",
+   "hook_b": "Every light it sees, it takes.",
+   "ask": "Count its moves.",
+   "answer": 6,
+   "title_howwhy": "Why Rook Hides the Last Lamp in a Box 🪔",
+   "question": "Would you keep the lamp lit, or shut the lid?",
+   "refs": [
+    {
+     "ref": "own data 12-17 (alt cut 35 / 33 vs 40) + Remain Calm / Ignore It (USE NEXT 1)",
+     "technique": "ONE DEADLY RULE IN ROOK'S 'WE' VOICE + LIVE COUNT OF THE HUSH'S BODY, FIRST BEAT A VISIBLE FACE CHANGE BY 0.3 s",
+     "how_here": "opens at 0.95 s of Film 42, 1.3x on the mask: the finger rises to its mouth at ~0.3 s (move 1, readable on mute); 'It moves in the dark. We don't.' + 'Count its moves.' - step boom 1.15 s, lean over the train 3.3 s, 3 walking steps 15.7-18.3 s (answer 6)"
+    },
+    {
+     "ref": "Levi's yeti (USE NEXT 3)",
+     "technique": "MASK BIG AT FRAME 0",
+     "how_here": "1.3x crop so the lit mask fills the upper half at frame 0, Rook small below it"
+    },
+    {
+     "ref": "Zack D. Films (USE NEXT 8, read 3)",
+     "technique": "HOW / WHY TITLE + HARD END INTO THE LOOP",
+     "how_here": "posting title 'Why Rook Hides the Last Lamp in a Coal Box 🪔'; hard end on the mask's return (eyes open) into the loop"
+    }
+   ],
+   "trial_reel": "skipped: IG TRIAL_REEL rejected for this account (follower requirement)",
+   "post_ids": {
+    "youtube": 472521921,
+    "tiktok": 472521952,
+    "instagram": 472521978,
+    "facebook": 472522007,
+    "threads": 472522030,
+    "bluesky": 472522060,
+    "pinterest": 472522085
+   }
+  },
+  {
+   "kind": "altcut",
+   "film_no": 32,
+   "date": "2026-12-18 10:43 JST",
+   "source": "ALT CUT of PC vertical Film 32 The Stone Field (opens at 11.85 s, 1.3x, mask rises from a stone ~0.25-0.6 s); Rook's voice added from the burned subtitles",
+   "video": "gloamrun/shorts/gloamrun_altcut_film32.mp4",
+   "cover": "gloamrun/shorts/gloamrun_altcut_film32_cover.jpg",
+   "cut": "film3d/films/film27/altcut_film32.json",
+   "media_sha": "09da5b5351332484b9a932a7dd242379740e4ad5",
+   "length_s": 21.3,
+   "segs": [
+    [
+     11.85,
+     13.6,
+     {
+      "crop": [
+       830,
+       1476,
+       200,
+       200
+      ]
+     }
+    ],
+    [
+     0.0,
+     3.0
+    ],
+    [
+     5.4,
+     8.4
+    ],
+    [
+     13.6,
+     15.85
+    ],
+    [
+     15.85,
+     21.9
+    ],
+    [
+     21.9,
+     24.9
+    ],
+    [
+     24.9,
+     26.0
+    ]
+   ],
+   "hook": "One stone has eyes. We don't stop.",
+   "hook_b": "It hides in the stones. Then it stands.",
+   "ask": "Count its moves.",
+   "answer": 3,
+   "title_aorb": "Stone or face? Rook gets one look 👀",
+   "question": "Would you look for the face, or keep your eyes on Rook?",
+   "refs": [
+    {
+     "ref": "Bodi / MEOWJI 2-way choice Shorts (USE NEXT 8, first A-OR-B read)",
+     "technique": "A-OR-B DILEMMA TITLE",
+     "how_here": "posting title + caption line 1 'Stone or face? Rook gets one look 👀' - the short answers it (the stone stands up); burned hook unchanged in style"
+    },
+    {
+     "ref": "own data 12-17 + Remain Calm / Ignore It (USE NEXT 1)",
+     "technique": "WE-VOICE RULE + LIVE COUNT OF THE HUSH'S BODY, FIRST BEAT A VISIBLE FACE CHANGE BY 0.3 s",
+     "how_here": "opens at 11.85 s of Film 32, 1.3x on the stones: the mask rises from behind a stone with its finger at ~0.25 s (move 1, readable on mute); 'One stone has eyes. We don't stop.' + 'Count its moves.' (answer 3)"
+    },
+    {
+     "ref": "Levi's yeti (USE NEXT 3)",
+     "technique": "MASK BIG AT FRAME 0",
+     "how_here": "1.3x crop so the mask between the stones is >= 1/3 of the frame at frame 0; loop ends on the full mask"
+    }
+   ],
+   "voice_lines": [
+    [
+     2.15,
+     4.5,
+     "...It's hiding in the stones."
+    ],
+    [
+     4.95,
+     7.4,
+     "One of these stones is a face."
+    ],
+    [
+     10.05,
+     12.1,
+     "That one! Full steam!"
+    ],
+    [
+     12.75,
+     15.0,
+     "Hold the bar! Don't look back!"
+    ],
+    [
+     16.15,
+     18.6,
+     "...Gone. Back in the stones."
+    ]
+   ],
+   "trial_reel": "skipped (IG follower requirement)",
+   "post_ids": {
+    "youtube": 472522568,
+    "tiktok": 472522583,
+    "instagram": 472522604,
+    "facebook": 472522631,
+    "threads": 472522646,
+    "bluesky": 472522664,
+    "pinterest": 472522679
+   }
   }
  ],
  "weekly": [

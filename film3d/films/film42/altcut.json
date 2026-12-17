@@ -1,0 +1,113 @@
+{
+ "source": "gloamrun/films/gloamrun_film42_9x16.mp4",
+ "kind": "altcut",
+ "segs": [
+  [
+   0.95,
+   1.95,
+   {
+    "crop": [
+     830,
+     1476,
+     165,
+     112
+    ]
+   }
+  ],
+  [
+   10.85,
+   12.75
+  ],
+  [
+   12.75,
+   14.9
+  ],
+  [
+   5.8,
+   8.4
+  ],
+  [
+   8.4,
+   10.8
+  ],
+  [
+   14.9,
+   18.4
+  ],
+  [
+   18.4,
+   21.7
+  ],
+  [
+   21.7,
+   26.4
+  ],
+  [
+   26.4,
+   27.3
+  ]
+ ],
+ "hook": [
+  "It moves in the dark.",
+  "We don't."
+ ],
+ "hook_b": [
+  "Every light it sees,",
+  "it takes."
+ ],
+ "ask": "Count its moves.",
+ "moves_at_s": [
+  0.3,
+  1.15,
+  3.3,
+  15.7,
+  17.0,
+  18.3
+ ],
+ "answer": 6,
+ "title_howwhy": "Why Rook Hides the Last Lamp in a Box 🪔",
+ "question": "Would you keep the lamp lit, or shut the lid?",
+ "band_px": 400,
+ "hook_until_s": 3.2,
+ "brand": "lanternfold.safe_brand",
+ "voice": "already in film (Film 42 has Rook's voice)",
+ "voice_lines": [
+  [
+   1.3,
+   2.9,
+   "...It takes them. One by one."
+  ],
+  [
+   3.4,
+   5.6,
+   "One small lamp. Just for you."
+  ],
+  [
+   10.6,
+   12.4,
+   "Lid shut. Stay dark, little lamp."
+  ],
+  [
+   17.8,
+   20.4,
+   "One. Ours. Ride again tomorrow?"
+  ]
+ ],
+ "refs": [
+  {
+   "ref": "own data 12-17 (alt cut 35 / 33 vs 40) + Remain Calm / Ignore It (USE NEXT 1)",
+   "technique": "ONE DEADLY RULE IN ROOK'S 'WE' VOICE + LIVE COUNT OF THE HUSH'S BODY, FIRST BEAT A VISIBLE FACE CHANGE BY 0.3 s",
+   "how_here": "opens at 0.95 s of Film 42, 1.3x on the mask: the finger rises to its mouth at ~0.3 s (move 1, readable on mute); 'It moves in the dark. We don't.' + 'Count its moves.' - step boom 1.15 s, lean over the train 3.3 s, 3 walking steps 15.7-18.3 s (answer 6)"
+  },
+  {
+   "ref": "Levi's yeti (USE NEXT 3)",
+   "technique": "MASK BIG AT FRAME 0",
+   "how_here": "1.3x crop so the lit mask fills the upper half at frame 0, Rook small below it"
+  },
+  {
+   "ref": "Zack D. Films (USE NEXT 8, read 3)",
+   "technique": "HOW / WHY TITLE + HARD END INTO THE LOOP",
+   "how_here": "posting title 'Why Rook Hides the Last Lamp in a Coal Box 🪔'; hard end on the mask's return (eyes open) into the loop"
+  }
+ ]
+}

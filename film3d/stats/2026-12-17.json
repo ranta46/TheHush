@@ -1,0 +1,112 @@
+{
+ "date": "2026-12-17",
+ "read_at": "18:45 JST",
+ "followers": {
+  "youtube": 71,
+  "tiktok": 45,
+  "instagram": 1,
+  "total": 117,
+  "note": "YTEV01 71 (12-16), TKEV07 45, IGEV01 1 = +1"
+ },
+ "youtube_channel_views_YTEV02": {
+  "12-10": 1207,
+  "12-11": 3209,
+  "12-12": 1480,
+  "12-13": 2201,
+  "note": "rows end 12-13"
+ },
+ "youtube_shorts_YTVP06": {
+  "altcut39_1215": 195,
+  "altcut38_1214": 822,
+  "altcut35_1214": 1129,
+  "film44_1213": 1001,
+  "weekly_1213": 13,
+  "altcut36_1213": 0,
+  "film43_1212": 1051,
+  "altcut37_1212": 1017,
+  "film42_1211": 1014,
+  "altcut30_1211": 866
+ },
+ "instagram_reels": {
+  "altcut40_1216": {
+   "views": 95,
+   "reach": 76,
+   "avg_s": 9.39,
+   "skip": 43.2,
+   "likes": 1
+  },
+  "altcut33_1216": {
+   "views": 149,
+   "reach": 123,
+   "avg_s": 9.37,
+   "skip": 26.0
+  },
+  "altcut34_1215": {
+   "views": 137,
+   "skip": 33.0
+  },
+  "altcut39_1215": {
+   "views": 124,
+   "skip": 42.6
+  },
+  "altcut38_1214": {
+   "views": 152,
+   "skip": 44.4
+  },
+  "altcut35_1214": {
+   "views": 1447,
+   "reach": 1038,
+   "avg_s": 15.06,
+   "skip": 23.9,
+   "likes": 11,
+   "saves": 1
+  },
+  "film44_1213": {
+   "views": 423,
+   "skip": 27.3,
+   "likes": 3
+  },
+  "altcut36_1213": {
+   "views": 177,
+   "skip": 34.3
+  },
+  "film43_1212": {
+   "views": 916,
+   "skip": 27.7,
+   "likes": 10
+  },
+  "altcut37_1212": {
+   "views": 140,
+   "skip": 35.5
+  }
+ },
+ "tiktok_views": {
+  "altcut40_1216": 49,
+  "altcut33_1216": 244,
+  "altcut34_1215": 294,
+  "altcut39_1215": 257,
+  "altcut38_1214": 251,
+  "altcut35_1214": 265,
+  "film44_1213": 163,
+  "altcut36_1213": 234,
+  "film43_1212": 251,
+  "altcut37_1212": 220
+ },
+ "instagram_account_IGEV23_reach": {
+  "12-12": 1056,
+  "12-13": 600,
+  "12-14": 1599,
+  "12-15": 261,
+  "12-16": 244
+ },
+ "note": "IG/TT rows end at the 12-16 10:43 reel (12-16 19:03 and 12-17 10:43 not in yet)",
+ "revenue": 0,
+ "ypp": "71/1,000 subs; long-form weekly SXeUzJaFacs 13 views",
+ "love": {
+  "score": 17,
+  "note": "= (0 shares, IG follows 0)"
+ },
+ "facebook": "12-17 10:43 reel ERROR 'Error getting Page Access Token' (since 12-12)",
+ "pc_tasks": "both PC tasks enabled=true (updated 12-17 16:49 JST); Hush PC film task last fired 12-13, Film 45 still 'rendering'",
+ "ride": "TremenVR play_data has no new file"
+}

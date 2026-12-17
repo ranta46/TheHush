@@ -9,6 +9,15 @@
 
 # Gloamrun 3D films: insights (newest first)
 
+## 2026-12-17 18:45 JST (posting run)
+| | YT subs | TT | IG | total | IG reels 12-12..16 (10) | Love |
+|---|---|---|---|---|---|---|
+| 12-17 | 71 | 45 | 1 | 117 (+1) | 3,760 views | ~17 (=) |
+- No hit; IG/TT rows have not refreshed since the 12-16 10:43 reel (alt cut 40 still IG 95 / 43.2 %, TT 49 = miss; alt cut 33 IG 149 / 26.0 %, TT 244). YT shorts to 12-15: alt cut 35 1,129, alt cut 38 822, alt cut 39 195 (@2 d). Weekly long-form SXeUzJaFacs only 13 views.
+- Tonight 19:03 ALT CUT Film 42 (opens at 0.95 s, 1.3x on the mask: head tip + finger rise visible by 0.3 s, readable on mute; 'It moves in the dark. We don't.' + 'Count its moves.', title 'Why Rook Hides the Last Lamp in a Box 🪔' = HOW/WHY read 3). Tomorrow 10:43 ALT CUT Film 32 The Stone Field (mask rises from a stone 0.25-0.6 s; first A-OR-B title 'Stone or face? Rook gets one look 👀'; Rook's voice added).
+- Change (one lever): the TITLE TEST gets its first A-OR-B read (12-18) against 3 HOW/WHY reads (alt cuts 40, 41, 42). Judge on IG skip + TT/YT views at 48 h.
+- Ops: Facebook still ERROR (Page Access Token, since 12-12); IG trial reels skipped (follower requirement). Both PC tasks enabled (updated 12-17 16:49) but the film task last ran 12-13 and Film 45 is still 'rendering' -> 0 vertical stock. Unused alt-cut sources after tomorrow: Film 31, then 43/44 from 12-19.
+
 ## 2026-12-16 18:40 JST (posting run)
 | | YT subs | TT | IG | total | IG reels 12-12..15 | Love |
 |---|---|---|---|---|---|---|
