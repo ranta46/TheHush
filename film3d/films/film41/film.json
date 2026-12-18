@@ -1,0 +1,43 @@
+{"film_no": 46, "title": "Six Windows", "night": 46, "pattern": "P4 THE RULE (it moves only when the lamp blinks, CANON) + THE BEAM SWEEP + THE HUSH ACTS WITH ITS EYES ONLY + LIVE COUNT + SMALL YOU, GIANT ABOVE + ROOK'S HMPH + SIGNATURE EYE, LOOP", "loop": true,
+ "hook": "It checks every window. We hide.",
+ "hook_corner": "top",
+ "ask": "Count its looks.",
+ "question": "Would you pull the lever, or stay down and hide?",
+ "synopsis": "Night 46. The last train is due at a dark junction, and Rook is up in the old signal box. Six windows. His red lamp-eye sweeps them - and the Hush's mask is in the far one, eyes shut. They open. Every time his lamp blinks, the mask is one window closer, with a new look. It can't move while it is lit and watched - so Rook hauls the master lever and lights all fifty red signal lamps in the yard. Fifty red eyes on it. It can't take a step, and the last train slides under the box. Then his wings slip. Black. One step. It leans over his window. '...Don't move.' He kicks the lever back on. 'Hmph. Too slow.'",
+ "poster_t": 6.0,
+ "hush_reveal": "frame 0 the mask in the far window, eyes SHUT; 0.25 s eyes open (look 1); blink -> one window closer, eyes narrowed toward Rook (look 2, 2.7 s); blink -> next window, pupils wide at the lens (look 3, 5.3 s); black -> it leans down over his window, finger at its mouth (11.7 s)",
+ "looks": [0.25, 2.7, 5.3],
+ "steps": [2.6, 5.2, 11.7],
+ "lines": [
+  [1.1, 2.4, "It looks in. We stay low."],
+  [3.7, 5.0, "It only steps in the dark."],
+  [6.4, 7.6, "Then let's give it eyes."],
+  [8.6, 9.9, "Fifty red eyes. It can't step."],
+  [12.4, 13.7, "...Don't move."],
+  [14.6, 16.0, "Last car's past. Good."],
+  [16.9, 18.2, "Hmph. Too slow."],
+  [21.0, 23.4, "Three looks. Did you get three?"]
+ ],
+ "hums": [[13.0, 0, 0.35], [13.4, 3, 0.45]],
+ "moment": {"t0": 7.6, "t1": 11.0, "word": "FIFTY RED EYES"},
+ "refs": [
+  {"ref": "Eye trend acting challenge (TikTok, 2026-11-24) - USE NEXT 3", "technique": "THE HUSH ACTS WITH ITS EYES ONLY",
+   "how_here": "The count is its eyes, nothing else: frame 0 its mask in the far window with the eyes SHUT, at 0.25 s they open (look 1, readable on mute). Each blink of Rook's lamp: when it is lit again the eyes have changed - narrowed and slid toward Rook (look 2), pupils wide and straight at the lens (look 3). 'Count its looks.' = 3, paid off in the last line."},
+  {"ref": "Disneyland power outage clips (2026-12-15) - USE NEXT 4", "technique": "THE BEAM SWEEP",
+   "how_here": "Rook's red lamp beam sweeps along the six windows of the signal box; black + boom between passes; each pass finds the mask FROZEN one window closer (window 6 -> 4 -> 2), then in the black it leans over his own window; eye macro 0.35 + '...Don't move.'"},
+  {"ref": "CANON 2026-12-13 + Elf on the Shelf proof videos", "technique": "IT MOVES WHEN THE LAMP BLINKS",
+   "how_here": "It never moves while lit and watched. Clever move (new): Rook throws the master lever and lights all FIFTY red signal lamps in the yard - fifty watching eyes - so it can't take a step while the last train passes under the box."},
+  {"ref": "Little Nightmares VR: Altered Echoes (TGA 2026) - USE NEXT 5", "technique": "SMALL YOU, GIANT ABOVE",
+   "how_here": "Peak: low macro on Rook's dimmed eye, the mask LEANS DOWN over his window from above, finger at its mouth."},
+  {"ref": "Tsundere Natsuki dance", "technique": "ROOK'S HMPH",
+   "how_here": "Foot kicks the lever back on, then wings crossed, beak up, head turned away: 'Hmph. Too slow.' Then to camera."}
+ ],
+ "clever_move": "It can't move while it is lit and watched, so Rook throws the signal box's master lever and lights all fifty red signal lamps in the yard - fifty red eyes on it - and the last train slides past under the box.",
+ "love_beat": "Rook protects the last train: 'Then let's give it eyes.', hauls the lever with both wings, kicks it back on with his foot when it slips, then the HMPH and to camera 'Three looks. Did you get three?'",
+ "egg": "LANTERNFOLD lantern on the instrument shelf at the far left, behind Rook (Rook-to-camera shots 6.3-7.6 s and 20.5-24 s)",
+ "gate": {
+  "premise": "The Hush checks the six windows of Rook's signal box one by one - it only moves when his lamp blinks - so he lights fifty red signal lamps to keep it frozen while the last train passes - count its looks.",
+  "pattern": "P4 rule + eyes-only count (first change at 0.25 s) + beam sweep + clever move (fifty watching lamps) + small-you peak + hmph, seamless loop",
+  "frame0": "The Hush's lit bone mask fills a frosty signal-box window (about half the frame), eyes SHUT; at 0.25 s the green eyes open with a soft boom; hook 'It checks every window. We hide.' then 'Count its looks.'",
+  "comment_moment": "Counting the looks (three) and the fifty red eyes lighting up at once (ritual reply: STILL)."
+ }}

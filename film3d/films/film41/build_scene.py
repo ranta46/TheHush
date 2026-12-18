@@ -340,7 +340,7 @@ keyE(mask_spot, ksF(230, base_f), "CONSTANT"); keyE(rim, ksF(1800, base_f), "CON
 keyE(redF, ksF(2600, lambda t: sig_f(t) * (1 if base_f(t) > 0.5 else 0)), "CONSTANT")
 keyE(redIn, ksF(260, lambda t: sig_f(t) * (1 if base_f(t) > 0.5 else 0)), "CONSTANT")
 sq_ = sigRed.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]
-keyval(sq_, sigRed.node_tree, ksF(45.0, lambda t: sig_f(t) * (1 if base_f(t) > 0.5 else 0)), "CONSTANT")
+keyval(sq_, sigRed.node_tree, ksF(6.0, lambda t: sig_f(t) * (1 if base_f(t) > 0.5 else 0)), "CONSTANT")
 keyE(beam, ksF(2600, lambda t: (1.0 if base_f(t) > 0.5 else 0.0) * (0.0 if 6.3 <= t < 7.7 or 16.5 <= t < LOOP_T else 1.0), (6.3, 7.7, 16.5)), "CONSTANT")
 keyE(DESK, ksF(80, base_f), "CONSTANT")
 dq = deskM.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]; keyval(dq, deskM.node_tree, ksF(7.0, base_f), "CONSTANT")

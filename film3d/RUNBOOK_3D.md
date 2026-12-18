@@ -21,6 +21,8 @@ synopsis, poster_t, note, lines), score.py; film3d/film_log.json (status renderi
 Fetch repo files inside Blender with the GitHub API (no cache):
   urllib Request("https://api.github.com/repos/ranta46/TheHush/contents/<path>", headers {Accept: application/vnd.github.raw})
 Open the base file in one execute_blender_code call, run the build in the NEXT call (context is empty right after open).
+VERTICAL renders: blender_render_timer.start() sets 1280x720 - set sc.render.resolution_x/y = 720/1280 in the SAME call right after start()
+  (before its first 2 s tick) and check one frame is 720x1280 (Film 45 came out 1280x720 and had to be centre-cropped).
 
 ## SPREAD ENGINE (from 2026-12-10, owner's order: "one scene / one word goes viral - build systems that make it spread, don't just wait")
 Every short is built so ONE piece of it can travel without the rest. Do all 7, every time (no permission needed):
