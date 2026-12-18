@@ -165,11 +165,11 @@ for k in range(12):
     mk("S_Lever%d" % k, cyl(0.025, 0.025, 1.0, 8), levR if k % 3 else levW, (0, 0, 0.5), parent=pv)
     mk("S_LevGrip%d" % k, cyl(0.035, 0.035, 0.14, 8), brass, (0, 0, 0.98), parent=pv)
     LEVERS.append(pv)
-BIG = empty("S_BigPivot", (-2.75 - 0.0, W - 0.75, 0.0))
+BIG = empty("S_BigPivot", (WX[0] + 0.3 - 0.45, W - 0.7, 0.0))                     # the master lever, at Rook's left
 mk("S_BigLever", cyl(0.04, 0.04, 1.25, 10), levR, (0, 0, 0.62), parent=BIG)
 mk("S_BigGrip", cyl(0.06, 0.06, 0.18, 10), brass, (0, 0, 1.22), parent=BIG)
 BIGLAB = newM("S_Label", (0.85, 0.8, 0.6), emit=0.4)
-pboxes("S_BigPlate", BIGLAB, [((-2.75, W - 0.62, 0.3), (0.22, 0.02, 0.12), (0, 0))])
+pboxes("S_BigPlate", BIGLAB, [((WX[0] - 0.15, W - 0.57, 0.3), (0.22, 0.02, 0.12), (0, 0))])
 for t, a in ((0, -20), (PULL, -20), (7.9, 28), (11.1, 28), (11.15, -20), (RELIT - 0.1, -20), (RELIT, 28), (LOOP_T - 0.01, 28), (LOOP_T, -20)):
     key(BIG, "rotation_euler", F(t), math.radians(a), 0)
 interp(BIG, "CONSTANT")
@@ -177,7 +177,7 @@ interp(BIG, "CONSTANT")
 deskM = newM("S_DeskBulb", (1.0, 0.7, 0.35), emit=7.0)
 mk("S_DeskShade", cyl(0.06, 0.16, 0.14, 14), brass, (1.2, W - 0.25, 1.62))
 bm = bmesh.new(); bmesh.ops.create_uvsphere(bm, u_segments=10, v_segments=6, radius=0.05); mk("S_DeskBulbO", bm, deskM, (1.2, W - 0.25, 1.53), smooth=True)
-DESK = light("S_DeskL", "POINT", 45, (1.0, 0.7, 0.4), (1.2, W - 0.45, 1.5))
+DESK = light("S_DeskL", "POINT", 80, (1.0, 0.7, 0.4), (1.2, W - 0.45, 1.5))
 mk("S_Bell", cyl(0.12, 0.04, 0.12, 14), brass, (-1.6, W - 0.2, 1.62))
 pboxes("S_Stool", wood, [((0.4, 0.2, 0.55), (0.4, 0.4, 0.05), (0, 0))] + [((0.4 + dx, 0.2 + dy, 0.27), (0.04, 0.04, 0.55), (0, 0)) for dx in (-0.16, 0.16) for dy in (-0.16, 0.16)])
 pboxes("S_Stove", iron, [((3.5, -1.0, 0.4), (0.5, 0.5, 0.8), (0, 0))]); mk("S_StovePipe", cyl(0.07, 0.07, 2.3, 10), iron, (3.5, -1.0, 1.9))
@@ -263,7 +263,7 @@ HP = empty("R_HeadPivot", (0, -0.02, 0.98), R)
 for n_ in ("R_Head", "R_Beak", "R_EyeL", "R_PupL", "R_EyeR", "R_Ring", "R_Hat", "R_Band", "R_Brim", "R_Badge"):
     o = O[n_]; o.parent = HP; o.location = o.location - Vector((0, -0.02, 0.98))
 SIGL = light("T_SignalGlow", "POINT", 4, (1, 0.08, 0.04), (-0.11, -0.45, 1.04), R)
-O["Fill"].parent = None; O["Fill"].location = (-1.0, -1.3, 2.4); O["Fill"].data.energy = 22
+O["Fill"].parent = None; O["Fill"].location = (-1.0, -1.3, 2.4); O["Fill"].data.energy = 40
 
 # ---------------- the Hush OUTSIDE (approved model; only place / lean / yaw / pupils animated) ----------------
 H = O["Hush"]; HS = 1.6; H.scale = (HS, HS, HS)
@@ -277,7 +277,7 @@ def mpos(i, d):                                                                 
     ray = (wcen(i) - CS).normalized(); s = (W + d - CS.y) / ray.y; return CS + ray * s
 def yaw_to(src, dst):
     v = dst - src; return math.degrees(math.atan2(v.x, -v.y))
-MW = {5: mpos(5, 7.0), 3: mpos(3, 7.0), 1: mpos(1, 6.0)}
+MW = {5: mpos(5, 4.0), 3: mpos(3, 4.0), 1: mpos(1, 3.5)}
 PEAK = Vector((WX[0] + 0.25, W + 2.3, 3.0))
 FAR = Vector((0.0, 120.0, -80.0))
 HK = [(0.0, MW[5], 8, yaw_to(MW[5], CS)), (BLINKS[1][1] - 0.13, MW[3], 10, yaw_to(MW[3], CS)), (BLINKS[2][1] - 0.13, MW[1], 14, yaw_to(MW[1], CS)),
@@ -342,11 +342,11 @@ keyE(redIn, ksF(260, lambda t: sig_f(t) * (1 if base_f(t) > 0.5 else 0)), "CONST
 sq_ = sigRed.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]
 keyval(sq_, sigRed.node_tree, ksF(14.0, lambda t: sig_f(t) * (1 if base_f(t) > 0.5 else 0)), "CONSTANT")
 keyE(beam, ksF(2600, lambda t: (1.0 if base_f(t) > 0.5 else 0.0) * (0.0 if 6.3 <= t < 7.7 or 16.5 <= t < LOOP_T else 1.0), (6.3, 7.7, 16.5)), "CONSTANT")
-keyE(DESK, ksF(45, base_f), "CONSTANT")
+keyE(DESK, ksF(80, base_f), "CONSTANT")
 dq = deskM.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]; keyval(dq, deskM.node_tree, ksF(7.0, base_f), "CONSTANT")
 keyE(STOVEL, ksF(18, lambda t: max(base_f(t), 0.3)), "CONSTANT")
 stq = stoveM.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]; keyval(stq, stoveM.node_tree, ksF(4.0, lambda t: max(base_f(t), 0.3)), "CONSTANT")
-keyE(O["Fill"], ksF(22, base_f), "CONSTANT"); keyE(MK, ksF(3.0, lambda t: max(base_f(t), 0.1 if base_f(t) > 0 else 0.0)), "CONSTANT")
+keyE(O["Fill"], ksF(40, base_f), "CONSTANT"); keyE(MK, ksF(3.0, lambda t: max(base_f(t), 0.1 if base_f(t) > 0 else 0.0)), "CONSTANT")
 keyval(BGS, w.node_tree, ksF(1.0, lambda t: max(base_f(t), 0.15) if base_f(t) > 0 else 0.0), "CONSTANT")
 me_ = moonM.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]; keyval(me_, moonM.node_tree, ksF(6, lambda t: 1.0 if base_f(t) > 0 else 0.0), "CONSTANT")
 fr_ = frost.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]; keyval(fr_, frost.node_tree, ksF(0.25, base_f), "CONSTANT")
@@ -451,13 +451,13 @@ SWEEP_LOOK = (1.2, W + 0.5, 1.75)
 p, l, ln = close_cam(5, 1.6, 0.5); cam("Cam_01", 0, p, l, ln)                     # frame 0: its mask in the far window, eyes SHUT -> 0.25 s they OPEN (look 1)
 cam("Cam_02", 1.0, tuple(CS), SWEEP_LOOK, 14)                                      # the SWEEP: Rook at the levers, 6 windows, his red beam on the far one
 p, l, ln = close_cam(3, 1.4, 0.55); cam("Cam_03", 3.1, p, l, ln)                   # look 2: eyes narrow, slid toward Rook
-cam("Cam_04", 3.6, (WX[0] + 0.95, -0.35, 1.15), (WX[0] + 0.2, W, 1.3), 26)         # Rook side-on: "It only steps in the dark."
-cam("Cam_05", 5.05, tuple(CS), SWEEP_LOOK, 14)                                     # blink... lit: one window closer
+cam("Cam_04", 3.6, (RP.x + 0.9, RP.y - 0.5, 1.1), (RP.x - 0.1, RP.y + 0.6, 1.2), 22)         # Rook side-on: "It only steps in the dark."
+cam("Cam_05", 5.05, tuple(CS), (-0.2, W + 0.5, 1.75), 14)                                     # blink... lit: one window closer
 p, l, ln = close_cam(1, 1.0, 0.6); cam("Cam_06", 5.7, p, l, ln)                    # look 3: pupils wide, straight at you
 cam("Cam_07", 6.3, (RP.x + 0.05, -0.85, 1.1), (RP.x, RP.y, 1.3), 30)               # Rook to us: "Then let's give it eyes."
-cam("Cam_08", 7.6, (RP.x + 1.4, RP.y - 0.6, 0.7), (RP.x - 0.1, W + 0.6, 1.3), 20)  # he hauls the big lever - the yard lights up red behind
-cam("Cam_09", 8.3, tuple(CS), (2.0, W + 0.5, 1.6), 14)                             # FIFTY RED EYES around it: it can't step
-cam("Cam_10", 10.0, (WX[2] - 0.2, W - 0.55, 2.2), (WX[2] + 2.5, W + 4.0, -3.6), 18)  # the last train slides under the box
+cam("Cam_08", 7.6, (RP.x + 0.6, RP.y - 0.9, 0.75), (RP.x - 0.3, RP.y + 0.6, 1.2), 18)  # he hauls the big lever - the yard lights up red behind
+cam("Cam_09", 8.3, (0.6, -0.9, 1.5), tuple(MW[1] + Vector((0, 0, -1.0))), 16)                             # FIFTY RED EYES around it: it can't step
+cam("Cam_10", 10.0, (WX[2] + 0.3, W - 0.12, 2.3), (WX[2] + 3.0, W + 4.0, -3.6), 18)  # the last train slides under the box
 cam("Cam_11", 10.7, (RP.x + 0.9, RP.y - 0.9, 1.25), (RP.x, RP.y + 0.3, 0.9), 24)   # his wings slip... the lever snaps back -> black
 cam("Cam_12", DARK1, (-0.3, -1.25, -0.02), (-0.11, -0.2, 0.3), 30, HP)             # SIGNATURE EYE macro (0.35): it leans down over the window
 cam("Cam_13", RELIT, tuple(CS), (1.0, W + 0.5, 1.4), 14)                           # foot kicks the lever: red eyes again, last car passes
