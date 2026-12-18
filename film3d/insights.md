@@ -9,6 +9,16 @@
 
 # Gloamrun 3D films: insights (newest first)
 
+## 2026-12-18 18:45 JST (posting run)
+| | YT subs | TT | IG | total | IG reels 12-11..17 (14) | Love |
+|---|---|---|---|---|---|---|
+| 12-18 | 72 | 45 | 1 | 118 (+1) | 5,067 views | ~17 (=) |
+- No hit. HOW/WHY title closed at 3 misses (alt cut 41 IG 107 / 46.0 %, TT 146; alt cut 42 IG 122 / 38.5 %, TT 38). Alt cut 32 (first A-OR-B title, 12-18 10:43) not in the IG/TT rows yet. YT shorts rows end 12-16 (alt cut 33 166 @2 d).
+- PC stock is back: Film 45 Five Steps and Film 46 Six Windows finished today. Tonight 19:03 = Film 45 (oldest stock; A-OR-B title read 2 'Watch or look away? Rook needs your eyes 👀'). Tomorrow 10:43 = ALT CUT Film 43 (opens 0.55 s, 1.3x: lamp blink -> mask one step closer with wide eyes at 0.25 s; 'It steps when we blink. So we try not to.' + 'Count its steps.' = 7; A-OR-B read 3 'Blink or stare? It gets seven steps 😨').
+- Change (one lever): none new - the A-OR-B title gets reads 2 and 3 so the title test can be judged on 12-20 (3 A-OR-B reads vs 3 HOW/WHY misses). Film 46 (the eyes-only peak from the 12-18 ref) goes out 12-19 19:03.
+- Watch: Film 45 holds the Hush's face back to ~2.5 s (frame 0 = Rook + tracks) against USE NEXT 1; Film 44 did the same and got half Film 43's reach. If Film 45 IG skip > 30 %, stock films whose frame 0 has no lit mask get an alt-cut opening (start on the first mask shot) before posting.
+- Ops: Facebook still ERROR (Page Access Token, since 12-12 - owner must reconnect the FB page in Metricool). IG trial reels skipped (follower requirement). Ride page/open 29, ride/again 5 (vr 12-17). Both PC tasks enabled.
+
 ## 2026-12-17 18:45 JST (posting run)
 | | YT subs | TT | IG | total | IG reels 12-12..16 (10) | Love |
 |---|---|---|---|---|---|---|

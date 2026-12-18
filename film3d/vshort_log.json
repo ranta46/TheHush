@@ -2383,6 +2383,133 @@
     "bluesky": 472522664,
     "pinterest": 472522679
    }
+  },
+  {
+   "kind": "pc",
+   "film_no": 45,
+   "date": "2026-12-18 19:03 JST",
+   "source": "PC vertical film (film_log stock, oldest)",
+   "video": "gloamrun/films/gloamrun_film45_9x16.mp4",
+   "cover": "gloamrun/films/gloamrun_film45_poster.jpg",
+   "media_sha": "b54ccf97bed7524ba6605f711200b0f9da1b06a1",
+   "length_s": 25.5,
+   "hook": "The train stopped. It didn't.",
+   "hook_b": null,
+   "ask": "Count its steps.",
+   "answer": 5,
+   "title_aorb": "Watch or look away? Rook needs your eyes 👀",
+   "question": "Could you watch it without blinking, or would you look away?",
+   "refs": [
+    "USE NEXT 2 IT MOVES WHEN THE LAMP BLINKS (CANON)",
+    "SEEN ONLY BY ITS EFFECTS FIRST",
+    "BREACH, guard's van",
+    "ROOK'S HMPH",
+    "YOU ARE THE WATCHER",
+    "A-OR-B DILEMMA TITLE read 2 (USE NEXT 8)"
+   ],
+   "trial_reel": "skipped (IG follower requirement)",
+   "note": "frame 0 = Rook + tracks (face held back to ~2.5 s, by design); render was 1280x720 cropped to 9:16 so slightly soft",
+   "post_ids": {
+    "youtube": 474172057,
+    "tiktok": 474172161,
+    "instagram": 474172184,
+    "facebook": 474172276,
+    "threads": 474172312,
+    "bluesky": 474172405,
+    "pinterest": 474172466
+   }
+  },
+  {
+   "kind": "altcut",
+   "film_no": 43,
+   "date": "2026-12-19 10:43 JST",
+   "source": "ALT CUT of PC vertical Film 43 Seven Steps (opens at 0.55 s, 1.3x on the mask: lamp blink dark 0.15 s, mask jumps closer with wide eyes 0.25 s; dull aisle shot cut)",
+   "video": "gloamrun/shorts/gloamrun_altcut_film43.mp4",
+   "cover": "gloamrun/shorts/gloamrun_altcut_film43_cover.jpg",
+   "cut": "film3d/films/film38/altcut_film43.json",
+   "media_sha": "b54ccf97bed7524ba6605f711200b0f9da1b06a1",
+   "length_s": 22.9,
+   "segs": [
+    [
+     0.55,
+     1.15,
+     {
+      "crop": [
+       830,
+       1476,
+       125,
+       180
+      ]
+     }
+    ],
+    [
+     1.15,
+     3.45
+    ],
+    [
+     6.4,
+     10.0
+    ],
+    [
+     10.0,
+     12.9
+    ],
+    [
+     12.9,
+     15.0
+    ],
+    [
+     15.0,
+     20.0
+    ],
+    [
+     21.4,
+     25.4
+    ],
+    [
+     26.4,
+     27.45
+    ]
+   ],
+   "hook": "It steps when we blink. So we try not to.",
+   "hook_b": "Every blink, it gets one step closer.",
+   "ask": "Count its steps.",
+   "answer": 7,
+   "title_aorb": "Blink or stare? It gets seven steps 😨",
+   "question": "Could you keep your eyes open, or would you blink?",
+   "refs": [
+    {
+     "ref": "own data (alt cut 35 blink 23.9 %, alt cut 33 eyes open 26.0 %) + Remain Calm / Ignore It (USE NEXT 1)",
+     "technique": "ONE DEADLY RULE IN ROOK'S 'WE' VOICE + LIVE COUNT, FIRST BEAT AN EYE CHANGE BY 0.3 s",
+     "how_here": "opens at 0.55 s of Film 43, 1.3x on the mask: lamp blinks dark at 0.15 s and the mask is back one step closer with its eyes wide at 0.25 s (step 1, readable on mute); 'It steps when we blink. So we try not to.' + 'Count its steps.' (answer 7)"
+    },
+    {
+     "ref": "Elf on the Shelf 'proof' + CANON 12-13 (USE NEXT 2)",
+     "technique": "IT MOVES WHEN THE LAMP BLINKS - COUNT THE BLINKS",
+     "how_here": "every kept step is a lamp blink; the dull aisle shot (3.45-6.4 s) is cut so the blinks come every 0.6-1.4 s"
+    },
+    {
+     "ref": "Eye trend acting challenge (TikTok, USE NEXT 3)",
+     "technique": "THE HUSH ACTS WITH ITS EYES ONLY",
+     "how_here": "the cut keeps only the shots where its eyes change (wide eyes at 0.25 s, narrowed eyes at the glass 3.1-5.7 s, empty window, eyes back at the loop)"
+    },
+    {
+     "ref": "Raat Ki Aakhri Bus / title test (USE NEXT 8)",
+     "technique": "A-OR-B DILEMMA POSTING TITLE (read 3)",
+     "how_here": "'Blink or stare? It gets seven steps 😨'"
+    }
+   ],
+   "voice": "in film (Film 43)",
+   "trial_reel": "skipped (IG follower requirement)",
+   "post_ids": {
+    "youtube": 474173198,
+    "tiktok": 474173221,
+    "instagram": 474173235,
+    "facebook": 474173257,
+    "threads": 474173273,
+    "bluesky": 474173294,
+    "pinterest": 474173310
+   }
   }
  ],
  "weekly": [

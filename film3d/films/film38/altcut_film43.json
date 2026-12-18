@@ -1,0 +1,23 @@
+{
+ "source": "gloamrun/films/gloamrun_film43_9x16.mp4",
+ "kind": "altcut",
+ "segs": [[0.55, 1.15, {"crop": [830, 1476, 125, 180]}], [1.15, 3.45], [6.4, 10.0], [10.0, 12.9], [12.9, 15.0], [15.0, 20.0], [21.4, 25.4], [26.4, 27.45]],
+ "hook": ["It steps when we blink.", "So we try not to."],
+ "hook_b": ["Every blink,", "it gets one step closer."],
+ "ask": "Count its steps.",
+ "steps_at_s": [0.25, 1.45, 2.45, 3.1, 4.5, 5.7, 7.1],
+ "answer": 7,
+ "title_aorb": "Blink or stare? It gets seven steps 😨",
+ "question": "Could you keep your eyes open, or would you blink?",
+ "band_px": 400,
+ "hook_until_s": 3.2,
+ "brand": "lanternfold.safe_brand",
+ "voice": "already in film (Film 43 has Rook's voice)",
+ "voice_lines": [[1.0, 2.7, "It only moves when I blink."], [3.0, 4.5, "My eye keeps blinking. Stop it!"], [7.6, 8.8, "...Don't move."], [11.6, 13.0, "Hmph. Too slow."], [14.0, 15.5, "...Was it too slow?"], [16.0, 18.6, "Seven steps. Did you get seven?"]],
+ "refs": [
+  {"ref": "own data (alt cut 35 blink 23.9 %, alt cut 33 eyes open 26.0 %) + Remain Calm / Ignore It (USE NEXT 1)", "technique": "ONE DEADLY RULE IN ROOK'S 'WE' VOICE + LIVE COUNT, FIRST BEAT AN EYE CHANGE BY 0.3 s", "how_here": "opens at 0.55 s of Film 43, 1.3x on the mask: lamp blinks dark at 0.15 s and the mask is back one step closer with its eyes wide at 0.25 s (step 1, readable on mute); 'It steps when we blink. So we try not to.' + 'Count its steps.' (answer 7)"},
+  {"ref": "Elf on the Shelf 'proof' + CANON 12-13 (USE NEXT 2)", "technique": "IT MOVES WHEN THE LAMP BLINKS - COUNT THE BLINKS", "how_here": "every kept step is a lamp blink; the dull aisle shot (3.45-6.4 s) is cut so the blinks come every 0.6-1.4 s"},
+  {"ref": "Eye trend acting challenge (TikTok, USE NEXT 3)", "technique": "THE HUSH ACTS WITH ITS EYES ONLY", "how_here": "the cut keeps only the shots where its eyes change (wide eyes at 0.25 s, narrowed eyes at the glass 3.1-5.7 s, empty window, eyes back at the loop)"},
+  {"ref": "Raat Ki Aakhri Bus / title test (USE NEXT 8)", "technique": "A-OR-B DILEMMA POSTING TITLE (read 3)", "how_here": "'Blink or stare? It gets seven steps 😨'"}
+ ]
+}
