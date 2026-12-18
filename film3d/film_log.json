@@ -1159,7 +1159,7 @@
   "title": "Five Steps",
   "date_made": "2026-12-13",
   "frames": 588,
-  "status": "rendering",
+  "status": "stock",
   "pattern": "P4 THE RULE (it moves only when the lamp blinks, CANON) + SEEN ONLY BY ITS EFFECTS FIRST + LIVE COUNT + YOU ARE THE WATCHER + ROOK'S HMPH + SIGNATURE EYE, LOOP",
   "clever_move": "Rook's clockwork eye can't stop blinking, so he hands the job to the passenger - you. 'You watch it.' While you watch, it can't take a step, and the train pulls away from it.",
   "places": [
@@ -1178,6 +1178,36 @@
   "egg": "LANTERNFOLD lantern on top of the guard's brake-wheel post, right of the window (wide shot 13.6-16.6 s, small)",
   "render_started": "2026-12-13 15:49 JST 720x1280 vertical (~7.6 s/frame + 1 s rest, done ~17:15-17:30 JST)",
   "vertical": true,
-  "encode_note": "VERTICAL: set ENC scene to 720x1280 before encoding raw.mp4 (patch blender_encode resolution). Folder staging refused: pull raw.mp4 via Blender base64 (3 x 1.5 MB slices)."
+  "encode_note": "VERTICAL: set ENC scene to 720x1280 before encoding raw.mp4 (patch blender_encode resolution). Folder staging refused: pull raw.mp4 via Blender base64 (3 x 1.5 MB slices).",
+  "video": "gloamrun/films/gloamrun_film45_9x16.mp4",
+  "poster": "gloamrun/films/gloamrun_film45_poster.jpg",
+  "moment_video": "gloamrun/films/gloamrun_film45_moment.mp4",
+  "duration": 25.5,
+  "finished": "2026-12-18 10:50 JST (render was done 12-13 17:00, but frames came out 1280x720: blender_render_timer start() forces 1280x720 and the vertical resolution was not set after it; fixed by a centre 406x720 crop (= the vertical camera framing) upscaled to 720x1280, so it is a little soft; voiced)"
+ },
+ {
+  "film_no": 46,
+  "folder": "films/film41",
+  "title": "Six Windows",
+  "date_made": "2026-12-18",
+  "frames": 588,
+  "status": "rendering",
+  "pattern": "P4 THE RULE + THE BEAM SWEEP + THE HUSH ACTS WITH ITS EYES ONLY (count its looks) + SMALL YOU, GIANT ABOVE + ROOK'S HMPH + SIGNATURE EYE, LOOP",
+  "clever_move": "It can't move while it is lit and watched, so Rook throws the signal box's master lever and lights all fifty red signal lamps in the yard - fifty red eyes on it - and the last train slides past under the box.",
+  "places": [
+   "a signal box on stilts over a snowy junction at night (six windows, lever frame, fifty red signal lamps in the yard)"
+  ],
+  "hook": "It checks every window. We hide.",
+  "ask": "Count its looks.",
+  "refs": [
+   "USE NEXT 3 THE HUSH ACTS WITH ITS EYES ONLY",
+   "USE NEXT 4 THE BEAM SWEEP",
+   "CANON blink rule",
+   "USE NEXT 5 SMALL YOU, GIANT ABOVE",
+   "ROOK'S HMPH"
+  ],
+  "egg": "LANTERNFOLD lantern on the instrument shelf at the far left, behind Rook (6.3-7.6 s, 20.5-24 s)",
+  "render_started": "2026-12-18 10:56 JST 720x1280 vertical (~4.1 s/frame + 1 s rest, done ~11:50-12:05 JST)",
+  "vertical": true
  }
 ]
