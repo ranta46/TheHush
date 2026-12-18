@@ -1191,7 +1191,7 @@
   "title": "Six Windows",
   "date_made": "2026-12-18",
   "frames": 588,
-  "status": "rendering",
+  "status": "stock",
   "pattern": "P4 THE RULE + THE BEAM SWEEP + THE HUSH ACTS WITH ITS EYES ONLY (count its looks) + SMALL YOU, GIANT ABOVE + ROOK'S HMPH + SIGNATURE EYE, LOOP",
   "clever_move": "It can't move while it is lit and watched, so Rook throws the signal box's master lever and lights all fifty red signal lamps in the yard - fifty red eyes on it - and the last train slides past under the box.",
   "places": [
@@ -1208,6 +1208,11 @@
   ],
   "egg": "LANTERNFOLD lantern on the instrument shelf at the far left, behind Rook (6.3-7.6 s, 20.5-24 s)",
   "render_started": "2026-12-18 10:56 JST 720x1280 vertical (~4.1 s/frame + 1 s rest, done ~11:50-12:05 JST)",
-  "vertical": true
+  "vertical": true,
+  "video": "gloamrun/films/gloamrun_film46_9x16.mp4",
+  "poster": "gloamrun/films/gloamrun_film46_poster.jpg",
+  "moment_video": "gloamrun/films/gloamrun_film46_moment.mp4",
+  "duration": 25.5,
+  "finished": "2026-12-18 15:45 JST (render done 11:47, 720x1280 OK; encode patched to 720x1280; folder staging refused -> raw.mp4 via Blender base64, md5 ok; voiced)"
  }
 ]
