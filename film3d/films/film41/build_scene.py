@@ -200,15 +200,15 @@ sigRed.node_tree.nodes["Principled BSDF"].inputs["Base Color"].default_value = (
 POSTS = []; HEADS = []; LENS = []
 SIGP = []
 while len(SIGP) < 50:
-    x = rr.uniform(-30, 45); yv = rr.choice(TRACKY) + rr.choice((-2.0, 2.0)) + rr.uniform(-0.3, 0.3); h = rr.uniform(4.5, 8.0)
+    x = rr.uniform(-18, 32); yv = rr.choice(TRACKY[:5]) + rr.choice((-2.0, 2.0)) + rr.uniform(-0.3, 0.3); h = rr.uniform(4.5, 8.0)
     if yv < 3.0: continue
     if any((x - a) ** 2 + (yv - b) ** 2 < 4.0 for a, b, _ in SIGP): continue
     SIGP.append((x, yv, h))
 bmP = bmesh.new(); bmH = bmesh.new(); bmL = bmesh.new()
 for x, yv, h in SIGP:
     g = bmesh.ops.create_cone(bmP, cap_ends=True, segments=6, radius1=0.08, radius2=0.08, depth=h)["verts"]; bmesh.ops.translate(bmP, vec=(x, yv, GZ + h / 2), verts=g)
-    g = bmesh.ops.create_cube(bmH, size=1.0)["verts"]; bmesh.ops.scale(bmH, vec=(0.45, 0.3, 0.7), verts=g); bmesh.ops.translate(bmH, vec=(x, yv, GZ + h + 0.2), verts=g)
-    g = bmesh.ops.create_uvsphere(bmL, u_segments=10, v_segments=6, radius=0.17)["verts"]; bmesh.ops.translate(bmL, vec=(x, yv - 0.17, GZ + h + 0.35), verts=g)
+    g = bmesh.ops.create_cube(bmH, size=1.0)["verts"]; bmesh.ops.scale(bmH, vec=(0.9, 0.5, 1.1), verts=g); bmesh.ops.translate(bmH, vec=(x, yv, GZ + h + 0.2), verts=g)
+    g = bmesh.ops.create_uvsphere(bmL, u_segments=10, v_segments=6, radius=0.38)["verts"]; bmesh.ops.translate(bmL, vec=(x, yv - 0.3, GZ + h + 0.35), verts=g)
 mk("S_SigPosts", bmP, iron); mk("S_SigHeads", bmH, iron); mk("S_SigLens", bmL, sigRed, smooth=True)
 pineM = newM("S_Pine", (0.02, 0.04, 0.035), rough=1)
 bm = bmesh.new()
@@ -340,7 +340,7 @@ keyE(mask_spot, ksF(230, base_f), "CONSTANT"); keyE(rim, ksF(1800, base_f), "CON
 keyE(redF, ksF(2600, lambda t: sig_f(t) * (1 if base_f(t) > 0.5 else 0)), "CONSTANT")
 keyE(redIn, ksF(260, lambda t: sig_f(t) * (1 if base_f(t) > 0.5 else 0)), "CONSTANT")
 sq_ = sigRed.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]
-keyval(sq_, sigRed.node_tree, ksF(14.0, lambda t: sig_f(t) * (1 if base_f(t) > 0.5 else 0)), "CONSTANT")
+keyval(sq_, sigRed.node_tree, ksF(45.0, lambda t: sig_f(t) * (1 if base_f(t) > 0.5 else 0)), "CONSTANT")
 keyE(beam, ksF(2600, lambda t: (1.0 if base_f(t) > 0.5 else 0.0) * (0.0 if 6.3 <= t < 7.7 or 16.5 <= t < LOOP_T else 1.0), (6.3, 7.7, 16.5)), "CONSTANT")
 keyE(DESK, ksF(80, base_f), "CONSTANT")
 dq = deskM.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]; keyval(dq, deskM.node_tree, ksF(7.0, base_f), "CONSTANT")
@@ -451,13 +451,13 @@ SWEEP_LOOK = (1.2, W + 0.5, 1.75)
 p, l, ln = close_cam(5, 1.6, 0.5); cam("Cam_01", 0, p, l, ln)                     # frame 0: its mask in the far window, eyes SHUT -> 0.25 s they OPEN (look 1)
 cam("Cam_02", 1.0, tuple(CS), SWEEP_LOOK, 14)                                      # the SWEEP: Rook at the levers, 6 windows, his red beam on the far one
 p, l, ln = close_cam(3, 1.4, 0.55); cam("Cam_03", 3.1, p, l, ln)                   # look 2: eyes narrow, slid toward Rook
-cam("Cam_04", 3.6, (RP.x + 0.9, RP.y - 0.5, 1.1), (RP.x - 0.1, RP.y + 0.6, 1.2), 22)         # Rook side-on: "It only steps in the dark."
+cam("Cam_04", 3.6, (RP.x + 0.9, RP.y - 0.5, 1.1), (RP.x - 0.05, RP.y + 0.25, 1.05), 20)         # Rook side-on: "It only steps in the dark."
 cam("Cam_05", 5.05, tuple(CS), (-0.2, W + 0.5, 1.75), 14)                                     # blink... lit: one window closer
 p, l, ln = close_cam(1, 1.0, 0.6); cam("Cam_06", 5.7, p, l, ln)                    # look 3: pupils wide, straight at you
 cam("Cam_07", 6.3, (RP.x + 0.05, -0.85, 1.1), (RP.x, RP.y, 1.3), 30)               # Rook to us: "Then let's give it eyes."
-cam("Cam_08", 7.6, (RP.x + 0.6, RP.y - 0.9, 0.75), (RP.x - 0.3, RP.y + 0.6, 1.2), 18)  # he hauls the big lever - the yard lights up red behind
+cam("Cam_08", 7.6, (RP.x + 0.8, RP.y - 0.6, 0.6), (RP.x - 0.45, RP.y + 0.3, 1.1), 16)  # he hauls the big lever - the yard lights up red behind
 cam("Cam_09", 8.3, (0.6, -0.9, 1.5), tuple(MW[1] + Vector((0, 0, -1.0))), 16)                             # FIFTY RED EYES around it: it can't step
-cam("Cam_10", 10.0, (WX[2] + 0.3, W - 0.12, 2.3), (WX[2] + 3.0, W + 4.0, -3.6), 18)  # the last train slides under the box
+cam("Cam_10", 10.0, (WX[2] + 0.3, W - 0.12, 2.4), (1.5, 5.5, -1.0), 14)  # the last train slides under the box
 cam("Cam_11", 10.7, (RP.x + 0.9, RP.y - 0.9, 1.25), (RP.x, RP.y + 0.3, 0.9), 24)   # his wings slip... the lever snaps back -> black
 cam("Cam_12", DARK1, (-0.3, -1.25, -0.02), (-0.11, -0.2, 0.3), 30, HP)             # SIGNATURE EYE macro (0.35): it leans down over the window
 cam("Cam_13", RELIT, tuple(CS), (1.0, W + 0.5, 1.4), 14)                           # foot kicks the lever: red eyes again, last car passes
