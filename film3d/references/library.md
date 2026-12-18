@@ -4,41 +4,43 @@ Rule of law: copy IDEAS, STRUCTURE, TECHNIQUE, PACING. Never copy characters, de
 sound files, dialogue lines or a scene shot-for-shot. Our characters stay Rook and the Hush (CANON.md, approved models).
 
 ## USE NEXT (top techniques, ranked by evidence x fit x our results; the daily research run re-ranks this list)
-Re-ranked 2026-12-17 - OWN DATA (Metricool IG reels + TikTok, read 12-17 ~10:00 JST):
-  ALT CUT Film 33 (frame 0 = the Hush's mask with its eyes SHUT, eyes snap open + lunge + sting at 0.35 s, "Signals don't blink. This one did." + "Count the green lights.") IG 149 @~32h /
-  9.4 s / 3 s skip 26.0 % / reach 123, TT 244 = 2nd-best alt-cut skip, even though the ask counted lights. ALT CUT Film 40 (first UN6 HOW/WHY title "How Rook Hides a Whole Train in
-  Sunflowers 😨", "Count its steps." with a step BOOM at 0.05 s on a still mask) IG 95 @~15h / 9.4 s / 43.2 % / 1 like, TT 49 @15h = miss. Read (estimate, 2 shorts): what stops the thumb
-  is a change you can SEE on the Hush's face in the first 0.3 s (eyes open / blink: alt cut 35 23.8 %, alt cut 33 26.0 %), not a sound on a still face (alt cut 40: 43.2 %). Most reels
-  play muted. HOW/WHY title: 1 read, confounded by the opener; 2nd read = alt cut 41 (12-17 10:43), 3rd = tonight with a visible opener.
-Changes 12-17: 1 sharpened (first beat = a VISIBLE change on the Hush's face <= 0.3 s, readable on mute); NEW 4 THE BEAM SWEEP (Disneyland power outage 12-15: phone lights over frozen
-figures, "It's all good fun until one of them moves on their own"); 7 = the 12-20 character-slot pair (THING LEFT ON THE SEAT vs HMPH); 8 = TITLE TEST (HOW/WHY vs NEW A-OR-B DILEMMA
-title from Bodi / MEOWJI kids' Shorts). EYE 4 -> 5, SMALL YOU 5 -> 6. READS ON MUTE leaves the bench (folded into 1).
-Previous (12-16): count object = the Hush's blink/step; YOU ARE IN IT + PASSENGERS PICK -> bench; new HOW/WHY TITLE, THE THING LEFT ON THE SEAT. (12-15): first beat <= 0.3 s.
-1. ONE DEADLY RULE AS ROOK'S OWN PROBLEM + A LIVE COUNT OF THE HUSH'S OWN BODY ACTION (blinks / steps / moves) WHOSE FIRST BEAT IS A CHANGE YOU CAN SEE ON ITS FACE BY 0.3 s
-   (Remain Calm ~12M/month; Ignore It 12M+ -> feature; OUR wins: ALT CUT 35 eyes blink at 0.3 s 23.8 %, ALT CUT 33 eyes shut -> open at 0.35 s 26.0 %, Film 37 ticks 26.4 %, Films
-   43/44 lamp-blink jumps 26.9-27.7 %; OUR misses: a boom on a still mask 43.2 % (alt cut 40), lamps 33.0 %, lights 36.8 %, heartbeats 42.6 %)
-   - frame 0 = the lit mask big with its eyes SHUT or dark (or the lamp dark); by frame 8 the eyes open / it blinks / its head tips = count 1, with the boom. Readable with the sound
-   OFF (the eyes, the lamp, the glass). Hook = the rule in 5-6 words in Rook's "we" voice + "Count its blinks." / "Count its steps." / "Count its moves.". Never a command, never
-   "you", never count lamps/lights, never a sound-only first beat. Pay it off at the loop.
+Re-ranked 2026-12-18 - OWN DATA (Metricool IG reels + TikTok, read 12-18 ~10:00 JST):
+  HOW/WHY posting title, 3 reads, 3 misses: ALT CUT Film 40 IG 120 / 9.9 s / 3 s skip 48.0 % / 1 like (TT 295); ALT CUT Film 41 IG 107 / 5.4 s / 46.0 % / 0 (TT 146); ALT CUT Film 42
+  (head tip + finger rise by 0.3 s, "It moves in the dark. We don't." + "Count its moves.") IG 122 @~15h / 8.5 s / 38.5 % / 0 (TT 38). => HOW/WHY DROPPED (3-miss rule). Read (estimate,
+  4 shorts): a HEAD tip on the first beat (38.5 %) beats a boom on a still mask (48.0 %) but is far from the EYE openers (alt cut 35 blink 23.9 %, alt cut 33 eyes open 26.0 %):
+  the eyes are what stop the thumb. Shares 0 / saves 0 on every reel since alt cut 35 (1 save). Likes 0-1.
+Changes 12-18: 1 sharpened (first beat = the Hush's EYES change, not the head); NEW 3 THE HUSH ACTS WITH ITS EYES ONLY (TikTok "Eye trend acting challenge", 62.1M / 269 videos, fresh);
+  MASK BIG 3 -> 4, BEAM SWEEP 4 -> 5, SIGNATURE EYE 5 -> 6; 8 TITLE TEST: HOW/WHY dropped, A-OR-B vs NEW PLACE + TIME title (Raat Ki Aakhri Bus, 6.9M on an 8.6K-sub channel = 804.6x);
+  SMALL YOU -> bench (untested, PC down since 12-14).
+Previous (12-17): first beat visible on the face; NEW BEAM SWEEP; A-OR-B title. (12-16): count object = the Hush's blink/step; HOW/WHY TITLE. (12-15): first beat <= 0.3 s.
+1. ONE DEADLY RULE AS ROOK'S OWN PROBLEM + A LIVE COUNT OF THE HUSH'S OWN BODY ACTION WHOSE FIRST BEAT IS A CHANGE IN ITS EYES BY 0.3 s
+   (Remain Calm ~12M/month (13.9M by 12-07, breakoutlens); Ignore It 12M+ -> feature; OUR wins: ALT CUT 35 eyes blink at 0.3 s 23.9 %, ALT CUT 33 eyes shut -> open at 0.35 s 26.0 %,
+   Film 37 ticks 26.4 %, Films 43/44 lamp-blink jumps 26.9-27.7 %; OUR misses: head tip first 38.5 % (alt cut 42), a boom on a still mask 48.0 % (alt cut 40), lamps 33.0 %, lights 36.8 %,
+   heartbeats 42.6 %)
+   - frame 0 = the lit mask big with its eyes SHUT or dark; by frame 8 the eyes open / blink / narrow / slide = count 1, with the boom. Readable with the sound OFF. Head tips and
+   finger moves may be later counts, never the first. Hook = the rule in 5-6 words in Rook's "we" voice + "Count its blinks." / "Count its looks." / "Count its steps.".
+   Never a command, never "you", never count lamps/lights, never a sound-only first beat. Pay it off at the loop.
 2. IT MOVES WHEN THE LAMP BLINKS - COUNT THE BLINKS (Elf on the Shelf "proof" 73.9M; CANON from 12-13; OUR Film 43, Film 44, ALT CUT 35, ALT CUT 33 all <= 28 % skip) - the Hush
    never moves while Rook's red lamp is lit; the lamp stutters dark 0.15 s and when it is back the mask is one step closer + one boom.
-3. MASK BIG AT FRAME 0 / MONSTER-MOVIE BREACH (Levi's yeti 6.42M; OUR Film 43, ALT CUT 35, ALT CUT 33) - the lit mask fills >= 1/2 of the frame at frame 0, outside a warm lit
-   window. Never breaks in. Needs 1 (alt cut 34 / 40 had the mask big and still missed).
-4. THE BEAM SWEEP - FROZEN IN THE LIGHT, CLOSER EVERY PASS (NEW: Disneyland power outage, Tue 2026-12-15 ~22:00: guests' phone-light videos of dark rides and "frozen figures"
-   on X / TikTok / Instagram, covered by TMZ and Wide Open Country 12-16; top comment quoted: "It's all good fun until one of them moves on their own"; no view counts published) -
-   Rook's red signal lamp is a beam: he sweeps it across the dark window row; in each pass the mask is caught FROZEN (canon: lit = still), one window closer; between passes black
-   + one boom. Each pass = one count, visible on mute. Peak = the beam comes back and the mask is right at the glass, filling it. Untested (Film 46 or any alt cut of Films 43/44).
-5. SIGNATURE EYE (eye trend 32.8M; in Films 37 / 43 / 44) - macro of Rook's red signal-lamp eye at the peak (lamp 1.0 -> 0.35, the Hush in the glass).
-6. SMALL YOU, GIANT ABOVE (Little Nightmares VR, TGA 2026 Best VR/AR) - peak shot under a seat at the passenger's eye height, a dropped ticket huge by the lens, the mask LEANS
-   DOWN into the top third, one blink = lower. Untested (Film 46; PC task still down).
-7. 12-20 CHARACTER SLOT PAIR - THE THING LEFT ON THE SEAT (Polo Bear Chronicles II, +2.82M YT in one week to 12-14: Rook goes back into the dark for a small thing a passenger
-   left on the seat and holds it out to the camera "...You forgot this.") vs ROOK'S "HMPH" (Tsundere Natsuki 41.6M; OUR Film 43 9 likes, Film 44 3 likes). One becomes CANON on 12-20.
-8. TITLE TEST (posting title + caption line 1 only, never the burned hook): HOW / WHY + one emoji (Zack D. Films 30M subs, +300K in 28 d; OUR alt cut 40: 43.2 % - confounded,
-   reads 2 and 3 due 12-18/19) vs NEW A-OR-B DILEMMA (Bodi: #9 most-viewed YouTube channel worldwide 12-07..13, 627,189,956 views, +230 %, new entry (Tubefilter 12-14); MEOWJI Arabic
-   "Calm or panic: stuck in an elevator!" 62.1M in ~5 days (shortstrends, ~12-15) - kids' story Shorts whose title is a 2-way choice the short resolves) = our CANON dilemma as the
-   title: "Light or dark? Rook gets one blink 😨". First A-OR-B use = the 12-18 10:43 short.
-Bench (proven elsewhere, lower fit or our misses): PASSENGERS PICK TOMORROW'S NIGHT (Fruit Love Island; 2 tries, no replies - one last try); YOU ARE IN IT, NIGHT N (@317amstoriess; 2nd-person hooks miss x2 - keep only the seat-POV camera); THE ROOM IS THE MAP (Into the Dead: Crimson Heights VR - the safe room's own furniture is where the danger stands; use a fixed seat/window row so the count is readable); MENACE BROKEN BY A SMALL MISHAP (POV villain trend 174M, archived 12-16; only Rook's key hiccup, never the Hush); SEEN ONLY BY ITS EFFECTS FIRST (The Invisible Horse, now 29.3M on Disney's main upload; only 0.3 s of effect WITH the mask in frame); SIDE EPISODE BETWEEN THE BIG ONES (Digital Circus: SIDESHOW); FIRST TO FLINCH (archived); THE EYES IN THE SMOKE (The Littles ~100M; count-object option); THE 15-SECOND CUT (miss x1); THE LIT NIGHT EVERYONE ELSE GETS (season-only); HUSH'S ONE CREEPY MOVE (inside 1: its head tip is a countable move); YOUR OWN NOISE IS THE DANGER (Gilla VR); SMALL THING HE PROTECTS as its own beat (Film 41 miss); THE WARNING YOU MISSED; ROOK'S BRAVE HUM; LOOK EXCHANGE; COUNTDOWN parts; ROOK'S MOTIF; SCALE (inside only); ONE QUOTABLE LINE + CLIP-ABLE LAST SHOT; STORY CONTINUES ON THE PROFILE; REACTION-READY POSE; NEAR-MISS ANGLE (Leeds 114.7M); RIDE-REAL CASCADE; LORE IN FRAGMENTS; EASY TO DRAW; PROOF OF WORK (Creative Bloq 12-07: "Handcrafted animation is winning the battle of the holiday ads", an antidote to "AI slop"; fans punish AI-feeling characters: Chikn Nuggit 2026, Fruit Love Island deleted 2026-03-28).
-Dropped 2026-12-06: FOUND-FOOTAGE REALISM (clashes with our rule "frame 0 = the Hush's LIT face"; dark shaky frames were our worst openers).
+3. THE HUSH ACTS WITH ITS EYES ONLY - 3 WORDLESS EYE MESSAGES = 3 COUNTS (NEW: TikTok "Eye trend acting challenge", first seen 2026-11-24, 269 videos / 267 creators, 62.1M views,
+   top 3.5M / 3.2M / 2.9M, 1 -> 210 creators in a week, "Fresh" on 12-17 but daily creators peaked 12-14 (50) and are falling (Virlo); + OUR eye openers above) - the Hush never speaks
+   (CANON), so it "says" three things with its eyes the viewer can decode on mute: (1) eyes open on Rook's lamp = "I see the light", (2) eyes narrow = "I hear you", (3) the pupils slide
+   to the LENS = "I see YOU". Each message = one count + one step closer; the 3rd is the peak (then the lamp-eye macro 0.35 + "...Don't move."). Use in every alt cut whose source has
+   2-3 eye changes; Film 46 builds the whole peak on it.
+4. MASK BIG AT FRAME 0 / MONSTER-MOVIE BREACH (Levi's yeti 6.42M; OUR Film 43, ALT CUT 35, ALT CUT 33) - the lit mask fills >= 1/2 of the frame at frame 0, outside a warm lit
+   window. Never breaks in. Needs 1 (alt cut 34 / 40 / 42 had the mask big and still missed - the eyes must change).
+5. THE BEAM SWEEP - FROZEN IN THE LIGHT, CLOSER EVERY PASS (Disneyland power outage 2026-12-15, phone beams on "frozen figures", "It's all good fun until one of them moves on
+   their own"; no view counts) - Rook's red lamp beam sweeps the window row; each pass finds the mask frozen one window closer; black + boom between. Untested (Film 46).
+6. SIGNATURE EYE (eye trend 32.8M; in Films 37 / 43 / 44) - macro of Rook's red signal-lamp eye at the peak (lamp 1.0 -> 0.35, the Hush in the glass). Pairs with 3: eye vs eye.
+7. 12-20 CHARACTER SLOT PAIR - THE THING LEFT ON THE SEAT (Polo Bear Chronicles II, +2.82M YT in one week to 12-14: "...You forgot this.") vs ROOK'S "HMPH" (Tsundere Natsuki 41.6M;
+   OUR Film 43 9 likes, Film 44 3 likes). One becomes CANON on 12-20 (likes 0-1 on every reel since 12-15 = love is stuck).
+8. TITLE TEST (posting title + caption line 1 only, never the burned hook): HOW/WHY DROPPED 12-18 (3 misses). Now A-OR-B DILEMMA (Bodi #9 worldwide 627M/week; MEOWJI "Calm or panic"
+   62.1M; read 1 = ALT CUT Film 32 12-18 10:43 "Stone or face? Rook gets one look 👀") vs NEW PLACE + TIME (Raat Ki Aakhri Bus - "The Last Bus of the Night", an animated Hindi
+   horror story, 1:09, 6.9M views on an 8.6K-sub channel = 804.6x its audience, #1 breakout horror video Dec 2026 (breakoutlens snapshot 12-07)): the oldest folk-horror set-up said
+   as a place and a time, with no question: "The Last Train at Midnight 🚂" / "Night Train Through Kesmoor 🌑". A-OR-B gets reads 2-3 first (12-18 19:03, 12-19 10:43), PLACE + TIME
+   reads 1-3 next; best of the two by IG skip + TT/YT 48 h becomes the title style.
+Bench (proven elsewhere, lower fit or our misses): SMALL YOU, GIANT ABOVE (Little Nightmares VR, TGA 2026 Best VR/AR; untested - Film 46/47 when the PC is back); HOW / WHY TITLE (Zack D. Films 30M; OUR 3 misses 38.5-48.0 % - dropped 12-18); ONE-MINUTE STORY LENGTH (breakoutlens Dec 2026: the small animated-horror breakouts cluster at 1:06-1:09 - Horror Kisse, Cartoon Kotha, Yumeno Village, Idle John - estimate: Shorts just over 60 s; our 22-35 s format stays until a 60 s test is chosen); PASSENGERS PICK TOMORROW'S NIGHT (Fruit Love Island; 2 tries, no replies - one last try); YOU ARE IN IT, NIGHT N (@317amstoriess; 2nd-person hooks miss x2 - keep only the seat-POV camera); THE ROOM IS THE MAP (Into the Dead: Crimson Heights VR - the safe room's own furniture is where the danger stands; use a fixed seat/window row so the count is readable); MENACE BROKEN BY A SMALL MISHAP (POV villain trend 174M, archived 12-16; only Rook's key hiccup, never the Hush); SEEN ONLY BY ITS EFFECTS FIRST (The Invisible Horse, now 29.3M on Disney's main upload; only 0.3 s of effect WITH the mask in frame); SIDE EPISODE BETWEEN THE BIG ONES (Digital Circus: SIDESHOW); FIRST TO FLINCH (archived); THE EYES IN THE SMOKE (The Littles ~100M; count-object option); THE 15-SECOND CUT (miss x1); THE LIT NIGHT EVERYONE ELSE GETS (season-only); HUSH'S ONE CREEPY MOVE (inside 1: its head tip is a countable move, never the first); YOUR OWN NOISE IS THE DANGER (Gilla VR); SMALL THING HE PROTECTS as its own beat (Film 41 miss); THE WARNING YOU MISSED; ROOK'S BRAVE HUM; LOOK EXCHANGE; COUNTDOWN parts; ROOK'S MOTIF; SCALE (inside only); ONE QUOTABLE LINE + CLIP-ABLE LAST SHOT; STORY CONTINUES ON THE PROFILE; REACTION-READY POSE; NEAR-MISS ANGLE (Leeds 114.7M); RIDE-REAL CASCADE; LORE IN FRAGMENTS; EASY TO DRAW; PROOF OF WORK (Creative Bloq 12-07: "Handcrafted animation is winning the battle of the holiday ads"; AI horror serials also break out on tiny channels - LANA AND THE DEER 1.6M, PULANG 1.4M (breakoutlens) - we stay handmade 3D).
+Dropped 2026-12-06: FOUND-FOOTAGE REALISM (clashes with our rule "frame 0 = the Hush's LIT face"; dark shaky frames were our worst openers). Dropped 2026-12-18: HOW/WHY TITLE (to bench).
 
 ## Entries (evidence first)
 ### Skibidi Toilet (DaFuq!?Boom!, 2023-) - fastest-growing animated series on YouTube
@@ -496,6 +498,30 @@ Gloamrun use: USE NEXT 8 A-OR-B DILEMMA TITLE - our canon already is a 2-way cho
 "Light or dark? Rook gets one blink 😨" / "Lamp on or off? One is a trap 😨"; the short shows Rook choosing and the count proves it. Never on screen as a question to "you" (bench).
 Do not copy: their characters, stories, titles word for word, safety-story framing for kids, channel looks.
 
+### Raat Ki Aakhri Bus ("The Last Bus of the Night", Horror Kisse, YouTube, 2026-10-28) - a tiny channel's 1-minute animated horror story at 800x its audience (① animated horror)
+Evidence: breakoutlens "Breakout Horror / Thriller YouTube Channels - December 2026 Niche Radar" (snapshot rebuilt 2026-12-07, read 12-17): #1 of 280 signals; title "Raat Ki Aakhri
+Bus | Hindi Horror Story | Bhutiya Bus | Animated Stories"; channel 8.6K subs; 6.9M views; 172.4K views/day (lifetime average); 804.6x its audience; length 1:09; breakout score 69.0x
+(next: Remain Calm 13.9M at 36.2x). Same chart: other small animated/"toon" horror stories at 1:06-1:09 (Cartoon Kotha "Cursed Red Sari Part 1" 1.6M / 5.1K subs; Yumeno Village "The
+Haunted Village" 2.7M; Idle John "The Story of Buddy in One Minute" 5.1M); niche hook type "statement / cold open" 216 of 280; "no-face format" 280 of 280. Older than 30 days but
+still the top breakout of the December radar. We could not open the video (title, numbers and chart only); the style of animation is not stated.
+What it does: the whole premise is in the title as a PLACE + a TIME everyone already fears - the last bus, at night - with "bhutiya" (haunted) as the only promise. No question, no
+character name; the familiar set-up does the work, and ~1 minute is enough for one complete story (estimate from title, length and chart).
+Gloamrun use: USE NEXT 8 PLACE + TIME TITLE - our IP literally IS the last train at night. Posting title + caption line 1: "The Last Train at Midnight 🚂", "Night Train Through
+Kesmoor 🌑", "The Last Stop Before Dark 🌑" (after A-OR-B reads 2-3). Bench: a ~60 s complete-story test (one PC film) only after the title test is decided.
+Do not copy: the story, characters, title words in Hindi, art, music, any frame. Our title words are our own world's names.
+
+### "Eye trend acting challenge" (TikTok, first seen 2026-11-24) - three messages said with only the eyes (② loved characters / wordless acting)
+Evidence: Virlo trend page (copy 2026-12-17 11:40 UTC): "use your eyes to communicate three specific messages - 'help me', 'he's cute/fit', and 'he's annoying' - to a specific audio";
+original sound by elianaghen; 269 videos from 267 creators, all TikTok, 62.1M total views; creators 1 -> 210 in a week; top examples 3.5M (@that.sip.girl), 3.2M (@ppholee), 2.9M
+(@stephingerman); status "Fresh" on 12-17 but daily creators peaked 12-14 (50) and fell to 30 / 17 (Virlo). Virlo trends page 12-17: #4 of 12 this week. Live action - kept for the
+technique only. No animated version listed.
+What it does: the viewer's job is to DECODE a face with no words - three clear eye states, each a different message - so they watch the eyes frame by frame, rewatch to check, and
+comment whether they read it right. Silent = works on mute; three beats = a built-in count. (Analysis from the trend page; we could not watch the videos.)
+Gloamrun use: USE NEXT 3 THE HUSH ACTS WITH ITS EYES ONLY. The Hush never speaks (CANON) - its eyes are its only "voice": (1) eyes open on Rook's red lamp, (2) eyes narrow (it heard
+the key tick), (3) the pupils slide to the LENS (it sees you = the passenger it remembers, CANON "It will remember your face"). Each = one count + one step closer (canon: only
+while unseen/in a blink). Ask "Count its looks."; the 3rd look is the peak + Rook's lamp-eye macro 0.35 + "...Don't move.". First eye change by 0.3 s (USE NEXT 1).
+Do not copy: the audio, the three girl-code messages, anyone's video, the trend's name in our posts.
+
 ### NEW FACTS 2026-12-17 for existing entries
 - The Invisible Horse (Disney): 29.3M YouTube views on Disney's main upload, read 12-13 (Digital Boom 12-14, "Ranked by YouTube Views": #2 of 11 after Argos 32.4M; Barbour's
   Wallace & Gromit 2.4M; counts include paid views).
@@ -558,6 +584,13 @@ The gate fails (fix before render) if: no sound-before-sight or scale reference 
 expression instead of a technique.
 
 ## Research log (daily research run appends here, newest first)
+- 2026-12-18: OWN DATA: HOW/WHY posting title 3 reads = 3 misses (alt cut 40 IG 120 / 48.0 %, alt cut 41 107 / 46.0 %, alt cut 42 122 @15h / 38.5 % with a head tip by 0.3 s) ->
+  DROPPED; the head tip as first beat is better than a boom but far from the eye openers (23.9-26.0 %) -> 1 sharpened to "the EYES change first". Angle today: horror niche
+  breakout radar (non-Shorts and 1-min animated stories), this week's TikTok trend board, cute/robot shorts, park clips, VR trailers. Added Raat Ki Aakhri Bus (6.9M on 8.6K subs,
+  804.6x, 1:09 animated horror -> PLACE + TIME title inside 8, ONE-MINUTE STORY bench) and the Eye trend acting challenge (62.1M / 269 videos, fresh -> NEW 3 THE HUSH ACTS WITH ITS EYES
+  ONLY). Checked, not added: Disney JBL-speaker ride clips (mickeyvisit 12-15; already checked 12-16, no counts); breakoutlens LANA AND THE DEER / PULANG (AI horror serials, 1.6M / 1.4M -
+  PROOF OF WORK note only); NULL HOUR monster short 18.4M (21:54, live/AI unclear, too long); Virlo Doomsday interview / glow-up / Panem / Theater going insane (lip-sync or templates,
+  no character fit); VR Games Showcase Dec recap, Evil Dead: Welcome Home VR, CloverPit VR (no view numbers, already covered 12-16/17); robot shorts (WAIC robot, SEN - old / no data).
 - 2026-12-17: OWN DATA: ALT CUT Film 33 (mask with eyes SHUT at frame 0, eyes open + lunge at 0.35 s, counted green lights) IG 149 @~32h / 26.0 %, TT 244; ALT CUT Film 40 (first
   HOW/WHY title + "Count its steps." with a boom at 0.05 s on a still mask) IG 95 @~15h / 43.2 %, TT 49 = miss. Rule: the first beat must be a change you can SEE on the Hush's face
   (muted autoplay), not a sound. Angle today: ride/park clips of the week, VR showcase titles, the weekly global Shorts charts (who is adding hundreds of millions), viral animated/
