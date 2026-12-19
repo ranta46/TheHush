@@ -173,14 +173,14 @@ pboxes("S_CoalBin", iron, [((-CL + 0.35, -0.2, 0.25), (0.6, 2.0, 0.08), (0, 0))]
 pboxes("S_Shovel", iron, [((-CL + 0.75, -0.9, 0.6), (0.05, 0.05, 1.1), (0.35, 0.0)), ((-CL + 0.75, -0.72, 0.1), (0.22, 0.03, 0.25), (0.35, 0.0))])
 
 # ---------------- THE MIRROR: the driver's round brass mirror on an arm outside window 0 ----------------
-MPIV = empty("S_MirPivot", (WX[0] + WWD / 2 + 0.07, W + 0.07, 1.55))
+MPIV = empty("S_MirPivot", (WX[0] - WWD / 2 - 0.07, W + 0.07, 1.55))
 mk("S_MirArm", cyl(0.02, 0.02, 0.45, 8), brass, (0.225, 0, 0), (0, math.pi / 2, 0), parent=MPIV)
 mirM = newM("S_MirGlass", (0.8, 0.85, 0.9), emit=0.15, rough=0.04, metal=1.0)
 bm = bmesh.new(); bmesh.ops.create_cone(bm, cap_ends=True, segments=28, radius1=0.2, radius2=0.2, depth=0.025)
 mk("S_MirDisc", bm, mirM, (0.47, 0, 0), (0, math.pi / 2, 0), parent=MPIV)
 bm = bmesh.new(); bmesh.ops.create_cone(bm, cap_ends=True, segments=28, radius1=0.225, radius2=0.225, depth=0.02)
 mk("S_MirBack", bm, brass, (0.455, 0, 0), (0, math.pi / 2, 0), parent=MPIV)
-for t, a in ((0, 0), (MIR_OUT[0], 0), (MIR_OUT[1], 90), (11.12, 90), (11.26, -5), (13.82, -5), (13.98, 85), (LOOP_T - 0.01, 85), (LOOP_T, 0)):
+for t, a in ((0, 180), (MIR_OUT[0], 180), (MIR_OUT[1], 90), (11.12, 90), (11.26, 185), (13.82, 185), (13.98, 95), (LOOP_T - 0.01, 95), (LOOP_T, 180)):
     key(MPIV, "rotation_euler", F(t), math.radians(a), 2)
 interp(MPIV, "BEZIER")
 
@@ -258,7 +258,7 @@ def mpos(i, d):                                                                 
 def yaw_to(src, dst):
     v = dst - src; return math.degrees(math.atan2(v.x, -v.y))
 MW = {2: mpos(2, 7.0), 1: mpos(1, 4.5), 0: mpos(0, 3.0)}
-PEAK = Vector((WX[0] + 0.1, W + 1.35, 1.55))
+PEAK = Vector((WX[0] + 0.05, W + 2.3, 1.75))
 HK = [(0.0, MW[2], 8, yaw_to(MW[2], CS)), (BLINKS[1][1] - 0.13, MW[1], 10, yaw_to(MW[1], CS)), (BLINKS[2][1] - 0.13, MW[0], 14, yaw_to(MW[0], CS)),
       (STEPD, PEAK, 38, yaw_to(PEAK, RP + Vector((0, 0, 1.0)))), (LOOP_T, MW[2], 8, yaw_to(MW[2], CS))]
 def hstate(t):
@@ -301,7 +301,8 @@ beam.parent = HP; beam.location = (-0.11, -0.3, 0.06)
 c = beam.constraints.new("TRACK_TO"); c.target = BT; c.track_axis = "TRACK_NEGATIVE_Z"; c.up_axis = "UP_Y"
 
 # ---------------- lights ----------------
-keyE(mask_spot, ksF(230, base_f), "CONSTANT"); keyE(rim, ksF(1800, base_f), "CONSTANT"); keyE(moonF, ksF(500, base_f), "CONSTANT")
+mask_f = lambda t: 0.35 if DARK1 <= t < RELIT else base_f(t)                       # its face stays readable (dim) at the peak
+keyE(mask_spot, ksF(230, mask_f), "CONSTANT"); keyE(rim, ksF(1800, mask_f), "CONSTANT"); keyE(moonF, ksF(500, mask_f), "CONSTANT")
 keyE(fireF, ksF(700, lambda t: 1.0 if base_f(t) > 0.5 else 0.0), "CONSTANT")
 keyE(beam, ksF(2000, lambda t: (1.0 if base_f(t) > 0.5 else 0.0) * (0.0 if 6.3 <= t < 7.7 or t >= 15.5 else 1.0), (6.3, 7.7, 15.5)), "CONSTANT")
 keyE(CABL, ksF(60, base_f), "CONSTANT")
@@ -424,7 +425,7 @@ cam("Cam_04", 3.6, (RP.x + 0.85, RP.y - 0.45, 1.05), (RP.x - 0.05, RP.y + 0.25, 
 cam("Cam_05", 5.05, tuple(CS), (-0.6, W + 0.5, 1.6), 13)                           # blink... lit: one window closer
 p, l, ln = close_cam(0, 0.9, 0.6); cam("Cam_06", 5.7, p, l, ln)                    # look 3: pupils wide, straight at you
 cam("Cam_07", 6.3, (RP.x + 0.05, -1.05, 1.05), (RP.x, RP.y, 1.2), 30)              # Rook to us: "Fine. Let it watch itself."
-cam("Cam_08", 7.6, (RP.x + 1.0, RP.y - 0.35, 1.25), (WX[0] + 0.3, W + 0.3, 1.45), 18)   # he swings the brass mirror out at it
+cam("Cam_08", 7.6, (RP.x + 1.0, RP.y - 0.35, 1.25), (WX[0] - 0.45, W + 0.35, 1.45), 18)   # he swings the brass mirror out at it
 MC = MPIV.location + Vector((0.0, 0.47 + 0.06, 0.0))                               # MIRROR POV (open state): the mask framed in the brass rim
 cam("Cam_09", 8.3, tuple(MC), "H_Mask", 14, parent=None)
 rimM = newM("S_MirRim", (0.75, 0.55, 0.2), rough=0.3, metal=0.9)
@@ -432,7 +433,7 @@ cm = O["Cam_09"]; RIMP = []
 for k in range(72):                                                                 # brass annulus in front of the lens = the mirror's rim
     a = 2 * math.pi * k / 72; RIMP.append(((0.1 * math.cos(a), 0.1 * math.sin(a), -0.12), (0.1, 0.015, 0.003), (0, a)))
 rimO = pboxes("S_MirRimV", rimM, RIMP, parent=cm)
-cam("Cam_10", 10.0, (RP.x + 0.3, RP.y - 0.55, 1.3), (WX[0] + 0.3, W + 2.5, 2.0), 16)  # over his shoulder: the mirror out, the mask frozen staring into it
+cam("Cam_10", 10.0, (RP.x + 0.3, RP.y - 0.55, 1.3), (WX[0] - 0.1, W + 2.5, 2.0), 16)  # over his shoulder: the mirror out, the mask frozen staring into it
 cam("Cam_11", 10.7, (RP.x + 0.85, RP.y - 0.8, 1.2), (RP.x + 0.2, RP.y + 0.3, 0.95), 22)   # he pulls the regulator... jolt, the mirror swings back -> black
 cam("Cam_12", DARK1, (-0.3, -1.1, -0.02), (-0.11, -0.2, 0.3), 30, HP)              # SIGNATURE EYE macro (0.35): it leans in at his window
 cam("Cam_13", RELIT, tuple(CS), (-0.2, W + 0.5, 1.5), 13)                          # mirror out again: frozen, and the train rolls away from it
