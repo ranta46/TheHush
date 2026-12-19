@@ -2192,7 +2192,7 @@
    "source": "ALT CUT of PC vertical Film 42 Not Ours (no stock; opens at 0.95 s, 1.3x on the mask, finger move ~0.3 s)",
    "video": "gloamrun/shorts/gloamrun_altcut_film42.mp4",
    "cover": "gloamrun/shorts/gloamrun_altcut_film42_cover.jpg",
-   "cut": "film3d/films/film42/altcut.json",
+   "cut": "film3d/films/film37/altcut_film42.json",
    "media_sha": "09da5b5351332484b9a932a7dd242379740e4ad5",
    "length_s": 23.7,
    "segs": [
