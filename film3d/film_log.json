@@ -1223,11 +1223,21 @@
   "title": "Four Looks",
   "date_made": "2026-12-19",
   "frames": 588,
-  "status": "rendering",
+  "status": "stock",
   "clever_move": "Rook's clockwork lamp-eye can't stop blinking, so he swings the engine's brass mirror out at the Hush - it is watched by its own face and can't take a step; the train steams off.",
   "places": [
    "a locomotive cab stopped at a snowy forest water crane at night (three side windows, firebox, brass mirror on an arm)"
   ],
-  "render_started": "2026-12-19 ~10:52 PC clock, 720x1280 vertical (~4.1 s/frame + 1 s rest, done ~11:45-12:00)"
+  "render_started": "2026-12-19 ~10:52 PC clock, 720x1280 vertical (~4.1 s/frame + 1 s rest, done ~11:45-12:00)",
+  "pattern": "P4 THE RULE (it moves only when the lamp blinks, CANON) + THE HUSH ACTS WITH ITS EYES ONLY + LIVE COUNT + SMALL YOU, GIANT ABOVE + ROOK'S HMPH + THREE TICKS + SIGNATURE EYE, LOOP",
+  "hook": "It steps when we blink.",
+  "ask": "Count its looks.",
+  "egg": "LANTERNFOLD lantern on the brass sill of cab window 0, behind Rook (Rook-to-camera shots 6.3-7.6 s and 20.5-24 s)",
+  "vertical": true,
+  "video": "gloamrun/films/gloamrun_film47_9x16.mp4",
+  "poster": "gloamrun/films/gloamrun_film47_poster.jpg",
+  "moment_video": "gloamrun/films/gloamrun_film47_moment.mp4",
+  "duration": 25.5,
+  "finished": "2026-12-19 15:45 JST (render done 11:53, 720x1280 OK; encode patched to 720x1280; folder staging refused -> raw.mp4 via Blender base64, md5 ok; voiced)"
  }
 ]
