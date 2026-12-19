@@ -252,7 +252,7 @@ MASKL = Vector((0, -0.95, 9.0)) * HS
 def base_for(mask_w, lean, yaw, roll=0.0):
     R3 = Euler((math.radians(lean), math.radians(roll), math.radians(yaw)), "XYZ").to_matrix(); return Vector(mask_w) - R3 @ MASKL
 CS = Vector((-1.5, -1.15, 1.2))                                                     # the SWEEP camera: back corner by the coal, looking along the 3 windows
-def wcen(i): return Vector((WX[i], W, (1.42, 1.6, 1.75)[i]))
+def wcen(i): return Vector((WX[i], W, (1.75, 1.75, 1.42)[i]))
 def mpos(i, d):                                                                     # on the ray CS -> window i (upper part), d metres past the glass
     ray = (wcen(i) - CS).normalized(); s = (W + d - CS.y) / ray.y; return CS + ray * s
 def yaw_to(src, dst):
