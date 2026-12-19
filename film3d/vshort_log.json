@@ -2510,6 +2510,121 @@
     "bluesky": 474173294,
     "pinterest": 474173310
    }
+  },
+  {
+   "kind": "pc",
+   "film_no": 46,
+   "date": "2026-12-19 19:03 JST",
+   "source": "PC vertical film (film_log stock, oldest)",
+   "video": "gloamrun/films/gloamrun_film46_9x16.mp4",
+   "cover": "gloamrun/films/gloamrun_film46_poster.jpg",
+   "media_sha": "e8eb0976a508e3e5c6438e392ed47103b1678969",
+   "length_s": 25.5,
+   "hook": "It checks every window. We hide.",
+   "hook_b": null,
+   "ask": "Count its looks.",
+   "answer": 3,
+   "title_place_time": "Six Windows After Midnight 🌑",
+   "question": "Would you pull the lever, or stay down and hide?",
+   "refs": [
+    "USE NEXT 3 THE HUSH ACTS WITH ITS EYES ONLY",
+    "USE NEXT 4 THE BEAM SWEEP",
+    "CANON blink rule (2)",
+    "USE NEXT 5 SMALL YOU, GIANT ABOVE",
+    "ROOK'S HMPH",
+    "PLACE + TIME STATEMENT TITLE read 1 (USE NEXT 8)"
+   ],
+   "trial_reel": "skipped (IG follower requirement)",
+   "note": "frame 0 = lit mask in the window (passes the 12-18 frame-0 check; Film 45 IG skip 26.3 % < 30 % anyway)",
+   "post_ids": {
+    "youtube": 475673540,
+    "tiktok": 475673551,
+    "instagram": 475673571,
+    "facebook": 475673587,
+    "threads": 475673604,
+    "bluesky": 475673613,
+    "pinterest": 475673627
+   }
+  },
+  {
+   "kind": "altcut",
+   "film_no": 44,
+   "date": "2026-12-20 10:43 JST",
+   "source": "ALT CUT of PC vertical Film 44 Six Steps (sound-first: footprint boom 0.15 s, lit mask 0.6 s; 'Was it too slow?' cut; THREE TICKS added after 'Hmph. Too slow.')",
+   "video": "gloamrun/shorts/gloamrun_altcut_film44.mp4",
+   "cover": "gloamrun/shorts/gloamrun_altcut_film44_cover.jpg",
+   "cut": "film3d/films/film39/altcut_film44.json",
+   "media_sha": "beb5ff3bf0ccd22b08cda4537203e875525bbe0e",
+   "length_s": 20.6,
+   "segs": [
+    [
+     0.45,
+     0.98
+    ],
+    [
+     2.42,
+     6.25
+    ],
+    [
+     6.25,
+     9.4
+    ],
+    [
+     9.4,
+     9.9
+    ],
+    [
+     10.3,
+     13.4
+    ],
+    [
+     13.4,
+     18.05
+    ],
+    [
+     20.4,
+     23.95
+    ]
+   ],
+   "hook": "It steps in the dark. So the lamps stay on.",
+   "hook_b": "Six steps to the glass. We count every one.",
+   "ask": "Count its steps.",
+   "answer": 6,
+   "title_place_time": "The Lamp Room After Midnight 🕯️",
+   "question": "Would you keep the lanterns on it, or run for the door?",
+   "refs": [
+    {
+     "ref": "Elf on the Shelf 'proof' + CANON 12-13 (USE NEXT 2)",
+     "technique": "IT MOVES WHEN THE LAMP BLINKS - COUNT THE STEPS",
+     "how_here": "sound first: the footprint boom at 0.15 s over Rook in the warm room (step 1; the footprint itself sits under the old burned hook, so it is heard, not seen), then the lamp blinks and the lit mask is at the glass at 0.6 s (step 2); head tip 1.5 s, finger 2.4 s, 4.4 s, the step out of the black 8.1 s = six, Rook's 'Six steps. Did you get six?' stays true"
+    },
+    {
+     "ref": "Remain Calm / Ignore It + own data (USE NEXT 1)",
+     "technique": "ONE DEADLY RULE IN ROOK'S 'WE' VOICE + LIVE COUNT",
+     "how_here": "'It steps in the dark. So the lamps stay on.' + 'Count its steps.'; the slow 'Was it too slow?' beat is cut so a step or line lands every 1-3 s"
+    },
+    {
+     "ref": "Huss Huss Huss (USE NEXT 7, Current rules 12-19)",
+     "technique": "ROOK'S HMPH + THREE TICKS (two-part quotable)",
+     "how_here": "Rook is on screen for 'Hmph. Too slow.'; 0.3 s silence, then three clockwork ticks 0.25 s apart over the same shot (sound only, no new animation)"
+    },
+    {
+     "ref": "breakoutlens 12-18 title signals (USE NEXT 8)",
+     "technique": "PLACE + TIME STATEMENT POSTING TITLE (read 2)",
+     "how_here": "'The Lamp Room After Midnight 🕯️'"
+    }
+   ],
+   "voice": "in film (Film 44) + three ticks",
+   "trial_reel": "skipped (IG follower requirement)",
+   "post_ids": {
+    "youtube": 475673998,
+    "tiktok": 475674009,
+    "instagram": 475674020,
+    "facebook": 475674030,
+    "threads": 475674036,
+    "bluesky": 475674048,
+    "pinterest": 475674060
+   }
   }
  ],
  "weekly": [
@@ -2539,6 +2654,19 @@
    "youtube_url": "https://www.youtube.com/watch?v=SXeUzJaFacs",
    "note": "next run: fill youtube_url after publish and use it in shorts descriptions (until then keep 4_IolZz-GpE)",
    "published": "2026-12-13 15:33 JST YouTube OK; Facebook ERROR (Object 1081415088384576 does not exist / missing permissions)"
+  },
+  {
+   "week": "2026-12-13..12-19",
+   "video": "gloamrun/weekly/gloamrun_week_2026-12-13_12-19.mp4",
+   "duration": 367.1,
+   "nights": 14,
+   "media_sha": "beb5ff3bf0ccd22b08cda4537203e875525bbe0e",
+   "scheduled": "2026-12-20 15:33 JST",
+   "metricool_ids": {
+    "youtube": 475674094,
+    "facebook": 475674111
+   },
+   "note": "next run: fill youtube_url after publish (until then keep SXeUzJaFacs). Prev weekly SXeUzJaFacs: 17 views / 9 s avg (YTVP 12-13)."
   }
  ]
 }

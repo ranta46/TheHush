@@ -9,6 +9,16 @@
 
 # Gloamrun 3D films: insights (newest first)
 
+## 2026-12-19 18:50 JST (posting run, Saturday)
+| | YT subs | TT | IG | total | 7-d views (posts 12-12..18) | Love |
+|---|---|---|---|---|---|---|
+| 12-19 | 72 | 45 | 1 | 118 (+0) | IG 4,773 / TT 3,299 / YT 6,446 (rows to 12-16) = ~14,500 | ~17 (=) |
+- No hit. IG/TT rows have not refreshed since this morning (Film 45 still IG 717 @15h / 26.3 % / TT 130); alt cut 43 (12-19 10:43) not in rows. YT rows end 12-16. Weekly SXeUzJaFacs: 17 views / 9 s avg - long-form watch hours ~0.
+- Tonight 19:03: PC Film 46 Six Windows (frame 0 = lit mask, passes the frame-0 check; PLACE + TIME title read 1 'Six Windows After Midnight 🌑'). Tomorrow 10:43: ALT CUT Film 44 (sound-first footprint boom + lit mask at 0.6 s, six steps kept; THREE TICKS added after 'Hmph. Too slow.' = first HMPH + THREE TICKS read; PLACE + TIME read 2 'The Lamp Room After Midnight 🕯️'). 12-20 19:03 = Film 47 Four Looks (stock 1 after tonight).
+- Weekly 12-13..12-19 (14 nights, 6:07) scheduled 12-20 15:33 YouTube + Facebook.
+- Change (one lever): none new - the 12-19 ref's HMPH + THREE TICKS goes into tomorrow's alt cut as sound only; the A-OR-B title is judged 12-20 against PLACE + TIME.
+- Ops: Facebook still ERROR on every post since 12-12 ('Error getting Page Access Token') - owner must reconnect the FB page in Metricool. IG trial reels skipped (follower requirement). Ride page/open 29 (no change). Both PC tasks enabled.
+
 ## 2026-12-18 18:45 JST (posting run)
 | | YT subs | TT | IG | total | IG reels 12-11..17 (14) | Love |
 |---|---|---|---|---|---|---|
