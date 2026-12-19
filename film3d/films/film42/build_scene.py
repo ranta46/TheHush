@@ -258,7 +258,7 @@ def mpos(i, d):                                                                 
 def yaw_to(src, dst):
     v = dst - src; return math.degrees(math.atan2(v.x, -v.y))
 MW = {2: mpos(2, 7.0), 1: mpos(1, 4.5), 0: mpos(0, 3.0)}
-PEAK = Vector((WX[0] + 0.05, W + 2.3, 1.75))
+PEAK = Vector((WX[0] - 0.05, W + 4.4, 2.3))
 HK = [(0.0, MW[2], 8, yaw_to(MW[2], CS)), (BLINKS[1][1] - 0.13, MW[1], 10, yaw_to(MW[1], CS)), (BLINKS[2][1] - 0.13, MW[0], 14, yaw_to(MW[0], CS)),
       (STEPD, PEAK, 38, yaw_to(PEAK, RP + Vector((0, 0, 1.0)))), (LOOP_T, MW[2], 8, yaw_to(MW[2], CS))]
 def hstate(t):
@@ -417,7 +417,7 @@ def close_cam(i, back, frac=0.5):                                               
     m = MW[i]; d = (wcen(i) - m).normalized(); p = wcen(i) + d * back
     dist = (m - p).length; lens = 12.0 / ((3.7 / frac) / dist / 2.0)
     return tuple(p), tuple(m + Vector((0, 0, -0.3))), lens
-SWEEP_LOOK = (0.3, W + 0.5, 1.6)
+SWEEP_LOOK = (0.9, W + 0.5, 1.7)
 p, l, ln = close_cam(2, 1.3, 0.5); cam("Cam_01", 0, p, l, ln)                     # frame 0: its mask in the far window, eyes SHUT -> 0.25 s OPEN (look 1)
 cam("Cam_02", 1.0, tuple(CS), SWEEP_LOOK, 13)                                      # the cab: Rook at window 0, the mask far in window 2, his red beam on it
 p, l, ln = close_cam(1, 1.1, 0.55); cam("Cam_03", 3.1, p, l, ln)                   # look 2: eyes narrow toward Rook
