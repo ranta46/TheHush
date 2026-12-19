@@ -258,7 +258,7 @@ def mpos(i, d):                                                                 
 def yaw_to(src, dst):
     v = dst - src; return math.degrees(math.atan2(v.x, -v.y))
 MW = {2: mpos(2, 7.0), 1: mpos(1, 4.5), 0: mpos(0, 3.0)}
-PEAK = Vector((WX[0] - 0.05, W + 4.4, 2.3))
+PEAK = Vector((WX[0] - 0.05, W + 4.4, 3.0))
 HK = [(0.0, MW[2], 8, yaw_to(MW[2], CS)), (BLINKS[1][1] - 0.13, MW[1], 10, yaw_to(MW[1], CS)), (BLINKS[2][1] - 0.13, MW[0], 14, yaw_to(MW[0], CS)),
       (STEPD, PEAK, 38, yaw_to(PEAK, RP + Vector((0, 0, 1.0)))), (LOOP_T, MW[2], 8, yaw_to(MW[2], CS))]
 def hstate(t):
@@ -435,7 +435,7 @@ for k in range(72):                                                             
 rimO = pboxes("S_MirRimV", rimM, RIMP, parent=cm)
 cam("Cam_10", 10.0, (RP.x + 0.3, RP.y - 0.55, 1.3), (WX[0] - 0.1, W + 2.5, 2.0), 16)  # over his shoulder: the mirror out, the mask frozen staring into it
 cam("Cam_11", 10.7, (RP.x + 0.85, RP.y - 0.8, 1.2), (RP.x + 0.2, RP.y + 0.3, 0.95), 22)   # he pulls the regulator... jolt, the mirror swings back -> black
-cam("Cam_12", DARK1, (-0.3, -1.1, -0.02), (-0.11, -0.2, 0.3), 30, HP)              # SIGNATURE EYE macro (0.35): it leans in at his window
+cam("Cam_12", DARK1, (-0.3, -1.1, -0.02), (-0.11, -0.2, 0.42), 30, HP)              # SIGNATURE EYE macro (0.35): it leans in at his window
 cam("Cam_13", RELIT, tuple(CS), (-0.2, W + 0.5, 1.5), 13)                          # mirror out again: frozen, and the train rolls away from it
 cam("Cam_14", 16.6, (RP.x + 0.95, RP.y - 0.7, 0.95), (RP.x, RP.y, 1.05), 26)       # "Hmph. Too slow." + three ticks
 cam("Cam_15", 20.5, (RP.x + 0.05, -1.05, 1.05), (RP.x, RP.y, 1.2), 30)             # Rook to us: "Four looks. Did you get four?"
