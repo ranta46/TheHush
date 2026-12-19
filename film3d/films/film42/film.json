@@ -1,0 +1,42 @@
+{"film_no": 47, "title": "Four Looks", "night": 47, "pattern": "P4 THE RULE (it moves only when the lamp blinks, CANON) + THE HUSH ACTS WITH ITS EYES ONLY + LIVE COUNT + SMALL YOU, GIANT ABOVE + ROOK'S HMPH + THREE TICKS + SIGNATURE EYE, LOOP", "loop": true,
+ "hook": "It steps when we blink.",
+ "hook_corner": "top",
+ "ask": "Count its looks.",
+ "question": "Would you hold up the mirror, or hide behind the coal?",
+ "synopsis": "Night 47. The last train is stopped at a snowy water crane, and Rook is alone in the engine cab. Three windows. The Hush's mask is in the far one, eyes shut. They open. Every time his clockwork lamp-eye blinks, it is one window closer, with a new look. It can't move while it is lit and watched - and Rook can't stop blinking. So he swings the driver's brass mirror out at it. Now it is watched - by itself. It can't take a step. He pulls the regulator; the jolt swings the mirror away. Black. One step. It looks down into his window. '...Don't move.' He pushes the mirror back. Full steam. 'Hmph. Too slow.' Tick, tick, tick.",
+ "poster_t": 5.9,
+ "hush_reveal": "frame 0 the mask in the far cab window, eyes SHUT; 0.25 s eyes open (look 1); blink -> middle window, eyes narrowed toward Rook (look 2, 2.7 s); blink -> nearest window, pupils wide at the lens (look 3, 5.3 s); in the mirror its pupils lock into thin slits (look 4, 8.45 s); black -> it looks down into his window from above (11.7 s)",
+ "looks": [0.25, 2.7, 5.3, 8.45],
+ "steps": [2.6, 5.2, 11.7],
+ "ticks": [18.5, 18.75, 19.0],
+ "lines": [
+  [1.1, 2.4, "My lamp blinks. Then it steps."],
+  [3.7, 5.0, "I can't stop blinking. Clockwork."],
+  [6.4, 7.6, "Fine. Let it watch itself."],
+  [8.6, 9.9, "It sees itself. It can't step."],
+  [12.4, 13.7, "...Don't move."],
+  [14.6, 16.0, "Full steam. Hold the bar!"],
+  [16.9, 18.2, "Hmph. Too slow."],
+  [21.0, 23.4, "Four looks. Did you get four?"]
+ ],
+ "hums": [[13.0, 0, 0.35], [13.4, 3, 0.45]],
+ "moment": {"t0": 7.6, "t1": 11.0, "word": "IT SEES ITSELF"},
+ "refs": [
+  {"ref": "Huss Huss Huss (TikTok @larpniverse, 2026-11-13) - USE NEXT 7 (12-20 character slot)", "technique": "ROOK'S HMPH + THREE TICKS (TWO-PART QUOTABLE)",
+   "how_here": "Right after the escape, Rook turns away from the Hush, wings crossed, beak up, small foot kick: flat 'Hmph. Too slow.' at normal volume; 0.3 s silence; then his back key gives exactly three loud ticks 0.25 s apart (18.5 / 18.75 / 19.0) with three tiny cap bobs (readable on mute). Then to camera."},
+  {"ref": "Eye trend acting challenge (TikTok, 2026-11-24) - USE NEXT 1 + 3", "technique": "THE HUSH ACTS WITH ITS EYES ONLY - first beat an eye change by 0.3 s",
+   "how_here": "The count is its eyes only: frame 0 eyes SHUT, 0.25 s they open (look 1). Each lamp blink: lit again with a new look - narrowed (2), pupils wide at the lens (3); in the mirror the pupils lock into thin upright slits (4). 'Count its looks.' = 4, paid off in the last line."},
+  {"ref": "CANON 2026-12-13 + Elf on the Shelf proof videos - USE NEXT 2", "technique": "IT MOVES WHEN THE LAMP BLINKS",
+   "how_here": "It never moves while lit and watched. Clever move (new): Rook's clockwork eye can't stop blinking, so he swings the driver's brass mirror out - the Hush is watched by itself and can't take a step."},
+  {"ref": "Little Nightmares VR: Altered Echoes (TGA 2026) - bench", "technique": "SMALL YOU, GIANT ABOVE",
+   "how_here": "Peak: macro on Rook's dimmed eye (0.35), the mask looming down in the window behind him from above, one huge eye over his cap."}
+ ],
+ "clever_move": "Rook's clockwork lamp-eye can't stop blinking, so he swings the engine's brass mirror out at the Hush - it is lit and watched by its own face and can't take a step; when the jolt swings the mirror away he pushes it back and the train steams off.",
+ "love_beat": "Rook admits his weakness ('I can't stop blinking. Clockwork.'), then the HMPH + three ticks and to camera 'Four looks. Did you get four?'",
+ "egg": "LANTERNFOLD lantern on the brass sill of cab window 0, behind Rook (Rook-to-camera shots 6.3-7.6 s and 20.5-24 s)",
+ "gate": {
+  "premise": "The Hush only steps when Rook's clockwork eye blinks - and he can't stop blinking - so he turns the engine's mirror on it and it freezes, watched by itself - count its looks.",
+  "pattern": "P4 rule + eyes-only count (first change at 0.25 s) + clever move (the mirror) + small-you peak + hmph + three ticks, seamless loop",
+  "frame0": "The Hush's lit bone mask fills a frosty cab window, eyes SHUT; at 0.25 s the eyes open with a soft boom; hook 'It steps when we blink.' then 'Count its looks.'",
+  "comment_moment": "Counting the looks (four) and the mirror trick - it sees itself and can't move (ritual reply: STILL)."
+ }}
