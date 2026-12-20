@@ -4,47 +4,38 @@ Rule of law: copy IDEAS, STRUCTURE, TECHNIQUE, PACING. Never copy characters, de
 sound files, dialogue lines or a scene shot-for-shot. Our characters stay Rook and the Hush (CANON.md, approved models).
 
 ## USE NEXT (top techniques, ranked by evidence x fit x our results; the daily research run re-ranks this list)
-Re-ranked 2026-12-19 - OWN DATA (Metricool IG reels + TikTok, read 12-19 ~10:00 JST; IG times are UTC in Metricool):
-  PC Film 45 Five Steps (12-18 19:03; face held to ~2.5 s, frame 0 = Rook + tracks; lamp-blink steps; A-OR-B read 2) IG 717 @~15h / 15.6 s / 3 s skip 26.3 % / 2 likes / reach 470
-  (TT 130 @15h) = PASS, against the 12-18 "watch" fear. ALT CUT Film 32 (A-OR-B read 1) IG only 41 @~32h / 38.7 % / 0 likes, but TT 261 (best TT of the last 5 alt cuts).
-  Read (estimate, 9 shorts): a NEW PC film reaches 5x an alt cut on IG (Films 43/44/45 421-717 @15h vs alt cuts 41-149; only alt cut 35 broke out); inside a PC film the
-  lamp-blink step rule (2) carries the skip even when the face comes late. Inside alt cuts the eye-first opener (1) is still the only skip < 27 %. Shares 0 / saves 0 since alt cut 35.
-Changes 12-19: 7 CHARACTER SLOT gets new evidence for the HMPH side (Huss Huss Huss: flat-voiced line + a 3-beat body sound = TWO-PART QUOTABLE, 36M in 6 days, #inthistown
-  1B plays by 11-21) -> slot pair is now "HMPH + THREE TICKS" vs THING LEFT ON THE SEAT; 8 TITLE TEST: breakout horror titles are statements, not questions (breakoutlens 12-18:
-  statement/cold-open 226 vs question 9 of 297 signals) -> PLACE + TIME reads start right after A-OR-B read 3 (no 4th A-OR-B read). Order 1-6 unchanged (no new own misses).
-  NEW bench: SETBACK BEFORE THE PAYOFF / KNOWN ENDING STILL PEAKS (System1 on Christmas 2026 characters).
-Previous (12-18): first beat = the EYES; NEW EYES ONLY; HOW/WHY dropped; A-OR-B vs PLACE + TIME. (12-17): first beat visible on the face; NEW BEAM SWEEP; A-OR-B title.
-1. ONE DEADLY RULE AS ROOK'S OWN PROBLEM + A LIVE COUNT OF THE HUSH'S OWN BODY ACTION WHOSE FIRST BEAT IS A CHANGE IN ITS EYES BY 0.3 s
-   (Remain Calm ~12M/month (13.9M by 12-07, breakoutlens); Ignore It 12M+ -> feature; OUR wins: ALT CUT 35 eyes blink at 0.3 s 23.9 %, ALT CUT 33 eyes shut -> open at 0.35 s 26.0 %,
-   Film 37 ticks 26.4 %, Films 43/44 lamp-blink jumps 26.9-27.7 %; OUR misses: head tip first 38.5 % (alt cut 42), a boom on a still mask 48.0 % (alt cut 40), lamps 33.0 %, lights 36.8 %,
-   heartbeats 42.6 %)
-   - frame 0 = the lit mask big with its eyes SHUT or dark; by frame 8 the eyes open / blink / narrow / slide = count 1, with the boom. Readable with the sound OFF. Head tips and
-   finger moves may be later counts, never the first. Hook = the rule in 5-6 words in Rook's "we" voice + "Count its blinks." / "Count its looks." / "Count its steps.".
-   Never a command, never "you", never count lamps/lights, never a sound-only first beat. Pay it off at the loop.
-2. IT MOVES WHEN THE LAMP BLINKS - COUNT THE BLINKS (Elf on the Shelf "proof" 73.9M; CANON from 12-13; OUR Film 43, Film 44, ALT CUT 35, ALT CUT 33 all <= 28 % skip) - the Hush
-   never moves while Rook's red lamp is lit; the lamp stutters dark 0.15 s and when it is back the mask is one step closer + one boom.
-3. THE HUSH ACTS WITH ITS EYES ONLY - 3 WORDLESS EYE MESSAGES = 3 COUNTS (NEW: TikTok "Eye trend acting challenge", first seen 2026-11-24, 269 videos / 267 creators, 62.1M views,
-   top 3.5M / 3.2M / 2.9M, 1 -> 210 creators in a week, "Fresh" on 12-17 but daily creators peaked 12-14 (50) and are falling (Virlo); + OUR eye openers above) - the Hush never speaks
-   (CANON), so it "says" three things with its eyes the viewer can decode on mute: (1) eyes open on Rook's lamp = "I see the light", (2) eyes narrow = "I hear you", (3) the pupils slide
-   to the LENS = "I see YOU". Each message = one count + one step closer; the 3rd is the peak (then the lamp-eye macro 0.35 + "...Don't move."). Use in every alt cut whose source has
-   2-3 eye changes; Film 46 builds the whole peak on it.
-4. MASK BIG AT FRAME 0 / MONSTER-MOVIE BREACH (Levi's yeti 6.42M; OUR Film 43, ALT CUT 35, ALT CUT 33) - the lit mask fills >= 1/2 of the frame at frame 0, outside a warm lit
-   window. Never breaks in. Needs 1 (alt cut 34 / 40 / 42 had the mask big and still missed - the eyes must change).
-5. THE BEAM SWEEP - FROZEN IN THE LIGHT, CLOSER EVERY PASS (Disneyland power outage 2026-12-15, phone beams on "frozen figures", "It's all good fun until one of them moves on
-   their own"; no view counts) - Rook's red lamp beam sweeps the window row; each pass finds the mask frozen one window closer; black + boom between. Untested (Film 46).
-6. SIGNATURE EYE (eye trend 32.8M; in Films 37 / 43 / 44) - macro of Rook's red signal-lamp eye at the peak (lamp 1.0 -> 0.35, the Hush in the glass). Pairs with 3: eye vs eye.
-7. 12-20 CHARACTER SLOT PAIR - ROOK'S "HMPH" + THREE TICKS (TWO-PART QUOTABLE) vs THE THING LEFT ON THE SEAT. HMPH side: Tsundere Natsuki 41.6M; OUR Film 43 9 likes,
-   Film 44 3 likes; NEW 12-19: Huss Huss Huss (@larpniverse Roblox animation 2026-11-13, 36M views in 6 days per ViralReel; #inthistown 1B plays by 11-21, ~13K new videos a day) -
-   a deadpan line + three exertion breaths, quotable in either half. Seat side: Polo Bear Chronicles II, +2.82M YT in one week to 12-14 (Navigate, no newer update): "...You forgot
-   this.". One becomes CANON on 12-20 (likes 0-2 on every reel since 12-15 = love is stuck). Film 47 tests HMPH + THREE TICKS first (RUNBOOK 12-19 ref).
-8. TITLE TEST (posting title + caption line 1 only, never the burned hook): HOW/WHY DROPPED 12-18 (3 misses). Now A-OR-B DILEMMA (Bodi #9 worldwide 627M/week; MEOWJI "Calm or panic"
-   62.1M; read 1 = ALT CUT Film 32 12-18 10:43 "Stone or face? Rook gets one look 👀") vs NEW PLACE + TIME (Raat Ki Aakhri Bus - "The Last Bus of the Night", an animated Hindi
-   horror story, 1:09, 6.9M views on an 8.6K-sub channel = 804.6x its audience, #1 breakout horror video Dec 2026 (breakoutlens snapshot 12-07)): the oldest folk-horror set-up said
-   as a place and a time, with no question: "The Last Train at Midnight 🚂" / "Night Train Through Kesmoor 🌑". A-OR-B gets reads 2-3 first (12-18 19:03, 12-19 10:43), PLACE + TIME
-   reads 1-3 next (from 12-19 19:03); best of the two by IG skip + TT/YT 48 h becomes the title style. A-OR-B so far: read 1 alt cut 32 IG 41 / 38.7 % / TT 261; read 2 Film 45
-   IG 717 / 26.3 % / TT 130 @15h (PC film - confounded). 12-19: breakout horror titles are 226 statements vs 9 questions (breakoutlens 12-18) = PLACE + TIME is favoured.
-Bench (proven elsewhere, lower fit or our misses): SETBACK BEFORE THE PAYOFF / KNOWN ENDING STILL PEAKS (System1 / shots 11-25: Aldi Kevin, Invisible Horse 29.3M; Rook's lamp fails to relight once before the escape - inside the story shape already); SMALL YOU, GIANT ABOVE (Little Nightmares VR, TGA 2026 Best VR/AR; untested - Film 46/47 when the PC is back); HOW / WHY TITLE (Zack D. Films 30M; OUR 3 misses 38.5-48.0 % - dropped 12-18); ONE-MINUTE STORY LENGTH (breakoutlens Dec 2026: the small animated-horror breakouts cluster at 1:06-1:09 - Horror Kisse, Cartoon Kotha, Yumeno Village, Idle John - estimate: Shorts just over 60 s; our 22-35 s format stays until a 60 s test is chosen); PASSENGERS PICK TOMORROW'S NIGHT (Fruit Love Island; 2 tries, no replies - one last try); YOU ARE IN IT, NIGHT N (@317amstoriess; 2nd-person hooks miss x2 - keep only the seat-POV camera); THE ROOM IS THE MAP (Into the Dead: Crimson Heights VR - the safe room's own furniture is where the danger stands; use a fixed seat/window row so the count is readable); MENACE BROKEN BY A SMALL MISHAP (POV villain trend 174M, archived 12-16; only Rook's key hiccup, never the Hush); SEEN ONLY BY ITS EFFECTS FIRST (The Invisible Horse, now 29.3M on Disney's main upload; only 0.3 s of effect WITH the mask in frame); SIDE EPISODE BETWEEN THE BIG ONES (Digital Circus: SIDESHOW); FIRST TO FLINCH (archived); THE EYES IN THE SMOKE (The Littles ~100M; count-object option); THE 15-SECOND CUT (miss x1); THE LIT NIGHT EVERYONE ELSE GETS (season-only); HUSH'S ONE CREEPY MOVE (inside 1: its head tip is a countable move, never the first); YOUR OWN NOISE IS THE DANGER (Gilla VR); SMALL THING HE PROTECTS as its own beat (Film 41 miss); THE WARNING YOU MISSED; ROOK'S BRAVE HUM; LOOK EXCHANGE; COUNTDOWN parts; ROOK'S MOTIF; SCALE (inside only); ONE QUOTABLE LINE + CLIP-ABLE LAST SHOT; STORY CONTINUES ON THE PROFILE; REACTION-READY POSE; NEAR-MISS ANGLE (Leeds 114.7M); RIDE-REAL CASCADE; LORE IN FRAGMENTS; EASY TO DRAW; PROOF OF WORK (Creative Bloq 12-07: "Handcrafted animation is winning the battle of the holiday ads"; AI horror serials also break out on tiny channels - LANA AND THE DEER 1.6M, PULANG 1.4M (breakoutlens) - we stay handmade 3D).
-Dropped 2026-12-06: FOUND-FOOTAGE REALISM (clashes with our rule "frame 0 = the Hush's LIT face"; dark shaky frames were our worst openers). Dropped 2026-12-18: HOW/WHY TITLE (to bench).
+Re-ranked 2026-12-20 (Sunday) - OWN DATA (Metricool IG reels + TikTok, read 12-20 ~10:00 JST):
+  PC Film 45 Five Steps (lamp-blink STEPS, face late) IG 1,234 @~39h / 15.8 s / skip 25.9 % / 3 likes, TT 302 / 8 likes = best since alt cut 35.
+  PC Film 46 Six Windows (frame 0 = lit mask; EYES ONLY 3 looks + BEAM SWEEP; "Count its looks."; PLACE + TIME title read 1) IG 208 @~15h / 11.8 s / 39.2 % / 0 likes, TT 79 = MISS.
+  ALT CUT Film 43 (eyes-wide first beat at 0.25 s, A-OR-B read 3) IG 125 @~32h / 37.4 % / 0 likes, TT 215 = MISS.
+  Read (estimate, 4 PC films): the thing that carries a PC film is the LAMP-BLINK STEPS counted as "Count its steps." (Films 43 / 44 / 45: 25.9-27.7 %); with the same
+  blink rule but "Count its looks." + the beam sweep, Film 46 fell to 39.2 % even with the mask big at frame 0. An eye change as first beat worked twice (alt cuts 35 / 33) and missed
+  twice (alt cut 43, Film 46) -> not the driver on its own. Shares 0 / saves 0 since alt cut 35; likes 0-3 (HMPH alone fading: 9 -> 3 -> 3 -> 0).
+Changes 12-20: old 2 -> 1 (steps); old 1 -> 2 (first beat <= 0.3 s may be a step jump or a blink, eyes no longer required); old 3 EYES ONLY -> 7 (2 misses, only as a beat, never the
+  count object); old 5 BEAM SWEEP -> 8 (miss x1); old 7 slot -> 4 ROOK'S HONEST KEY (became CANON today: Doomsday interview meme 112.4M + Huss Huss Huss 36M + our key-hold 9 likes).
+  NEW bench: TONAL WHIPLASH (BFF4L "Put his body in an attic", 298.4M / 534 videos). THING LEFT ON THE SEAT -> bench (next character-slot candidate, 12-27).
+Previous (12-19): HMPH + THREE TICKS slot pair; PLACE + TIME title reads. (12-18): first beat = the EYES; EYES ONLY. (12-17): BEAM SWEEP; A-OR-B title.
+1. IT MOVES WHEN THE LAMP BLINKS - COUNT ITS STEPS, IN A NEW PC FILM (Elf on the Shelf "proof" 73.9M; CANON 12-13; OUR Film 43 27.7 %, Film 44 26.9 %, Film 45 25.9 % / IG 1,234,
+   ALT CUT 35 23.8 %; our only miss with the blink rule = Film 46 which counted LOOKS) - the Hush never moves while Rook's red lamp is lit; the lamp stutters dark 0.15 s and when it
+   is back the mask is one step closer + one boom + glass rattle + lamps swing (readable on mute). Burned ask always "Count its steps." Count 5-7, paid off in the end line.
+2. ONE RULE IN ROOK'S "WE" VOICE + A LIVE COUNT OF THE HUSH'S BODY, FIRST BEAT <= 0.3 s (Remain Calm 14.6M (breakoutlens 12-18); Ignore It 12M+ -> feature; OUR wins above;
+   misses: lights/lamps 33-37 %, heartbeats 42.6 %, sound-only boom on a still mask 43-48 %, head tip 38.5 %, "looks" 39.2 %) - hook = the rule in 5-6 words ("It steps when we
+   blink."), first count beat inside 8 frames = a visible JUMP (step closer after a blink, or an eye blink), never a sound alone. Never a command, never "you".
+3. MASK BIG AT FRAME 0 / MONSTER-MOVIE BREACH (Levi's yeti 6.42M; OUR Film 43, ALT CUT 35) - lit mask >= 1/2 of the frame outside a warm lit window; never breaks in. Needs 1-2
+   (Film 46 and alt cuts 34/40/42 had the mask big and still missed).
+4. ROOK'S HONEST KEY - BRAVE DEADPAN LINE, THEN THE KEY GIVES HIM AWAY (CANON 12-20). Doomsday interview meme (TikTok, first seen 12-09, 651 videos / 112.4M views, 615 new
+   creators in 7 days, Virlo 12-19: a line said twice, a question, then a flat "Not really."); Huss Huss Huss 36M in 6 days (line + 3 body sounds); OUR Film 37 key-hold 9 likes,
+   Film 43 Hmph 9 likes. After the escape: "Hmph. Too slow." (flat, beak up, turned away) -> 0.3 s -> the back key spins and gives THREE FAST ticks (0.12 s apart, faster than
+   his normal tick) with three cap bobs -> he clamps the key with one wing, side-glance to the lens, whisper "...Not a word." = the joke + the honest weakness in one 2 s beat.
+5. SIGNATURE EYE (eye trend 32.8M; Films 37 / 43 / 44 / 45) - macro of Rook's red lamp-eye at the peak (1.0 -> 0.35, the Hush in the glass) + "...Don't move.".
+6. TITLE TEST (posting title + caption line 1 only): A-OR-B (Bodi #9 worldwide 627M/week, +230 %) reads: alt cut 32 IG 41 / 38.7 %, Film 45 IG 1,234 / 25.9 % (PC), alt cut 43
+   IG 125 / 37.4 % -> 1 of 3. PLACE + TIME (breakoutlens: statement titles 226 vs questions 9; Raat Ki Aakhri Bus 7.3M on 8.8K subs) reads: Film 46 IG 208 / 39.2 % (PC, confounded
+   by "looks"); reads 2-3 = alt cut 44 (12-20 10:43) and Film 47 (12-20 19:03). Decide 12-22 on IG skip + TT/YT 48 h, comparing PC with PC and cut with cut.
+7. THE HUSH ACTS WITH ITS EYES (Eye trend acting challenge 62.1M / 269 videos; OUR miss x2: Film 46, alt cut 43) - eye changes stay as BEATS inside the steps (eyes open on the
+   lamp at step 1, pupils to the lens at the last step), never the count object ("Count its looks." is dropped).
+8. THE BEAM SWEEP (Disneyland outage clips 12-15, no counts; OUR Film 46 miss x1) - only as the way Rook checks the window between steps; one more try inside a steps film, then bench.
+Bench (proven elsewhere, lower fit or our misses): THING LEFT ON THE SEAT (Polo Bear Chronicles II +2.82M YT / week to 12-14; next character-slot candidate 12-27: Rook returns what a passenger forgot, "...You forgot this."); TONAL WHIPLASH (BFF4L lip-sync 298.4M / 534 videos, archived 12-17: a screamed scary line, then a sweet cheerful one, same beat - Rook's whisper peak -> bright "Next stop!" in one cut; already near our story shape); SETBACK BEFORE THE PAYOFF / KNOWN ENDING STILL PEAKS (System1 / shots 11-25; Rook's lamp fails to relight once before the escape); SMALL YOU, GIANT ABOVE (Little Nightmares VR, TGA 2026 Best VR/AR; inside Film 46 - confounded); HOW / WHY TITLE (dropped 12-18, 3 misses); ONE-MINUTE STORY LENGTH (breakoutlens: small animated-horror breakouts at 1:06-1:09; our 22-35 s stays); PASSENGERS PICK TOMORROW'S NIGHT (Fruit Love Island; no replies); YOU ARE IN IT, NIGHT N (2nd-person hooks miss x2 - seat-POV camera only); THE ROOM IS THE MAP (Into the Dead: Crimson Heights VR); MENACE BROKEN BY A SMALL MISHAP (only Rook's key hiccup - now inside 4); SEEN ONLY BY ITS EFFECTS FIRST (Invisible Horse 29.3M; Film 45 passed with it, but only with steps); SIDE EPISODE BETWEEN THE BIG ONES (Digital Circus: SIDESHOW); FIRST TO FLINCH (archived); THE EYES IN THE SMOKE (The Littles ~100M); THE 15-SECOND CUT (miss x1); THE LIT NIGHT EVERYONE ELSE GETS (season-only); HUSH'S ONE CREEPY MOVE; YOUR OWN NOISE IS THE DANGER (Gilla VR); SMALL THING HE PROTECTS as its own beat (Film 41 miss); THE WARNING YOU MISSED; ROOK'S BRAVE HUM; LOOK EXCHANGE; COUNTDOWN parts; ROOK'S MOTIF; SCALE (inside only); ONE QUOTABLE LINE + CLIP-ABLE LAST SHOT; STORY CONTINUES ON THE PROFILE; REACTION-READY POSE; NEAR-MISS ANGLE (Leeds 114.7M); RIDE-REAL CASCADE; LORE IN FRAGMENTS; EASY TO DRAW; PROOF OF WORK (handmade 3D stays).
+Dropped 2026-12-06: FOUND-FOOTAGE REALISM. Dropped 2026-12-18: HOW/WHY TITLE. Dropped 2026-12-20: COUNT ITS LOOKS as a count object (inside 7 as beats only); COUNT LIGHTS / LAMPS; SOUND-ONLY FIRST BEAT.
 
 ## Entries (evidence first)
 ### Skibidi Toilet (DaFuq!?Boom!, 2023-) - fastest-growing animated series on YouTube
@@ -570,7 +561,52 @@ Do not copy: their titles word for word, stories, art, characters.
 - "POV: You're the Villain But..." (Virlo, updated 12-15): 174M views / 245 videos, top 20.1M (@mattfletcher14); lip-sync a menacing villain monologue, then a relatable mishap
   breaks it (chair tips back, bad Wi-Fi); archived. Live action -> bench MENACE BROKEN BY A SMALL MISHAP (only Rook's own key hiccup; the Hush is never comic).
 
+### "Doomsday movie interview meme" (TikTok lip-sync, first seen 2026-12-09) - say it twice, ask, then a flat "Not really." (② loved character / deadpan)
+Evidence: Virlo trend page (updated 2026-12-19): stage "Fresh", 651 TikTok videos / 644 creators, 112.4M views total, 615 creators in the last 7 days vs 0 the week before;
+daily creators 12-13 50, 12-14 100, 12-15 200 (peak), 12-16 145, 12-17 56, 12-18 16 (already falling fast); top examples 1.9M (@cadyebs) / 1.4M (@charlidamelio) / 1.4M
+(@veeditsszz). Format: lip-sync to an actor's interview clip about the film "Doomsday" ("Doomsday. Doomsday. You like that? Not really."); the on-screen text names a thing the
+creator is obsessed with that nobody else cares about. Analysis from the page only - we could not watch the clips.
+What it does: 0-1 s: a face saying one word twice with total conviction = instantly readable. Length: ~5-8 s, one beat. Hook to rewatch: the turn - excitement, a question,
+then a dead-flat deflation; the joke is the GAP between the energy and the honest answer. Love: the creator admits a small weakness (an odd obsession) with a straight face =
+self-mockery people relate to. Sound: a voice, no music. Shared because anyone can cast their own "thing nobody likes" into the gap; a 2-part line (hype + "Not really.").
+Second deadpan 2-part quotable in a month after Huss Huss Huss (36M) -> the deflation beat is what this month rewards in character comedy.
+Gloamrun use: USE NEXT 4 ROOK'S HONEST KEY (CANON 12-20). After the escape Rook brags flat ("Hmph. Too slow."), then his own back key deflates him: three FAST ticks (faster than
+normal = scared) + three cap bobs, he clamps the key with a wing and whispers "...Not a word." The gap between the brave line and the honest body is the joke and the weakness.
+Rook never lies (CANON), so he never says "not scared" - the key tells the truth for him. Same spot every film (last 2 s before the loop seam).
+Do not copy: the interview audio, the actor, the film name, "Doomsday" / "Not really." as our line, any creator's video.
+
+### "Put his body in an attic" (BFF4L) lip-sync (TikTok, first seen 2026-09-19, archived 2026-12-17) - scary voice, then a sweet one (older, new to library; ② scary x cute)
+Evidence: Virlo trend page (updated 2026-12-17): archived, 534 TikTok videos / 507 creators, 298.4M views total; top examples 14.4M (@shreyasel) / 12.9M (@captaintoddb) / 5.9M
+(@tiktoktartarsauce); 3 creators in the last 7 days. Format: a fast rap audio (original sound by popesoup from the song "BFF4L", released 2026-07-24): one screamed voice about
+something dark, then a cheerful voice about something tiny and everyday; creators switch mood/outfit/scene on the cut. From the page only.
+What it does: TONAL WHIPLASH - dread and sweetness in one beat, so the viewer laughs at their own fright; the cut between the two moods is the share moment. ~300M on one
+audio says the scary->cute switch is what people repeat.
+Gloamrun use: bench TONAL WHIPLASH - the peak whisper ("...Don't move.") cuts straight to Rook's bright, tiny everyday line ("...Next stop, Kesmoor!") on the very next frame,
+no fade. Already close to our escape shape; use only if a film needs a sharper turn after the peak.
+Do not copy: the song/audio, the lyrics, the dance, any clip.
+
 ## Weekly technique report (every Sunday)
+### 2026-12-20 (week 3: refs shorts 12-13..12-19; IG = Metricool reels read 12-20 ~10:00 JST (views / 3 s skip / likes), TT = TikTok views; ages 15 h-7 d)
+| Technique | Our shorts with refs | IG best (views / skip) | TT | Likes / shares / saves | Verdict |
+|---|---|---|---|---|---|
+| LAMP-BLINK STEPS + "Count its steps." in a NEW PC film | Film 44, Film 45 (+ Film 43 last week) | Film 45 1,234 @39h / 25.9 %; Film 44 355 @15h / 26.9 % | 302 / 163 | 3 + 3 / 0 / 0 | WORKED x3 of 3 - TOP 1 |
+| First beat = eye change <= 0.3 s (alt cuts) | ALT CUT 35, ALT CUT 33, ALT CUT 43 | 1,442 / 23.8 %; 151 / 26.6 %; 125 / 37.4 % | 265 / 265 / 215 | 11 + 1 save / 0 / 0 | 2 worked, 1 miss -> inside 2, not alone |
+| EYES ONLY - 3 looks, "Count its looks." | Film 46 | 208 @15h / 39.2 % | 79 | 0 | MISS x1 (+ alt cut 43 eyes-only shots) -> count object dropped |
+| BEAM SWEEP | Film 46 | 208 / 39.2 % | 79 | 0 | MISS x1 (confounded) - 8 |
+| Mask big at frame 0 | Film 46, alt cuts 32-43 | wins and misses alike | - | - | not separable - needs 1/2 |
+| Count = lamps / lights | ALT CUT 34 | 138 / 33.6 % | 297 | 1 | MISS (2nd) - dropped |
+| 2nd-person hook | ALT CUT 38, ALT CUT 39 | 144 / 42.0 %; 127 / 43.1 % | 252 / 257 | 0-1 | MISS x2 - bench |
+| Sound-only first beat (boom on a still mask) | ALT CUT 40, ALT CUT 41 | 124 / 48.5 %; 109 / 46.5 % | 295 / 185 | 0-1 | MISS x2 - dropped |
+| HOW/WHY title | ALT CUTS 40, 41, 42 | 123 / 39.0 % best | 224-295 | 0-1 | MISS x3 - dropped 12-18 |
+| A-OR-B title | ALT CUT 32, Film 45, ALT CUT 43 | 41 / 38.7 %; 1,234 / 25.9 %; 125 / 37.4 % | 262 / 302 / 215 | 0 / 3 / 0 | 1 of 3 (the pass is a PC film) - judge 12-22 |
+| PLACE + TIME title | Film 46 | 208 / 39.2 % | 79 | 0 | 1 read, confounded - reads 2-3 today |
+| ROOK'S HMPH (alone) | Film 44, Film 45, Film 46 | - | - | 3 / 3 / 0 (Film 43: 9) | fading -> sharpened into HONEST KEY (CANON 12-20) |
+| Alt cut (any recipe) vs new PC film | 12 alt cuts vs 3 PC films | alt cut median ~130 vs PC 208-1,234 | ~250 vs 79-302 | - | PC film first, always |
+Top 3 that worked: 1 LAMP-BLINK STEPS counted as "Count its steps." in a new PC film (3/3 under 28 %), 2 a visible JUMP inside 0.3 s (blink or step) under a 5-6 word "we" rule,
+3 Rook's body beat at the end (the only likes; now the HONEST KEY).
+Dropped this week: "Count its looks." as a count object, counting lamps/lights, sound-only first beats, HOW/WHY titles, 2nd-person hooks (bench).
+Gap: shares 0 and IG follows 0 for 3 weeks. Next week's experiment for the gap = USE NEXT 4 ROOK'S HONEST KEY in every PC film (judge IG likes + shares per 1,000 on 12-27).
+
 ### 2026-12-13 (week 2: refs shorts 12-06..12-12; IG = Metricool reels read 12-13 ~10:00 JST, TT = TikTok views, YT from insights.md where rows exist)
 | Technique | Our shorts with refs | 48 h best (IG views / skip) | 7 d | Likes / shares / follows | Verdict |
 |---|---|---|---|---|---|
@@ -616,6 +652,14 @@ The gate fails (fix before render) if: no sound-before-sight or scale reference 
 expression instead of a technique.
 
 ## Research log (daily research run appends here, newest first)
+- 2026-12-20 (Sunday): OWN DATA: Film 45 IG 1,234 @39h / 25.9 % / TT 302 (best since alt cut 35); Film 46 (EYES ONLY looks + BEAM SWEEP + PLACE + TIME read 1) IG 208 @15h /
+  39.2 % / TT 79 = miss; alt cut 43 IG 125 / 37.4 %. Steps carry PC films, looks do not. Angle today: the December trend tracker (Virlo month board + per-trend pages), account-seller
+  trend blog (tikaccss, upd. 12-18), breakoutlens horror (12-18, no new facts), Tubefilter top 50 week of 12-13, VR showcase / VR horror trailers, animated-short news. Added Doomsday
+  interview meme (112.4M / 651 videos since 12-09 -> deadpan deflation -> ROOK'S HONEST KEY, CANON 12-20, UN4) and BFF4L (298.4M, archived -> bench TONAL WHIPLASH). Weekly report
+  written. Checked, not added: "Teacher don't be angry because I am so cute" (Fresh, 219 creators per tikaccss 11-30 / Virlo; cute child-voice excuse; trend page refused - no views);
+  "Best IKEA plushie debate", "Reaching out to touch a stranger cat" (pages refused); Vexbolts (real TikToker, Wikipedia copy from 11-02, nothing for Dec 2026); Tubefilter 12-13
+  (43 of top 50 are Shorts channels; Bodi +230 % already in UN6; DarDar - SuperHero +66 % 707M/week, format not verified); AB Toon Tv "Six Sisters vs The Ghost Thief!" (already in the
+  breakoutlens entry); VR Games Showcase Dec / CloverPit VR (covered 12-16..18).
 - 2026-12-19: OWN DATA: PC Film 45 (face late, lamp-blink steps) IG 717 @15h / 26.3 % / 2 likes = pass; ALT CUT Film 32 (A-OR-B read 1) IG 41 / 38.7 %, TT 261. New PC films reach
   ~5x alt cuts on IG. Angle today: monthly TikTok trend boards (Trendhaus, New Engen), the breakout-horror radar rebuild, fastest-growing channels (vidIQ 12-18, AIR 12-10), holiday-ad
   character research (System1/shots), VR/ride news. Added Huss Huss Huss (36M in 6 days, #inthistown 1B -> HMPH + THREE TICKS in UN7) and Breakoutlens 12-18 (statement titles 226 vs
