@@ -143,8 +143,7 @@ pboxes("S_Rivets", brass, [((x, W - 0.02, z), (0.03, 0.02, 0.03), (0, 0)) for x 
 FR = []
 for x in WX:
     FR += [((x, W, WZ0 - 0.03), (WWD + 0.1, 0.3, 0.06), (0, 0)), ((x, W, WZ1 + 0.03), (WWD + 0.1, 0.14, 0.06), (0, 0)),
-           ((x - WWD / 2, W, WZC), (0.07, 0.14, WZ1 - WZ0), (0, 0)), ((x + WWD / 2, W, WZC), (0.07, 0.14, WZ1 - WZ0), (0, 0)),
-           ((x, W, WZC), (0.03, 0.06, WZ1 - WZ0), (0, 0))]
+           ((x - WWD / 2, W, WZC), (0.07, 0.14, WZ1 - WZ0), (0, 0)), ((x + WWD / 2, W, WZC), (0.07, 0.14, WZ1 - WZ0), (0, 0))]
 pboxes("S_Frames", brass, FR)
 FRO = []
 for x in WX:
@@ -155,7 +154,7 @@ for x in WX:
                 FRO.append(((cx + sx * (0.03 + u), W - 0.02, cz + sz * (0.03 + v)), (rr.uniform(0.04, 0.09), 0.01, rr.uniform(0.04, 0.09)), (0, rr.uniform(0, 3))))
 pboxes("S_FrostBits", frost, FRO)
 snowIn = newM("S_SnowIn", (0.65, 0.7, 0.82), rough=0.9)
-pboxes("S_SnowDrift", snowIn, [((rr.uniform(-3, 3), W - 0.12, 0.02), (rr.uniform(0.2, 0.5), 0.18, 0.04), (0, rr.uniform(0, 3))) for _ in range(14)])
+# no drift (read as paper) # pboxes("S_SnowDrift", snowIn, [((rr.uniform(-3, 3), W - 0.12, 0.02), (rr.uniform(0.2, 0.5), 0.18, 0.04), (0, rr.uniform(0, 3))) for _ in range(14)])
 signM = newM("S_Sign", (0.85, 0.8, 0.6), emit=0.6)
 pboxes("S_SignBoard", ironD, [((CL - 0.06, 0, 2.05), (0.03, 0.9, 0.28), (0, 0))])
 # three hanging lamps (warm) - they swing on each step
@@ -477,12 +476,12 @@ def win_cam(i, m, back, frac=0.5, dz=-0.3):                                     
     dist = (m - p).length; lens = 12.0 / ((3.7 / frac) / dist / 2.0)
     return tuple(p), tuple(m + Vector((0, 0, dz))), lens
 p, l, ln = win_cam(4, MS[1], 1.2, 0.5); cam("Cam_01", 0, p, l, ln)                 # frame 0: mask in window 4, eyes SHUT -> 0.27 step 1, eyes OPEN
-cam("Cam_02", 1.0, (RPE.x - 0.9, RPE.y - 0.75, 1.2), (WX[4] + 0.6, W + 3.0, 1.9), 17)   # over his shoulder: "It steps when my lamp blinks."
-cam("Cam_03", 2.45, (WX[4] - 0.2, W - 0.3, 1.9), (WX[4] + 2.0, W + 3.4, -1.4), 15)       # blink -> it bends over the lit train below
-cam("Cam_04", 3.2, (RPE.x - 0.8, RPE.y - 0.55, 1.0), (RPE.x, RPE.y, 1.05), 22)    # Rook: "It wants the train. Not tonight."
-cam("Cam_05", 4.2, (-3.0, -0.7, 1.35), (1.5, W + 0.3, 1.25), 14)                  # the walkway: he walks toward us, blinking on purpose (step 3)
+cam("Cam_02", 1.0, (RPE.x + 0.55, RPE.y - 0.95, 1.25), (WX[4] + 0.3, W + 3.0, 1.8), 18)   # over his shoulder: "It steps when my lamp blinks."
+cam("Cam_03", 2.45, (WX[4] - 0.25, W - 0.3, 2.0), (4.0, 4.8, -0.8), 13)       # blink -> it bends over the lit train below
+cam("Cam_04", 3.2, (RPE.x - 0.85, RPE.y + 0.3, 1.05), (RPE.x, RPE.y, 1.05), 22)    # Rook: "It wants the train. Not tonight."
+cam("Cam_05", 4.2, (-3.0, -0.85, 1.25), (0.3, W + 2.2, 1.7), 14)                  # the walkway: he walks toward us, blinking on purpose (step 3)
 p, l, ln = win_cam(2, MS[3], 1.0, 0.55); cam("Cam_06", 6.0, p, l, ln)              # its eyes on HIS lamp now
-cam("Cam_07", 7.0, (3.0, -0.7, 1.35), (-1.6, W + 0.3, 1.3), 14)                   # from the far end: Rook small, the mask one window along (step 4)
+cam("Cam_07", 7.0, (3.0, -0.85, 1.25), (-1.0, W + 2.0, 1.6), 14)                   # from the far end: Rook small, the mask one window along (step 4)
 cam("Cam_08", 8.1, (RPW.x + 0.85, RPW.y - 0.6, 1.05), (RPW.x, RPW.y, 1.05), 22)   # Rook: "That's it. Follow my blinks."
 p, l, ln = win_cam(0, MS[5], 0.9, 0.62); cam("Cam_09", 9.65, p, l, ln)             # step 5: pupils wide at the lens, finger up
 cam("Cam_10", 10.4, (RPW.x + 0.7, RPW.y - 0.9, 0.45), (WX[0] + 0.1, W + 1.5, 2.6), 14)   # SMALL YOU, GIANT ABOVE: the mask fills the glass over him
