@@ -487,7 +487,7 @@ p, l, ln = win_cam(0, MS[5], 0.9, 0.62); cam("Cam_09", 9.65, p, l, ln)          
 cam("Cam_10", 10.4, (RPW.x + 0.7, RPW.y - 0.9, 0.45), (WX[0] + 0.1, W + 1.5, 2.6), 14)   # SMALL YOU, GIANT ABOVE: the mask fills the glass over him
 cam("Cam_11", DARK1, (-0.3, -1.1, -0.02), (-0.11, -0.2, 0.3), 30, HP)              # SIGNATURE EYE macro (0.35) "...Don't move."
 cam("Cam_12", RUN0, (3.0, -0.75, 0.6), (-2.0, W - 0.3, 0.6), 16)                  # he runs back low in the dark, only his dim red eye
-cam("Cam_13", PLAT, (RPP.x + 0.45, RPP.y + 0.65, P0.z + 1.35), (P0.x + 0.6, WALKY, GZ + 6.5), 22, parent=None)   # back platform: his beam holds it frozen
+cam("Cam_13", PLAT, (RPP.x + 0.6, RPP.y + 0.4, P0.z + 1.5), (P0.x + 0.3, WALKY, GZ + 6.0), 20, parent=None)   # back platform: his beam holds it frozen
 cam("Cam_14", 16.4, (RPP.x + 0.08, RPP.y - 0.95, P0.z + 1.12), (RPP.x, RPP.y, P0.z + 0.95), 18, parent=None)       # Rook to us: "Six steps. Not one on the train."
 cam("Cam_15", 18.3, (RPP.x + 1.45, RPP.y - 1.3, P0.z + 1.05), (RPP.x, RPP.y + 0.05, P0.z + 0.85), 26, parent=None)   # HONEST KEY: hmph, key spins, wing, glance
 p, l, ln = win_cam(4, MS[1], 1.2, 0.5); cam("Cam_16", LOOP_T, p, l, ln)            # LOOP: back to shot 1 (eyes shut)
