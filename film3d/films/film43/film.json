@@ -1,0 +1,39 @@
+{"film_no": 48, "title": "Six Steps Away", "night": 48, "pattern": "P4 THE RULE (it steps only when the lamp blinks, CANON) + COUNT ITS STEPS (LIVE COUNT) + SMALL YOU, GIANT ABOVE + SIGNATURE EYE + ROOK'S HONEST KEY, LOOP", "loop": true,
+ "hook": "Every blink, it steps closer.",
+ "hook_corner": "top",
+ "ask": "Count its steps.",
+ "question": "Would you blink to lead it away, or hide with the train?",
+ "synopsis": "Night 48. The last train waits under a covered iron walkway high over a snowy station yard. Rook is up on the walkway. The Hush's mask is at the window - and every time his clockwork lamp-eye blinks, it takes one step closer. It bends over the train full of passengers. Rook can't stop blinking. So he makes his blinks bait: he walks to the far end and blinks on purpose. Step by step it follows HIS lamp, away from the train. Black. One more step. '...Don't move.' He runs back in the dark, the last car pulls out, and his lamp holds it frozen. 'Six steps. Not one on the train.'",
+ "poster_t": 9.9,
+ "hush_reveal": "frame 0 the mask in window 4, eyes SHUT; 0.27 s blink -> one step closer, eyes OPEN on his lamp (step 1); step 2 it bends over the lit train, eyes narrow; steps 3-5 it follows his lamp one window along each time; step 5 pupils wide at the lens, finger at its mouth; step 6 in the black, it fills the last window",
+ "steps": [0.27, 2.6, 5.0, 7.4, 9.8, 11.5],
+ "ticks": [19.8, 19.92, 20.04],
+ "lines": [
+  [1.0, 2.3, "It steps when my lamp blinks."],
+  [3.2, 4.4, "It wants the train. Not tonight."],
+  [5.4, 6.6, "Hey, big face! Over here!"],
+  [8.2, 9.4, "That's it. Follow my blinks."],
+  [12.4, 13.5, "...Don't move."],
+  [16.6, 18.2, "Six steps. Not one on the train."],
+  [18.6, 19.5, "Hmph. Too slow."],
+  [20.7, 21.6, "...Not a word."]
+ ],
+ "hums": [[13.0, 0, 0.35], [13.4, 3, 0.45]],
+ "moment": {"t0": 4.8, "t1": 9.9, "word": "FOLLOW MY BLINKS"},
+ "refs": [
+  {"ref": "Elf on the Shelf proof + own Films 43-45", "technique": "COUNT ITS STEPS",
+   "how_here": "It never moves while lit and watched; each blink of Rook's lamp-eye = black + boom + glass rattle + lamps swing, lit again = one step closer. Step 1 is a visible jump at 0.27 s (eyes open with it). Six steps, burned ask 'Count its steps.', paid off: 'Six steps. Not one on the train.'"},
+  {"ref": "Doomsday interview meme (TikTok, 2026-12-09)", "technique": "ROOK'S HONEST KEY (deadpan line, then the body tells the truth)",
+   "how_here": "Last 2 s before the loop: Rook turned away from the Hush, beak up, flat 'Hmph. Too slow.'; 0.3 s silence; his back key SPINS two turns with three FAST ticks 0.12 s apart (+2 semitones, louder) and three cap bobs; one wing clamps the key; side-glance into the lens, whisper '...Not a word.' Readable on mute."},
+  {"ref": "Little Nightmares VR: Altered Echoes (TGA 2026) + eye trend", "technique": "SMALL YOU, GIANT ABOVE + SIGNATURE EYE",
+   "how_here": "Step 5: low camera behind small Rook, the mask fills the last window above him; then the lamp-eye macro at 0.35 with the window behind and '...Don't move.'"}
+ ],
+ "clever_move": "Rook can't stop blinking, so he turns his blinks into bait: he walks to the far end of the walkway and blinks on purpose, and the Hush steps after HIS lamp, window by window, away from the passenger train; then he runs back in the dark and the train leaves.",
+ "love_beat": "Rook draws it to himself to keep the passengers safe ('Hey, big face! Over here!'), then the honest key: 'Hmph. Too slow.' - the key spins and ticks fast - wing on the key - '...Not a word.'",
+ "egg": "LANTERNFOLD lantern on the last car's back window sill, behind Rook (platform shots 16.4-22.0 s)",
+ "gate": {
+  "premise": "The Hush steps only when Rook's clockwork eye blinks - he can't stop - so he blinks on purpose to lead it away from the train - count its steps.",
+  "pattern": "P4 rule + live step count (first step 0.27 s, visible jump + eyes open) + new clever move (his own blinks as bait) + small-you peak + signature eye + honest key, seamless loop",
+  "frame0": "The Hush's lit bone mask fills a frosty walkway window, eyes SHUT; at 0.27 s black -> it is one step closer, eyes OPEN, boom + rattle; hook 'Every blink, it steps closer.' then 'Count its steps.'",
+  "comment_moment": "Counting the six steps, and Rook shouting 'Hey, big face! Over here!' to save the passengers; the key spinning after 'Hmph. Too slow.' (ritual reply: STILL)."
+ }}

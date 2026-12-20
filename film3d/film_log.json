@@ -1240,5 +1240,23 @@
   "moment_video": "gloamrun/films/gloamrun_film47_moment.mp4",
   "duration": 25.5,
   "finished": "2026-12-19 15:45 JST (render done 11:53, 720x1280 OK; encode patched to 720x1280; folder staging refused -> raw.mp4 via Blender base64, md5 ok; voiced)"
+ },
+ {
+  "film_no": 48,
+  "folder": "films/film43",
+  "title": "Six Steps Away",
+  "date_made": "2026-12-20",
+  "frames": 540,
+  "status": "rendering",
+  "clever_move": "Rook can't stop blinking, so he turns his blinks into bait: he walks to the far end of the walkway and blinks on purpose, and the Hush steps after HIS lamp, window by window, away from the passenger train; then he runs back in the dark and the train leaves.",
+  "places": [
+   "a covered iron walkway high over a snowy station yard at night (five windows, hanging lamps), the last train waiting below; the last car's back platform"
+  ],
+  "render_started": "2026-12-20 ~10:51 PC clock, 720x1280 vertical (~5.9 s/frame + 1 s rest, done ~11:55-12:05)",
+  "pattern": "P4 THE RULE (it steps only when the lamp blinks, CANON) + COUNT ITS STEPS (LIVE COUNT) + SMALL YOU, GIANT ABOVE + SIGNATURE EYE + ROOK'S HONEST KEY, LOOP",
+  "hook": "Every blink, it steps closer.",
+  "ask": "Count its steps.",
+  "egg": "LANTERNFOLD lantern on the last car's back window sill, behind Rook (platform shots 16.4-22.0 s)",
+  "vertical": true
  }
 ]
