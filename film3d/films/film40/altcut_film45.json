@@ -1,0 +1,134 @@
+{
+ "source": "gloamrun/films/gloamrun_film45_9x16.mp4",
+ "kind": "altcut",
+ "segs": [
+  [
+   0.45,
+   0.95,
+   {
+    "crop": [
+     540,
+     960,
+     540,
+     260
+    ]
+   }
+  ],
+  [
+   2.3,
+   6.3
+  ],
+  [
+   6.3,
+   10.4
+  ],
+  [
+   10.4,
+   16.3
+  ],
+  [
+   16.4,
+   20.3
+  ],
+  [
+   20.4,
+   24.45
+  ]
+ ],
+ "hook": [
+  "It steps when we blink.",
+  "So we never look away."
+ ],
+ "hook_b": [
+  "Five steps to the glass.",
+  "We counted every one."
+ ],
+ "ask": "Count its steps.",
+ "steps_at_s": [
+  0.15,
+  0.7,
+  1.7,
+  2.6,
+  9.4
+ ],
+ "answer": 5,
+ "title_place_time": "The Guard's Van After Midnight 🚂",
+ "question": "Could you keep watching it, or would you look away?",
+ "band_px": 440,
+ "hook_until_s": 3.2,
+ "brand": "lanternfold.safe_brand",
+ "ticks_at_out_s": [
+  16.4,
+  16.52,
+  16.64
+ ],
+ "voice_lines": [
+  [
+   0.6,
+   1.9,
+   "Hold still. It's on the tracks."
+  ],
+  [
+   2.6,
+   3.9,
+   "It only steps when I blink."
+  ],
+  [
+   4.5,
+   5.8,
+   "You watch it. Don't look away."
+  ],
+  [
+   7.2,
+   8.4,
+   "See? You're holding it still."
+  ],
+  [
+   10.4,
+   11.7,
+   "...Don't move."
+  ],
+  [
+   12.6,
+   14.0,
+   "Keep watching. We're going!"
+  ],
+  [
+   15.0,
+   16.0,
+   "Hmph. Too slow."
+  ],
+  [
+   16.95,
+   18.1,
+   "...Not a word. (added, whisper)"
+  ],
+  [
+   19.0,
+   21.4,
+   "Five steps. Did you get five?"
+  ]
+ ],
+ "refs": [
+  {
+   "ref": "Elf on the Shelf 'proof' + CANON 12-13 (USE NEXT 1)",
+   "technique": "IT MOVES WHEN THE LAMP BLINKS - COUNT ITS STEPS",
+   "how_here": "Film 45 already counts five lamp-blink steps; the cut drops the 2 s tracks-only opening so all five land at 0.15 / 0.7 / 1.7 / 2.6 / 9.4 s and the 'Five steps' payoff stays true"
+  },
+  {
+   "ref": "Remain Calm / Ignore It + own data (USE NEXT 2)",
+   "technique": "ONE RULE IN ROOK'S 'WE' VOICE + FIRST BEAT <= 0.3 s",
+   "how_here": "first beat = the giant footprint sinking into the snow with its boom at 0.15 s (2x zoom on the snow beside the rails so it reads on a phone) (visible jump, not sound alone), the lit mask jumps in at 0.7 s; hook 'It steps when we blink. So we never look away.'"
+  },
+  {
+   "ref": "Doomsday interview meme + Huss Huss Huss (USE NEXT 4, CANON 12-20)",
+   "technique": "ROOK'S HONEST KEY",
+   "how_here": "after 'Hmph. Too slow.' 0.4 s, three fast clockwork ticks (0.12 s apart) give him away, then a whispered '...Not a word.' over his back as he watches it go (sound + subtitle only)"
+  },
+  {
+   "ref": "breakoutlens 12-18 title signals (USE NEXT 6)",
+   "technique": "PLACE + TIME STATEMENT POSTING TITLE (read 4, cut)",
+   "how_here": "'The Guard's Van After Midnight 🚂'"
+  }
+ ]
+}

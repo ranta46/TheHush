@@ -1185,7 +1185,8 @@
   "duration": 25.5,
   "finished": "2026-12-18 10:50 JST (render was done 12-13 17:00, but frames came out 1280x720: blender_render_timer start() forces 1280x720 and the vertical resolution was not set after it; fixed by a centre 406x720 crop (= the vertical camera framing) upscaled to 720x1280, so it is a little soft; voiced)",
   "media_sha": "b54ccf97bed7524ba6605f711200b0f9da1b06a1",
-  "posted": "2026-12-18 19:03 JST (Metricool 474172057 YT / 474172161 TT / 474172184 IG / 474172276 FB / 474172312 Threads / 474172405 Bluesky / 474172466 Pinterest)"
+  "posted": "2026-12-18 19:03 JST (Metricool 474172057 YT / 474172161 TT / 474172184 IG / 474172276 FB / 474172312 Threads / 474172405 Bluesky / 474172466 Pinterest)",
+  "altcut": "2026-12-21 10:43 JST gloamrun/shorts/gloamrun_altcut_film45.mp4"
  },
  {
   "film_no": 46,
@@ -1247,7 +1248,7 @@
   "title": "Six Steps Away",
   "date_made": "2026-12-20",
   "frames": 540,
-  "status": "stock",
+  "status": "posted",
   "clever_move": "Rook can't stop blinking, so he turns his blinks into bait: he walks to the far end of the walkway and blinks on purpose, and the Hush steps after HIS lamp, window by window, away from the passenger train; then he runs back in the dark and the train leaves.",
   "places": [
    "a covered iron walkway high over a snowy station yard at night (five windows, hanging lamps), the last train waiting below; the last car's back platform"
@@ -1262,6 +1263,7 @@
   "poster": "gloamrun/films/gloamrun_film48_poster.jpg",
   "moment_video": "gloamrun/films/gloamrun_film48_moment.mp4",
   "duration": 23.5,
-  "finished": "2026-12-20 15:50 JST (render done 11:53, 720x1280 OK; encode patched to 720x1280; folder staging refused -> raw.mp4 via Blender base64, md5 ok; voiced)"
+  "finished": "2026-12-20 15:50 JST (render done 11:53, 720x1280 OK; encode patched to 720x1280; folder staging refused -> raw.mp4 via Blender base64, md5 ok; voiced)",
+  "posted": "2026-12-20 19:03 JST (Metricool 476798835 YT / 476798851 TT / 476798858 IG / 476798871 FB / 476798885 Threads / 476798899 Bluesky / 476798909 Pinterest)"
  }
 ]

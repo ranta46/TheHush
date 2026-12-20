@@ -120,6 +120,7 @@
 - 2026-12-07: Gloamrun is a LANTERNFOLD STUDIO original (shared studio of all our IPs). Every film hides one tiny folded-paper
   lantern somewhere (the studio's easter egg). In-world it is just a lantern someone left behind - Rook never points at it.
 - 2026-12-08 効果測定（Rook の声 2026-12-04〜）: 声を入れてから YouTube 登録者 55→63〜65（4日で+8〜10、その前の4日は+2）。IG 平均視聴は声入りPC作品 10.9〜16.3秒 vs 古い映像の切り出し 7.6〜9.1秒（声だけでなく新しい映像の差もある）。いいねは Film 37（鍵を押さえるしぐさ＋声）だけ伸びた（TT 13 / IG 9）。→ 声は続ける。好かれ度はまだ18で横ばいなので、次の改良は『声で何を言うか』（視聴者に話しかける一言）を磨く方向。
+- 2026-12-20 効果測定（声 12-04〜 / 時刻変更 12-06〜、投稿の回）：声の前（11-30〜12-03）フォロー計 約100・好かれ度 14〜19、声の後の週 112→121（週+9、12-07週も+9）。共有+保存はほぼ0のまま、いいねは体のしぐさ付きの回だけ（鍵押さえ・HMPH 9）。19:03/10:43 へ移した後の7日再生 ~11,500→~13,450。→ 声と時刻は維持。好かれ度は ~17 で横ばいなので、12-20 の HONEST KEY（3回のカチ＋"...Not a word."）の効果を 12-27 に測る。
 - 2026-12-10: SIGNATURE fixed (spread engine): every short has Rook's whispered "...Don't move." (data: the whisper peaks are
   the most quoted/remembered beat; a fixed line is what people repeat) + the Hush's finger at its mouth + the same 2-note hum.
   Viewers' ritual reply = "STILL". Never drop it, never change the words.

@@ -1,0 +1,547 @@
+{
+ "date": "2026-12-20 18:50 JST",
+ "evolution": {
+  "YTEV01_subs": {
+   "12-18": 72,
+   "12-19": 73
+  },
+  "TKEV07_followers": {
+   "12-19": 46
+  },
+  "IG_followers": {
+   "12-18": 2
+  },
+  "YTEV02_views": {
+   "12-13": 2201,
+   "12-14": 1138,
+   "12-15": 1252,
+   "12-16": 1844
+  },
+  "YTEV03_revenue": 0,
+  "IGEV23_reels_views": {
+   "12-13": 605,
+   "12-14": 1605,
+   "12-15": 265,
+   "12-16": 275,
+   "12-17": 232,
+   "12-18": 1275,
+   "12-19": 333
+  }
+ },
+ "note": "IG/TT rows not refreshed since 12-19 evening (Film 46 / alt cut 43 last; alt cut 44 12-20 10:43 not in rows). YT shorts rows end 12-18 (alt cut 32 = 0 so far, lag). Weekly 1h1aXfM7Udc published 12-20 15:33 (YT); FB ERROR.",
+ "tk_posts": {
+  "headers": [
+   {
+    "columns": [
+     "TKPO02",
+     "TKPO05",
+     "TKPO07",
+     "TKPO08",
+     "TKPO09",
+     "TKPO10",
+     "TKPO15"
+    ],
+    "rowCount": 19
+   }
+  ],
+  "rows": [
+   [
+    "20261219100535",
+    "Six Windows After Midnight 🌑 It checks every window. We hide. Count its looks. Would you pull the lever, or stay down and hide? Type the number you counted. Full ride link in bio. #Gloamrun #animation #spooky #horror #creepy",
+    "79",
+    "2",
+    "0",
+    "0",
+    null
+   ],
+   [
+    "20261219014317",
+    "Blink or stare? It gets seven steps 😨 It steps when we blink. So we try not to. Count its steps. Could you keep your eyes open, or would you blink? Type the number you counted. Full ride link in bio. #Gloamrun #animation #spooky #horror #creepy",
+    "215",
+    "5",
+    "0",
+    "0",
+    null
+   ],
+   [
+    "20261218100606",
+    "Watch or look away? Rook needs your eyes 👀 The train stopped. It didn't. Count its steps. Could you watch it without blinking, or would you look away? Type the number you counted. Full ride link in bio. #Gloamrun #animation #spooky #horror #creepy",
+    "302",
+    "8",
+    "0",
+    "0",
+    null
+   ],
+   [
+    "20261218014317",
+    "Stone or face? Rook gets one look 👀 One stone has eyes. We don't stop. Count its moves. Would you look for the face, or keep your eyes on Rook? Type the number you counted. Full ride link in bio. #Gloamrun #animation #spooky #horror #creepy",
+    "262",
+    "6",
+    "0",
+    "0",
+    null
+   ],
+   [
+    "20261217100635",
+    "Why Rook Hides the Last Lamp in a Box 🪔 It moves in the dark. We don't. Count its moves. Would you keep the lamp lit, or shut the lid? Type the number you counted. Full ride link in bio. #Gloamrun #animation #spooky #horror #creepy",
+    "224",
+    "9",
+    "0",
+    "0",
+    null
+   ],
+   [
+    "20261217014317",
+    "Why Rook Hides a Candle in His Wings 🕯️ One flame and it finds us. Count its steps. Would you keep the candle, or blow it out? Type the number you counted. Full ride link in bio. #Gloamrun #animation #spooky #horror #creepy",
+    "185",
+    "6",
+    "0",
+    "0",
+    null
+   ],
+   [
+    "20261216100640",
+    "How Rook Hides a Whole Train in Sunflowers 😨 One note and it finds us. Count its steps. Would you hum to stay brave, or stay silent? Type the number you counted. Full ride link in bio. #Gloamrun #animation #spooky #horror #creepy",
+    "295",
+    "9",
+    "0",
+    "0",
+    null
+   ],
+   [
+    "20261216014316",
+    "Signals don't blink. This one did. Count the green lights. Would you trust the green light, or wait in the dark? Type the number you counted. Full ride link in bio. #Gloamrun #animation #spooky #horror #creepy #dontmove",
+    "265",
+    "3",
+    "0",
+    "0",
+    null
+   ],
+   [
+    "20261215100615",
+    "Lamps go out. We don't stop. Count the lamps. Would you stop on the bridge, or keep running in the dark? Type the number you counted. Full ride link in bio. #Gloamrun #animation #spooky #horror #creepy #dontmove",
+    "297",
+    "9",
+    "0",
+    "0",
+    null
+   ],
+   [
+    "20261215014317",
+    "It's looking right at you. The bell hasn't rung. Count your heartbeats. Bridge or tunnel tonight? Most replies wins. Type the number you counted. Full ride link in bio. #Gloamrun #animation #spooky #horror #creepy #dontmove",
+    "257",
+    "7",
+    "1",
+    "0",
+    null
+   ],
+   [
+    "20261214100527",
+    "It's right beside you. It hears every leaf. Count its steps. Bridge or tunnel tomorrow night? Most replies wins. Type the number you counted. Full ride link in bio. #Gloamrun #animation #spooky #horror #creepy #dontmove",
+    "252",
+    "7",
+    "1",
+    "0",
+    null
+   ],
+   [
+    "20261214014317",
+    "It blinks. That's when we run. Count its blinks. Would you hide in the dark cave, or stay out on the line? Type the number you counted. Full ride link in bio. #Gloamrun #animation #spooky #horror #creepy #dontmove",
+    "265",
+    "7",
+    "0",
+    "0",
+    null
+   ],
+   [
+    "20261213100500",
+    "Something stepped. It's not a man. Count its steps. Would you keep the lanterns on it, or run for the door? Type the number you counted. Full ride link in bio. #Gloamrun #animation #spooky #horror #creepy #dontmove",
+    "163",
+    "1",
+    "0",
+    "0",
+    null
+   ],
+   [
+    "20261213014316",
+    "The stones end here. It doesn't. Count down with Rook. Would you stay under the stones, or run for the tunnel? Type ONE if you made it. Full ride link in bio. #Gloamrun #animation #spooky #horror #creepy #dontmove",
+    "234",
+    "5",
+    "0",
+    "0",
+    null
+   ],
+   [
+    "20261212100450",
+    "The window shakes. It's not the wind. Count its steps. Would you hide under the seats, or watch the window? Type the number you counted. Full ride link in bio. #Gloamrun #animation #spooky #horror #creepy #dontmove",
+    "251",
+    "11",
+    "0",
+    "0",
+    null
+   ],
+   [
+    "20261212014317",
+    "One tick and it finds us. Count the ticks. Would you hold your breath, or hold the key? Type the number you counted. Full ride link in bio. #Gloamrun #animation #spooky #horror #creepy #dontmove",
+    "220",
+    "2",
+    "0",
+    "0",
+    null
+   ],
+   [
+    "20261211205717",
+    "No brakes. Then the bucket catches. Follow for Episode 41! Gloamrun Ep.40: The Bucket Bite Rook drives the last train. A gravel bucket slows it. Watch Gloamrun Ep.39: The Coin Turn in our profile. AI-assisted animation. #animation #spooky #monster #train #Gloamrun",
+    "175",
+    "3",
+    "1",
+    "0",
+    null
+   ],
+   [
+    "20261211100558",
+    "Every town is lit tonight. But not ours. Count the lights it leaves. Would you hide the lamp in the box, or blow it out? Type the number you counted. Full ride link in bio. #Gloamrun #animation #spooky #horror #creepy #dontmove",
+    "232",
+    "9",
+    "0",
+    "0",
+    null
+   ],
+   [
+    "20261211014317",
+    "The signal turned green. Then it blinked. How many green lights do you see? Would you wait at the red signal, or run past it? Type the number you counted. Full ride link in bio. #Gloamrun #animation #spooky #horror #creepy #dontmove",
+    "259",
+    "9",
+    "1",
+    "0",
+    null
+   ]
+  ]
+ },
+ "yt_posts": {
+  "headers": [
+   {
+    "columns": [
+     "YTVP02",
+     "YTVP17",
+     "YTVP06",
+     "YTVP08",
+     "YTVP09",
+     "YTVP11",
+     "YTVP12"
+    ],
+    "rowCount": 17
+   }
+  ],
+  "rows": [
+   [
+    "20261218014337",
+    "Stone or face? Rook gets one look 👀 One stone has eyes... count its moves | Gloamrun #shorts",
+    "0.0",
+    null,
+    "0.0",
+    "1.0",
+    "0.0"
+   ],
+   [
+    "20261217100655",
+    "Why Rook Hides the Last Lamp in a Box 🪔 It moves in the dark... count its moves | Gloamrun #shorts",
+    "924.0",
+    "8",
+    "6.0",
+    "1.0",
+    "0.0"
+   ],
+   [
+    "20261217014347",
+    "Why Rook Hides a Candle in His Wings 🕯️ One flame... count its steps | Gloamrun #shorts",
+    "874.0",
+    "2",
+    "3.0",
+    "2.0",
+    "0.0"
+   ],
+   [
+    "20261216100657",
+    "How Rook Hides a Whole Train in Sunflowers 😨 One note... count its steps | Gloamrun #shorts",
+    "981.0",
+    "4",
+    "3.0",
+    "1.0",
+    "0.0"
+   ],
+   [
+    "20261216014354",
+    "Signals don't blink. This one did... count the green lights | Gloamrun #shorts",
+    "356.0",
+    "4",
+    "2.0",
+    "1.0",
+    "0.0"
+   ],
+   [
+    "20261215100630",
+    "Lamps go out. We don't stop... count the lamps | Gloamrun #shorts",
+    "1021.0",
+    "4",
+    "5.0",
+    "1.0",
+    "0.0"
+   ],
+   [
+    "20261215014400",
+    "It's looking right at you. The bell hasn't rung... count your heartbeats | Gloamrun #shorts",
+    "450.0",
+    "4",
+    "1.0",
+    "1.0",
+    "0.0"
+   ],
+   [
+    "20261214100600",
+    "It's right beside you. It hears every leaf... count its steps | Gloamrun #shorts",
+    "841.0",
+    "4",
+    "4.0",
+    "1.0",
+    "0.0"
+   ],
+   [
+    "20261214014340",
+    "It blinks. That's when we run... count its blinks | Gloamrun #shorts",
+    "1127.0",
+    "9",
+    "10.0",
+    "1.0",
+    "0.0"
+   ],
+   [
+    "20261213100507",
+    "Something stepped. It's not a man... count its steps | Gloamrun #shorts",
+    "1002.0",
+    "5",
+    "6.0",
+    "1.0",
+    "0.0"
+   ],
+   [
+    "20261213063401",
+    "Gloamrun: This Week on the Last Train (Nights 1-14) | Rook and the Hush",
+    "17.0",
+    "9",
+    "0.0",
+    "1.0",
+    "0.0"
+   ],
+   [
+    "20261213014346",
+    "The stones end here. It doesn't... count down with Rook | Gloamrun #shorts",
+    "1.0",
+    "1",
+    "0.0",
+    "1.0",
+    "0.0"
+   ],
+   [
+    "20261212100513",
+    "The window shakes. It's not the wind... count its steps | Gloamrun #shorts",
+    "1059.0",
+    "7",
+    "11.0",
+    "1.0",
+    "0.0"
+   ],
+   [
+    "20261212014341",
+    "One tick and it finds us... count the ticks | Gloamrun #shorts",
+    "1017.0",
+    "4",
+    "11.0",
+    "1.0",
+    "0.0"
+   ],
+   [
+    "20261211205743",
+    "Gloamrun Ep.40: The Bucket Bite",
+    "1049.0",
+    "5",
+    "2.0",
+    "0.0",
+    "0.0"
+   ],
+   [
+    "20261211100627",
+    "Every town is lit tonight. But not ours... count the lights | Gloamrun #shorts",
+    "1014.0",
+    "5",
+    "10.0",
+    "1.0",
+    "0.0"
+   ],
+   [
+    "20261211014343",
+    "The signal turned green. Then it blinked... count the lights | Gloamrun #shorts",
+    "644.0",
+    "3",
+    "4.0",
+    "0.0",
+    "0.0"
+   ]
+  ]
+ },
+ "ig_reels": {
+  "headers": [
+   {
+    "columns": [
+     "IGRE02",
+     "IGRE03",
+     "IGRE07",
+     "IGRE23",
+     "IGRE24",
+     "IGRE30"
+    ],
+    "rowCount": 16
+   }
+  ],
+  "rows": [
+   [
+    "20261219100612",
+    "Six Windows After Midnight 🌑\nIt checks every window. We hide. Count its looks.\nRook hides in an old signal box, and the Hush's mask checks every window - it only moves when his lamp-eye blinks.\nType the number you counted.\nFollow for the next one.\nRide link in bio.\nA Lanternfold Studio original.\n#Gloamrun #animation #horror #creepy #scary #spooky",
+    "1",
+    "208",
+    "11.763",
+    "39.2"
+   ],
+   [
+    "20261219014456",
+    "Blink or stare? It gets seven steps 😨\nIt steps when we blink. So we try not to. Count its steps.\nThe Hush waits at the train window and only moves when Rook's lamp-eye blinks - and his eye won't stop blinking.\nType the number you counted.\nFollow for the next one.\nRide link in bio.\nA Lanternfold Studio original.\n#Gloamrun #animation #horror #creepy #scary #spooky",
+    "1",
+    "125",
+    "8.951",
+    "37.4"
+   ],
+   [
+    "20261218100743",
+    "Watch or look away? Rook needs your eyes 👀\nThe train stopped. It didn't. Count its steps.\nThe last train stops in the snow, and the Hush only moves when Rook's eye blinks - so he asks you to watch it.\nType the number you counted.\nFollow for the next one.\nRide link in bio.\nA Lanternfold Studio original.\n#Gloamrun #animation #horror #creepy #scary #spooky",
+    "1",
+    "1234",
+    "15.841",
+    "25.9"
+   ],
+   [
+    "20261218014350",
+    "Stone or face? Rook gets one look 👀\nOne stone has eyes. We don't stop. Count its moves.\nThe last train crosses a field of pale stones, and one of them is the Hush.\nType the number you counted.\nFollow for the next one.\nRide link in bio.\nA Lanternfold Studio original.\n#Gloamrun #animation #horror #creepy #scary #spooky",
+    "1",
+    "41",
+    "7.566",
+    "38.7"
+   ],
+   [
+    "20261217100736",
+    "Why Rook Hides the Last Lamp in a Box 🪔\nIt moves in the dark. We don't. Count its moves.\nThe Hush takes the town's lights one by one, so Rook shuts the last little lamp in a box.\nType the number you counted.\nFollow for the next one.\nRide link in bio.\nA Lanternfold Studio original.\n#Gloamrun #animation #horror #creepy #scary #spooky",
+    "1",
+    "123",
+    "8.431",
+    "39.0"
+   ],
+   [
+    "20261217014349",
+    "Why Rook Hides a Candle in His Wings 🕯️\nOne flame and it finds us. Count its steps.\nThe Hush eats every light, so Rook hides the last tiny candle inside his closed wings.\nType the number you counted.\nFollow for the next one.\nRide link in bio.\nA Lanternfold Studio original.\n#Gloamrun #animation #horror #creepy #scary #spooky",
+    "1",
+    "109",
+    "5.317",
+    "46.5"
+   ],
+   [
+    "20261216100712",
+    "How Rook Hides a Whole Train in Sunflowers 😨\nOne note and it finds us. Count its steps.\nThe Hush eats every sound, so Rook bows his head and becomes one more sleeping sunflower.\nType the number you counted.\nFollow for the next one.\nRide link in bio.\nA Lanternfold Studio original.\n#Gloamrun #animation #horror #creepy #scary #spooky",
+    "1",
+    "124",
+    "9.797",
+    "48.5"
+   ],
+   [
+    "20261216014349",
+    "Signals don't blink. This one did. Count the green lights.\nRook waits for green on the marsh line, but two more green lights open high above the signal.\nType the number you counted.\nFollow for the next one.\nRide link in bio.\nA Lanternfold Studio original.\n#Gloamrun #animation #horror #creepy #scary #spooky #dontmove #lanternfold",
+    "1",
+    "151",
+    "9.304",
+    "26.6"
+   ],
+   [
+    "20261215100804",
+    "Lamps go out. We don't stop. Count the lamps.\nSeven lamps on the high bridge go dark one by one, and Rook won't let the last train stop.\nType the number you counted.\nFollow for the next one.\nRide link in bio.\nA Lanternfold Studio original.\n#Gloamrun #animation #horror #creepy #scary #spooky #dontmove #lanternfold",
+    "1",
+    "138",
+    "9.003",
+    "33.6"
+   ],
+   [
+    "20261215014348",
+    "It's looking right at you. The bell hasn't rung. Count your heartbeats.\nThe Hush eats sound, so Rook waits under its face for the loudest sound in town: the midnight bell.\nType the number you counted.\nFollow for the next one.\nRide link in bio.\nA Lanternfold Studio original.\n#Gloamrun #animation #horror #creepy #scary #spooky #dontmove #lanternfold",
+    "1",
+    "127",
+    "8.044",
+    "43.1"
+   ],
+   [
+    "20261214100741",
+    "It's right beside you. It hears every leaf. Count its steps.\nEvery wheel crackles in the dry leaves, so Rook moves the train only when the Hush steps.\nType the number you counted.\nFollow for the next one.\nRide link in bio.\nA Lanternfold Studio original.\n#Gloamrun #animation #horror #creepy #scary #spooky #dontmove #lanternfold",
+    "1",
+    "157",
+    "10.007",
+    "44.1"
+   ],
+   [
+    "20261214014348",
+    "It blinks. That's when we run. Count its blinks.\nThe back of the dark cave is the Hush, so Rook backs the train out only while its eyes are shut.\nType the number you counted.\nFollow for the next one.\nRide link in bio.\nA Lanternfold Studio original.\n#Gloamrun #animation #horror #creepy #scary #spooky #dontmove #lanternfold",
+    "1",
+    "1448",
+    "15.044",
+    "23.9"
+   ],
+   [
+    "20261213100528",
+    "Something stepped. It's not a man. Count its steps.\nThe Hush only steps when Rook's eye blinks, so he turns every lantern in the lamp room on its face.\nType the number you counted.\nFollow for the next one.\nRide link in bio.\nA Lanternfold Studio original.\n#Gloamrun #animation #horror #creepy #scary #spooky #dontmove #lanternfold",
+    "1",
+    "424",
+    "12.362",
+    "27.6"
+   ],
+   [
+    "20261213014455",
+    "The stones end here. It doesn't. Count down with Rook.\nThe Hush can't reach under stone, but the stones end in one long gap, and Rook counts down to the tunnel.\nType ONE if you made it.\nFollow for the next one.\nRide link in bio.\nA Lanternfold Studio original.\n#Gloamrun #animation #horror #creepy #scary #spooky #dontmove #lanternfold",
+    "1",
+    "181",
+    "10.197",
+    "34.8"
+   ],
+   [
+    "20261212100525",
+    "The window shakes. It's not the wind. Count its steps.\nIt only moves when Rook's signal lamp blinks, so he puts the lamps out and holds his own eye dark.\nType the number you counted.\nFollow for the next one.\nRide link in bio.\nA Lanternfold Studio original.\n#Gloamrun #animation #horror #creepy #scary #spooky #dontmove #lanternfold",
+    "1",
+    "919",
+    "13.725",
+    "27.8"
+   ],
+   [
+    "20261212014349",
+    "One tick and it finds us. Count the ticks.\nRook's own back key keeps ticking, so he holds it still with both wings while the Hush hangs right over him.\nType the number you counted.\nFollow for the next one.\nRide link in bio.\nA Lanternfold Studio original.\n#Gloamrun #animation #horror #creepy #scary #spooky #dontmove #lanternfold",
+    "1",
+    "141",
+    "7.268",
+    "36.0"
+   ]
+  ]
+ },
+ "ride": {
+  "file": "vr_2026-12-19.json",
+  "page/open": 29,
+  "ride/again": 5
+ },
+ "week_12-14_20": {
+  "followers": "121 (73/46/2) +9",
+  "views_posts": "YT ~6,570 (rows to 12-17) / TT 2,898 / IG 3,985 = ~13,450",
+  "love": "~17"
+ }
+}

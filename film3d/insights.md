@@ -9,6 +9,16 @@
 
 # Gloamrun 3D films: insights (newest first)
 
+## 2026-12-20 18:50 JST (posting run, Sunday)
+| | YT subs | TT | IG | total | 7-d views (posts 12-14..19) | Love |
+|---|---|---|---|---|---|---|
+| 12-20 | 73 | 46 | 2 | 121 (+3) | YT ~6,570 (rows to 12-17) / TT 2,898 / IG 3,985 = ~13,450 (prev week ~11,500) | ~17 (=) |
+- No hit (best of the week: alt cut 38 IG 1,448, Film 45 IG 1,234). IG/TT rows not refreshed since 12-19 evening, so alt cut 44 (12-20 10:43) and the PLACE + TIME read 2 are not readable yet; title test still decided 12-22.
+- Tonight 19:03: PC Film 48 Six Steps Away (frame 0 = lit mask, COUNT ITS STEPS, HONEST KEY baked in; PLACE + TIME read 3 'The Iron Walkway After Midnight 🌉'). Posted BEFORE the older stock Film 47 because Film 47 counts LOOKS (USE NEXT 7, dropped as count object 12-20). Tomorrow 10:43: ALT CUT Film 45 (2x footprint zoom + boom at 0.15 s, mask 0.7 s, five steps kept; first cloud-added HONEST KEY: 3 fast ticks + whispered '...Not a word.'; PLACE + TIME read 4).
+- Weekly 12-13..12-19 published 12-20 15:33 = https://www.youtube.com/watch?v=1h1aXfM7Udc (now in shorts descriptions). Previous weekly SXeUzJaFacs 17 views -> long-form watch hours still ~0.
+- Change (one lever): stock ORDER by count object - a stock film whose ask is not 'Count its steps.' waits behind a steps film (Current rules 12-20).
+- Ops: Facebook ERROR on every post since 12-12 (Page Access Token + weekly 'Object does not exist') - owner must reconnect the FB page in Metricool. IG trial reels skipped (follower requirement). Ride page/open 29 (no new opens this week). Both PC tasks enabled. Stock after tonight: 1 vertical (Film 47, looks).
+
 ## 2026-12-19 18:50 JST (posting run, Saturday)
 | | YT subs | TT | IG | total | 7-d views (posts 12-12..18) | Love |
 |---|---|---|---|---|---|---|
