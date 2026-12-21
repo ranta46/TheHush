@@ -1265,5 +1265,23 @@
   "duration": 23.5,
   "finished": "2026-12-20 15:50 JST (render done 11:53, 720x1280 OK; encode patched to 720x1280; folder staging refused -> raw.mp4 via Blender base64, md5 ok; voiced)",
   "posted": "2026-12-20 19:03 JST (Metricool 476798835 YT / 476798851 TT / 476798858 IG / 476798871 FB / 476798885 Threads / 476798899 Bluesky / 476798909 Pinterest)"
+ },
+ {
+  "film_no": 49,
+  "folder": "films/film44",
+  "title": "The Crossing",
+  "date_made": "2026-12-21",
+  "frames": 540,
+  "status": "rendering",
+  "clever_move": "Rook's eye can't stop blinking, so he finds a friend who never blinks: he hangs the hut's lit lantern on the snowman by the crossing, its coal eyes on the Hush - lit and watched, it can't step even when he blinks, and the last train rushes over the crossing.",
+  "places": [
+   "a crossing keeper's hut on iron legs beside a snowy level crossing in a pine forest at night (three windows, hand lantern), a snowman by the line"
+  ],
+  "render_started": "2026-12-21 10:53 PC clock, 720x1280 vertical (~7.2 s/frame + 1 s rest, done ~12:05-12:15)",
+  "pattern": "P4 THE RULE (it steps only when the lamp blinks, CANON) + PLACE + RULE LINE hook + COUNT ITS STEPS (LIVE COUNT) + SMALL YOU, GIANT ABOVE + SIGNATURE EYE + ROOK'S HONEST KEY, LOOP",
+  "hook": "On this line, it steps in the dark.",
+  "ask": "Count its steps.",
+  "egg": "LANTERNFOLD lantern in the snow behind Rook, right of the snowman (16.4-22.0 s)",
+  "vertical": true
  }
 ]

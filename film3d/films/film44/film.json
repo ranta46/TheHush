@@ -1,0 +1,121 @@
+{
+ "film_no": 49,
+ "title": "The Crossing",
+ "night": 49,
+ "pattern": "P4 THE RULE (it steps only when the lamp blinks, CANON) + PLACE + RULE LINE hook + COUNT ITS STEPS (LIVE COUNT) + SMALL YOU, GIANT ABOVE + SIGNATURE EYE + ROOK'S HONEST KEY, LOOP",
+ "loop": true,
+ "hook": "On this line, it steps in the dark.",
+ "hook_corner": "top",
+ "ask": "Count its steps.",
+ "question": "Would you trust the snowman, or run for the train?",
+ "synopsis": "Night 49. A crossing keeper's hut on iron legs by a snowy level crossing. The Hush's mask fills the window - and every time Rook's clockwork lamp-eye blinks, it takes one step closer. The last train must cross here soon. Rook can't stop blinking. So he finds a friend who never blinks: he takes the hut's lantern down to the snowman by the line. 'You. Watch it for me.' Black. One more step. '...Don't move.' He hangs the lit lantern on the snowman's arm, its coal eyes on the Hush. He blinks again - and it does not move. The last train rushes over the crossing. 'Six steps. My friend never blinks.'",
+ "poster_t": 10.7,
+ "hush_reveal": "frame 0 the mask fills hut window 2, eyes SHUT; 0.27 s blink -> one step closer, eyes OPEN (step 1); step 2 it bends over the crossing, eyes narrow; step 3 at window 1 after Rook; step 4 outside, huge over the hut and the crossing; step 5 pupils wide at the lens, finger at its mouth; step 6 in the black, right over Rook and the snowman; after the lantern it can't step",
+ "steps": [
+  0.27,
+  2.6,
+  5.0,
+  7.4,
+  9.8,
+  11.5
+ ],
+ "no_step_blink": [
+  14.85,
+  15.0
+ ],
+ "ticks": [
+  19.8,
+  19.92,
+  20.04
+ ],
+ "lines": [
+  [
+   0.3,
+   2.2,
+   "On this line, it steps in the dark."
+  ],
+  [
+   3.2,
+   4.4,
+   "The last train crosses here."
+  ],
+  [
+   5.3,
+   6.5,
+   "My eye can't stop blinking."
+  ],
+  [
+   8.2,
+   9.4,
+   "You. Watch it for me."
+  ],
+  [
+   12.4,
+   13.5,
+   "...Don't move."
+  ],
+  [
+   16.6,
+   18.2,
+   "Six steps. My friend never blinks."
+  ],
+  [
+   18.6,
+   19.5,
+   "Hmph. Too slow."
+  ],
+  [
+   20.7,
+   21.6,
+   "...Not a word."
+  ]
+ ],
+ "hums": [
+  [
+   13.0,
+   0,
+   0.35
+  ],
+  [
+   13.4,
+   3,
+   0.45
+  ]
+ ],
+ "moment": {
+  "t0": 13.7,
+  "t1": 17.0,
+  "word": "HE NEVER BLINKS"
+ },
+ "refs": [
+  {
+   "ref": "\"In This Town the Monster Dances First\" (TikTok, 2026-12-20) + own Film 48 data",
+   "technique": "PLACE + RULE LINE (USE NEXT 3)",
+   "how_here": "Burned hook = a Gloamrun place + the canon rule, flat, 7 words: 'On this line, it steps in the dark.' Rook says it flat over frame 0 while the lit mask already fills the hut window (> 1/2 of the frame); the first blink-step lands at 0.27 s."
+  },
+  {
+   "ref": "Elf on the Shelf proof + own Films 43-48",
+   "technique": "COUNT ITS STEPS (USE NEXT 1)",
+   "how_here": "It never moves while lit and watched; each blink of Rook's lamp-eye = black + boom + rattle + lamps swing, lit again = one step closer. Six steps, ask 'Count its steps.', paid off: 'Six steps. My friend never blinks.' The extra blink at 14.85 s gives NO step (silence) - the snowman with the lit lantern is watching."
+  },
+  {
+   "ref": "Doomsday interview meme (TikTok, 2026-12-09)",
+   "technique": "ROOK'S HONEST KEY (USE NEXT 4, same 2 s as Film 48)",
+   "how_here": "Last 2 s before the loop: Rook turned away from the Hush, beak up, flat 'Hmph. Too slow.'; 0.3 s silence; his back key SPINS two turns with three FAST ticks 0.12 s apart (+2 semitones, louder) and three cap bobs; one wing clamps the key; side-glance into the lens, whisper '...Not a word.' Same words, timing and pose as Film 48."
+  },
+  {
+   "ref": "Little Nightmares VR: Altered Echoes (TGA 2026) + eye trend",
+   "technique": "SMALL YOU, GIANT ABOVE + SIGNATURE EYE",
+   "how_here": "10.4 s: floor-level camera behind tiny Rook and the snowman, the mask leaning over them in the top of the frame; 12.0 s lamp-eye macro at 0.35 + '...Don't move.'"
+  }
+ ],
+ "clever_move": "Rook's eye can't stop blinking, so he finds a friend who never blinks: he hangs the hut's lit lantern on the snowman by the crossing, its coal eyes on the Hush - lit and watched, it can't step even when Rook blinks, and the last train rushes over the crossing.",
+ "love_beat": "Rook asks the snowman for help ('You. Watch it for me.') and gives it the lantern to keep the passengers safe; then the honest key: 'Hmph. Too slow.' - the key spins and ticks fast - wing on the key - '...Not a word.'",
+ "egg": "LANTERNFOLD lantern in the snow behind Rook, right of the snowman (16.4-22.0 s)",
+ "gate": {
+  "premise": "On this line the Hush steps only when Rook's clockwork eye blinks - he can't stop - so he gives the watching to a snowman with a lantern that never blinks - count its steps.",
+  "pattern": "P4 rule + PLACE + RULE LINE hook + live step count (first step 0.27 s, visible jump + eyes open) + new clever move (a never-blinking watcher) + small-you peak + signature eye + honest key, seamless loop",
+  "frame0": "The Hush's lit bone mask fills the hut window, eyes SHUT; at 0.27 s black -> it is one step closer, eyes OPEN, boom + rattle; hook 'On this line, it steps in the dark.' then 'Count its steps.'",
+  "comment_moment": "Counting the six steps; Rook asking the snowman 'You. Watch it for me.' and the blink that gives NO step; the key spinning after 'Hmph. Too slow.' (ritual reply: STILL)."
+ }
+}
