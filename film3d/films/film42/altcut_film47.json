@@ -1,0 +1,23 @@
+{
+ "source": "gloamrun/films/gloamrun_film47_9x16.mp4",
+ "kind": "altcut",
+ "segs": [[0.0, 16.35], [16.35, 20.95], [23.9, 24.45]],
+ "hook": ["In the engine cab,", "it steps when we blink."],
+ "hook_b": ["Four steps to the glass.", "We counted every one."],
+ "ask": "Count its steps.",
+ "steps_at_s": [0.25, 3.0, 5.5, 12.0],
+ "answer": 4,
+ "title_aorb": "Mirror or coal? It gets four steps 😨",
+ "question": "Would you hold up the mirror, or hide behind the coal?",
+ "band_px": 440,
+ "hook_until_s": 3.2,
+ "brand": "lanternfold.safe_brand",
+ "note": "stock PC Film 47 re-banded: burned ask 'Count its looks.' (dropped count object) replaced by 'Count its steps.' (each lamp blink = the mask one window closer = one step; the same 4 the film counts); end line 'Four looks. Did you get four?' cut; film already has HMPH + 3 ticks (18.5/18.75/19.0 src) + whisper; loops on the mask at 23.9 src",
+ "voice_lines": [[1.1, 2.4, "My lamp blinks. Then it steps."], [3.7, 5.0, "I can't stop blinking. Clockwork."], [6.4, 7.6, "Fine. Let it watch itself."], [8.6, 9.9, "It sees itself. It can't step."], [12.4, 13.7, "...Don't move."], [14.6, 16.0, "Full steam. Hold the bar!"], [16.9, 18.2, "Hmph. Too slow."], [19.4, 20.4, "...Not a word."]],
+ "refs": [
+  {"ref": "Elf on the Shelf 'proof' + CANON 12-13 (USE NEXT 1)", "technique": "IT MOVES WHEN THE LAMP BLINKS - COUNT ITS STEPS", "how_here": "the band ask becomes 'Count its steps.': every lamp blink puts the mask one window closer (0.25 / 3.0 / 5.5 / 12.0 s) = 4 steps; the 'looks' payoff line is cut"},
+  {"ref": "In This Town the Monster Dances First (USE NEXT 3)", "technique": "PLACE + RULE IN ONE LINE (burned hook)", "how_here": "band hook 'In the engine cab, it steps when we blink.' over the lit mask at frame 0, first blink-step at 0.25 s"},
+  {"ref": "Doomsday interview meme + Aldi Kevin (USE NEXT 4)", "technique": "ROOK'S HONEST KEY", "how_here": "kept as baked in the film: 'Hmph. Too slow.' -> 3 ticks -> whisper '...Not a word.', then the loop cut to the mask"},
+  {"ref": "Bodi A-OR-B (USE NEXT 7)", "technique": "A-OR-B POSTING TITLE (default)", "how_here": "'Mirror or coal? It gets four steps 😨'"}
+ ]
+}

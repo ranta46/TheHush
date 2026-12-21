@@ -2743,6 +2743,103 @@
     "bluesky": 476803600,
     "pinterest": 476803613
    }
+  },
+  {
+   "kind": "pc",
+   "film_no": 49,
+   "date": "2026-12-21 19:03 JST",
+   "source": "PC vertical film (film_log stock; steps film first per 12-20 stock-order rule)",
+   "video": "gloamrun/films/gloamrun_film49_9x16.mp4",
+   "cover": "gloamrun/films/gloamrun_film49_poster.jpg",
+   "media_sha": "5a07b827d79b935d2ace3779aa4ad412fbcbff2a",
+   "length_s": 23.5,
+   "hook": "On this line, it steps in the dark.",
+   "hook_b": null,
+   "ask": "Count its steps.",
+   "answer": 6,
+   "title_place_rule": "At the crossing, it only steps in the dark 😨",
+   "question": "Would you trust the snowman, or run for the train?",
+   "refs": [
+    "USE NEXT 1 COUNT ITS STEPS",
+    "USE NEXT 3 PLACE + RULE LINE (first read: burned hook + posting title)",
+    "USE NEXT 4 ROOK'S HONEST KEY (baked)",
+    "USE NEXT 6 SIGNATURE EYE"
+   ],
+   "voice": "in film",
+   "trial_reel": "skipped (IG follower requirement, IG 2 followers)",
+   "post_ids": {
+    "youtube": 478183777,
+    "tiktok": 478183800,
+    "instagram": 478183820,
+    "facebook": 478183839,
+    "threads": 478183858,
+    "bluesky": 478183888,
+    "pinterest": 478183910
+   }
+  },
+  {
+   "kind": "altcut",
+   "film_no": 47,
+   "date": "2026-12-22 10:43 JST",
+   "source": "ALT CUT (re-band) of stock PC Film 47 Four Looks: ask 'Count its looks.' -> 'Count its steps.', 'Four looks' end line cut, whisper '...Not a word.' + subtitle added after the baked 3 ticks, loop on the mask",
+   "video": "gloamrun/shorts/gloamrun_altcut_film47.mp4",
+   "cover": "gloamrun/shorts/gloamrun_altcut_film47_cover.jpg",
+   "cut": "film3d/films/film42/altcut_film47.json",
+   "media_sha": "ceb509d595086510313970430591374f68a92a07",
+   "length_s": 22.6,
+   "segs": [
+    [
+     0.0,
+     16.35
+    ],
+    [
+     16.35,
+     20.95
+    ],
+    [
+     23.9,
+     24.45
+    ]
+   ],
+   "hook": "In the engine cab, it steps when we blink.",
+   "hook_b": "Four steps to the glass. We counted every one.",
+   "ask": "Count its steps.",
+   "answer": 4,
+   "title_aorb": "Mirror or coal? It gets four steps 😨",
+   "question": "Would you hold up the mirror, or hide behind the coal?",
+   "refs": [
+    {
+     "ref": "Elf on the Shelf 'proof' + CANON 12-13 (USE NEXT 1)",
+     "technique": "IT MOVES WHEN THE LAMP BLINKS - COUNT ITS STEPS",
+     "how_here": "the band ask becomes 'Count its steps.': every lamp blink puts the mask one window closer (0.25 / 3.0 / 5.5 / 12.0 s) = 4 steps; the 'looks' payoff line is cut"
+    },
+    {
+     "ref": "In This Town the Monster Dances First (USE NEXT 3)",
+     "technique": "PLACE + RULE IN ONE LINE (burned hook)",
+     "how_here": "band hook 'In the engine cab, it steps when we blink.' over the lit mask at frame 0, first blink-step at 0.25 s"
+    },
+    {
+     "ref": "Doomsday interview meme + Aldi Kevin (USE NEXT 4)",
+     "technique": "ROOK'S HONEST KEY",
+     "how_here": "kept as baked in the film: 'Hmph. Too slow.' -> 3 ticks -> whisper '...Not a word.', then the loop cut to the mask"
+    },
+    {
+     "ref": "Bodi A-OR-B (USE NEXT 7)",
+     "technique": "A-OR-B POSTING TITLE (default)",
+     "how_here": "'Mirror or coal? It gets four steps 😨'"
+    }
+   ],
+   "voice": "in film + added whisper '...Not a word.' (rook_voice)",
+   "trial_reel": "skipped (IG follower requirement)",
+   "post_ids": {
+    "youtube": 478186941,
+    "tiktok": 478186958,
+    "instagram": 478186982,
+    "facebook": 478187014,
+    "threads": 478187036,
+    "bluesky": 478187062,
+    "pinterest": 478187082
+   }
   }
  ],
  "weekly": [

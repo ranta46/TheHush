@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-21",
+ "note": "IG/TT post rows not refreshed since 12-20 ~10:00 (same as 12-20 run); YT rows end 12-17",
+ "followers": {
+  "youtube": 73,
+  "tiktok": 46,
+  "instagram": 2,
+  "total": 121
+ },
+ "ig_reels": {
+  "film48": [
+   179,
+   35.6
+  ],
+  "altcut44": [
+   167,
+   38.1
+  ],
+  "film46": [
+   215,
+   39.8
+  ],
+  "altcut43": [
+   126,
+   38.0
+  ],
+  "film45": [
+   1234,
+   25.9
+  ],
+  "altcut32": [
+   41,
+   38.7
+  ]
+ },
+ "tiktok": {
+  "film48": 115,
+  "altcut44": 127,
+  "film46": 283,
+  "altcut43": 278,
+  "film45": 302,
+  "altcut32": 262
+ },
+ "youtube_shorts_rows_to_12_17": {
+  "altcut42": 924,
+  "altcut41": 874,
+  "altcut40": 981,
+  "altcut33": 356,
+  "altcut34": 1021,
+  "altcut39": 450,
+  "altcut38": 841,
+  "altcut35": 1127,
+  "film44": 1002,
+  "film43": 1059,
+  "altcut32": 0
+ },
+ "weekly_long": {
+  "SXeUzJaFacs": 17
+ },
+ "ride": {
+  "page/open": 29,
+  "ride/again": 5,
+  "file": "vr_2026-12-20"
+ },
+ "revenue_jpy": 0,
+ "ypp": "subs 73/1000, long-form watch hours ~0"
+}

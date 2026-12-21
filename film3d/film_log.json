@@ -1225,7 +1225,7 @@
   "title": "Four Looks",
   "date_made": "2026-12-19",
   "frames": 588,
-  "status": "stock",
+  "status": "posted",
   "clever_move": "Rook's clockwork lamp-eye can't stop blinking, so he swings the engine's brass mirror out at the Hush - it is watched by its own face and can't take a step; the train steams off.",
   "places": [
    "a locomotive cab stopped at a snowy forest water crane at night (three side windows, firebox, brass mirror on an arm)"
@@ -1240,7 +1240,8 @@
   "poster": "gloamrun/films/gloamrun_film47_poster.jpg",
   "moment_video": "gloamrun/films/gloamrun_film47_moment.mp4",
   "duration": 25.5,
-  "finished": "2026-12-19 15:45 JST (render done 11:53, 720x1280 OK; encode patched to 720x1280; folder staging refused -> raw.mp4 via Blender base64, md5 ok; voiced)"
+  "finished": "2026-12-19 15:45 JST (render done 11:53, 720x1280 OK; encode patched to 720x1280; folder staging refused -> raw.mp4 via Blender base64, md5 ok; voiced)",
+  "posted": "2026-12-22 10:43 JST as re-banded alt cut (gloamrun/shorts/gloamrun_altcut_film47.mp4)"
  },
  {
   "film_no": 48,
@@ -1272,7 +1273,7 @@
   "title": "The Crossing",
   "date_made": "2026-12-21",
   "frames": 540,
-  "status": "stock",
+  "status": "posted",
   "clever_move": "Rook's eye can't stop blinking, so he finds a friend who never blinks: he hangs the hut's lit lantern on the snowman by the crossing, its coal eyes on the Hush - lit and watched, it can't step even when he blinks, and the last train rushes over the crossing.",
   "places": [
    "a crossing keeper's hut on iron legs beside a snowy level crossing in a pine forest at night (three windows, hand lantern), a snowman by the line"
@@ -1288,6 +1289,7 @@
   "moment_video": "gloamrun/films/gloamrun_film49_moment.mp4",
   "duration": 23.5,
   "video_sha": "5a07b827d79b935d2ace3779aa4ad412fbcbff2a",
-  "finished": "2026-12-21 15:50 JST (render done 12:06, 720x1280 OK; encode patched to 720x1280; folder staging refused -> raw.mp4 pulled via Blender base64, md5 ok; spoken line 1 shortened to 7 words for post3d: \"This line. It steps in the dark.\"; voiced)"
+  "finished": "2026-12-21 15:50 JST (render done 12:06, 720x1280 OK; encode patched to 720x1280; folder staging refused -> raw.mp4 pulled via Blender base64, md5 ok; spoken line 1 shortened to 7 words for post3d: \"This line. It steps in the dark.\"; voiced)",
+  "posted": "2026-12-21 19:03 JST (vertical, 7 networks)"
  }
 ]

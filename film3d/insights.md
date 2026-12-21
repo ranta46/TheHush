@@ -9,6 +9,16 @@
 
 # Gloamrun 3D films: insights (newest first)
 
+## 2026-12-21 18:45 JST (posting run)
+| | YT subs | TT | IG | total | 7-d views (posts 12-14..20) | Love |
+|---|---|---|---|---|---|---|
+| 12-21 | 73 | 46 | 2 | 121 (+0) | IG ~3,250 / TT ~2,050 (rows to 12-20 10:05) / YT rows end 12-17 | ~17 (=) |
+- No hit. Metricool IG/TT post rows are frozen at 12-20 ~10:00 (Film 48 still IG 179 / 35.6 %, TT 115; alt cut 45 not in rows), so the PLACE + TIME drop and the HONEST KEY can't be re-read today. YT Shorts rows end 12-17 (alt cut 32 'Stone or face?' shows 0 views - recheck 12-23; if still 0 it was never processed).
+- Tonight 19:03: PC Film 49 The Crossing = FIRST PLACE + RULE read (burned 'On this line, it steps in the dark.' + title 'At the crossing, it only steps in the dark 😨'), steps (answer 6), honest key baked. Tomorrow 10:43: stock Film 47 Four Looks re-banded as an alt cut: 'In the engine cab, it steps when we blink.' + 'Count its steps.' (answer 4; the 'Four looks' end line cut), whisper '...Not a word.' added after its 3 baked ticks; A-OR-B title 'Mirror or coal? It gets four steps 😨'.
+- Change (one lever): a stock film whose burned ask is a dropped count object is RE-BANDED (altcut.py band + cut its count line) and posted, instead of waiting in stock (Film 47 sat 2 days). New PC film beats alt-cut reach ~5x, so no finished film is wasted.
+- Stock after tomorrow: 0 vertical -> the PC run (12-22 10:37) must render Film 50 for 12-22 19:03; else the 19:03 run cuts Film 46 (from 12-26 rule relaxed: 46 is 3 days old by then) or Film 31.
+- Ops: Facebook still ERROR on every post since 12-12 (Page Access Token) - owner must reconnect the FB page in Metricool. IG trial reels skipped (2 followers). Ride page/open 29 (no new data file since 12-20). Both PC tasks enabled.
+
 ## 2026-12-20 18:50 JST (posting run, Sunday)
 | | YT subs | TT | IG | total | 7-d views (posts 12-14..19) | Love |
 |---|---|---|---|---|---|---|
