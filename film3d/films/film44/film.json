@@ -32,7 +32,7 @@
   [
    0.3,
    2.2,
-   "On this line, it steps in the dark."
+   "This line. It steps in the dark."
   ],
   [
    3.2,
@@ -117,5 +117,6 @@
   "pattern": "P4 rule + PLACE + RULE LINE hook + live step count (first step 0.27 s, visible jump + eyes open) + new clever move (a never-blinking watcher) + small-you peak + signature eye + honest key, seamless loop",
   "frame0": "The Hush's lit bone mask fills the hut window, eyes SHUT; at 0.27 s black -> it is one step closer, eyes OPEN, boom + rattle; hook 'On this line, it steps in the dark.' then 'Count its steps.'",
   "comment_moment": "Counting the six steps; Rook asking the snowman 'You. Watch it for me.' and the blink that gives NO step; the key spinning after 'Hmph. Too slow.' (ritual reply: STILL)."
- }
+ },
+ "note_line1": "spoken line 1 shortened to 7 words (post3d vertical limit); burned hook keeps 'On this line, it steps in the dark.'"
 }
