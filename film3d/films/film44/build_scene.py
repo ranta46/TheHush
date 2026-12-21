@@ -286,7 +286,7 @@ except Exception: pass
 # ---------------- ROOK ----------------
 O["Rook"].parent = None
 R = O["Rook"]
-RPE = Vector((1.5, W - 0.65, 0.0)); RHOOK = Vector((-0.9, -0.38, 0.0)); RDOOR = Vector((-2.15, 0.0, 0.0))
+RPE = Vector((0.85, W - 0.65, 0.0)); RHOOK = Vector((-0.9, -0.38, 0.0)); RDOOR = Vector((-2.15, 0.0, 0.0))
 RO0 = Vector((-2.6, 0.9, GZ)); RO1 = Vector((2.95, 2.75, GZ))
 HP = empty("R_HeadPivot", (0, -0.02, 0.98), R)
 for n_ in ("R_Head", "R_Beak", "R_EyeL", "R_PupL", "R_EyeR", "R_Ring", "R_Hat", "R_Band", "R_Brim", "R_Badge"):
@@ -316,12 +316,12 @@ for f in range(1, END + 1):
 interp(R, "LINEAR")
 RZ = [(0, 180), (4.15, 180), (4.3, 245), (4.55, 245), (4.65, 360), (4.8, 360), (4.95, 270), (5.95, 270), (OUTS, 113), (7.8, 113), (7.95, 180), (8.1, 180),
       (8.25, 245), (9.4, 245), (9.55, 180), (13.7, 180), (13.85, 205), (14.3, 205), (14.45, 180), (16.2, 180), (16.4, 360), (18.3, 360), (18.5, 330),
-      (LOOP_T - 0.01, 330), (LOOP_T, 180)]
+      (LOOP_T - 0.05, 330), (LOOP_T, 180)]
 for t, a in RZ: key(R, "rotation_euler", F(t), math.radians(a), 2)
 interp(R, "LINEAR")
 # head: yaw / pitch (beak up = negative pitch); the honest-key segment = Film 48 timing, glance yaw set to this camera
 HY = [(0, 0), (1.0, 0), (1.15, 30), (2.4, 30), (2.6, 0), (3.2, 0), (3.35, 40), (4.1, 40), (4.3, 0), (9.5, 0), (9.65, 0),
-      (16.4, 0), (18.3, 0), (20.35, 0), (20.5, 85), (21.7, 85), (21.85, 0), (LOOP_T - 0.01, 0), (LOOP_T, 0)]
+      (16.4, 18), (18.2, 18), (18.35, 0), (20.35, 0), (20.5, 85), (21.7, 85), (21.85, 0), (LOOP_T - 0.01, 0), (LOOP_T, 0)]
 HPt = [(0, -4), (1.0, -4), (2.6, -4), (OUTS, -4), (7.95, -10), (8.2, -4), (9.5, -4), (9.7, -18), (11.0, -18), (12.0, -4), (13.6, -4), (13.8, 4), (14.3, 4), (14.5, -12),
        (16.2, -12), (16.4, -4), (18.4, -4), (18.55, -28), (20.3, -28), (20.45, -6), (21.85, -6), (LOOP_T - 0.01, -4), (LOOP_T, -4)]
 for t, a in HY: key(HP, "rotation_euler", F(t), math.radians(a), 2)
@@ -519,14 +519,14 @@ cam("Cam_04", 3.2, (RPE.x - 0.85, RPE.y + 0.3, 1.05), (RPE.x, RPE.y, 1.05), 22) 
 cam("Cam_05", 4.2, (2.35, -0.7, 1.35), (-1.0, 0.25, 0.95), 14)                     # inside: he takes the hand lantern, heads for the door; step 3 in window 1
 cam("Cam_06", OUTS, (0.3, 0.2, GZ + 0.5), (-1.8, 1.4, GZ + 0.6), 16)              # outside: he hurries from the ladder through the snow
 CP = (4.7, -1.6, GZ + 1.0); cam("Cam_07", 7.25, CP, (2.0, 5.2, GZ + 3.4), 14)      # wide: hut, snowman, crossing; step 4 - it is outside now, huge
-cam("Cam_08", 8.1, (2.0, 2.15, GZ + 0.85), (2.62, 2.95, GZ + 0.95), 17)            # "You. Watch it for me." (to the snowman)
+cam("Cam_08", 8.1, (1.75, 1.8, GZ + 0.9), (2.62, 2.95, GZ + 0.95), 19)            # "You. Watch it for me." (to the snowman)
 p9 = Vector((3.05, 3.2, GZ + 1.5)); l9 = MS[5] + Vector((0, 0, -0.3)); cam("Cam_09", 9.65, tuple(p9), tuple(l9), look_cam(p9, l9, 0.6))   # step 5: pupils wide, finger up
-cam("Cam_10", 10.4, (3.45, 1.55, GZ + 0.32), (2.75, 6.5, GZ + 4.4), 13)            # SMALL YOU, GIANT ABOVE: Rook + snowman tiny, the mask leaning over them
+cam("Cam_10", 10.4, (3.45, 1.55, GZ + 0.62), (2.75, 6.5, GZ + 4.4), 13)            # SMALL YOU, GIANT ABOVE: Rook + snowman tiny, the mask leaning over them
 cam("Cam_11", DARK1, (-0.3, -1.1, -0.02), (-0.11, -0.2, 0.3), 30, HP)              # SIGNATURE EYE macro (0.35) "...Don't move."
-cam("Cam_12", 13.75, (3.35, 1.85, GZ + 1.05), (2.65, 3.1, GZ + 1.0), 20)           # he hangs the lantern on the snowman's arm - LIGHT
-cam("Cam_13", 14.5, (4.35, 2.05, GZ + 0.95), (2.6, 5.2, GZ + 2.6), 15)              # his eye blinks... and it does NOT step
+cam("Cam_12", 13.75, (3.95, 3.4, GZ + 1.1), (2.6, 3.0, GZ + 1.0), 20)           # he hangs the lantern on the snowman's arm - LIGHT
+cam("Cam_13", 14.5, (3.45, 1.9, GZ + 1.2), (2.6, 6.0, GZ + 3.0), 15)              # his eye blinks... and it does NOT step
 cam("Cam_14", 15.6, (6.8, 1.3, GZ + 0.7), (1.5, 5.8, GZ + 2.4), 14)                # the last train rushes over the crossing between them
-cam("Cam_15", 16.4, (RO1.x + 0.08, RO1.y - 0.95, GZ + 1.12), (RO1.x, RO1.y, GZ + 0.95), 18)   # Rook to us: "Six steps. My friend never blinks."
+cam("Cam_15", 16.4, (RO1.x + 0.08, RO1.y - 0.95, GZ + 0.85), (RO1.x, RO1.y, GZ + 1.05), 18)   # Rook to us: "Six steps. My friend never blinks."
 cam("Cam_16", 18.3, (RO1.x + 1.45, RO1.y - 1.0, GZ + 1.05), (RO1.x, RO1.y + 0.05, GZ + 0.85), 26)   # HONEST KEY: hmph, key spins, wing, glance
 p, l, ln = win_cam(2, MS[0], 1.2, 0.58); cam("Cam_17", LOOP_T, p, l, ln)           # LOOP: back to shot 1 (eyes shut)
 sc.camera = O["Cam_01"]
