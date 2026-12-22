@@ -9,6 +9,17 @@
 
 # Gloamrun 3D films: insights (newest first)
 
+## 2026-12-22 18:50 JST (posting run)
+| | YT subs | TT | IG | total | 7-d views (posts 12-15..21) | Love |
+|---|---|---|---|---|---|---|
+| 12-22 | 72 | 46 | 2 | 120 (-1) | YT 7,595 (rows to 12-20) / TT 3,320 / IG 3,005 = ~13,900 | ~17 (=) |
+- No hit. IG/TT post rows still frozen at 12-21 ~10:06 (Film 49 IG 116 / 49.0 %, TT 60 = worst PC film since 41; alt cut 47 not in rows). YT rows now reach 12-20: alt cut 44 694 / Film 46 629 / alt cut 43 554 / Film 45 984; alt cut 32 still 8 views (= never surfaced on YT). Weekly 1h1aXfM7Udc: 1 view -> long-form watch hours still ~0.
+- Title test (due 12-22): A-OR-B = Film 45 1,234 / 25.9 %, alt cut 43 126 / 38.0 %, alt cut 32 41 / 38.7 %; PLACE + TIME (dropped) 147-215 / 35.8-40.7 %; PLACE + RULE read 1 = 116 / 49.0 %. A-OR-B has the only hit -> stays the default posting title (as the 12-22 ref already says).
+- Tonight 19:03: PC Film 50 Follow My Lamp (first film built on the 12-22 ref: frame 0 = Rook in the lit door, NO mask; footprint step at 0.3 s; lamp lure; 7 steps; honest key) - 'Lamp or train? It gets seven steps 😨'. Tomorrow 10:43: ALT CUT (re-band) of Film 46 Six Windows opening on the first blink-step (2.4 s) - 'Lever or hide? It gets three steps 😨', band 'It only steps in the dark. So we give it fifty eyes.' + 'Count its steps.' (3), honest key added.
+- Change (one lever): FIRST FRAME = THE STEP LANDING is applied to an alt cut of a film already posted with a still-mask opener - same footage, only the opening differs, so alt cut 46 vs Film 46 (IG 39.8 %) is a clean A/B of the opener. Judge on 12-24 (IG skip / TT 48 h).
+- Stock after tonight: 0 vertical (Film 51 First Light rendering) -> PC run 12-23 10:37 must finish Film 51 for 12-23 19:03 (else alt cut of Film 48 opening on its first step).
+- Ops: Facebook ERROR on every post since 12-12 (Page Access Token) - owner must reconnect the FB page in Metricool. IG trial reels skipped (2 followers; hook_b file made: gloamrun/shorts/gloamrun_altcut_film46_b.mp4). Ride page/open 30 (+1), ride/again 5. Both PC tasks enabled.
+
 ## 2026-12-21 18:45 JST (posting run)
 | | YT subs | TT | IG | total | 7-d views (posts 12-14..20) | Love |
 |---|---|---|---|---|---|---|

@@ -2840,6 +2840,152 @@
     "bluesky": 478187062,
     "pinterest": 478187082
    }
+  },
+  {
+   "kind": "pc",
+   "film_no": 50,
+   "date": "2026-12-22 19:03 JST",
+   "source": "PC vertical film (film_log stock, oldest; only stock)",
+   "video": "gloamrun/films/gloamrun_film50_9x16.mp4",
+   "cover": "gloamrun/films/gloamrun_film50_poster.jpg",
+   "media_sha": "234ad924d204a2f3b8281bbb42401365c20f40c4",
+   "length_s": 23.5,
+   "hook": "It steps when the lamp blinks.",
+   "hook_b": null,
+   "ask": "Count its steps.",
+   "answer": 7,
+   "title_aorb": "Lamp or train? It gets seven steps 😨",
+   "question": "Lamp or train - which would you follow?",
+   "voice": "in film",
+   "trial_reel": "skipped (IG follower requirement, IG 2 followers)",
+   "refs": [
+    {
+     "ref": "Dune: Part Three sandworm dance (2026-12-18)",
+     "technique": "THE CALL AND THE ANSWER (Rook's lamp lure)",
+     "how_here": "4.4-6.45 s: Rook steps off the back platform and walks AWAY from the passenger car along the causeway, blinking his lamp on purpose (lit 0.5 s / dark 0.15 s, three times); on each dark beat the Hush takes one step toward HIS lamp, away from the train, footprints trailing the other way. These are steps 3-5 of the count."
+    },
+    {
+     "ref": "own Films 44/45 vs 46/48/49",
+     "technique": "FIRST FRAME = THE STEP LANDING",
+     "how_here": "Frame 0 = Rook small in the lit back door of the last car, lamp lit, no mask; at 0.27 s (frame 7) a giant footprint slams into the ice beside the train with a boom, snow puff, platform lamp swing and camera shake (step 1, readable on mute). The lit mask is first seen with step 2 at 1.0 s, already leaning over the car."
+    },
+    {
+     "ref": "Doomsday meme / own Film 48",
+     "technique": "ROOK'S HONEST KEY",
+     "how_here": "Same 2 s as Films 48/49 on the moving back platform: 'Hmph. Too slow.' flat, beak up, turned away; 0.3 s silence; key SPINS with three FAST ticks 0.12 s apart (+2 st) and three cap bobs; wing clamps the key; side-glance to the lens, whisper '...Not a word.'"
+    },
+    {
+     "ref": "Little Nightmares VR + eye trend (own Films 43-49)",
+     "technique": "SMALL YOU, GIANT ABOVE + SIGNATURE EYE",
+     "how_here": "6.6 s low camera behind tiny Rook on the sleepers, the mask leaning over him with its finger at its mouth; 7.6 s lamp-eye macro at 0.35 + '...Don't move.'"
+    }
+   ],
+   "post_ids": {
+    "youtube": 480106207,
+    "tiktok": 480106232,
+    "instagram": 480106268,
+    "facebook": 480106295,
+    "threads": 480106323,
+    "bluesky": 480106350,
+    "pinterest": 480106380
+   }
+  },
+  {
+   "kind": "altcut",
+   "film_no": 46,
+   "date": "2026-12-23 10:43 JST",
+   "source": "ALT CUT (re-band) of PC Film 46 Six Windows: opens at 2.4 s on the first blink-step (no still mask), 'It looks in' and 'Three looks' lines cut, ask -> 'Count its steps.' (3), HONEST KEY added (3 ticks + whisper + subtitle)",
+   "video": "gloamrun/shorts/gloamrun_altcut_film46.mp4",
+   "video_b": "gloamrun/shorts/gloamrun_altcut_film46_b.mp4",
+   "cover": "gloamrun/shorts/gloamrun_altcut_film46_cover.jpg",
+   "cut": "film3d/films/film41/altcut_film46.json",
+   "media_sha": "a1071ad8a2954087a2580687a3f700c89df85176",
+   "length_s": 20.2,
+   "segs": [
+    [
+     2.4,
+     20.95
+    ],
+    [
+     23.9,
+     24.45
+    ]
+   ],
+   "hook": "It only steps in the dark. So we give it fifty eyes.",
+   "hook_b": "Three steps to our window. We counted every one.",
+   "ask": "Count its steps.",
+   "answer": 3,
+   "title_aorb": "Lever or hide? It gets three steps 😨",
+   "question": "Would you pull the lever, or stay down and hide?",
+   "refs": [
+    {
+     "ref": "own Films 44/45 vs 46/48/49 (USE NEXT 2)",
+     "technique": "FIRST FRAME = THE STEP LANDING",
+     "how_here": "cut opens 0.1 s before the lamp blink: dark 0.1-0.25 s, then the mask is one window closer (0.3 s) and its narrowed eyes fill the frame at 0.7 s - no still mask at frame 0"
+    },
+    {
+     "ref": "Elf on the Shelf 'proof' + CANON 12-13 (USE NEXT 1)",
+     "technique": "IT MOVES WHEN THE LAMP BLINKS - COUNT ITS STEPS",
+     "how_here": "band ask 'Count its steps.': the three blink-steps the film really shows (0.25 / 2.85 / 9.3 s out); the 'looks' payoff line is cut"
+    },
+    {
+     "ref": "Doomsday interview meme / own Film 48 (USE NEXT 4)",
+     "technique": "ROOK'S HONEST KEY",
+     "how_here": "after 'Hmph. Too slow.' three fast clockwork ticks (0.12 s apart) over his turned back, then whispered '...Not a word.' with a subtitle box, before he turns to camera"
+    },
+    {
+     "ref": "Bodi A-OR-B (USE NEXT 7; 12-22 rule: next 2 posts)",
+     "technique": "A-OR-B POSTING TITLE",
+     "how_here": "'Lever or hide? It gets three steps 😨'"
+    }
+   ],
+   "voice_lines": [
+    [
+     1.3,
+     2.6,
+     "It only steps in the dark. (in film)"
+    ],
+    [
+     4.0,
+     5.2,
+     "Then let's give it eyes. (in film)"
+    ],
+    [
+     6.2,
+     7.5,
+     "Fifty red eyes. It can't step. (in film)"
+    ],
+    [
+     10.0,
+     11.3,
+     "...Don't move. (in film)"
+    ],
+    [
+     12.2,
+     13.6,
+     "Last car's past. Good. (in film)"
+    ],
+    [
+     14.5,
+     15.8,
+     "Hmph. Too slow. (in film)"
+    ],
+    [
+     16.8,
+     17.9,
+     "...Not a word. (added, whisper)"
+    ]
+   ],
+   "trial_reel": "skipped (IG follower requirement); hook_b version made and pushed",
+   "post_ids": {
+    "youtube": 480107327,
+    "tiktok": 480107345,
+    "instagram": 480107370,
+    "facebook": 480107401,
+    "threads": 480107428,
+    "bluesky": 480107448,
+    "pinterest": 480107470
+   }
   }
  ],
  "weekly": [

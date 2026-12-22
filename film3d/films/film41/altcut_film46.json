@@ -1,0 +1,25 @@
+{
+ "source": "gloamrun/films/gloamrun_film46_9x16.mp4",
+ "kind": "altcut",
+ "segs": [[2.4, 20.95], [23.9, 24.45]],
+ "hook": ["It only steps in the dark.", "So we give it fifty eyes."],
+ "hook_b": ["Three steps to our window.", "We counted every one."],
+ "ask": "Count its steps.",
+ "steps_at_s": [0.25, 2.85, 9.3],
+ "answer": 3,
+ "title_aorb": "Lever or hide? It gets three steps 😨",
+ "question": "Would you pull the lever, or stay down and hide?",
+ "band_px": 440,
+ "hook_until_s": 3.2,
+ "brand": "lanternfold.safe_brand",
+ "ticks_at_out_s": [16.15, 16.27, 16.39],
+ "added_whisper": [16.8, 17.9, "...Not a word."],
+ "note": "re-band of PC Film 46 Six Windows (burned ask 'Count its looks.' = dropped count object): opens at 2.4 s so the first lamp blink lands at 0.1 s and the mask is one window closer by 0.3 s (step 1, no still mask at frame 0; 'It looks in. We stay low.' cut); steps = film.json steps 2.6 / 5.2 / 11.7 src = 3 (Rook never lies); end line 'Three looks. Did you get three?' cut; HONEST KEY added in post after 'Hmph. Too slow.'; loops on the mask (24.0 src)",
+ "voice_lines": [[1.3, 2.6, "It only steps in the dark. (in film)"], [4.0, 5.2, "Then let's give it eyes. (in film)"], [6.2, 7.5, "Fifty red eyes. It can't step. (in film)"], [10.0, 11.3, "...Don't move. (in film)"], [12.2, 13.6, "Last car's past. Good. (in film)"], [14.5, 15.8, "Hmph. Too slow. (in film)"], [16.8, 17.9, "...Not a word. (added, whisper)"]],
+ "refs": [
+  {"ref": "own Films 44/45 vs 46/48/49 (USE NEXT 2)", "technique": "FIRST FRAME = THE STEP LANDING", "how_here": "cut opens 0.1 s before the lamp blink: dark 0.1-0.25 s, then the mask is one window closer (0.3 s) and its narrowed eyes fill the frame at 0.7 s - no still mask at frame 0"},
+  {"ref": "Elf on the Shelf 'proof' + CANON 12-13 (USE NEXT 1)", "technique": "IT MOVES WHEN THE LAMP BLINKS - COUNT ITS STEPS", "how_here": "band ask 'Count its steps.': the three blink-steps the film really shows (0.25 / 2.85 / 9.3 s out); the 'looks' payoff line is cut"},
+  {"ref": "Doomsday interview meme / own Film 48 (USE NEXT 4)", "technique": "ROOK'S HONEST KEY", "how_here": "after 'Hmph. Too slow.' three fast clockwork ticks (0.12 s apart) over his turned back, then whispered '...Not a word.' with a subtitle box, before he turns to camera"},
+  {"ref": "Bodi A-OR-B (USE NEXT 7; 12-22 rule: next 2 posts)", "technique": "A-OR-B POSTING TITLE", "how_here": "'Lever or hide? It gets three steps 😨'"}
+ ]
+}

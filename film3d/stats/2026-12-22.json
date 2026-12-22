@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-22",
+ "note": "IG/TT post rows still frozen at 12-21 ~10:06 (Film 49 = last row; alt cut 47 not in); YT Shorts rows now to 12-20",
+ "followers": {
+  "youtube": 72,
+  "tiktok": 46,
+  "instagram": 2,
+  "total": 120
+ },
+ "ig_reels": {
+  "film49": [
+   116,
+   49.0
+  ],
+  "altcut45": [
+   147,
+   40.7
+  ],
+  "film48": [
+   186,
+   35.8
+  ],
+  "altcut44": [
+   168,
+   37.8
+  ],
+  "film46": [
+   215,
+   39.8
+  ],
+  "altcut43": [
+   126,
+   38.0
+  ],
+  "film45": [
+   1234,
+   25.9
+  ],
+  "altcut32": [
+   41,
+   38.7
+  ]
+ },
+ "tiktok": {
+  "film49": 60,
+  "altcut45": 205,
+  "film48": 258,
+  "altcut44": 148,
+  "film46": 283,
+  "altcut43": 278,
+  "film45": 302,
+  "altcut32": 262
+ },
+ "youtube_shorts_rows_to_12_20": {
+  "altcut44": 694,
+  "film46": 629,
+  "altcut43": 554,
+  "film45": 984,
+  "altcut32": 8,
+  "altcut42": 972,
+  "altcut41": 939,
+  "altcut40": 988,
+  "altcut33": 356,
+  "altcut34": 1021,
+  "altcut39": 450
+ },
+ "views_7d_posts_12_15_21": {
+  "ig": 3005,
+  "tiktok": 3320,
+  "youtube_to_12_20": 7595,
+  "total": 13920
+ },
+ "weekly_long": {
+  "1h1aXfM7Udc": 1,
+  "SXeUzJaFacs": 20
+ },
+ "ride": {
+  "page/open": 30,
+  "ride/again": 5,
+  "file": "vr_2026-12-21"
+ },
+ "revenue_jpy": 0,
+ "ypp": "subs 72/1000, long-form watch hours ~0",
+ "love": "~17 (=)"
+}

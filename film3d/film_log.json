@@ -1298,7 +1298,7 @@
   "title": "Follow My Lamp",
   "date_made": "2026-12-22",
   "frames": 540,
-  "status": "stock",
+  "status": "posted",
   "clever_move": "The Hush comes to lamps, not to trains - Rook walks away down the frozen-lake causeway blinking his lamp on purpose so it follows HIS lamp away from the passengers; then he hides the lamp under his wing and runs back (its last step lands where he stood), hops on the leaving train and lets the lamp shine back - lit and watched, it can't step.",
   "places": [
    "the last train stopped on a stone causeway across a frozen lake at night (reeds, snow on the ice, far pines, the last car's lit back platform)"
@@ -1315,7 +1315,8 @@
   "moment_video": "gloamrun/films/gloamrun_film50_moment.mp4",
   "duration": 23.5,
   "video_sha": "234ad924d204a2f3b8281bbb42401365c20f40c4",
-  "finished": "2026-12-22 12:03 JST (render done 11:57, 720x1280 OK; encode patched to 720x1280; folder staging refused -> raw.mp4 pulled via Blender base64, md5 ok; voiced (piper-tts installed))"
+  "finished": "2026-12-22 12:03 JST (render done 11:57, 720x1280 OK; encode patched to 720x1280; folder staging refused -> raw.mp4 pulled via Blender base64, md5 ok; voiced (piper-tts installed))",
+  "posted": "2026-12-22 19:03 JST (vertical short, 7 networks)"
  },
  {
   "film_no": 51,
