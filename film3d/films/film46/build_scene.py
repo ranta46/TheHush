@@ -181,7 +181,7 @@ pboxes("S_DawnBandLo", dawnLo, [((30, -1300, 25), (3400, 1, 70), (0, 0))])
 pboxes("S_DawnBandHi", dawnHi, [((30, -1310, 110), (3400, 1, 110), (0, 0))])
 sunM = newM("S_SunDisc", (1.0, 0.82, 0.5), emit=0.0)
 SUN = mk("S_SunDisc", cyl(34, 34, 0.5, 48), sunM, (-15, -1200, -10), (math.pi / 2, 0, 0))
-for t, z in ((0, -40), (SUNUP - 0.01, -40), (SUNUP, 2), (SUNRAY, 30), (LOOP_T - 0.01, 52), (LOOP_T, -40)):
+for t, z in ((0, -40), (SUNUP - 0.01, -40), (SUNUP, 48), (SUNRAY, 82), (LOOP_T - 0.01, 115), (LOOP_T, -40)):
     key(SUN, "location", F(t), Vector((-15, -1200, z)))
 lin(SUN)
 
@@ -532,9 +532,9 @@ cam("Cam_05", 5.65, (-1.6, -4.0, 1.3), (0.3, 6.0, 9.0), 13)                     
 cam("Cam_06", 6.6, (-1.0, -1.3, 1.05), tuple(mask_w(4)), 12)   # SMALL YOU, GIANT ABOVE
 cam("Cam_07", DARK1, (-0.3, -1.1, -0.02), (-0.11, -0.2, 0.3), 30, HP)              # SIGNATURE EYE macro (0.35) "...Don't move."
 cam("Cam_08", SUNUP, (P0.x - 1.5, -2.0, 1.1), (-15.0, -1200.0, 22.0), 30)        # the sun's rim breaks over the peaks behind him
-cam("Cam_09", SUNRAY + 0.1, (2.4, -2.2, 1.4), tuple(mask_w(5, -2.5, -10.0)), 13)   # gold on its face: "Good morning." - it sinks
+cam("Cam_09", SUNRAY + 0.1, (-2.6, -2.6, 1.2), tuple(mask_w(5, -2.5, -10.0)), 13)   # gold on its face: "Good morning." - it sinks
 cam("Cam_10", 11.0, (9.0, -15.0, 3.0), (0.0, 5.0, 4.0), 16)                          # wide in the dawn: it sinks into the snow, the train goes on
-cam("Cam_11", 12.4, tuple(PL + Vector((0.45, -0.9, 1.45))), (mask_w(5).x, 6.2, 0.8), 22, TRIG, RIG)   # over his shoulder: its eyes go under the snow
+cam("Cam_11", 12.4, (-3.0, -6.0, 2.5), (mask_w(5).x, 6.2, 1.2), 18)   # over his shoulder: its eyes go under the snow
 cam("Cam_12", 14.6, (-8.0, 26.0, 6.0), (6.0, 0.0, 2.0), 16)                          # wide from the north: the train away into the sunrise, six footprints
 cam("Cam_13", 16.4, tuple(PL + Vector((0.08, -0.95, 0.85))), tuple(PL + Vector((0, 0, 1.05))), 18, TRIG)   # Rook to us: "Six steps. Then the sun."
 cam("Cam_14", 18.3, tuple(PL + Vector((-1.45, -1.0, 1.05))), tuple(PL + Vector((0, 0.05, 0.85))), 26, TRIG)  # HONEST KEY: hmph, key spins, wing, glance
