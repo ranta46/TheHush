@@ -1316,5 +1316,24 @@
   "duration": 23.5,
   "video_sha": "234ad924d204a2f3b8281bbb42401365c20f40c4",
   "finished": "2026-12-22 12:03 JST (render done 11:57, 720x1280 OK; encode patched to 720x1280; folder staging refused -> raw.mp4 pulled via Blender base64, md5 ok; voiced (piper-tts installed))"
+ },
+ {
+  "film_no": 51,
+  "folder": "films/film46",
+  "title": "First Light",
+  "date_made": "2026-12-22",
+  "frames": 540,
+  "status": "rendering",
+  "clever_move": "Rook's eye can't stop blinking, so he doesn't race down into the dark valley - he stops the last train on the summit of the pass, because the sun reaches the top first, and holds on blink by blink (six steps) until the sun breaks over the peaks; the first ray hits the Hush's face and it sinks into the snow (not gone).",
+  "places": [
+   "the last train stopped on the snowy summit of a mountain pass just before dawn (telegraph poles, pines down the slopes, far peaks, a pink dawn line in the south)"
+  ],
+  "render_started": "2026-12-22 15:51 PC clock, 720x1280 vertical (~7.8 s/frame + 1 s rest, done ~17:10-17:25)",
+  "pattern": "P4 THE RULE (it steps only when the lamp blinks, CANON) + FIRST FRAME = THE STEP LANDING + COUNT ITS STEPS + SMALL YOU, GIANT ABOVE + SIGNATURE EYE + RACE THE SUNRISE (CANON: sinks in sunlight) + ROOK'S HONEST KEY, LOOP",
+  "hook": "It steps when our lamp blinks.",
+  "ask": "Count its steps.",
+  "title_suggestion": "Lamp or sun? It gets six steps 😨",
+  "egg": "LANTERNFOLD lantern on the snowy roof of the last car, back edge (shots 1-3, 0-4.2 s; small)",
+  "vertical": true
  }
 ]
