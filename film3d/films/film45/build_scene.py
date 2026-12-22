@@ -132,8 +132,9 @@ def disp(t): return front_x(t) - TX0
 
 # ---------------- the frozen lake + the stone causeway (along x, top z = CZ) ----------------
 CZ = 0.6
-G = O["Ground"]; G.location = (0, 0, 0); G.scale = (G.scale[0] * 30, G.scale[1] * 30, G.scale[2])
-iceM = newM("S_Ice", (0.22, 0.3, 0.42), rough=0.18, metal=0.0); G.data.materials.clear(); G.data.materials.append(iceM)
+O["Ground"].hide_render = True; O["Ground"].hide_viewport = True                  # the lookdev ground has hills: use a flat lake instead
+iceM = newM("S_Ice", (0.22, 0.3, 0.42), rough=0.18, metal=0.0)
+pboxes("S_IcePlane", iceM, [((30, 0, -0.05), (1400, 1400, 0.1), (0, 0))])
 snowM = newM("S_Snow", (0.7, 0.76, 0.9), rough=0.9)
 stoneM = newM("S_Stone", (0.16, 0.16, 0.18), rough=0.85); ballM = newM("S_Ballast", (0.12, 0.11, 0.11), rough=0.95)
 bm = bmesh.new()
@@ -507,15 +508,15 @@ PL = Vector((PLX, 0.0, 0.45))                                                   
 C1 = ((-4.8, 8.2, 0.45), (0.1, 0.3, 1.6), 19)
 cam("Cam_01", 0, *C1)                                                                # Rook small in the lit door; 0.27 the FOOTPRINT slams down by the train
 m2 = mask_w(1); cam("Cam_02", STEPS[1], (-1.6, -4.6, 1.0), tuple(Vector((0.0, 0.0, 1.2)).lerp(m2, 0.55)), 15)   # step 2: the mask leans over the last car
-cam("Cam_03", 2.9, tuple(PL + Vector((0.0, 1.3, 1.05))), tuple(PL + Vector((0, 0, 1.1))), 24, TRIG)                  # Rook: "Not the train. Follow my lamp."  (camera on the train)
-cam("Cam_04", 4.2, (-2.0, 13.0, 0.7), (-3.0, 1.5, 5.0), 15)                         # wide from the ice: he walks away, lure steps 3-4, footprints going left
-cam("Cam_05", 5.65, (0.6, -1.4, 0.55), (-5.0, 3.5, 5.2), 14)                        # behind him low: his lamp blinks, it follows (step 5)
-cam("Cam_06", 6.6, (XS - 1.3, -0.9, CZ + 0.22), (XS + 0.2, 3.0, 8.0), 13)          # SMALL YOU, GIANT ABOVE: tiny Rook, the mask leaning over
+cam("Cam_03", 2.9, tuple(PL + Vector((0.15, 2.1, 1.0))), tuple(PL + Vector((0, 0, 1.05))), 24, TRIG)                  # Rook: "Not the train. Follow my lamp."  (camera on the train)
+cam("Cam_04", 4.2, (-3.0, -12.0, 1.3), (-3.0, 3.0, 5.0), 14)                         # wide from the ice: he walks away, lure steps 3-4, footprints going left
+cam("Cam_05", 5.65, (0.8, -1.2, CZ + 0.5), (-5.0, 3.5, 5.2), 14)                        # behind him low: his lamp blinks, it follows (step 5)
+cam("Cam_06", 6.6, (XS - 1.6, -1.6, CZ + 0.25), (XS + 0.3, 1.5, 6.0), 12)          # SMALL YOU, GIANT ABOVE: tiny Rook, the mask leaning over
 cam("Cam_07", DARK1, (-0.3, -1.1, -0.02), (-0.11, -0.2, 0.3), 30, HP)              # SIGNATURE EYE macro (0.35) "...Don't move."
-cam("Cam_08", COVER, (-1.2, -4.2, 1.1), (XS + 0.8, 1.0, 2.6), 16)                   # moonlight: wing over his lamp, he runs; step 7 lands where he stood
-cam("Cam_09", 10.9, (TX0 - 23.0, -5.5, 1.1), (TX0 - 29.5, 0.0, 1.3), 17)            # the train starts, he runs and hops on the back platform
-cam("Cam_10", UNCOV, tuple(PL + Vector((0.35, 0.55, 1.1))), Vector((XS - 0.5, 2.5, 8.0)), 22, TRIG, RIG)   # over his shoulder: his lamp shines back - it can't step
-cam("Cam_11", 14.6, (6.0, 30.0, 7.0), (4.0, 0.0, 2.0), 16)                          # wide over the ice: the train away, the Hush left behind, the footprint trail
+cam("Cam_08", COVER, (2.5, -7.5, 1.3), (XS + 1.5, 0.5, 3.0), 18)                   # moonlight: wing over his lamp, he runs; step 7 lands where he stood
+cam("Cam_09", 10.9, (3.0, -4.0, 1.0), (-1.5, 0.0, 1.0), 20)            # the train starts, he runs and hops on the back platform
+cam("Cam_10", UNCOV, tuple(PL + Vector((0.35, 0.55, 1.1))), tuple(mask_w(6) + Vector((0, 0, -2.5))), 18, TRIG, RIG)   # over his shoulder: his lamp shines back - it can't step
+cam("Cam_11", 14.6, (4.0, -30.0, 7.0), (3.0, 0.0, 3.0), 16)                          # wide over the ice: the train away, the Hush left behind, the footprint trail
 cam("Cam_12", 16.4, tuple(PL + Vector((0.08, -0.95, 0.85))), tuple(PL + Vector((0, 0, 1.05))), 18, TRIG)   # Rook to us: "Seven steps. It followed my lamp."
 cam("Cam_13", 18.3, tuple(PL + Vector((-1.45, -1.0, 1.05))), tuple(PL + Vector((0, 0.05, 0.85))), 26, TRIG)  # HONEST KEY: hmph, key spins, wing, glance
 cam("Cam_14", LOOP_T, *C1)                                                           # LOOP: back to shot 1
