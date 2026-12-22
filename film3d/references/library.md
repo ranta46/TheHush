@@ -4,39 +4,41 @@ Rule of law: copy IDEAS, STRUCTURE, TECHNIQUE, PACING. Never copy characters, de
 sound files, dialogue lines or a scene shot-for-shot. Our characters stay Rook and the Hush (CANON.md, approved models).
 
 ## USE NEXT (top techniques, ranked by evidence x fit x our results; the daily research run re-ranks this list)
-Re-ranked 2026-12-21 - OWN DATA (Metricool IG reels + TikTok, read 12-21 ~10:00 JST):
-  PC Film 48 Six Steps Away (lamp-blink STEPS + "Count its steps." + HONEST KEY baked in; hook "Every blink, it steps closer."; PLACE + TIME title read 3 'The Iron Walkway After
-  Midnight') IG 179 @~15h / 11.7 s / skip 35.6 %, TT 115 / 3 likes = MISS (Films 43/44/45 with the same steps engine: 26-27 %, Film 45 IG 717 at the same 15 h).
-  ALT CUT Film 44 (steps, PLACE + TIME read 2) IG 167 @~33h / 38.1 %, TT 127. Film 46 now IG 215 / 39.8 %, TT 283.
-  Read (estimate): PLACE + TIME titles are 0 of 3 (39.8 / 38.1 / 35.6 %) while every steps short with another title passed -> the title style is the only thing all three misses
-  share; DROPPED today (2 days early - three clean misses). STEPS stay 1 (3 wins / 1 miss, and the miss carried the dropped title). The fix that replaces it: PLACE + RULE in one line
-  (new 3, "In this town..." family, today's ref). HONEST KEY first read: TT 3 likes on Film 48 (Film 45 8) - too early; judge 12-23 with alt cut 45.
-Changes 12-21: NEW 3 PLACE + RULE LINE ("In This Town the Monster Dances First" 16.7M / 75 videos fresh + the whole "In this town" family); old 3 MASK BIG -> 5; old 4 HONEST KEY
-  stays 4 and is now "the SAME 2 s every film" (Aldi Kevin the Carrot: "works because the character is already famous before the film starts"); old 5 EYE -> 6; old 6 TITLE TEST ->
-  7 = A-OR-B is the default posting title (PLACE + TIME dropped); old 7 EYES -> 8; old 8 BEAM SWEEP -> bench (one more try was not taken, room needed). NEW bench: NUMBERED SHORTS
-  SERIES (YouTube Shorts series feature 10-27, microdramas 6.5B views H1 2026, 40 % of views after day 30).
-Previous (12-20): steps -> 1, HONEST KEY -> 4 (CANON). (12-19): HMPH + THREE TICKS; PLACE + TIME title reads. (12-18): first beat = the EYES. (12-17): BEAM SWEEP; A-OR-B title.
+Re-ranked 2026-12-22 - OWN DATA (Metricool IG reels + TikTok, read 12-22 ~09:55 JST):
+  PC Film 49 The Crossing (steps + HONEST KEY + FIRST PLACE + RULE read: burned 'On this line, it steps in the dark.', title 'At the crossing, it only steps in the dark'; frame 0 = lit mask
+  in the window) IG 116 @~15h / 6.7 s / skip 49.0 % / 0 likes, TT 60 = WORST PC film since Film 41. ALT CUT Film 45 (PLACE + TIME read 4, cloud-added honest key) IG 147 @~32h / 40.7 % /
+  2 likes, TT 205. Film 48 now IG 186 @~39h / 35.8 % / 0 likes, TT 258.
+  Read (estimate): the steps engine is not what broke - Films 44 / 45 (steps, frame 0 = Rook + the step's EFFECT, face later) 26.9 / 25.9 % vs Films 46 / 48 / 49 (frame 0 = lit mask
+  standing still in a window) 39.8 / 35.8 / 49.0 %. A still mask at frame 0 is a picture, not an event (same lesson as 12-17: sound on a still mask 43-48 %). Film 43 passed with the
+  mask at frame 0 only because it BROKE IN (breach = movement). Titles: every place title since 12-19 missed (0 of 4 incl. PLACE + RULE 49.0 %); the only PC title that passed is A-OR-B.
+Changes 12-22: 2 sharpened = first frame is the STEP'S EFFECT beside Rook (footprint + boom + lamps swing), lit mask arrives with step 2 by ~1.0 s; NEW 3 THE CALL AND THE ANSWER (Dune:
+  Part Three sandworm-summoning dance, viral 12-15..19); A-OR-B title 7 -> 5 (the default, no test slot for 2 posts); PLACE + RULE 3 -> 7 (1 read 49.0 %, its trend -65 % week on week);
+  MASK BIG AT FRAME 0 5 -> bench for PC films (1 of 4: only the breach passed; alt cuts keep a 1.3x mask only when it blinks/moves by 0.3 s); SIGNATURE EYE 6 stays; EYES 8 stays.
+  NEW bench: CHORE UNDER THE GIANT (Sam & Krampus 12-21).
+Previous (12-21): PLACE + RULE new 3, PLACE + TIME dropped, HONEST KEY = same 2 s. (12-20): steps -> 1, HONEST KEY -> 4 (CANON). (12-19): HMPH + THREE TICKS. (12-18): first beat = EYES.
 1. IT MOVES WHEN THE LAMP BLINKS - COUNT ITS STEPS, IN A NEW PC FILM (Elf on the Shelf "proof" 73.9M; CANON 12-13; OUR Film 43 27.7 %, Film 44 26.9 %, Film 45 25.9 % / IG 1,234,
-   ALT CUT 35 23.8 %; misses: Film 46 counted LOOKS 39.2 %, Film 48 35.6 % with a PLACE + TIME title) - the Hush never moves while Rook's red lamp is lit; the lamp stutters dark
-   0.15 s and when it is back the mask is one step closer + one boom + glass rattle + lamps swing (readable on mute). Burned ask always "Count its steps." Count 5-7, paid off in the end line.
-2. ONE RULE IN ROOK'S "WE" VOICE + A LIVE COUNT OF THE HUSH'S BODY, FIRST BEAT <= 0.3 s (Remain Calm 14.6M; Ignore It 12M+ -> feature; OUR wins above; misses: lights/lamps 33-37 %,
-   heartbeats 42.6 %, sound-only boom on a still mask 43-48 %, head tip 38.5 %, "looks" 39.2 %) - hook = the rule in 5-6 words, first count beat inside 8 frames = a visible JUMP
-   (step closer after a blink, or an eye blink), never a sound alone. Never a command, never "you".
-3. PLACE + RULE IN ONE LINE - "IN THIS TOWN..." (In This Town the Monster Dances First: Virlo 12-20 16.7M / 75 videos, fresh, top 2.1M; its edit variant 4.5M / 62 videos, +181 %
-   week on week; same family: "In this town everybody goes out partying" 478.9M / 1,736 videos, sweater 38M, Huss Huss Huss 36M in 6 days. OUR: PLACE without a rule 0 of 3; rule
-   hooks = all our wins) - the posting title line 1 and the burned hook share ONE shape: a Gloamrun place + the strange rule, flat, as if everyone there already knows it:
-   "On the last train, it only steps in the dark." / "In Kesmoor, nobody blinks first." No time words ("After Midnight" is dropped), no question, no "you". Rook says it flat at 0.0 s.
-4. ROOK'S HONEST KEY - THE SAME 2 s EVERY FILM (CANON 12-20; Doomsday interview meme 112.4M / 651 videos; Huss Huss Huss 36M; OUR Film 37 key-hold 9 likes, Film 43 Hmph 9 likes;
-   Aldi's Kevin the Carrot, System1 5.9 stars in his 11th year: "works because the character is already famous before the film starts") - after the escape: "Hmph. Too slow." (flat,
-   beak up, turned away) -> 0.3 s -> the back key spins and gives THREE FAST ticks (0.12 s apart) with three cap bobs -> he clamps the key with one wing, side-glance to the lens,
-   whisper "...Not a word." Never vary the words, timing or pose: repetition is what turns it into his signature.
-5. MASK BIG AT FRAME 0 / MONSTER-MOVIE BREACH (Levi's yeti 6.42M; OUR Film 43, ALT CUT 35) - lit mask >= 1/2 of the frame outside a warm lit window; never breaks in. Needs 1-3.
+   ALT CUT 35 23.8 %; misses: Film 46 counted LOOKS 39.2 %, Films 48 / 49 35.8 / 49.0 % with a still mask at frame 0 + place titles) - the Hush never moves while Rook's red lamp is
+   lit; the lamp stutters dark 0.15 s and when it is back the mask is one step closer + one boom + glass rattle + lamps swing (readable on mute). Burned ask always "Count its steps."
+   Count 5-7, paid off in the end line.
+2. FIRST FRAME = THE STEP LANDING, NOT THE FACE (OUR Films 44 / 45 26.9 / 25.9 % vs still-mask openers Films 46 / 48 / 49 39.8 / 35.8 / 49.0 %; ALT CUT 35 23.8 % opened on a blink;
+   Remain Calm / Ignore It rule hooks) - frame 0 = Rook small in the lit cab/doorway, and inside 8 frames a GIANT FOOTPRINT slams down right beside the train (boom + sand/snow
+   puff + every lamp swings + glass rattle) = step 1 seen on mute; the lit mask is only revealed with step 2 (~0.8-1.2 s), already closer. Hook = the rule in Rook's "we" voice, 5-7
+   words, flat. Never a still mask, never a sound alone, never "you".
+3. THE CALL AND THE ANSWER - ROOK'S LAMP LURE (Dune: Part Three sandworm-summoning dance, out 12-18, memes on X / IG 12-15..19, Zendaya: "I would love to see what people do with
+   this"; same call-and-response as Monster Dances First 17.3M) - at the peak Rook CHOOSES to blink: he walks away from the passenger car along the track and blinks his lamp in a
+   fixed rhythm (tick - dark - tick - dark - tick - dark, 0.5 s apart); the Hush answers every dark beat with one step TOWARD THE LAMP, away from the train. The small one sets the
+   beat, the giant obeys it - Rook's bravery and the passengers-first rule shown, not said. These lure steps count in "Count its steps."
+4. ROOK'S HONEST KEY - THE SAME 2 s EVERY FILM (CANON 12-20; Doomsday interview meme 734 creators / 7 d, Virlo 12-21; Aldi's Kevin the Carrot "already famous before the film
+   starts") - after the escape: "Hmph. Too slow." (flat, beak up, turned away) -> 0.3 s -> the back key spins and gives THREE FAST ticks (0.12 s apart) with three cap bobs -> he
+   clamps the key with one wing, side-glance to the lens, whisper "...Not a word." Never vary the words, timing or pose. Judge 12-27 (so far IG likes 0 / 2 / 0 on Films 48, alt 45, 49).
+5. POSTING TITLE = A-OR-B, NO TEST SLOT FOR THE NEXT 2 POSTS (Bodi #9 worldwide 627M/week, +230 %; OUR Film 45 IG 1,234 / 25.9 % = the only PC title that passed; place titles 0 of 4:
+   39.8 / 35.8 / 40.7 / 49.0 %) - "Footprint or lamp? It gets six steps 😨" shape: two concrete things from THIS film + the count.
 6. SIGNATURE EYE (eye trend 32.8M; Films 37 / 43 / 44 / 45) - macro of Rook's red lamp-eye at the peak (1.0 -> 0.35, the Hush in the glass) + "...Don't move.".
-7. POSTING TITLE = A-OR-B BY DEFAULT (Bodi #9 worldwide 627M/week, +230 %; OUR Film 45 IG 1,234 / 25.9 % (best PC), alt cuts 32 / 43 missed) - test slot: one post in two uses
-   the PLACE + RULE line of 3 as the title instead; compare PC with PC and cut with cut. PLACE + TIME is dropped (0 of 3).
+7. PLACE + RULE IN ONE LINE (In This Town the Monster Dances First 17.3M / 75 videos, now -65 % week on week (Virlo 12-21); OUR first read Film 49 49.0 % @15h, confounded with a still
+   mask at frame 0) - not in the next 2 posts; re-read Film 49 at 48 h on 12-23. If a later post uses it, only as the burned hook, never the title.
 8. THE HUSH ACTS WITH ITS EYES (Eye trend acting challenge 62.1M / 269 videos; OUR miss x2 as the count object) - eye changes stay as BEATS inside the steps (eyes open on the lamp
-   at step 1, pupils to the lens at the last step), never the count object.
-Bench (proven elsewhere, lower fit or our misses): NUMBERED SHORTS SERIES (YouTube Shorts series feature 10-27: seasons + episodes + sequential playback; microdramas 6.5B views H1 2026, 40 % of views after day 30 - put the steps films in one YouTube series 'Count Its Steps' when the owner opens Studio; cloud runs cannot set it); THE BEAM SWEEP (Disneyland outage clips; Film 46 miss x1, only as how Rook checks the window); THING LEFT ON THE SEAT (Polo Bear Chronicles II +2.82M YT / week to 12-14; next character-slot candidate 12-27: Rook returns what a passenger forgot, "...You forgot this."); TONAL WHIPLASH (BFF4L lip-sync 298.4M / 534 videos, archived 12-17: a screamed scary line, then a sweet cheerful one, same beat - Rook's whisper peak -> bright "Next stop!" in one cut; already near our story shape); SETBACK BEFORE THE PAYOFF / KNOWN ENDING STILL PEAKS (System1 / shots 11-25; Rook's lamp fails to relight once before the escape); SMALL YOU, GIANT ABOVE (Little Nightmares VR, TGA 2026 Best VR/AR; inside Film 46 - confounded); HOW / WHY TITLE (dropped 12-18, 3 misses); ONE-MINUTE STORY LENGTH (breakoutlens: small animated-horror breakouts at 1:06-1:09; our 22-35 s stays); PASSENGERS PICK TOMORROW'S NIGHT (Fruit Love Island; no replies); YOU ARE IN IT, NIGHT N (2nd-person hooks miss x2 - seat-POV camera only); THE ROOM IS THE MAP (Into the Dead: Crimson Heights VR); MENACE BROKEN BY A SMALL MISHAP (only Rook's key hiccup - now inside 4); SEEN ONLY BY ITS EFFECTS FIRST (Invisible Horse 29.3M; Film 45 passed with it, but only with steps); SIDE EPISODE BETWEEN THE BIG ONES (Digital Circus: SIDESHOW); FIRST TO FLINCH (archived); THE EYES IN THE SMOKE (The Littles ~100M); THE 15-SECOND CUT (miss x1); THE LIT NIGHT EVERYONE ELSE GETS (season-only); HUSH'S ONE CREEPY MOVE; YOUR OWN NOISE IS THE DANGER (Gilla VR); SMALL THING HE PROTECTS as its own beat (Film 41 miss); THE WARNING YOU MISSED; ROOK'S BRAVE HUM; LOOK EXCHANGE; COUNTDOWN parts; ROOK'S MOTIF; SCALE (inside only); ONE QUOTABLE LINE + CLIP-ABLE LAST SHOT; STORY CONTINUES ON THE PROFILE; REACTION-READY POSE; NEAR-MISS ANGLE (Leeds 114.7M); RIDE-REAL CASCADE; LORE IN FRAGMENTS; EASY TO DRAW; PROOF OF WORK (handmade 3D stays).
+   at step 2, pupils to the lens at the last step), never the count object.
+Bench (proven elsewhere, lower fit or our misses): MASK BIG AT FRAME 0 for PC films (Levi's yeti 6.42M; OUR PC 1 of 4 - only Film 43's breach passed; a still mask is a picture, not an event); CHORE UNDER THE GIANT (Sam & Krampus 12-21: a tiny one and a giant monster do one small holiday chore - only Rook's side fits: he hangs one lantern while the shadow passes; the Hush never helps); NUMBERED SHORTS SERIES (YouTube Shorts series feature 10-27: seasons + episodes + sequential playback; microdramas 6.5B views H1 2026, 40 % of views after day 30 - put the steps films in one YouTube series 'Count Its Steps' when the owner opens Studio; cloud runs cannot set it); THE BEAM SWEEP (Disneyland outage clips; Film 46 miss x1, only as how Rook checks the window); THING LEFT ON THE SEAT (Polo Bear Chronicles II +2.82M YT / week to 12-14; next character-slot candidate 12-27: Rook returns what a passenger forgot, "...You forgot this."); TONAL WHIPLASH (BFF4L lip-sync 298.4M / 534 videos, archived 12-17: a screamed scary line, then a sweet cheerful one, same beat - Rook's whisper peak -> bright "Next stop!" in one cut; already near our story shape); SETBACK BEFORE THE PAYOFF / KNOWN ENDING STILL PEAKS (System1 / shots 11-25; Rook's lamp fails to relight once before the escape); SMALL YOU, GIANT ABOVE (Little Nightmares VR, TGA 2026 Best VR/AR; inside Film 46 - confounded); HOW / WHY TITLE (dropped 12-18, 3 misses); ONE-MINUTE STORY LENGTH (breakoutlens: small animated-horror breakouts at 1:06-1:09; our 22-35 s stays); PASSENGERS PICK TOMORROW'S NIGHT (Fruit Love Island; no replies); YOU ARE IN IT, NIGHT N (2nd-person hooks miss x2 - seat-POV camera only); THE ROOM IS THE MAP (Into the Dead: Crimson Heights VR); MENACE BROKEN BY A SMALL MISHAP (only Rook's key hiccup - now inside 4); SEEN ONLY BY ITS EFFECTS FIRST (Invisible Horse 29.3M; Film 45 passed with it, but only with steps); SIDE EPISODE BETWEEN THE BIG ONES (Digital Circus: SIDESHOW); FIRST TO FLINCH (archived); THE EYES IN THE SMOKE (The Littles ~100M); THE 15-SECOND CUT (miss x1); THE LIT NIGHT EVERYONE ELSE GETS (season-only); HUSH'S ONE CREEPY MOVE; YOUR OWN NOISE IS THE DANGER (Gilla VR); SMALL THING HE PROTECTS as its own beat (Film 41 miss); THE WARNING YOU MISSED; ROOK'S BRAVE HUM; LOOK EXCHANGE; COUNTDOWN parts; ROOK'S MOTIF; SCALE (inside only); ONE QUOTABLE LINE + CLIP-ABLE LAST SHOT; STORY CONTINUES ON THE PROFILE; REACTION-READY POSE; NEAR-MISS ANGLE (Leeds 114.7M); RIDE-REAL CASCADE; LORE IN FRAGMENTS; EASY TO DRAW; PROOF OF WORK (handmade 3D stays).
 Dropped 2026-12-06: FOUND-FOOTAGE REALISM. Dropped 2026-12-18: HOW/WHY TITLE. Dropped 2026-12-20: COUNT ITS LOOKS as a count object (inside 8 as beats only); COUNT LIGHTS / LAMPS; SOUND-ONLY FIRST BEAT. Dropped 2026-12-21: PLACE + TIME TITLE (0 of 3: 39.8 / 38.1 / 35.6 %).
 
 ## Entries (evidence first)
@@ -628,6 +630,35 @@ Gloamrun use: bench NUMBERED SHORTS SERIES - the steps films (43, 44, 45, 48, ..
 PC run), cloud runs cannot set it. On-screen nothing changes; the end line can say "Next step tomorrow."
 Do not copy: n/a (platform feature).
 
+### Dune: Part Three - Chani's sandworm-summoning dance (Warner Bros. / Legendary, in theaters 2026-12-18; memes on X / IG / TikTok from 12-15) - the small one sets the beat, the giant answers (① creature / ④ spectacle, FRESH)
+Evidence: ScreenRant (2026-12-19): release 12-18, 140 min, RT 77 % critics / 90 % audience; "Chani's Sandworm Scene In Dune 3's Final Act Goes Viral"; "Fans were quick to begin making memes".
+USA Today via Yahoo (2026-12-18): Chani "begins to stomp the ground, skittering from side to side as she flails her arms and kicks her legs" to lure the worm into a trap; caption calls it
+"a shuffle ball change"; Zendaya: "I got a text from Denis like, 'Can you tap dance?'". Parade via Yahoo (12-17): choreographer Polly Bennett, Villeneuve's brief "a dance that will be
+inspired by tap dance" embedded in Fremen tradition. CinemaBlend (12-19): X posts 12-16..19 (football-celebration GIF, snake-and-frog comparison, "zendaya literally does this"), Zendaya:
+"I would love to see what people do with this". HerCampus (12-18): fan reactions "that worm dance had me dying", "Literal tears". NO view or video counts on any page - size unknown;
+evidence = a blockbuster's one scene became the meme within days of release. We could not watch the scene; how the worm arrives is not described in any source read.
+What it does: 0-1 s of the meme clip: a tiny human doing a strange, rhythmic, slightly silly dance in a vast empty desert = instantly odd and readable on mute. The tension: the dance is
+a CALL - something enormous is coming because of it. Love: the small one is brave and ridiculous at the same time (people laughed AND cried). Shared because the move is copyable and
+the clip works out of context (reaction GIFs, "me when..."). Same call-and-response as "In this town, the monster dances first" (17.3M): the giant moves, the small one answers - Dune
+flips it: the small one moves, the giant answers.
+Gloamrun use: USE NEXT 3 THE CALL AND THE ANSWER. Our canon already makes Rook's lamp a rhythm the Hush obeys (dark = one step). At the peak Rook uses it on purpose: he walks away
+from the passenger car along the track and blinks his lamp tick - dark - tick - dark - tick - dark (0.5 s apart, his own clockwork tick on each lit beat); the Hush answers every dark
+beat with one step toward HIS lamp, away from the train. Passengers first (canon), bravery shown not said, and the steps still count. Readable on mute: lamp beats + footprints moving
+the wrong way.
+Do not copy: sandworms, the desert, Fremen, Chani, the dance moves, any shot, music or line.
+
+### "Happy Holidays from Sam & Krampus!" (Michael Dougherty, animated short on YouTube, released 2026-12-21) - the tiny horror mascot and the giant monster do one cozy chore (② scary x cute)
+Evidence: Horror Fuel (2026-12-21): "a brand-new animated short"; Sam (Trick 'r Treat's trick-or-treater) and Krampus decorate a Christmas tree; opens "Towering high above Sam,
+Krampus initially grabs the tiny trick-or-treater right by his PJs"; Sam can't reach the top, Krampus gives him "a friendly lift straight toward the ceiling"; ends crowning the tree with
+"a glowing, unholy pentagram"; "hilariously cute and wonderfully twisted". Part of Dougherty's 2026 Sam shorts hub (Fangoria 10-23: stop-motion SAM'S HARVEST by Trent Shy, "roughly
+minute-long", "not one green screen"; aim = a 20-30 min special from the shorts). No view count found (released yesterday). Length not stated.
+What it does: frame 0 = scale (giant over tiny) + a threat (grabbed by the PJs) that turns into help - the scare flips to "aww" in one beat. A recurring mascot in a new season
+setting (Halloween character at Christmas) = fans already love him, so no setup. Short, one chore, one twisted punchline object at the end.
+Gloamrun use: bench CHORE UNDER THE GIANT. The Hush may NEVER help or touch anyone (canon), so only Rook's half fits: on a holiday night Rook keeps doing one small chore (hanging one
+paper lantern on the last car) while the shadow passes over him - the chore is finished as the escape starts. Also supports USE NEXT 4: a fixed signature in every short is what
+lets a character jump seasons.
+Do not copy: Sam, Krampus, their designs, the pentagram gag, any shot or music.
+
 ## Weekly technique report (every Sunday)
 ### 2026-12-20 (week 3: refs shorts 12-13..12-19; IG = Metricool reels read 12-20 ~10:00 JST (views / 3 s skip / likes), TT = TikTok views; ages 15 h-7 d)
 | Technique | Our shorts with refs | IG best (views / skip) | TT | Likes / shares / saves | Verdict |
@@ -695,6 +726,14 @@ The gate fails (fix before render) if: no sound-before-sight or scale reference 
 expression instead of a technique.
 
 ## Research log (daily research run appends here, newest first)
+- 2026-12-22: OWN DATA: PC Film 49 (FIRST PLACE + RULE read + steps + honest key, frame 0 = still lit mask in a window) IG 116 @~15h / 6.7 s / skip 49.0 % / 0 likes, TT 60 = worst PC
+  film since 41; alt cut 45 (PLACE + TIME read 4) IG 147 / 40.7 % / 2 likes, TT 205; Film 48 IG 186 / 35.8 %, TT 258. Read: still-mask openers 0 of 3 (Films 46/48/49) vs step-effect
+  openers 2 of 2 (44/45) -> 2 sharpened, MASK BIG -> bench (PC), A-OR-B -> 5 as the default, PLACE + RULE -> 7. Angle today: blockbuster creature-scene memes, holiday horror-mascot
+  shorts, Virlo board 12-21, vidIQ 30-day fastest channels, VR horror and ride clips. Added Dune: Part Three sandworm dance (-> NEW 3 THE CALL AND THE ANSWER) and Sam & Krampus
+  (-> bench CHORE UNDER THE GIANT). Checked, not added: Virlo 12-21 (Monster Dances First 17.3M but -65 %, 19 creators / 7 d; Lalala Pipipi CapCut photo-animation template, 83
+  creators, fresh, no views; Doomsday 734 creators - already in 4); vidIQ fastest-growing (12-21: no animation/3D channel in the top 25 except Pokemon Kids TV +1.5M); Sosial / Startups
+  December boards (no animation or creature trend; "Dear Santa, I'm a size..." / "But you're not a Buddhist?" lip-syncs); Leeds near-miss (already in, 2025); VR horror search (no new
+  clip with numbers; Little Nightmares VR TGA already in); Disney guest ride-ruining trend (mickeyvisit 12-15, already checked).
 - 2026-12-21: OWN DATA: PC Film 48 (steps + HONEST KEY, PLACE + TIME title read 3) IG 179 @15h / 35.6 % / TT 115 = first steps-film miss; PLACE + TIME 0 of 3 -> dropped. Angle today:
   "In this town" line family on Virlo (new: Monster Dances First 16.7M / 75 videos + edit 4.5M), Christmas-ad effectiveness (adranking 12-10, Navigate 12-14), YouTube 2026 year-end
   reports + Shorts series feature, VR showcase horror (Meta 12-09, Evil Dead: Welcome Home VR 12-14). Added Monster Dances First (-> NEW UN3 PLACE + RULE LINE), Christmas character ads
