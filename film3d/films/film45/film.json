@@ -1,0 +1,133 @@
+{
+ "film_no": 50,
+ "title": "Follow My Lamp",
+ "night": 50,
+ "pattern": "P4 THE RULE (it steps only when the lamp blinks, CANON) + FIRST FRAME = THE STEP LANDING + THE CALL AND THE ANSWER (Rook's lamp lure) + COUNT ITS STEPS + SMALL YOU, GIANT ABOVE + SIGNATURE EYE + ROOK'S HONEST KEY, LOOP",
+ "loop": true,
+ "hook": "It steps when the lamp blinks.",
+ "hook_corner": "top",
+ "ask": "Count its steps.",
+ "title_suggestion": "Lamp or train? It gets seven steps 😨",
+ "question": "Lamp or train - which would you follow?",
+ "synopsis": "Night 50. The last train is stopped on a stone causeway across a frozen lake. Rook stands in the lit door of the last car - and a giant footprint slams into the ice beside him. Every time his lamp-eye blinks, the Hush takes one step. It comes to lamps, not to trains. So Rook steps off and walks away down the line, blinking on purpose - tick, dark, tick, dark - and it follows HIS lamp, away from the passengers. '...Don't move.' He hides his lamp under his wing and runs back in the moonlight; its next step lands right where he stood. The train pulls away, he hops on and lets his lamp shine back - lit and watched, it can't step. 'Seven steps. It followed my lamp.'",
+ "poster_t": 6.9,
+ "hush_reveal": "frame 0 NO Hush: Rook small in the lit back door; 0.27 s blink -> a giant footprint slams into the ice beside the train (step 1, puff + lamp swing); 1.0 s blink -> the lit mask is there, leaning over the last car, eyes open on his lamp (step 2); steps 3-5 follow his blinking lamp away along the causeway (footprints going the other way), finger at its mouth at step 5; step 6 in the black right over him; step 7 onto the spot where his lamp was",
+ "steps": [
+  0.27,
+  1.0,
+  5.15,
+  5.8,
+  6.45,
+  7.3,
+  10.4
+ ],
+ "lure_blinks": [
+  [
+   5.0,
+   5.15
+  ],
+  [
+   5.65,
+   5.8
+  ],
+  [
+   6.3,
+   6.45
+  ]
+ ],
+ "ticks": [
+  19.8,
+  19.92,
+  20.04
+ ],
+ "lines": [
+  [
+   1.2,
+   2.7,
+   "It steps when my lamp blinks."
+  ],
+  [
+   3.0,
+   4.2,
+   "Not the train. Follow my lamp."
+  ],
+  [
+   5.9,
+   6.9,
+   "This way. Away from them."
+  ],
+  [
+   7.8,
+   8.9,
+   "...Don't move."
+  ],
+  [
+   12.6,
+   14.0,
+   "It follows lamps. Not me."
+  ],
+  [
+   16.4,
+   18.2,
+   "Seven steps. It followed my lamp."
+  ],
+  [
+   18.6,
+   19.5,
+   "Hmph. Too slow."
+  ],
+  [
+   20.7,
+   21.6,
+   "...Not a word."
+  ]
+ ],
+ "hums": [
+  [
+   9.0,
+   0,
+   0.35
+  ],
+  [
+   9.4,
+   3,
+   0.45
+  ]
+ ],
+ "moment": {
+  "t0": 4.9,
+  "t1": 7.3,
+  "word": "FOLLOW MY LAMP"
+ },
+ "refs": [
+  {
+   "ref": "Dune: Part Three sandworm dance (2026-12-18)",
+   "technique": "THE CALL AND THE ANSWER (Rook's lamp lure)",
+   "how_here": "4.4-6.45 s: Rook steps off the back platform and walks AWAY from the passenger car along the causeway, blinking his lamp on purpose (lit 0.5 s / dark 0.15 s, three times); on each dark beat the Hush takes one step toward HIS lamp, away from the train, footprints trailing the other way. These are steps 3-5 of the count."
+  },
+  {
+   "ref": "own Films 44/45 vs 46/48/49",
+   "technique": "FIRST FRAME = THE STEP LANDING",
+   "how_here": "Frame 0 = Rook small in the lit back door of the last car, lamp lit, no mask; at 0.27 s (frame 7) a giant footprint slams into the ice beside the train with a boom, snow puff, platform lamp swing and camera shake (step 1, readable on mute). The lit mask is first seen with step 2 at 1.0 s, already leaning over the car."
+  },
+  {
+   "ref": "Doomsday meme / own Film 48",
+   "technique": "ROOK'S HONEST KEY",
+   "how_here": "Same 2 s as Films 48/49 on the moving back platform: 'Hmph. Too slow.' flat, beak up, turned away; 0.3 s silence; key SPINS with three FAST ticks 0.12 s apart (+2 st) and three cap bobs; wing clamps the key; side-glance to the lens, whisper '...Not a word.'"
+  },
+  {
+   "ref": "Little Nightmares VR + eye trend (own Films 43-49)",
+   "technique": "SMALL YOU, GIANT ABOVE + SIGNATURE EYE",
+   "how_here": "6.6 s low camera behind tiny Rook on the sleepers, the mask leaning over him with its finger at its mouth; 7.6 s lamp-eye macro at 0.35 + '...Don't move.'"
+  }
+ ],
+ "clever_move": "The Hush comes to lamps, not to trains - so Rook walks away down the causeway blinking his lamp on purpose and it follows HIS lamp, step by step, away from the passengers; then he hides the lamp under his wing and runs back in the moonlight - its last step lands where he stood - and from the leaving train he lets the lamp shine back: lit and watched, it can't step.",
+ "love_beat": "Rook leads the giant away from the passengers on purpose ('This way. Away from them.'), then the honest key: 'Hmph. Too slow.' - the key spins and ticks fast - wing on the key - '...Not a word.'",
+ "egg": "LANTERNFOLD lantern on the ice at the foot of the causeway by the last car (shot 1: 0-1.0 s and the loop 22.0-22.5 s; small)",
+ "gate": {
+  "premise": "The Hush steps only when Rook's lamp blinks - so he walks away from the train blinking on purpose and it follows his lamp, not the passengers - count its steps.",
+  "pattern": "P4 rule + first frame = the step landing (no still mask) + call-and-answer lure + live step count (7) + signature eye + honest key, seamless loop",
+  "frame0": "Rook small in the lit back door of the last car on a frozen-lake causeway; by 0.27 s a giant footprint slams into the ice beside the train (boom, snow puff, lamp swing); hook 'It steps when the lamp blinks.' then 'Count its steps.'",
+  "comment_moment": "Counting the seven steps (the three lure steps on Rook's blinks); the footprint landing exactly where Rook stood; the key spinning after 'Hmph. Too slow.' (ritual reply: STILL)."
+ }
+}

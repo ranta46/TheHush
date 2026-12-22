@@ -1291,5 +1291,24 @@
   "video_sha": "5a07b827d79b935d2ace3779aa4ad412fbcbff2a",
   "finished": "2026-12-21 15:50 JST (render done 12:06, 720x1280 OK; encode patched to 720x1280; folder staging refused -> raw.mp4 pulled via Blender base64, md5 ok; spoken line 1 shortened to 7 words for post3d: \"This line. It steps in the dark.\"; voiced)",
   "posted": "2026-12-21 19:03 JST (vertical, 7 networks)"
+ },
+ {
+  "film_no": 50,
+  "folder": "films/film45",
+  "title": "Follow My Lamp",
+  "date_made": "2026-12-22",
+  "frames": 540,
+  "status": "rendering",
+  "clever_move": "The Hush comes to lamps, not to trains - Rook walks away down the frozen-lake causeway blinking his lamp on purpose so it follows HIS lamp away from the passengers; then he hides the lamp under his wing and runs back (its last step lands where he stood), hops on the leaving train and lets the lamp shine back - lit and watched, it can't step.",
+  "places": [
+   "the last train stopped on a stone causeway across a frozen lake at night (reeds, snow on the ice, far pines, the last car's lit back platform)"
+  ],
+  "render_started": "2026-12-22 10:53 PC clock, 720x1280 vertical (~6.8 s/frame + 1 s rest, done ~11:55-12:05)",
+  "pattern": "P4 THE RULE + FIRST FRAME = THE STEP LANDING + THE CALL AND THE ANSWER (lamp lure) + COUNT ITS STEPS + SMALL YOU, GIANT ABOVE + SIGNATURE EYE + ROOK'S HONEST KEY, LOOP",
+  "hook": "It steps when the lamp blinks.",
+  "ask": "Count its steps.",
+  "title_suggestion": "Lamp or train? It gets seven steps 😨",
+  "egg": "LANTERNFOLD lantern on the ice at the foot of the causeway by the last car (shot 1 + loop seam; small)",
+  "vertical": true
  }
 ]
