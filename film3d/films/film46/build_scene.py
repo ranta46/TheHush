@@ -372,7 +372,7 @@ HB = [(0.0, (-30.0, 60.0), 0, EYE_P),                                           
       (STEPS[4], (0.3, 7.4), 26, EYE_P),                                              # step 5: finger at its mouth
       (STEPD, (0.5, 6.5), 34, EYE_P),                                                 # step 6 in the black, right over him
       (LOOP_T, (-30.0, 60.0), 0, EYE_P)]
-FOOT1 = (-1.7, 4.0)                                                                  # step 1 lands beside the train (it is not seen yet)
+FOOT1 = (-2.2, 2.6)                                                                  # step 1 lands beside the train (it is not seen yet)
 HK = []
 for t, b, lean, look in HB:
     base = Vector((b[0], b[1], 0.0)); HK.append((t, base, lean, yaw_to(base, look)))
@@ -518,23 +518,23 @@ def cam(name, start_s, loc, look, lens=28, parent=None, tparent="same"):
         tgt.parent = (parent or RIG) if tparent == "same" else tparent
     k = c.constraints.new("TRACK_TO"); k.target = tgt; k.track_axis = "TRACK_NEGATIVE_Z"; k.up_axis = "UP_Y"
     m = sc.timeline_markers.new(name, frame=F(start_s)); m.camera = c; return c
-def mask_w(i, dz=0.0):                                                               # mask world position at Hush key i
+def mask_w(i, dz=0.0, dlean=0.0):                                                   # mask world position at Hush key i
     t, base, lean, yaw = HK[i]
-    return base + Euler((math.radians(lean), 0, math.radians(yaw)), "XYZ").to_matrix() @ MASKL + Vector((0, 0, dz))
+    return base + Euler((math.radians(lean + dlean), 0, math.radians(yaw)), "XYZ").to_matrix() @ MASKL + Vector((0, 0, dz))
 PL = Vector((PLX, 0.0, 0.45))                                                        # platform spot (train-local)
 P0 = PLW(0)
-C1 = ((-4.8, 8.2, 0.75), (0.1, 0.3, 1.6), 19)
+C1 = ((-4.0, 6.6, 1.0), (-0.2, 0.6, 1.4), 24)
 cam("Cam_01", 0, *C1)                                                                # Rook small in the lit door, dawn line behind; 0.27 the FOOTPRINT slams down
 m2 = mask_w(1); cam("Cam_02", STEPS[1], (-1.6, -4.6, 1.0), tuple(Vector((0.0, 0.0, 1.2)).lerp(m2, 0.55)), 15)   # step 2: the mask leans over the last car
 cam("Cam_03", 2.9, tuple(PL + Vector((0.3, 2.2, 1.75))), tuple(PL + Vector((0, 0, 1.1))), 24, TRIG)                  # Rook: "Sun's up soon. Hold on."
-cam("Cam_04", 4.2, (10.0, 4.5, 1.6), (-0.5, 5.0, 5.5), 14)                           # wide along the line: tiny train end, giant in the snow (steps 3-4)
-cam("Cam_05", 5.65, (-0.9, -2.6, 1.5), (0.6, 6.0, 6.5), 14)                          # behind him low: his eye blinks again (step 5, finger)
-cam("Cam_06", 6.6, (-0.6, -1.0, 1.1), tuple(Vector((P0.x, 0.0, 1.6)).lerp(mask_w(4), 0.8)), 12)   # SMALL YOU, GIANT ABOVE
+cam("Cam_04", 4.2, (14.0, -12.0, 2.0), (-0.5, 5.5, 6.5), 16)                           # wide along the line: tiny train end, giant in the snow (steps 3-4)
+cam("Cam_05", 5.65, (-1.6, -4.0, 1.3), (0.3, 6.0, 9.0), 13)                          # behind him low: his eye blinks again (step 5, finger)
+cam("Cam_06", 6.6, (-1.0, -1.3, 1.05), tuple(mask_w(4)), 12)   # SMALL YOU, GIANT ABOVE
 cam("Cam_07", DARK1, (-0.3, -1.1, -0.02), (-0.11, -0.2, 0.3), 30, HP)              # SIGNATURE EYE macro (0.35) "...Don't move."
-cam("Cam_08", SUNUP, (P0.x + 0.2, 2.6, 1.35), (P0.x - 0.6, -40.0, 3.2), 20)        # the sun's rim breaks over the peaks behind him
-cam("Cam_09", SUNRAY + 0.1, (2.4, -2.2, 1.4), tuple(Vector((P0.x, 0, 1.6)).lerp(mask_w(5), 0.92)), 15)   # gold on its face: "Good morning." - it sinks
+cam("Cam_08", SUNUP, (P0.x - 1.5, -2.0, 1.1), (-15.0, -1200.0, 22.0), 30)        # the sun's rim breaks over the peaks behind him
+cam("Cam_09", SUNRAY + 0.1, (2.4, -2.2, 1.4), tuple(mask_w(5, -2.5, -10.0)), 13)   # gold on its face: "Good morning." - it sinks
 cam("Cam_10", 11.0, (9.0, -15.0, 3.0), (0.0, 5.0, 4.0), 16)                          # wide in the dawn: it sinks into the snow, the train goes on
-cam("Cam_11", 12.4, tuple(PL + Vector((0.2, -1.6, 1.0))), (mask_w(5).x, 6.2, 1.0), 18, TRIG, RIG)   # over his shoulder: its eyes go under the snow
+cam("Cam_11", 12.4, tuple(PL + Vector((0.45, -0.9, 1.45))), (mask_w(5).x, 6.2, 0.8), 22, TRIG, RIG)   # over his shoulder: its eyes go under the snow
 cam("Cam_12", 14.6, (-8.0, 26.0, 6.0), (6.0, 0.0, 2.0), 16)                          # wide from the north: the train away into the sunrise, six footprints
 cam("Cam_13", 16.4, tuple(PL + Vector((0.08, -0.95, 0.85))), tuple(PL + Vector((0, 0, 1.05))), 18, TRIG)   # Rook to us: "Six steps. Then the sun."
 cam("Cam_14", 18.3, tuple(PL + Vector((-1.45, -1.0, 1.05))), tuple(PL + Vector((0, 0.05, 0.85))), 26, TRIG)  # HONEST KEY: hmph, key spins, wing, glance
