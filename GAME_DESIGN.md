@@ -1,0 +1,38 @@
+# Gloamrun: The Last Train - character-first rebuild (owner decision 2026-12-22)
+Owner: "Since we now add paid elements, rebuild Gloamrun too." Strategy: TremenVR/GAME_IP_STRATEGY.md.
+Characters: film_kit/CANON.md (Rook, the Hush). Claude may evolve looks/personality from data (max 1 change/week, logged, then consistent).
+URL stays https://ranta46.github.io/TheHush/ . The old 3D ride (three.js) stays reachable as "Classic ride" until the new game beats it.
+
+## Why rebuild (data + cases)
+- Data: ride page opened ~30 times in total, almost nobody rode (play_data/summary.md). The shorts get ~1,400 views/day but no path into the game.
+- The shorts already train viewers on Gloamrun rules: "count its steps", "don't hum", "hide the candle", "lights out". The game should BE those moments.
+- FNAF: nights + simple tension mechanic + an ambiguous lore that fans theorise about -> merch-scale IP from a tiny team. Cookie Run: fair collection + episodic story.
+  Talking Tom: a home with the character + rewarded ads. Angry Birds: no pay-to-win, one deep game.
+
+## Core loop: one NIGHT on the last train (2-4 min, mobile portrait, 2D canvas, fast)
+- Rook guards the last tiny candle in the train. The Hush roams outside and eats every light it sees.
+- Each night = a sequence of short tension beats taken from the shorts:
+  COUNT (listen/watch the Hush's steps, tap the right number), HIDE (hold to close Rook's wings over the candle at the right time),
+  LIGHTS OUT (tap windows dark before the Hush passes), HUSH (don't tap while it listens), SIGNAL (choose the safe track).
+- Fail = the Hush finds the light (cute-scary jump, never gory). Win = the train reaches dawn station; a passenger is saved.
+- Passengers you save become a collection (each with a tiny story card + one lore clue about the Hush).
+
+## Home: Rook's Carriage
+- Rook idles (tap = reaction / voice line); saved passengers sit in the carriage; dress Rook's lantern and the carriage.
+- Away loop: between nights, passengers chat and leave clues; tomorrow's night unlocks at a fixed time (daily return).
+
+## Story and mystery
+- Season 1 "Nights on the Last Train": 14 nights; every night ends with one clue: What is the Hush? Why does it eat light? Who drives the train?
+- The daily short = tonight's night (same beat, same passenger) and ends with "Play tonight's night".
+
+## Monetization hooks (off until the owner sets up accounts; track demand now)
+- Night pass (early access to next nights), cosmetics (lantern colours, Rook scarves, carriage themes), rewarded ad: "one more try" / "reveal a clue".
+- Passenger shards (fair, deterministic). Supporter pack with a thank-you scene from Rook. No pay-to-win.
+- Demand events: retry-want, clue-want, pass-want, shop-open.
+
+## Tracking (abacus namespace tremenvr-play, keys gl.v1.<event>)
+open, first-tap, night-N-start, night-N-done, fail-<beat>, ret-d1, ret-w1, home-open, retry-want, clue-want, pass-want, shop-open, src-<source>.
+
+## Milestones
+M1: title -> night 1-3 playable with COUNT/HIDE/LIGHTS OUT beats, Rook's Carriage home, 3 passengers + clues, save, tracking, "Classic ride" link.
+M2: nights 4-7, HUSH + SIGNAL beats, away loop + daily unlock, share card. M3: nights 8-14, cosmetics (soft currency). M4: real monetization when the owner says.
