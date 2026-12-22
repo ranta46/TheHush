@@ -34,5 +34,6 @@ URL stays https://ranta46.github.io/TheHush/ . The old 3D ride (three.js) stays 
 open, first-tap, night-N-start, night-N-done, fail-<beat>, ret-d1, ret-w1, home-open, retry-want, clue-want, pass-want, shop-open, src-<source>.
 
 ## Milestones
+Status: M1 done 2026-12-22 (index.html; old ride = classic.html). Log: GAME_DEVLOG.md.
 M1: title -> night 1-3 playable with COUNT/HIDE/LIGHTS OUT beats, Rook's Carriage home, 3 passengers + clues, save, tracking, "Classic ride" link.
 M2: nights 4-7, HUSH + SIGNAL beats, away loop + daily unlock, share card. M3: nights 8-14, cosmetics (soft currency). M4: real monetization when the owner says.
