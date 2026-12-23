@@ -1,0 +1,124 @@
+{
+ "film_no": 52,
+ "title": "The Tunnel",
+ "night": 1,
+ "series": "two-nights-01",
+ "night_tag": "NIGHT 1",
+ "end_text": [
+  22.5,
+  "NIGHT 1 of 2",
+  "Night 2 tomorrow"
+ ],
+ "cliff": "After the tunnel, the train stopped and one pale eye opened outside the last car's door. Night 2 must answer: it is at our door - how does Rook keep it out (door or roof)?",
+ "pattern": "P4 THE RULE (it steps only when the lamp blinks, CANON) + FIRST FRAME = THE STEP LANDING + COUNT ITS STEPS (7) + SMALL YOU, GIANT ABOVE + SIGNATURE EYE + ROOK'S HONEST KEY + TWO NIGHTS (Night 1 cliffhanger sting, no loop)",
+ "loop": false,
+ "hook": "Our lamp blinks. It steps.",
+ "hook_corner": "top",
+ "ask": "Count its steps.",
+ "title_suggestion": "Tunnel or lamp? It gets seven steps 😨 (Night 1)",
+ "question": "Door or roof - where does it come in?",
+ "caption_line": "Night 2 tomorrow 19:03 - follow so you don't miss it.",
+ "synopsis": "Night 1 of 2. The last train is creeping into a tunnel through a snowy cliff - only the last car is still outside, with Rook on its lit back platform. Every time his clockwork eye blinks, the Hush takes one step. 'Hold the bar. Ten more feet.' Blink by blink it comes, right over him. '...Don't move.' The platform slides into the dark - and when his lamp is gone, it steps: its face slams into the tunnel mouth. Too big to follow. Out the far end, 'Seven steps. Did you get seven?' The train stops. The lamp settles. In the dark window of the last car's door, one pale eye opens. '...Tomorrow. It knows our door.'",
+ "poster_t": 1.1,
+ "hush_reveal": "frame 0 NO Hush: Rook small on the lit back platform, the rest of the train already in the tunnel; 0.27 s blink -> a giant footprint slams into the snow beside the last car (step 1); 1.0 s the lit mask leans over the last car (step 2); steps 3-5 on his blinks, finger at its mouth at step 5; step 6 in the black right over him; 10.5 s (his lamp gone inside) step 7: its face slams into the tunnel mouth, too big; 22.5 s one pale eye opens in the last car's dark door window (outside the glass)",
+ "steps": [
+  0.27,
+  1.0,
+  3.6,
+  5.15,
+  6.45,
+  7.3,
+  10.5
+ ],
+ "ticks": [
+  19.8,
+  19.92,
+  20.04
+ ],
+ "lines": [
+  [
+   1.2,
+   2.7,
+   "It steps when my lamp blinks."
+  ],
+  [
+   3.0,
+   4.2,
+   "Hold the bar. Ten more feet."
+  ],
+  [
+   7.8,
+   8.9,
+   "...Don't move."
+  ],
+  [
+   10.9,
+   12.2,
+   "It's too big for our tunnel."
+  ],
+  [
+   16.4,
+   18.0,
+   "Seven steps. Did you get seven?"
+  ],
+  [
+   18.6,
+   19.5,
+   "Hmph. Too slow."
+  ],
+  [
+   20.7,
+   21.6,
+   "...Not a word."
+  ],
+  [
+   22.55,
+   23.5,
+   "...Tomorrow. It knows our door."
+  ]
+ ],
+ "hums": [
+  [
+   9.0,
+   0,
+   0.35
+  ]
+ ],
+ "moment": {
+  "t0": 10.3,
+  "t1": 13.3,
+  "word": "TOO BIG"
+ },
+ "refs": [
+  {
+   "ref": "Vlogmas 'Day N' + 'Ricky and the Boss' + microdrama report Dec 2026 (USE NEXT 3)",
+   "technique": "TWO NIGHTS - END ON THE DOOR",
+   "how_here": "Full steps film whose train escapes, then after the honest key a 1.5 s sting: the train stops, the lamp settles, and in the dark window of the last car's door one pale eye opens outside the glass + one low boom; Rook whispers '...Tomorrow. It knows our door.'; burned 'NIGHT 1 of 2 / Night 2 tomorrow' over the last frame; small 'NIGHT 1' tag in the hook strip."
+  },
+  {
+   "ref": "own Films 44/45/50 vs 46/48/49 (USE NEXT 2)",
+   "technique": "FIRST FRAME = THE STEP LANDING",
+   "how_here": "Frame 0 = Rook small on the lit back platform, no mask; at 0.27 s a giant footprint slams into the snow beside the last car (boom, puff, lamp swing, camera shake). The mask first appears with step 2 at 1.0 s."
+  },
+  {
+   "ref": "Elf on the Shelf proof + CANON 12-13 (USE NEXT 1)",
+   "technique": "IT MOVES WHEN THE LAMP BLINKS - COUNT ITS STEPS",
+   "how_here": "Seven steps: five on his involuntary blinks, one in the black, one when his lamp disappears into the tunnel. Paid off truthfully: 'Seven steps. Did you get seven?'"
+  },
+  {
+   "ref": "Doomsday meme / own Film 48 (USE NEXT 5)",
+   "technique": "ROOK'S HONEST KEY",
+   "how_here": "Same 2 s as Films 48-51 on the back platform; the Night 1 sting comes AFTER it."
+  }
+ ],
+ "clever_move": "Rook doesn't race the giant in the open - he squeezes the last train into a tunnel through the cliff, too small for a giant ('Hold the bar. Ten more feet.'). When his lamp is gone inside, it steps - and its face slams into the tunnel mouth, too big to follow.",
+ "love_beat": "Rook holds the platform for the passengers to the last foot; 'Hmph. Too slow.' -> the key spins and ticks fast -> wing on the key -> '...Not a word.'",
+ "egg": "LANTERNFOLD lantern on the left end of the stone arch over the tunnel mouth (shots 1, 4, 8: 0-0.85 s, 4.2-5.6 s, 9.2-10.2 s)",
+ "gate": {
+  "premise": "The Hush steps every time Rook's eye blinks, so he squeezes the last train into a tunnel too small for a giant - count its steps - but at the end it is waiting at the last car's door.",
+  "pattern": "P4 rule + first frame = the step landing + live step count (7) + signature eye + honest key + TWO NIGHTS sting (Night 1 of 2)",
+  "frame0": "Rook small on the lit back platform of the last car sticking out of a tunnel mouth; by 0.27 s a giant footprint slams into the snow beside him; hook 'Our lamp blinks. It steps.' then 'Count its steps.'",
+  "comment_moment": "Counting the seven steps; the giant face jammed in the tunnel mouth (TOO BIG); the eye opening in the door window -> 'Door or roof - where does it come in?' (ritual reply: STILL)."
+ },
+ "vertical": true
+}

@@ -1340,5 +1340,29 @@
   "poster": "gloamrun/films/gloamrun_film51_poster.jpg",
   "finished": "2026-12-23 10:42 JST (render done 12-22 17:09, 720x1280 OK; encode patched to 720x1280; raw.mp4 pulled via Blender base64, md5 ok; voiced)",
   "moment_video": "gloamrun/films/gloamrun_film51_moment.mp4"
+ },
+ {
+  "film_no": 52,
+  "folder": "films/film47",
+  "title": "The Tunnel",
+  "date_made": "2026-12-23",
+  "frames": 566,
+  "status": "rendering",
+  "night": 1,
+  "series": "two-nights-01",
+  "clever_move": "Rook squeezes the last train into a tunnel through a snowy cliff, too small for a giant ('Hold the bar. Ten more feet.'); when his lamp is gone inside it steps and its face slams into the tunnel mouth - too big to follow (7 steps). NIGHT 1 sting: the train stops and one pale eye opens outside the last car's door window.",
+  "places": [
+   "a tunnel through a snowy cliff at night (stone arch with icicles); the last train half inside, the last car's lit back platform outside; the far portal; inside the dark last car (door window)"
+  ],
+  "render_started": "2026-12-23 10:59 PC clock, 720x1280 vertical checked (~12 s/frame incl. rest, done ~12:50-13:05)",
+  "pattern": "P4 THE RULE + FIRST FRAME = THE STEP LANDING + COUNT ITS STEPS (7) + SMALL YOU, GIANT ABOVE + SIGNATURE EYE + ROOK'S HONEST KEY + TWO NIGHTS (Night 1 of 2 sting, no loop)",
+  "hook": "Our lamp blinks. It steps.",
+  "ask": "Count its steps.",
+  "title_suggestion": "Tunnel or lamp? It gets seven steps 😨 (Night 1)",
+  "caption_line": "Night 2 tomorrow 19:03 - follow so you don't miss it.",
+  "first_comment": "Door or roof - where does it come in?",
+  "egg": "LANTERNFOLD lantern on the left end of the stone arch over the tunnel mouth (shots 1, 4, 8)",
+  "note": "Film 53 = NIGHT 2 (next PC film): frame 0 = this same door window with the eye already open, step landing at the door inside 8 frames, Rook 1 s recap 'It found our door last night.', tag NIGHT 2, steps restart, ends escape + honest key + loop. post3d.py now supports film.json night_tag + end_text.",
+  "vertical": true
  }
 ]

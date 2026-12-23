@@ -41,7 +41,20 @@ def main_v(fd, raw, meta):
     vcut.text_png(os.path.join(tmp, "hook.png"), vcut.split2(meta["hook"]), 104, 150)
     vcut.text_png(os.path.join(tmp, "ask.png"), vcut.split2(meta.get("ask", meta.get("question", "Would you stay still?"))), 80, 150, (255, 226, 140))
     ins += ["-i", os.path.join(tmp, "hook.png"), "-i", os.path.join(tmp, "ask.png")]
-    flt += f"{last}[{n}:v]overlay=0:0:enable='lt(t,3.2)'[h];[h][{n+1}:v]overlay=0:0:enable='gte(t,3.2)',format=yuv420p[vo]"
+    et = meta.get("end_text")   # TWO NIGHTS (2026-12-23): [t0, "NIGHT 1 of 2", "Night 2 tomorrow"] burned over the last frames, replaces the ask
+    ask_end = float(et[0]) if et else 1e9
+    flt += f"{last}[{n}:v]overlay=0:0:enable='lt(t,3.2)'[h];[h][{n+1}:v]overlay=0:0:enable='between(t,3.2,{ask_end})'[ha]"
+    last, k = "[ha]", n + 2
+    if meta.get("night_tag"):   # small series tag at the left of the hook strip ("NIGHT 1"), until the end text
+        from PIL import ImageDraw, ImageFont
+        im = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0)); d = ImageDraw.Draw(im); f = ImageFont.truetype(vcut.FONT, 46)
+        tw = d.textlength(meta["night_tag"], font=f); d.rounded_rectangle((36, 52, 36 + tw + 36, 52 + 66), 14, fill=(200, 30, 30, 235))
+        d.text((54, 58), meta["night_tag"], font=f, fill=(255, 255, 255)); p = os.path.join(tmp, "nighttag.png"); im.save(p)
+        ins += ["-i", p]; flt += f";{last}[{k}:v]overlay=0:0:enable='lt(t,{ask_end})'[nt]"; last, k = "[nt]", k + 1
+    if et:
+        vcut.text_png(os.path.join(tmp, "endtext.png"), [x for x in et[1:] if x], 96, 170, (255, 226, 140))
+        ins += ["-i", os.path.join(tmp, "endtext.png")]; flt += f";{last}[{k}:v]overlay=0:0:enable='gte(t,{et[0]})'[et]"; last, k = "[et]", k + 1
+    flt += f";{last}format=yuv420p[vo]"
     body = os.path.join(tmp, "vbody.mp4")
     run(["ffmpeg", "-y", "-loglevel", "error", *ins, "-filter_complex", flt, "-map", "[vo]", "-r", "24", "-c:v", "libx264", "-crf", "18", "-preset", "medium", body])
     sc = S.Score(dur); spec = importlib.util.spec_from_file_location("score", os.path.join(fd, "score.py"))
