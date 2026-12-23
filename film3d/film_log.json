@@ -1324,7 +1324,7 @@
   "title": "First Light",
   "date_made": "2026-12-22",
   "frames": 540,
-  "status": "stock",
+  "status": "posted",
   "clever_move": "Rook's eye can't stop blinking, so he doesn't race down into the dark valley - he stops the last train on the summit of the pass, because the sun reaches the top first, and holds on blink by blink (six steps) until the sun breaks over the peaks; the first ray hits the Hush's face and it sinks into the snow (not gone).",
   "places": [
    "the last train stopped on the snowy summit of a mountain pass just before dawn (telegraph poles, pines down the slopes, far peaks, a pink dawn line in the south)"
@@ -1339,7 +1339,8 @@
   "video": "gloamrun/films/gloamrun_film51_9x16.mp4",
   "poster": "gloamrun/films/gloamrun_film51_poster.jpg",
   "finished": "2026-12-23 10:42 JST (render done 12-22 17:09, 720x1280 OK; encode patched to 720x1280; raw.mp4 pulled via Blender base64, md5 ok; voiced)",
-  "moment_video": "gloamrun/films/gloamrun_film51_moment.mp4"
+  "moment_video": "gloamrun/films/gloamrun_film51_moment.mp4",
+  "posted": "2026-12-23 19:03 JST (Metricool 482031293 YT / 482031324 TT / 482031349 IG / 482031383 FB / 482031406 Threads / 482031427 Bluesky / 482031455 Pinterest)"
  },
  {
   "film_no": 52,

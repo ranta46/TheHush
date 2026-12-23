@@ -9,6 +9,16 @@
 
 # Gloamrun 3D films: insights (newest first)
 
+## 2026-12-23 18:50 JST (posting run)
+| | YT subs | TT | IG | total | 7-d views | Love |
+|---|---|---|---|---|---|---|
+| 12-23 | 72 | 46 | 2 | 120 (=) | YT ~7,500 (rows to 12-20) / TT ~1,500 / IG ~1,300 (posts 12-16..22) | ~17 (=) |
+- No hit. Metricool TT/IG rows still frozen at 12-22 evening; YT rows end 12-20. Film 50 (first FIRST-FRAME = STEP LANDING + lamp lure) IG 156 / 38.1 %, TT 112 @~1 d = not better than the still-mask openers yet; alt cut 46 (opener A/B) not readable -> judge both 12-25.
+- Tonight 19:03: PC Film 51 First Light (summit, races the sunrise, 6 steps) - 'Lamp or sun? It gets six steps 😨'. Tomorrow 10:43: ALT CUT Film 48 opening on the lunge-step (2.35 s), 'Six steps' line cut -> answer 5, 'Bait or hide? It gets five steps 😨', band 'We can't stop blinking. / So we make it follow us.' (19.2 s - under 22 s because the cut drops the old count line).
+- Kept for 12-24 19:03: Film 52 The Tunnel (NIGHT 1 of 2) - its caption promises 'Night 2 tomorrow 19:03', so it must go in the 19:03 slot (not the morning). PC run: Film 53 (NIGHT 2) must be finished by 12-25 18:30.
+- Change (one lever): none new - 2nd clean A/B of the opener (alt cut 48 vs Film 48 IG 35.8 %), so FIRST FRAME = STEP LANDING can be judged on two pairs (46, 48).
+- Ops: YouTube ERROR on alt cut 46 (12-23 10:43): 'Video Uploads per day' quota of the Metricool YouTube project exceeded - not ours to fix, recheck tonight. Facebook ERROR on every post since 12-12 (Page Access Token) - owner must reconnect. Threads ERROR on 12-22 19:03 and 12-23 10:43 ('Media container not created'). IG trial reels skipped (2 followers). Ride page/open 33 (+3). The PC-task watch (update_trigger) is refused in scheduled runs now - the 'PC作業の自動再開' task covers it.
+
 ## 2026-12-22 18:50 JST (posting run)
 | | YT subs | TT | IG | total | 7-d views (posts 12-15..21) | Love |
 |---|---|---|---|---|---|---|

@@ -2986,6 +2986,147 @@
     "bluesky": 480107448,
     "pinterest": 480107470
    }
+  },
+  {
+   "kind": "pc",
+   "film_no": 51,
+   "date": "2026-12-23 19:03 JST",
+   "source": "PC vertical film (film_log stock, oldest of 2)",
+   "video": "gloamrun/films/gloamrun_film51_9x16.mp4",
+   "cover": "gloamrun/films/gloamrun_film51_poster.jpg",
+   "media_sha": "daaec63907ced9944c1ee7a5c6bd314f82d76d1d",
+   "length_s": null,
+   "hook": "It steps when our lamp blinks.",
+   "hook_b": null,
+   "ask": "Count its steps.",
+   "answer": 6,
+   "title_aorb": "Lamp or sun? It gets six steps 😨",
+   "question": "Lamp or sun - which would you wait for?",
+   "voice": "in film",
+   "trial_reel": "skipped (IG follower requirement, IG 2 followers)",
+   "refs": [
+    {
+     "ref": "own Films 44/45 vs 46/48/49 (USE NEXT 2)",
+     "technique": "FIRST FRAME = THE STEP LANDING",
+     "how_here": "frame 0 = Rook small in the lit back door, no mask; 0.27 s footprint slams into the snow (step 1); mask at 1.0 s"
+    },
+    {
+     "ref": "Elf on the Shelf 'proof' + CANON 12-13 (USE NEXT 1)",
+     "technique": "IT MOVES WHEN THE LAMP BLINKS - COUNT ITS STEPS",
+     "how_here": "six blink-steps 0.27-7.3 s, end line 'Six steps. Then the sun.'"
+    },
+    {
+     "ref": "Doomsday meme / own Film 48 (USE NEXT 5)",
+     "technique": "ROOK'S HONEST KEY",
+     "how_here": "baked: ticks 19.8/19.92/20.04 s"
+    },
+    {
+     "ref": "Bodi A-OR-B (USE NEXT 6)",
+     "technique": "A-OR-B POSTING TITLE",
+     "how_here": "'Lamp or sun? It gets six steps 😨'"
+    }
+   ],
+   "post_ids": {
+    "youtube": 482031293,
+    "tiktok": 482031324,
+    "instagram": 482031349,
+    "facebook": 482031383,
+    "threads": 482031406,
+    "bluesky": 482031427,
+    "pinterest": 482031455
+   }
+  },
+  {
+   "kind": "altcut",
+   "film_no": 48,
+   "date": "2026-12-24 10:43 JST",
+   "source": "ALT CUT (re-band) of PC Film 48 Six Steps Away: opens at 2.35 s on the blink-step where the mask lunges over the train; 'Six steps' line cut (5 steps left)",
+   "video": "gloamrun/shorts/gloamrun_altcut_film48.mp4",
+   "video_b": "gloamrun/shorts/gloamrun_altcut_film48_b.mp4",
+   "cover": "gloamrun/shorts/gloamrun_altcut_film48_cover.jpg",
+   "cut": "film3d/films/film43/altcut_film48.json",
+   "media_sha": "3f21a647c6e705af03019da108089b3bfd816318",
+   "length_s": 19.2,
+   "segs": [
+    [
+     2.35,
+     16.45
+    ],
+    [
+     18.35,
+     22.35
+    ]
+   ],
+   "hook": "We can't stop blinking. So we make it follow us.",
+   "hook_b": "Five steps on the walkway. Not one on the train.",
+   "ask": "Count its steps.",
+   "answer": 5,
+   "title_aorb": "Bait or hide? It gets five steps 😨",
+   "question": "Would you blink to lead it away, or hide with the train?",
+   "refs": [
+    {
+     "ref": "own Films 44/45 vs 46/48/49 + alt cut 46 A/B (USE NEXT 2)",
+     "technique": "FIRST FRAME = THE STEP LANDING",
+     "how_here": "opens 0.25 s before the blink-step where the mask lunges over the train - no still mask at frame 0; second clean A/B of the opener on footage already posted (Film 48 IG 35.8 %)"
+    },
+    {
+     "ref": "Elf on the Shelf 'proof' + CANON 12-13 (USE NEXT 1)",
+     "technique": "IT MOVES WHEN THE LAMP BLINKS - COUNT ITS STEPS",
+     "how_here": "band ask 'Count its steps.' = the 5 blink-steps left in the cut (0.25 / 2.65 / 5.05 / 7.45 / 9.15 s out); the old 'Six steps' payoff line is cut"
+    },
+    {
+     "ref": "Dune: Part Three sandworm dance (USE NEXT 4)",
+     "technique": "THE CALL AND THE ANSWER (Rook's lamp lure)",
+     "how_here": "kept whole: 'Hey, big face! Over here!' -> he blinks on purpose at the far end of the walkway and the mask follows HIS lamp window by window; the band hook says it in 'we' voice ('So we make it follow us.')"
+    },
+    {
+     "ref": "Bodi A-OR-B (USE NEXT 6)",
+     "technique": "A-OR-B POSTING TITLE",
+     "how_here": "'Bait or hide? It gets five steps 😨'"
+    }
+   ],
+   "voice_lines": [
+    [
+     0.85,
+     2.05,
+     "It wants the train. Not tonight. (in film)"
+    ],
+    [
+     3.05,
+     4.25,
+     "Hey, big face! Over here! (in film)"
+    ],
+    [
+     5.85,
+     7.05,
+     "That's it. Follow my blinks. (in film)"
+    ],
+    [
+     10.05,
+     11.15,
+     "...Don't move. (in film)"
+    ],
+    [
+     14.35,
+     15.25,
+     "Hmph. Too slow. (in film)"
+    ],
+    [
+     16.45,
+     17.35,
+     "...Not a word. (in film)"
+    ]
+   ],
+   "trial_reel": "skipped (IG follower requirement; hook_b file made)",
+   "post_ids": {
+    "youtube": 482037753,
+    "tiktok": 482037775,
+    "instagram": 482037800,
+    "facebook": 482037819,
+    "threads": 482037841,
+    "bluesky": 482037905,
+    "pinterest": 482037939
+   }
   }
  ],
  "weekly": [

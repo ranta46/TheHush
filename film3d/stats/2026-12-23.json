@@ -1,0 +1,78 @@
+{
+ "date": "2026-12-23 18:50 JST",
+ "followers": {
+  "youtube_subs": 72,
+  "tiktok": 46,
+  "instagram": 2
+ },
+ "youtube_ev": "YTEV02 views/day 12-15..12-18: 1252/1844/1394/1603/1397 (rows to 12-18; subs 72 from 12-20)",
+ "ig_ev_IGEV23_reach": {
+  "12-18": 1275,
+  "12-19": 341,
+  "12-20": 355,
+  "12-21": 267,
+  "12-22": 296
+ },
+ "tiktok_posts_48h": {
+  "film50": 112,
+  "altcut47": 96,
+  "film49": 97,
+  "altcut45": 260,
+  "film48": 258,
+  "altcut44": 148,
+  "film46": 285,
+  "altcut43": 278,
+  "film45": 302
+ },
+ "ig_reels": {
+  "film50": [
+   156,
+   38.1
+  ],
+  "altcut47": [
+   140,
+   41.7
+  ],
+  "film49": [
+   120,
+   49.5
+  ],
+  "altcut45": [
+   147,
+   40.7
+  ],
+  "film48": [
+   186,
+   35.8
+  ],
+  "altcut44": [
+   169,
+   38.3
+  ],
+  "film46": [
+   215,
+   39.8
+  ],
+  "altcut43": [
+   126,
+   38.0
+  ],
+  "film45": [
+   1234,
+   25.9
+  ]
+ },
+ "youtube_shorts": {
+  "altcut44": 694,
+  "film46": 629,
+  "altcut43": 554,
+  "film45": 984,
+  "altcut32": 8,
+  "weekly_1h1aXfM7Udc": 1
+ },
+ "note": "Metricool TT/IG post rows frozen at 12-22 ~19:08 JST; YT post rows end 12-20. Alt cut 46 (12-23 10:43) not readable. YouTube upload of alt cut 46 failed: daily 'Video Uploads' quota exceeded (Metricool project).",
+ "ride": {
+  "page/open": 33,
+  "ride/again": 5
+ }
+}
