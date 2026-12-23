@@ -1,6 +1,7 @@
 # Gloamrun: Rook and the Hush - character-first rebuild (owner decision 2026-12-22)
 Owner: "Since we now add paid elements, rebuild Gloamrun too." Strategy: TremenVR/GAME_IP_STRATEGY.md.
 TITLE (decided 2026-12-23): "Gloamrun: Rook and the Hush". "The Last Train" is used by many other horror games, so it is no longer the subtitle (it can stay as the name of Season 1 / the setting). Update the title screen, <title>, share text and og tags.
+MONEY (2026-12-23, owner): implement TremenVR/UNIT_ECONOMICS.md - shared monetization events, the offer ladder (rewarded ads -> starter pack -> chapter pass -> cosmetics -> season pass -> supporter), honest "Coming soon" fake-door offers that record buy-intent with the price, and cohort retention keys. Every Sunday run, report the ad-spend checklist values (D1, D7, offer-tap rate, intent by price) in Japanese.
 Characters: film_kit/CANON.md (Rook, the Hush). Claude may evolve looks/personality from data (max 1 change/week, logged, then consistent).
 URL stays https://ranta46.github.io/TheHush/ . The old 3D ride (three.js) stays reachable as "Classic ride" until the new game beats it.
 
