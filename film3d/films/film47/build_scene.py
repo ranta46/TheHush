@@ -92,7 +92,7 @@ DARK0, DARK1 = 7.0, 7.6                                                         
 STEPD = 7.3
 RELIT = 9.2                                                                         # embers end, lamps up: the platform slides into the tunnel
 STEP7 = 10.5                                                                        # his lamp is gone inside -> it steps: its face slams the arch, too big
-GONE = 12.35                                                                        # it is not seen again until the sting
+GONE = 12.6                                                                         # it is not seen again until the sting
 STING0 = 21.9                                                                       # the lamp settles, all dark
 EYEOPEN = 22.5                                                                      # one pale eye opens in the dark door window (outside the glass)
 STEPS = [b for a, b in BLINKS] + [STEPD, STEP7]                                     # 7 steps
@@ -105,7 +105,7 @@ def base_f(t):                                                                  
     if DARK1 <= t < RELIT: return EMB
     return 1.0
 def world_f(t):
-    if t >= STING0: return 0.6
+    if t >= STING0: return 0.6 if t >= EYEOPEN else 0.12
     for a, b in BLINKS:
         if a <= t < b: return 0.0
     if DARK0 <= t < DARK1: return 0.0
@@ -118,7 +118,7 @@ def hush_f(t):                                                                  
     if w == 0.0: return 0.0
     if DARK1 <= t < RELIT: return 0.35
     return 1.0
-EXTRA = (DARK0, DARK1, RELIT, STEP7, GONE, STING0, EYEOPEN, 9.4, 10.2, 12.4)
+EXTRA = (DARK0, DARK1, RELIT, STEP7, GONE, STING0, EYEOPEN, 9.4, 10.2)
 def ksF(e0, fn, extra=()):
     pts = sorted({0.0, END_T} | {a for a, b in BLINKS} | {b for a, b in BLINKS} | set(EXTRA) | set(extra))
     return [(t, e0 * fn(t)) for t in pts]
@@ -406,7 +406,7 @@ HK = [(0.0, Vector((-30.0, 60.0, -60.0)), 0, 0),
       stepkey(STEPS[2], -1.8, 9.0, 18),
       stepkey(STEPS[3], -1.4, 8.2, 22),
       stepkey(STEPS[4], -1.4, 7.4, 26),                                             # step 5: finger at its mouth
-      stepkey(STEPD, -2.0, 6.6, 34)]                                                # step 6 in the black, right over him
+      stepkey(STEPD, -2.0, 7.0, 32)]                                                # step 6 in the black, right over him
 B7 = base_for((PX0 - 1.6, 0.0, TH + 1.0), MASKL, 26, 90)                            # step 7: its face slams over the arch - too big to follow
 HK.append((STEP7, B7, 26, 90))
 HK.append((GONE, Vector((-30.0, 60.0, -60.0)), 0, 0))
@@ -559,11 +559,10 @@ cam("Cam_03", 2.9, tuple(PL + Vector((0.3, 2.2, 1.75))), tuple(PL + Vector((0, 0
 cam("Cam_04", 4.2, (-16.0, -13.0, 2.6), (4.0, 5.0, 7.5), 16)                         # wide: the cliff, the tiny last car in the tunnel mouth, the giant in the snow
 cam("Cam_05", 5.65, (0.6, -4.2, 1.3), (3.0, 6.0, 9.0), 13)                           # low beside the line: step 5, finger at its mouth
 cam("Cam_06", 6.6, (3.6, -1.3, 1.05), tuple(mask_w(4)), 12)                          # SMALL YOU, GIANT ABOVE
-cam("Cam_07", DARK1, (-0.3, -1.1, -0.02), (-0.11, -0.2, 0.3), 30, HP)              # SIGNATURE EYE macro (0.35) "...Don't move."
+cam("Cam_07", DARK1, (-0.2, -0.72, -0.02), (-0.11, -0.2, 0.3), 30, HP)              # SIGNATURE EYE macro (0.35) "...Don't move."
 cam("Cam_08", 9.2, (1.5, -10.5, 2.2), (7.2, 1.5, 4.6), 15)                           # wide side: the platform slides into the tunnel under the frozen giant
-cam("Cam_09", 10.2, tuple(PL + Vector((0.32, 0.6, 0.75))), tuple(PL + Vector((-12.0, -0.3, 2.6))), 16, TRIG)   # from the platform: its face slams the arch - too big
-cam("Cam_10", 12.4, (66.0, -15.0, 3.2), (46.0, 0.0, 3.0), 18)                        # the far end: the train bursts out under the moon
-cam("Cam_11", 14.6, tuple(PL + Vector((0.3, -0.75, 1.0))), tuple(PL + Vector((-14.0, 0.6, 1.6))), 18, TRIG)  # over his shoulder: the tunnel mouth gets small
+cam("Cam_09", 10.2, tuple(PL + Vector((0.32, 0.6, 0.6))), "H_Mask", 14, TRIG)   # from the platform: its face slams the arch - too big
+cam("Cam_10", 12.6, (57.0, -8.0, 2.2), (47.0, 0.0, 2.8), 18)                        # the far end: the train bursts out under the moon
 cam("Cam_13", 16.4, tuple(PL + Vector((0.08, -0.95, 0.85))), tuple(PL + Vector((0, 0, 1.05))), 18, TRIG)     # Rook to us: "Seven steps. Did you get seven?"
 cam("Cam_14", 18.3, tuple(PL + Vector((-1.45, -1.0, 1.05))), tuple(PL + Vector((0, 0.05, 0.85))), 26, TRIG)  # HONEST KEY: hmph, key spins, wing, glance
 cam("Cam_15", STING0, (REAR + 1.9, 0.04, 1.74), (REAR, 0.0, (DZ0 + DZ1) / 2 + 0.03), 24, TRIG)              # NIGHT 1 sting: the dark door window - one eye opens
