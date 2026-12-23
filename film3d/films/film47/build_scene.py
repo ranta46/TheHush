@@ -407,8 +407,8 @@ HK = [(0.0, Vector((-30.0, 60.0, -60.0)), 0, 0),
       stepkey(STEPS[3], -1.4, 8.2, 22),
       stepkey(STEPS[4], -1.4, 7.4, 26),                                             # step 5: finger at its mouth
       stepkey(STEPD, -2.0, 7.0, 32)]                                                # step 6 in the black, right over him
-B7 = base_for((PX0 - 1.6, 0.0, TH + 1.0), MASKL, 26, 90)                            # step 7: its face slams over the arch - too big to follow
-HK.append((STEP7, B7, 26, 90))
+B7 = base_for((PX0 - 1.5, 0.0, CZ + 2.5), MASKL, 22, 90)                            # step 7: its face slams over the arch - too big to follow
+HK.append((STEP7, B7, 22, 90))
 HK.append((GONE, Vector((-30.0, 60.0, -60.0)), 0, 0))
 XD = _X4 + REAR                                                                     # the stopped last car's door (world x)
 B8 = base_for((XD - 3.2, 0.0, CZ + (DZ0 + DZ1) / 2 + 0.03), PUPL, 16, 90)         # the sting: one eye in the door window, outside the glass
@@ -561,7 +561,7 @@ cam("Cam_05", 5.65, (0.6, -4.2, 1.3), (3.0, 6.0, 9.0), 13)                      
 cam("Cam_06", 6.6, (3.6, -1.3, 1.05), tuple(mask_w(4)), 12)                          # SMALL YOU, GIANT ABOVE
 cam("Cam_07", DARK1, (-0.2, -0.72, -0.02), (-0.11, -0.2, 0.3), 30, HP)              # SIGNATURE EYE macro (0.35) "...Don't move."
 cam("Cam_08", 9.2, (1.5, -10.5, 2.2), (7.2, 1.5, 4.6), 15)                           # wide side: the platform slides into the tunnel under the frozen giant
-cam("Cam_09", 10.2, tuple(PL + Vector((0.32, 0.6, 0.6))), "H_Mask", 14, TRIG)   # from the platform: its face slams the arch - too big
+cam("Cam_09", 10.2, tuple(PL + Vector((0.32, 0.6, 0.62))), tuple(PL + Vector((-12.0, -0.2, 1.9))), 15, TRIG)   # from the platform: its face slams the arch - too big
 cam("Cam_10", 12.6, (57.0, -8.0, 2.2), (47.0, 0.0, 2.8), 18)                        # the far end: the train bursts out under the moon
 cam("Cam_13", 16.4, tuple(PL + Vector((0.08, -0.95, 0.85))), tuple(PL + Vector((0, 0, 1.05))), 18, TRIG)     # Rook to us: "Seven steps. Did you get seven?"
 cam("Cam_14", 18.3, tuple(PL + Vector((-1.45, -1.0, 1.05))), tuple(PL + Vector((0, 0.05, 0.85))), 26, TRIG)  # HONEST KEY: hmph, key spins, wing, glance
