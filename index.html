@@ -4,20 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
 <meta name="theme-color" content="#0b0a10">
-<title>Gloamrun: The Last Train</title>
+<title>Gloamrun: Rook and the Hush</title>
 <meta name="description" content="Rook guards the last candle on the last train. The Hush eats every light it sees. Survive the night.">
-<meta property="og:title" content="Gloamrun: The Last Train">
-<meta property="og:description" content="Count its steps. Hide the candle. Lights out. Can you survive the night?">
+<meta property="og:title" content="Gloamrun: Rook and the Hush">
+<meta property="og:description" content="Count its steps. Hide the candle. Lights out. Don't move. Can you survive the night?">
 <style>
 html,body{margin:0;height:100%;background:#0b0a10;overflow:hidden;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none;touch-action:none}
 canvas{position:fixed;inset:0;width:100%;height:100%;display:block}
 </style>
 </head>
 <body>
-<canvas id="c" aria-label="Gloamrun: The Last Train game"></canvas>
+<canvas id="c" aria-label="Gloamrun: Rook and the Hush game"></canvas>
 <script>
 "use strict";
-// ---------- Gloamrun: The Last Train (M1) ----------
+// ---------- Gloamrun: Rook and the Hush (M2: nights 1-7) ----------
 // Logical portrait space 360 x 640, scaled to fit. Characters follow film_kit/CANON.md.
 const W=360,H=640;
 const cv=document.getElementById("c"),ctx=cv.getContext("2d");
@@ -37,14 +37,18 @@ window.GL_TRACKED=TRK.sent; // for tests
 
 // ---------- save ----------
 const SKEY="gl.v1.save";
-let SAVE={done:[],first:null,ret:{},seen:{}};
+let SAVE={done:[],first:null,ret:{},seen:{},dday:{},pt:null,lastDay:null,away:null};
 try{const s=JSON.parse(localStorage.getItem(SKEY)||"null");if(s&&typeof s==="object")SAVE=Object.assign(SAVE,s);}catch(e){}
 function save(){try{localStorage.setItem(SKEY,JSON.stringify(SAVE));}catch(e){}}
 const today=Math.floor(Date.now()/864e5);
+const localDay=()=>Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5);
 if(SAVE.first==null){SAVE.first=today;save();}
 (function(){const d=today-SAVE.first;
   if(d===1&&!SAVE.ret.d1){SAVE.ret.d1=1;save();trk("ret-d1");}
   if(d>=7&&d<14&&!SAVE.ret.w1){SAVE.ret.w1=1;save();trk("ret-w1");}
+  if(d>=30&&d<60&&!SAVE.ret.m1){SAVE.ret.m1=1;save();trk("ret-m1");}
+  if(SAVE.lastDay!==today){SAVE.lastDay=today;save();trk("day");}
+  if(SAVE.pt==null){SAVE.pt=Math.floor(Math.random()*6);save();}
   let src=(QS.get("src")||QS.get("utm_source")||"").toLowerCase().replace(/[^a-z0-9]/g,"").slice(0,12);
   if(!src){const r=document.referrer||"";const m=[["youtube","yt"],["youtu.be","yt"],["tiktok","tt"],["instagram","ig"],["threads","th"],["bsky","bs"],["facebook","fb"],["pinterest","pin"],["t.co","x"],["twitter","x"]];for(const [k,v] of m)if(r.includes(k)){src=v;break;}}
   trk("open");if(src)trk("src-"+src);
@@ -150,7 +154,12 @@ function drawHush(x,y,s,o){o=o||{};const t=o.t||0,open=o.open==null?1:o.open,thi
 const PASS=[
  {id:"pip",name:"Pip",what:"a moth with a tiny lamp",clue:"The Hush has no feet. But I hear its steps.",col:"#c9b8e8"},
  {id:"tam",name:"Old Tam",what:"the last lamplighter of Kesmoor",clue:"In Kesmoor, the bell rang three times. Then the lights went out.",col:"#c98a5a"},
- {id:"wren",name:"Wren",what:"a girl with an old ticket",clue:"My ticket says: Driver - none. So who drives this train?",col:"#e07a7a"}];
+ {id:"wren",name:"Wren",what:"a girl with an old ticket",clue:"My ticket says: Driver - none. So who drives this train?",col:"#e07a7a"},
+ {id:"gus",name:"Gus",what:"a snail with a lamp in his shell",clue:"When it listens, even the rain stops.",col:"#9cc48a"},
+ {id:"ivy",name:"Nan Ivy",what:"an old lady who knits in the dark",clue:"Rook says he is never scared. So why does his key tick so fast?",col:"#b9a0c8"},
+ {id:"bo",name:"Bo",what:"a fox cub who lost his train",clue:"I came on another train. It had a blue lamp. Where is it now?",col:"#e0904a"},
+ {id:"finn",name:"Finn",what:"a boy with a driver's whistle",clue:"I found the driver's seat. It was warm. But no one was there.",col:"#7aa0d8"}];
+const AWAY=["Pip: I counted the stars. One more than yesterday.","Old Tam: Kesmoor had so many lamps. I lit them all, once.","Wren: Rook sleeps with one eye on. The red one.","Gus: I am slow. But I am still here.","Nan Ivy: Rook hums when he thinks no one can hear.","Bo: Rook blinks his lamp three times at the dark. Like a call.","Finn: I hear the whistle at night. Nobody blows it."];
 function drawPassenger(p,x,y,s,t){ctx.save();ctx.translate(x,y+Math.sin(t*2+x)*1.5);ctx.scale(s,s);
   if(p.id==="pip"){ // moth
     ctx.fillStyle="#d9cdee";for(const sd of [-1,1]){ctx.beginPath();ctx.ellipse(sd*16,-6+Math.sin(t*9)*2,16,11,sd*.5,0,7);ctx.fill();}
@@ -166,6 +175,33 @@ function drawPassenger(p,x,y,s,t){ctx.save();ctx.translate(x,y+Math.sin(t*2+x)*1
     ctx.fillStyle="#111";ctx.beginPath();ctx.arc(-4,-17,1.6,0,7);ctx.arc(4,-17,1.6,0,7);ctx.fill();
     ctx.strokeStyle="#8a6a3a";ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(18,30);ctx.lineTo(18,-34);ctx.stroke();
     ctx.fillStyle=C.candle;ctx.shadowColor=C.candle;ctx.shadowBlur=8;ctx.beginPath();ctx.arc(18,-36,3.5,0,7);ctx.fill();ctx.shadowBlur=0;
+  }else if(p.id==="gus"){ // snail
+    ctx.fillStyle="#9cc48a";ctx.beginPath();ctx.ellipse(-2,22,22,7,0,0,7);ctx.fill();
+    ctx.beginPath();ctx.ellipse(-16,10,6,12,-.2,0,7);ctx.fill();
+    ctx.strokeStyle="#9cc48a";ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(-18,-1);ctx.lineTo(-22,-12);ctx.moveTo(-14,-1);ctx.lineTo(-12,-12);ctx.stroke();
+    ctx.fillStyle="#fff";ctx.beginPath();ctx.arc(-22,-13,2.6,0,7);ctx.arc(-12,-13,2.6,0,7);ctx.fill();ctx.fillStyle="#111";ctx.beginPath();ctx.arc(-22,-13,1.3,0,7);ctx.arc(-12,-13,1.3,0,7);ctx.fill();
+    ctx.fillStyle="#8a5a3a";ctx.beginPath();ctx.arc(6,6,15,0,7);ctx.fill();ctx.strokeStyle="#5a3a24";ctx.lineWidth=2;ctx.beginPath();ctx.arc(6,6,9,0,5.5);ctx.stroke();
+    ctx.fillStyle=C.candle;ctx.shadowColor=C.candle;ctx.shadowBlur=10;ctx.beginPath();ctx.arc(6,6,3.5,0,7);ctx.fill();ctx.shadowBlur=0;
+  }else if(p.id==="ivy"){ // old knitter
+    ctx.fillStyle="#6a4a7a";ctx.beginPath();ctx.moveTo(-16,28);ctx.lineTo(-12,-4);ctx.lineTo(12,-4);ctx.lineTo(16,28);ctx.fill();
+    ctx.fillStyle="#ecd0b6";ctx.beginPath();ctx.arc(0,-15,11,0,7);ctx.fill();
+    ctx.fillStyle="#e8e4ee";ctx.beginPath();ctx.arc(0,-22,11,Math.PI,0);ctx.fill();ctx.beginPath();ctx.arc(0,-31,6,0,7);ctx.fill();
+    ctx.strokeStyle="#333";ctx.lineWidth=1.2;ctx.beginPath();ctx.arc(-4,-15,3,0,7);ctx.moveTo(7,-15);ctx.arc(4,-15,3,0,7);ctx.stroke();
+    ctx.fillStyle="#d8322a";ctx.beginPath();ctx.arc(0,14,7,0,7);ctx.fill();ctx.strokeStyle="#c9b48a";ctx.lineWidth=1.5;ctx.beginPath();ctx.moveTo(-10,6);ctx.lineTo(8,20);ctx.moveTo(10,6);ctx.lineTo(-8,20);ctx.stroke();
+  }else if(p.id==="bo"){ // fox cub
+    ctx.fillStyle="#e0904a";ctx.beginPath();ctx.ellipse(0,14,13,15,0,0,7);ctx.fill();
+    ctx.beginPath();ctx.moveTo(10,22);ctx.quadraticCurveTo(30,20,26,4);ctx.quadraticCurveTo(22,14,10,14);ctx.fill();
+    ctx.fillStyle="#fff";ctx.beginPath();ctx.arc(26,5,3,0,7);ctx.fill();
+    ctx.fillStyle="#e0904a";ctx.beginPath();ctx.arc(0,-10,12,0,7);ctx.fill();
+    for(const sd of [-1,1]){ctx.beginPath();ctx.moveTo(sd*5,-19);ctx.lineTo(sd*11,-30);ctx.lineTo(sd*12,-15);ctx.fill();}
+    ctx.fillStyle="#fff";ctx.beginPath();ctx.ellipse(0,-5,6,4,0,0,7);ctx.fill();ctx.fillStyle="#111";ctx.beginPath();ctx.arc(0,-7,1.6,0,7);ctx.arc(-4,-12,1.5,0,7);ctx.arc(4,-12,1.5,0,7);ctx.fill();
+  }else if(p.id==="finn"){ // boy with whistle
+    ctx.fillStyle="#2f4a6a";ctx.fillRect(-12,-4,24,32);
+    ctx.fillStyle="#f0d2b4";ctx.beginPath();ctx.arc(0,-15,11,0,7);ctx.fill();
+    ctx.fillStyle="#c98a3a";ctx.beginPath();ctx.arc(0,-19,11.5,Math.PI,0);ctx.fill();
+    ctx.fillStyle="#111";ctx.beginPath();ctx.arc(-4,-14,1.5,0,7);ctx.arc(4,-14,1.5,0,7);ctx.fill();
+    ctx.strokeStyle="#ddd";ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(-6,-4);ctx.lineTo(0,8);ctx.lineTo(6,-4);ctx.stroke();
+    ctx.fillStyle="#d6a64a";rr(-4,7,9,5,2);ctx.fill();
   }else{ // Wren
     ctx.fillStyle="#7a2f3a";ctx.beginPath();ctx.moveTo(-14,28);ctx.lineTo(-10,-4);ctx.lineTo(10,-4);ctx.lineTo(14,28);ctx.fill();
     ctx.fillStyle="#f0d2b4";ctx.beginPath();ctx.arc(0,-15,11,0,7);ctx.fill();
@@ -196,10 +232,20 @@ const NIGHTS=[
  null,
  {n:1,pass:0,beats:[{k:"count",steps:3,gap:[1.0,1.5]},{k:"hide",opens:2,openT:[1.2,1.5],gapT:[1.5,2.0]},{k:"lights",win:4,speed:40,relight:0}]},
  {n:2,pass:1,beats:[{k:"lights",win:5,speed:46,relight:1},{k:"count",steps:5,gap:[.7,1.3]},{k:"hide",opens:3,openT:[1.0,1.6],gapT:[1.1,1.8]}]},
- {n:3,pass:2,beats:[{k:"hide",opens:3,openT:[.9,1.6],gapT:[.9,1.5]},{k:"count",steps:6,gap:[.5,1.0]},{k:"lights",win:6,speed:54,relight:2}]}];
-const MAXN=3;
-const INSTR={count:["COUNT","Its feet only move in the dark.","Count its steps."],hide:["HIDE","When its eyes open, HOLD.","Let go when they close. The candle needs air."],lights:["LIGHTS OUT","It eats every light it sees.","Tap the windows dark before it comes."]};
-const ROOK_LINES=["Hold the bar!","Lights out. Not one sound.","It will be back. It always is.","Hmph. Too slow.","Passengers first. Always.","Keep moving. Moving lights stay lit."];
+ {n:3,pass:2,beats:[{k:"hide",opens:3,openT:[.9,1.6],gapT:[.9,1.5]},{k:"count",steps:6,gap:[.5,1.0]},{k:"lights",win:6,speed:54,relight:2}]},
+ {n:4,pass:3,isNew:"hush",beats:[{k:"count",steps:6,gap:[.5,1.0]},{k:"hush",steps:8,listen:[1.2,1.8],away:[1.0,1.8]},{k:"lights",win:6,speed:56,relight:1}]},
+ {n:5,pass:4,isNew:"signal",beats:[{k:"signal",sw:3,speed:.36,vis:.6},{k:"hide",opens:3,openT:[.9,1.5],gapT:[.9,1.4]},{k:"hush",steps:10,listen:[1.0,1.8],away:[.8,1.5]}]},
+ {n:6,pass:5,isNew:"back",beats:[{k:"lights",win:6,speed:58,relight:2,dir:-1},{k:"signal",sw:4,speed:.42,vis:.5},{k:"count",steps:7,gap:[.4,.9]}]},
+ {n:7,pass:6,isNew:"four",beats:[{k:"hush",steps:12,listen:[.9,1.8],away:[.7,1.4]},{k:"signal",sw:4,speed:.46,vis:.42},{k:"hide",opens:4,openT:[.8,1.3],gapT:[1.0,1.5]},{k:"count",steps:7,gap:[.4,.8]}]}];
+const MAXN=7,FREE_N=4; // nights 1-4 open at once; from night 5 one new night a day (story cadence)
+const NEWTXT={hush:"New: HUSH. When it listens, do not move.",signal:"New: SIGNAL. Pick the safe track.",back:"New: it comes from the other side.",four:"Four beats tonight. Hold the bar."};
+const PRICES={starter:[99,199],pass:[299,399,499],support:[499]};
+function price(id){const a=PRICES[id];return a[SAVE.pt%a.length];}
+const money=c=>"$"+(c/100).toFixed(2);
+const INSTR={count:["COUNT","Its feet only move in the dark.","Count its steps."],hide:["HIDE","When its eyes open, HOLD.","Let go when they close. The candle needs air."],lights:["LIGHTS OUT","It eats every light it sees.","Tap the windows dark before it comes."],
+ hush:["HUSH","It eats every sound, too.","Tap to walk. When it listens, do not tap."],
+ signal:["SIGNAL","The tracks split. It waits in one tunnel.","Tap the side with NO eyes."]};
+const ROOK_LINES=["Hold the bar!","Lights out. Not one sound.","It will be back. It always is.","Hmph. Too slow.","Passengers first. Always.","Keep moving. Moving lights stay lit.","...Don't move.","Any train out there? ...No? Next time."];
 
 // ---------- scenes ----------
 let scene=null,T=0,shake=0,keyA=0,keySpeed=2;
@@ -207,6 +253,11 @@ function go(s){scene=s;BTN=[];s.t=0;s.enter&&s.enter();window.GL_SCENE=s.name;}
 window.GL={get scene(){return scene;},get save(){return SAVE;},toScreen:(x,y)=>({x:x*S+OX,y:y*S+OY}),get night(){return Night;}};
 
 function nextNight(){for(let n=1;n<=MAXN;n++)if(!SAVE.done.includes(n))return n;return MAXN;}
+// open = previous night done, and (n<=FREE_N or the previous night was finished on an earlier local day)
+function waitLock(n){if(n<=FREE_N||SAVE.done.includes(n))return false;const d=SAVE.dday[n-1];return d!=null&&localDay()<=d;}
+function nightOpen(n){return n<=MAXN&&(n===1||SAVE.done.includes(n-1))&&!waitLock(n);}
+function playNight(n){if(waitLock(n)){Lock.n=n;go(Lock);}else Night.start(n);}
+function hoursToMidnight(){const d=new Date();return Math.max(1,Math.ceil((24*60-(d.getHours()*60+d.getMinutes()))/60));}
 
 // background helpers
 function nightSky(t,top,bot){const g=ctx.createLinearGradient(0,VY,0,VY+VH);g.addColorStop(0,top||"#0c0b18");g.addColorStop(1,bot||"#221d38");ctx.fillStyle=g;ctx.fillRect(VX,VY,VW,VH);
@@ -228,40 +279,48 @@ const Title={name:"title",enter(){},
   drawHush(285,250,.95,{t,open:.5+.5*Math.sin(t*.7)>.3?1:.2,look:-1});
   drawRook(110,370,1.15,{t,key:keyA,eye:1.2,look:1});
   txt("GLOAMRUN",W/2,86,46,C.brass,"center","Georgia,serif","900");
-  txt("THE LAST TRAIN",W/2,124,17,C.fg,"center",SANS,"800");
+  txt("ROOK AND THE HUSH",W/2,124,17,C.fg,"center",SANS,"800");
   wrap("Rook guards the last candle. The Hush eats every light it sees.",W/2,160,300,15,C.muted,20,SANS,"600");
   const n=nextNight();
   const all=SAVE.done.length>=MAXN;
-  button(all?"home":"play",60,500,240,62,all?"ROOK'S CARRIAGE":(SAVE.done.length?"PLAY NIGHT "+n:"PLAY"),{primary:1,size:all?21:24});
+  const lk=!all&&waitLock(n);
+  button(all||lk?"home":"play",60,500,240,62,all||lk?"ROOK'S CARRIAGE":(SAVE.done.length?"PLAY NIGHT "+n:"PLAY"),{primary:1,size:all||lk?21:24});
+  if(lk)txt("Night "+n+" opens tomorrow.",W/2,484,14,C.candle,"center",SANS,"800");
   if(SAVE.done.length)button(all?"nights":"home",60,574,115,42,all?"Nights":"Carriage",{size:16});
   button("classic",SAVE.done.length?185:110,574,SAVE.done.length?115:140,42,"Classic ride",{size:16});
  }};
 
 // ---------- HOME: Rook's Carriage ----------
-const Home={name:"home",enter(){trk("home-open");this.say="";this.sayT=0;this.card=null;},
+const Home={name:"home",enter(){trk("home-open");this.say="";this.sayT=0;this.card=null;
+  // away loop: once a day, a saved passenger leaves a note
+  const ld=localDay();if(SAVE.done.length>=2&&SAVE.away!==ld){SAVE.away=ld;save();const i=SAVE.done[Math.floor(Math.random()*SAVE.done.length)]-1;this.msg="While you were away...\n"+AWAY[i];this.msgT=4;trkOnce("away-seen");}},
  tap(p){if(this.card){this.card=null;return;}
   if(Math.hypot(p.x-180,p.y-310)<60){this.say=ROOK_LINES[Math.floor(Math.random()*ROOK_LINES.length)];this.sayT=2.6;keySpeed=8;SFX.tick();return;}
-  PASS.forEach((ps,i)=>{if(SAVE.done.includes(i+1)&&Math.hypot(p.x-(70+i*110),p.y-430)<40)this.card=ps;});},
+  if(this.msg){this.msg=null;return;}
+  PASS.forEach((ps,i)=>{const q=seatPos(i);if(SAVE.done.includes(i+1)&&Math.hypot(p.x-q.x,p.y-q.y)<30)this.card=ps;});},
  draw(t,dt){interior();
   // windows with night outside
   for(let i=0;i<3;i++){const x=30+i*110,y=110;carriageWindow(x,y,80,110);ctx.save();rr(x,y,80,110,10);ctx.clip();nightSky(t+i);ctx.restore();}
-  // seats
-  for(let i=0;i<3;i++){const x=70+i*110;ctx.fillStyle="#6e2a2a";rr(x-38,430,76,40,8);ctx.fill();ctx.fillStyle="#541f1f";rr(x-38,395,76,40,8);ctx.fill();
-   if(SAVE.done.includes(i+1))drawPassenger(PASS[i],x,410,1.1,t);else{txt("?",x,412,22,"rgba(255,255,255,.25)","center",SANS,"800");}}
-  // hanging lantern
-  candle(125,262,true,0);candle(235,262,true,0);
-  drawRook(180,318,1.15,{t,key:keyA,eye:1,beakUp:this.sayT>0&&this.say.startsWith("Hmph")});
+  // hanging lanterns
+  candle(70,262,true,0);candle(290,262,true,0);
+  drawRook(180,300,1.05,{t,key:keyA,eye:1,beakUp:this.sayT>0&&this.say.startsWith("Hmph")});
+  // seats: 5 front, 2 back
+  for(let i=0;i<MAXN;i++){const q=seatPos(i);ctx.fillStyle=i<5?"#6e2a2a":"#5e2424";rr(q.x-31,q.y+14,62,30,7);ctx.fill();ctx.fillStyle=i<5?"#541f1f":"#481b1b";rr(q.x-31,q.y-16,62,32,7);ctx.fill();
+   if(SAVE.done.includes(i+1))drawPassenger(PASS[i],q.x,q.y+2,.85,t);else{txt("?",q.x,q.y+4,20,"rgba(255,255,255,.25)","center",SANS,"800");}}
   txt("ROOK'S CARRIAGE",W/2,40,20,C.brass,"center","Georgia,serif","900");
   txt("Saved: "+SAVE.done.length+" / 14",W/2,66,14,C.muted,"center",SANS,"700");
+  if(SAVE.done.includes(3)&&starterLeft()>0)button("starter",240,76,112,24,"Starter pack!",{size:12,primary:1});
   if(this.sayT>0){this.sayT-=dt;ctx.fillStyle="rgba(243,230,207,.95)";rr(30,190,300,40,12);ctx.fill();txt(this.say,180,210,15,"#1b1420","center",SANS,"800");}
-  else txt("Tap Rook. Tap a passenger.",W/2,490,13,C.muted,"center",SANS,"600");
+  else txt("Tap Rook. Tap a passenger.",W/2,500,13,C.muted,"center",SANS,"600");
   const n=nextNight(),allDone=SAVE.done.length>=MAXN;
-  if(!allDone)button("play",50,515,260,58,"PLAY NIGHT "+n,{primary:1,size:22});
-  else{button("pass",50,515,260,58,"Night 4: I want it early!",{primary:1,size:17});}
+  if(!allDone)button("play",50,515,260,58,waitLock(n)?"NIGHT "+n+": TOMORROW":"PLAY NIGHT "+n,{primary:!waitLock(n),size:waitLock(n)?19:22});
+  else{button("pass",50,515,260,58,"Night 8: I want it early!",{primary:1,size:17});}
   button("nights",50,584,124,40,"Nights",{size:15});button("shop",186,584,124,40,"Shop",{size:15});
   if(this.card)clueCard(this.card,true);
-  if(this.msg){this.msgT-=dt;if(this.msgT<=0)this.msg=null;else{ctx.fillStyle="rgba(10,8,14,.92)";rr(30,250,300,110,14);ctx.fill();ctx.strokeStyle=C.brass;ctx.stroke();wrap(this.msg,180,285,260,16,C.fg,22,SANS,"700");}}
+  if(this.msg){this.msgT-=dt;if(this.msgT<=0)this.msg=null;else{ctx.fillStyle="rgba(10,8,14,.94)";rr(30,240,300,130,14);ctx.fill();ctx.strokeStyle=C.brass;ctx.lineWidth=2;ctx.stroke();const ps=this.msg.split("\n");let yy=ps.length>1?270:290;if(ps.length>1){txt(ps[0],180,yy,13,C.brass,"center",SANS,"800");yy+=28;}wrap(ps[ps.length-1],180,yy,260,16,C.fg,22,SANS,"700");}}
  }};
+function seatPos(i){return i<5?{x:40+i*70,y:445}:{x:i===5?52:308,y:352};}
+function starterLeft(){const d=SAVE.dday[3];return d==null?0:(d+2)-localDay();}
 function clueCard(p,withWant){ctx.fillStyle="rgba(0,0,0,.6)";ctx.fillRect(VX,VY,VW,VH);ctx.fillStyle="#f3e6cf";rr(30,150,300,300,14);ctx.fill();
   ctx.strokeStyle=C.brassD;ctx.lineWidth=3;rr(38,158,284,284,10);ctx.stroke();
   drawPassenger(p,180,225,1.6,T);txt(p.name,180,290,24,"#2a1b14","center","Georgia,serif","900");txt(p.what,180,314,14,"#6b5a4a","center",SANS,"700");
@@ -269,12 +328,45 @@ function clueCard(p,withWant){ctx.fillStyle="rgba(0,0,0,.6)";ctx.fillRect(VX,VY,
   if(withWant)button("cluewant",80,460,200,40,"More of the story",{size:15});}
 
 // ---------- NIGHT SELECT ----------
-const Nights={name:"nights",draw(t){nightSky(t);txt("NIGHTS",W/2,60,30,C.brass,"center","Georgia,serif","900");txt("Season 1: Nights on the Last Train",W/2,92,14,C.muted,"center",SANS,"700");
-  for(let n=1;n<=6;n++){const y=120+(n-1)*72,open=n<=MAXN&&(n===1||SAVE.done.includes(n-1)),done=SAVE.done.includes(n);
-   if(open)button("night"+n,40,y,280,58,"Night "+n+(done?"  - saved "+PASS[NIGHTS[n].pass].name:""),{size:17,primary:!done});
-   else{ctx.fillStyle="rgba(255,255,255,.06)";rr(40,y,280,58,10);ctx.fill();txt("Night "+n+(n>MAXN?" - soon":" - locked"),180,y+30,16,C.muted,"center",SANS,"700");}}
-  if(SAVE.done.length>=MAXN)button("pass",40,560,280,40,"I want Night 4 early!",{size:15,primary:1});
-  button("back",130,604,100,30,"Back",{size:14});}};
+const Nights={name:"nights",draw(t){nightSky(t);txt("NIGHTS",W/2,44,28,C.brass,"center","Georgia,serif","900");txt("Season 1: Nights on the Last Train",W/2,74,13,C.muted,"center",SANS,"700");
+  for(let n=1;n<=MAXN;n++){const y=96+(n-1)*58,open=nightOpen(n),done=SAVE.done.includes(n);
+   if(open)button("night"+n,40,y,280,50,"Night "+n+(done?"  - saved "+PASS[NIGHTS[n].pass].name:""),{size:16,primary:!done});
+   else{ctx.fillStyle="rgba(255,255,255,.06)";rr(40,y,280,50,10);ctx.fill();txt("Night "+n+(waitLock(n)&&SAVE.done.includes(n-1)?" - opens tomorrow":" - locked"),180,y+26,15,C.muted,"center",SANS,"700");}}
+  txt("Nights 8-14: soon",W/2,512,13,C.muted,"center",SANS,"700");
+  button("shop",40,532,280,44,"Night Pass: all nights now",{size:15,primary:1});
+  button("back",130,592,100,34,"Back",{size:14});}};
+
+// ---------- LOCK (story cadence: one new night a day) ----------
+const Lock={name:"lock",enter(){trkOnce("lock-seen");this.msg=null;},
+ draw(t,dt){nightSky(t);drawHush(318,330,.6,{t,open:.2,look:-1});
+  txt("NIGHT "+this.n,W/2,70,40,C.brass,"center","Georgia,serif","900");
+  txt("opens tomorrow",W/2,108,18,C.fg,"center",SANS,"800");
+  drawRook(180,330,1.15,{t,key:keyA,eye:1.2});
+  ctx.fillStyle="rgba(243,230,207,.95)";rr(40,198,280,40,12);ctx.fill();txt("I keep the candle lit. Come back.",180,218,15,"#1b1420","center",SANS,"800");
+  txt("About "+hoursToMidnight()+" h to go. Free.",W/2,412,15,C.muted,"center",SANS,"700");
+  button("adunlock",40,434,280,50,"Watch an ad: open now",{size:17});
+  button("shop",40,494,280,50,"Night Pass: all nights now",{size:17,primary:1});
+  button("home",40,554,280,44,"OK. See you tomorrow",{size:16});
+  if(this.msg){this.msgT-=dt;if(this.msgT<=0)this.msg=null;else{ctx.fillStyle="rgba(10,8,14,.94)";rr(30,250,300,110,14);ctx.fill();ctx.strokeStyle=C.brass;ctx.lineWidth=2;ctx.stroke();wrap(this.msg,180,285,260,16,C.fg,22,SANS,"700");}}}};
+
+// ---------- SHOP (honest "coming soon" offers: records interest + price, never takes money) ----------
+const OFFERS=[
+ {id:"starter",name:"Starter pack",what:"Blue lantern flame + 3 clue keys",once:1},
+ {id:"pass",name:"Night Pass",what:"Play every new night at once. All of Season 1."},
+ {id:"support",name:"Supporter pack",what:"A thank-you scene from Rook. Helps us make more nights."}];
+const Shop={name:"shop",enter(){trkOnce("shop-open");for(const o of OFFERS)trkOnce("offer-view-"+o.id);this.got=null;},
+ draw(t,dt){interior();txt("ROOK'S SHOP",W/2,40,24,C.brass,"center","Georgia,serif","900");
+  txt("Coming soon. No money is taken now.",W/2,68,13,C.muted,"center",SANS,"700");
+  OFFERS.forEach((o,i)=>{const y=92+i*138;ctx.fillStyle="rgba(243,230,207,.95)";rr(24,y,312,124,14);ctx.fill();
+   if(o.id==="starter"){ctx.save();ctx.translate(66,y+80);ctx.fillStyle="#efe3c6";rr(-7,-26,14,26,3);ctx.fill();const g=ctx.createRadialGradient(0,-34,2,0,-34,40);g.addColorStop(0,"rgba(110,170,255,.6)");g.addColorStop(1,"rgba(110,170,255,0)");ctx.fillStyle=g;ctx.beginPath();ctx.arc(0,-34,40,0,7);ctx.fill();ctx.fillStyle="#8ec0ff";ctx.beginPath();ctx.ellipse(0,-34+Math.sin(t*20)*.8,4.5,9,0,0,7);ctx.fill();ctx.restore();}
+   else if(o.id==="pass"){ctx.fillStyle="#1d1a33";rr(40,y+30,52,66,6);ctx.fill();txt("7",66,y+56,24,C.candle,"center","Georgia,serif","900");txt("NIGHTS",66,y+80,9,C.fg,"center",SANS,"900");}
+   else drawRook(66,y+60,.55,{t,key:keyA,eye:1});
+   txt(o.name,214,y+24,19,"#2a1b14","center","Georgia,serif","900");wrap(o.what,214,y+50,200,13,"#6b5a4a",17,SANS,"700");
+   button("offer-"+o.id,128,y+80,172,34,money(price(o.id))+" - tell me",{size:15,primary:1});});
+  button("back",110,510,140,40,"Back",{size:16});
+  if(SAVE.done.includes(3)&&starterLeft()>0)txt("Starter pack: "+starterLeft()*24+" h left",W/2,568,13,C.candle,"center",SANS,"800");
+  if(this.got){this.gotT-=dt;if(this.gotT<=0)this.got=null;else{ctx.fillStyle="rgba(10,8,14,.95)";rr(30,220,300,150,14);ctx.fill();ctx.strokeStyle=C.brass;ctx.lineWidth=2;ctx.stroke();
+   txt("Thank you!",180,252,22,C.candle,"center","Georgia,serif","900");wrap("It is not ready yet. No money was taken. We will make it soon - you asked first.",180,290,260,15,C.fg,21,SANS,"700");}}}};
 
 // ---------- NIGHT (beats) ----------
 const Night={name:"night",
@@ -284,18 +376,22 @@ const Night={name:"night",
   const b={k:d.k,d,t:0};
   if(d.k==="count"){b.steps=0;b.target=d.steps;b.next=rnd(1.2,1.6);b.dark=0;b.scale=.35;b.done=false;b.ask=null;}
   if(d.k==="hide"){b.opens=0;b.state="closed";b.timer=rnd(d.gapT[0],d.gapT[1])+.6;b.air=1;b.cover=0;b.open=0;b.third=0;b.seen=0;}
-  if(d.k==="lights"){b.wins=[];const n=d.win,sp=(W-30)/n;for(let i=0;i<n;i++)b.wins.push({x:15+sp*i+sp/2,lit:true,rel:0});b.hx=-90;b.relights=d.relight;b.relT=rnd(2,3.5);}
+  if(d.k==="lights"){b.wins=[];const n=d.win,sp=(W-30)/n;for(let i=0;i<n;i++)b.wins.push({x:15+sp*i+sp/2,lit:true,rel:0});b.dir=d.dir||1;b.hx=b.dir>0?-90:W+90;b.relights=d.relight;b.relT=rnd(2,3.5);}
+  if(d.k==="hush"){b.steps=0;b.target=d.steps;b.state="away";b.timer=rnd(1.3,1.8);b.lt=0;b.open=.15;b.third=0;b.pop=0;}
+  if(d.k==="signal"){b.round=0;b.p=0;b.bad=Math.random()<.5?0:1;b.sel=Math.random()<.5?0:1;b.flash=0;}
   this.beat=b;window.GL_BEAT=b;},
  tap(p){const b=this.beat;
   if(this.phase==="intro"){this.setupBeat();return;}
   if(this.phase==="instr"){this.phase="play";this.pt=0;return;}
   if(this.phase!=="play"||!b)return;
   if(b.k==="lights"){for(const w of b.wins){if(w.lit&&Math.abs(p.x-w.x)<26&&p.y>300&&p.y<420){w.lit=false;SFX.puff();break;}}}
+  if(b.k==="hush"){if(b.state==="listen"&&b.lt>.12)return this.fail("hush");b.steps++;b.pop=1;tone(300+b.steps*20,.06,"triangle",.06);if(b.steps>=b.target){b.state="end";this.rookSay="STILL. Good.";this.sayT=1.2;this.beatDone();}}
+  if(b.k==="signal"){if(p.y<90)return;const s=p.x<W/2?0:1;if(s!==b.sel){b.sel=s;SFX.tick();shake=2;}}
  },
  fail(beat){if(this.phase==="fail")return;this.phase="fail";this.failBeat=beat;SFX.bad();shake=14;trk("fail-"+beat);
   setTimeout(()=>{if(scene===this)go(Fail);},900);},
  beatDone(){SFX.ok();this.bi++;if(this.bi>=this.def.beats.length){this.win();}else{this.phase="between";this.pt=0;}},
- win(){const n=this.n;if(!SAVE.done.includes(n)){SAVE.done.push(n);save();}trk("night-"+n+"-done");go(Win);},
+ win(){const n=this.n;if(!SAVE.done.includes(n)){SAVE.done.push(n);SAVE.dday[n]=localDay();save();if(n===1)trk("core-done");if(n===3)trk("ch1-done");}trk("night-"+n+"-done");go(Win);},
  update(dt){const b=this.beat;this.pt+=dt;
   if(this.phase==="between"&&this.pt>1.1)this.setupBeat();
   if(this.phase!=="play"||!b)return;b.t+=dt;const d=b.d;
@@ -313,19 +409,26 @@ const Night={name:"night",
    else{b.open=Math.min(1,b.open+dt*8);b.third=1;if(b.open>.6&&b.cover<.7){b.seen+=dt;if(b.seen>.22)return this.fail("hide");}
     if(b.timer<=0){b.state="closed";b.opens++;b.timer=rnd(d.gapT[0],d.gapT[1]);if(b.opens>=d.opens){b.state="end";this.beatDone();}}}
   }
+  if(b.k==="hush"){b.pop=Math.max(0,b.pop-dt*5);b.timer-=dt;
+   if(b.state==="away"){b.open=Math.max(.15,b.open-dt*4);b.third=b.timer<.65?1:0;if(b.timer<=0){b.state="listen";b.lt=0;b.timer=rnd(d.listen[0],d.listen[1]);this.rookSay="...Don't move.";this.sayT=b.timer;tone(110,b.timer,"sine",.08);}}
+   else if(b.state==="listen"){b.lt+=dt;b.open=Math.min(1,b.open+dt*6);b.third=1;if(b.timer<=0){b.state="away";b.timer=rnd(d.away[0],d.away[1]);}}}
+  if(b.k==="signal"){b.flash=Math.max(0,b.flash-dt*2);b.p+=dt*d.speed;
+   if(b.p>=1){if(b.sel===b.bad)return this.fail("signal");b.round++;b.flash=1;tone(880,.08,"triangle",.1);
+    if(b.round>=d.sw){b.p=1;this.beatDone();}else{b.p=0;b.bad=Math.random()<.5?0:1;}}}
   if(b.k==="lights"){
-   b.hx+=d.speed*dt;
-   if(b.relights>0){b.relT-=dt;if(b.relT<=0){const cand=b.wins.filter(w=>!w.lit&&w.x>b.hx+70);if(cand.length){const w=cand[Math.floor(Math.random()*cand.length)];w.lit=true;w.rel=1;b.relights--;this.rookSay="Someone lit a lamp!";this.sayT=1.4;}b.relT=rnd(2,3);}}
+   b.hx+=d.speed*dt*b.dir;
+   if(b.relights>0){b.relT-=dt;if(b.relT<=0){const cand=b.wins.filter(w=>!w.lit&&(b.dir>0?w.x>b.hx+70:w.x<b.hx-70));if(cand.length){const w=cand[Math.floor(Math.random()*cand.length)];w.lit=true;w.rel=1;b.relights--;this.rookSay="Someone lit a lamp!";this.sayT=1.4;}b.relT=rnd(2,3);}}
    for(const w of b.wins){w.rel=Math.max(0,w.rel-dt);if(w.lit&&Math.abs(b.hx-w.x)<14)return this.fail("lights");}
-   if(b.hx>W+40)this.beatDone();
+   if(b.dir>0?b.hx>W+40:b.hx<-40)this.beatDone();
   }},
  answer(v){const b=this.beat;if(!b||!b.ask)return;if(v===b.target){b.ask=null;b.steps=99;this.rookSay="Right. "+b.target+" steps.";this.sayT=1.2;this.beatDone();}else{this.rookSay="No... it was "+b.target+".";this.sayT=1.5;b.ask=null;this.fail("count");}},
  draw(t,dt){this.update(dt);const b=this.beat,d=this.def;
   if(!b||this.phase==="intro"){nightSky(t);drawHush(300,100,.6,{t,open:.15,look:-1});ctx.fillStyle="rgba(0,0,0,.45)";ctx.fillRect(VX,VY,VW,VH);
    txt("NIGHT "+this.n,W/2,190,44,C.brass,"center","Georgia,serif","900");
    wrap("Tonight: get "+PASS[d.pass].name+" to the next light.",W/2,240,280,17,C.fg,22,SANS,"700");
-   drawPassenger(PASS[d.pass],180,330,1.6,t);drawRook(180,470,1,{t,key:keyA});txt("Tap to start",W/2,585,16,C.muted,"center",SANS,"700");return;}
-  if(b.k==="count")this.drawCount(t,b);else if(b.k==="hide")this.drawHide(t,b);else this.drawLights(t,b);
+   if(d.isNew){ctx.fillStyle="rgba(216,50,42,.9)";rr(40,268,280,30,8);ctx.fill();txt(NEWTXT[d.isNew],180,283,13,"#fff","center",SANS,"800");}
+   drawPassenger(PASS[d.pass],180,345,1.6,t);drawRook(180,475,1,{t,key:keyA});txt("Tap to start",W/2,585,16,C.muted,"center",SANS,"700");return;}
+  if(b.k==="count")this.drawCount(t,b);else if(b.k==="hide")this.drawHide(t,b);else if(b.k==="hush")this.drawHush(t,b);else if(b.k==="signal")this.drawSignal(t,b);else this.drawLights(t,b);
   // HUD
   ctx.fillStyle="rgba(10,8,14,.7)";ctx.fillRect(VX,VY,VW,38-VY);txt("NIGHT "+this.n,14,19,14,C.brass,"left",SANS,"900");
   for(let i=0;i<d.beats.length;i++){ctx.fillStyle=i<this.bi?C.candle:(i===this.bi?"#fff":"rgba(255,255,255,.25)");ctx.beginPath();ctx.arc(W-60+i*18,19,5,0,7);ctx.fill();}
@@ -362,15 +465,57 @@ const Night={name:"night",
   txt(b.open>.5?"HOLD!":(b.third?"Its eye...":"Let it breathe."),W/2,400,22,b.open>.5?C.red:C.fg,"center",SANS,"900");},
  drawLights(t,b){nightSky(t,"#090814","#1b1730");
   ctx.fillStyle="#0b0a10";ctx.fillRect(VX,440,VW,VY+VH-440);ctx.fillStyle="#2b2522";ctx.fillRect(VX,438,VW,4);
-  drawHush(b.hx,250,1.0,{t,open:1,look:1});
+  drawHush(b.hx,250,1.0,{t,open:1,look:b.dir});
   // the train side
   ctx.fillStyle="#1b1820";rr(4,300,W-8,130,10);ctx.fill();ctx.fillStyle="#2a2430";ctx.fillRect(4,300,W-8,14);
   for(const w of b.wins){ctx.fillStyle=w.lit?(w.rel>0&&Math.sin(t*30)>0?"#fff2c0":C.candle):"#0a0910";rr(w.x-20,330,40,60,6);ctx.fill();
    if(w.lit){ctx.fillStyle="rgba(255,210,122,.18)";ctx.beginPath();ctx.arc(w.x,360,40,0,7);ctx.fill();}
    ctx.strokeStyle="#4a3a2a";ctx.lineWidth=3;rr(w.x-20,330,40,60,6);ctx.stroke();}
   for(let i=0;i<4;i++){ctx.fillStyle="#111";ctx.beginPath();ctx.arc(40+i*93,432,12,0,7);ctx.fill();}
-  drawRook(300,520,.9,{t,key:keyA,eye:1.2,flip:1,look:-1});
-  txt("Tap the lit windows!",W/2,600,18,C.fg,"center",SANS,"800");}};
+  drawRook(b.dir>0?300:60,520,.9,{t,key:keyA,eye:1.2,flip:b.dir>0?1:0,look:-b.dir});
+  txt(b.dir>0?"Tap the lit windows!":"It comes from the other side!",W/2,600,18,C.fg,"center",SANS,"800");},
+ drawHush(t,b){const L=b.state==="listen";interior();
+  carriageWindow(30,60,300,250);ctx.save();rr(30,60,300,250,12);ctx.clip();nightSky(t,"#07060e","#151227");
+  drawHush(180,215,1.15,{t,open:b.open,third:b.third,look:L?0:-1});
+  if(L){for(let i=0;i<3;i++){const r=((b.lt*70+i*40)%120)+20;ctx.strokeStyle="rgba(125,224,168,"+(.5*(1-r/140))+")";ctx.lineWidth=3;ctx.beginPath();ctx.arc(180,180,r,0,7);ctx.stroke();}}
+  ctx.restore();
+  // path: passenger walks to Rook
+  const x0=40,x1=290,px=lerp(x0,x1,b.steps/b.target);
+  ctx.strokeStyle="rgba(214,166,74,.35)";ctx.setLineDash([6,8]);ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(x0,478);ctx.lineTo(x1,478);ctx.stroke();ctx.setLineDash([]);
+  candle(325,470,true,0);
+  drawRook(300,420,.8,{t,key:keyA,eye:L?.35:1.1,flip:1,look:-1,still:L?1:0,wing:L?.6:0});
+  drawPassenger(PASS[this.def.pass],px,448-b.pop*6,1.05,L?0:t);
+  if(L){ctx.fillStyle="rgba(0,0,0,.35)";ctx.fillRect(VX,38,VW,VY+VH-38);}
+  ctx.fillStyle="rgba(255,255,255,.15)";rr(80,520,200,10,5);ctx.fill();ctx.fillStyle=C.candle;rr(80,520,200*b.steps/b.target,10,5);ctx.fill();
+  txt(L?"IT LISTENS. DON'T TAP.":(b.third?"Its eye...":"Tap to walk!"),W/2,568,L?22:20,L?C.hush:(b.third?C.red:C.fg),"center",SANS,"900");},
+ drawSignal(t,b){const d=b.d,e=b.p*b.p,hz=230;
+  const g=ctx.createLinearGradient(0,VY,0,hz);g.addColorStop(0,"#07060e");g.addColorStop(1,"#191530");ctx.fillStyle=g;ctx.fillRect(VX,VY,VW,hz-VY);
+  ctx.fillStyle="#0d0b12";ctx.fillRect(VX,hz,VW,VY+VH-hz);
+  // hills
+  ctx.fillStyle="#120f1c";ctx.beginPath();ctx.moveTo(VX,hz);for(let x=VX;x<=VX+VW;x+=30)ctx.lineTo(x,hz-18-14*Math.sin(x*.05));ctx.lineTo(VX+VW,hz);ctx.fill();
+  const tun=i=>{const sd=i?1:-1;return{x:180+sd*lerp(45,160,e),y:lerp(hz+8,hz+150,e),r:lerp(20,120,e)};};
+  // rails
+  for(let i=0;i<2;i++){const T=tun(i),on=b.sel===i;ctx.strokeStyle=on?C.brass:"#3a3340";ctx.lineWidth=on?5:3;
+   for(const o of [-1,1]){ctx.beginPath();ctx.moveTo(180+o*34,VY+VH);ctx.quadraticCurveTo(180+o*20,lerp(560,470,e),T.x+o*T.r*.35,T.y);ctx.stroke();}}
+  // tunnels
+  for(let i=0;i<2;i++){const T=tun(i);ctx.fillStyle="#2a2530";ctx.beginPath();ctx.arc(T.x,T.y,T.r*1.25,Math.PI,0);ctx.lineTo(T.x+T.r*1.25,T.y);ctx.fill();
+   ctx.fillStyle="#020203";ctx.beginPath();ctx.arc(T.x,T.y,T.r,Math.PI,0);ctx.lineTo(T.x+T.r,T.y);ctx.fill();
+   if(i===b.bad){const vis=((t*1.6+b.round*.37)%1)<d.vis||b.p>.85;if(vis){ctx.shadowColor=C.hushG;ctx.shadowBlur=8;ctx.fillStyle=C.hush;
+     for(let k=0;k<5;k++){const ex=T.x+Math.sin(k*2.3)*T.r*.55,ey=T.y-T.r*(.25+.5*((k*.37)%1)),sz=Math.max(1.5,T.r*.05);ctx.beginPath();ctx.ellipse(ex-sz*1.3,ey,sz,sz*.8,0,0,7);ctx.ellipse(ex+sz*1.3,ey,sz,sz*.8,0,0,7);ctx.fill();}ctx.shadowBlur=0;}}}
+  // train nose + Rook
+  // ties
+  ctx.strokeStyle="rgba(90,70,60,.5)";ctx.lineWidth=3;for(let k=0;k<6;k++){const yy=VY+VH-((k*40+b.p*160)%240);ctx.beginPath();ctx.moveTo(130,yy);ctx.lineTo(230,yy);ctx.stroke();}
+  // locomotive front (seen from the cab roof)
+  ctx.fillStyle="#211d28";ctx.beginPath();ctx.moveTo(90,VY+VH);ctx.lineTo(118,585);ctx.quadraticCurveTo(180,566,242,585);ctx.lineTo(270,VY+VH);ctx.closePath();ctx.fill();
+  ctx.strokeStyle=C.brassD;ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(118,585);ctx.quadraticCurveTo(180,566,242,585);ctx.stroke();
+  ctx.fillStyle=C.brass;rr(150,600,60,8,4);ctx.fill();
+  const lg=ctx.createRadialGradient(180,590,2,180,590,60);lg.addColorStop(0,"rgba(255,210,122,.45)");lg.addColorStop(1,"rgba(255,210,122,0)");ctx.fillStyle=lg;ctx.beginPath();ctx.arc(180,590,60,0,7);ctx.fill();
+  ctx.fillStyle=C.candle;ctx.beginPath();ctx.arc(180,588,8,0,7);ctx.fill();
+  drawRook(b.sel?250:110,520,.7,{t,key:keyA,eye:1.3,look:b.sel?1:-1,flip:b.sel?0:1});
+  for(let i=0;i<d.sw;i++){ctx.fillStyle=i<b.round?C.candle:"rgba(255,255,255,.25)";ctx.beginPath();ctx.arc(180-(d.sw-1)*9+i*18,56,4,0,7);ctx.fill();}
+  if(b.flash>0)txt("Safe!",W/2,120,30,"rgba(255,210,122,"+b.flash+")","center","Georgia,serif","900");
+  txt("Tap the side with NO eyes.",W/2,92,16,C.fg,"center",SANS,"800");
+  txt("LEFT",50,470,18,b.sel===0?C.brass:"rgba(255,255,255,.35)","center",SANS,"900");txt("RIGHT",310,470,18,b.sel===1?C.brass:"rgba(255,255,255,.35)","center",SANS,"900");}};
 function interior2(){ctx.fillStyle=C.woodD;ctx.fillRect(VX,380,VW,VY+VH-380);ctx.fillStyle="#5a3a28";ctx.fillRect(VX,520,VW,8);ctx.fillStyle="#3a2319";ctx.fillRect(VX,528,VW,VY+VH-528);}
 
 // ---------- FAIL ----------
@@ -378,14 +523,14 @@ const Fail={name:"fail",draw(t){ctx.fillStyle="#020203";ctx.fillRect(VX,VY,VW,VH
   drawHush(180,250,1.6,{t,open:1,third:1,look:Math.sin(t)});
   ctx.fillStyle="rgba(0,0,0,.55)";ctx.fillRect(VX,380,VW,VY+VH-380);
   txt("IT SAW THE LIGHT.",W/2,410,26,C.hush,"center","Georgia,serif","900");
-  const why={count:"Count again. Its feet move only in the dark.",hide:"Hold when its eyes open.","hide-air":"The candle needs air. Let go when its eyes close.",lights:"Every window must be dark when it passes."}[Night.failBeat]||"";
+  const why={count:"Count again. Its feet move only in the dark.",hide:"Hold when its eyes open.","hide-air":"The candle needs air. Let go when its eyes close.",lights:"Every window must be dark when it passes.",hush:"When it listens, do not tap. Wait.",signal:"Watch the tunnels. Pick the one with no eyes."}[Night.failBeat]||"";
   wrap(why,W/2,444,290,15,C.fg,20,SANS,"700");
   button("retry",50,478,260,54,"TRY AGAIN",{primary:1,size:21});
   button("retrywant",50,542,260,42,"Keep going from here",{size:15});
   button("home",120,594,120,34,"Carriage",{size:14});}};
 
 // ---------- WIN ----------
-const Win={name:"win",enter(){this.k=0;keySpeed=14;},
+const Win={name:"win",enter(){this.k=0;this.tk=0;this.shared=0;keySpeed=14;},
  draw(t,dt){const g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,"#1d1a33");g.addColorStop(.6,"#5a3550");g.addColorStop(1,"#d9925a");ctx.fillStyle=g;ctx.fillRect(VX,VY,VW,VH);
   const n=Night.n,p=PASS[NIGHTS[n].pass];
   txt("NIGHT "+n+" SURVIVED",W/2,52,28,C.candle,"center","Georgia,serif","900");
@@ -399,25 +544,35 @@ const Win={name:"win",enter(){this.k=0;keySpeed=14;},
   ctx.fillStyle="#f3e6cf";rr(30,300,300,175,14);ctx.fill();drawPassenger(p,75,362,1.3,t);
   txt(p.name,200,330,20,"#2a1b14","center","Georgia,serif","900");txt("CLUE",200,354,11,C.red,"center",SANS,"900");
   wrap('"'+p.clue+'"',200,380,200,14,"#2a1b14",18,"Georgia,serif","700");
-  if(n<MAXN){button("next",50,495,260,56,"NEXT: NIGHT "+(n+1),{primary:1,size:21});}
-  else{txt("Night 4 comes soon. The Hush is not done.",W/2,496,14,C.fg,"center",SANS,"700");button("pass",50,516,260,48,"I want Night 4 early!",{primary:1,size:17});}
-  button("home",50,(n<MAXN?563:584),260,44,"Rook's Carriage",{size:16});}};
+  if(n<MAXN){const lk=waitLock(n+1);button("next",50,490,260,54,lk?"NIGHT "+(n+1)+": TOMORROW":"NEXT: NIGHT "+(n+1),{primary:1,size:lk?19:21});}
+  else{txt("...Tomorrow. It knows our door.",W/2,490,15,C.hush,"center","Georgia,serif","800");button("pass",50,506,260,46,"I want Night 8 early!",{primary:1,size:17});}
+  button("home",50,560,164,42,"Rook's Carriage",{size:15});
+  button("share",224,560,86,42,"Share",{size:15});
+  if(this.shared){this.shared-=dt;if(this.shared<=0)this.shared=0;else txt("Link copied!",W/2,620,13,C.candle,"center",SANS,"800");}}};
+function share(){const n=Night.n,url="https://ranta46.github.io/TheHush/?src=share",text="I got "+PASS[NIGHTS[n].pass].name+" through Night "+n+" of Gloamrun. The Hush did not see me. Can you?";
+  trk("share");trk("share-n"+n);
+  try{if(navigator.share){navigator.share({title:"Gloamrun: Rook and the Hush",text,url}).catch(()=>{});return;}}catch(e){}
+  try{navigator.clipboard.writeText(text+" "+url).then(()=>{Win.shared=2;}).catch(()=>{});}catch(e){}}
 
 // ---------- button routing ----------
 function onButton(id){
- if(id==="play"){Night.start(nextNight());}
+ if(id==="play"){playNight(nextNight());}
  else if(id==="home"){go(Home);}
  else if(id==="classic"){location.href="classic.html";}
  else if(id==="nights"){go(Nights);}
  else if(id==="back"){go(Home);}
- else if(id.startsWith("night")){Night.start(+id.slice(5));}
+ else if(id.startsWith("night")){playNight(+id.slice(5));}
  else if(id.startsWith("ans")){Night.answer(+id.slice(3));}
  else if(id==="retry"){Night.start(Night.n);}
  else if(id==="retrywant"){trkOnce("retry-want");Night.start(Night.n,Night.bi);}
- else if(id==="next"){Night.start(Night.n+1);}
+ else if(id==="next"){playNight(Night.n+1);}
+ else if(id==="share"){share();}
+ else if(id==="starter"){go(Shop);}
+ else if(id.startsWith("offer-")){const o=id.slice(6),c=price(o);trk("offer-tap-"+o);trkOnce("buy-intent-"+o+"-"+c);Shop.got=o;Shop.gotT=3.2;}
+ else if(id==="adunlock"){trkOnce("ad-want-unlock");Lock.msg="Ads are not ready yet. Night "+Lock.n+" opens tomorrow - free!";Lock.msgT=3;}
  else if(id==="cluewant"){trkOnce("clue-want");Home.card=null;Home.msg="More story comes with the next nights. Thank you for wanting it!";Home.msgT=2.6;}
- else if(id==="pass"){trkOnce("pass-want");if(scene!==Home)go(Home);Home.msg="Night 4 is coming. Rook is keeping the candle lit for you.";Home.msgT=3;}
- else if(id==="shop"){trkOnce("shop-open");Home.msg="Lantern colours and scarves for Rook are coming soon.";Home.msgT=2.6;}
+ else if(id==="pass"){trkOnce("pass-want");if(scene!==Home)go(Home);Home.msg="Night 8 is coming. Rook is keeping the candle lit for you.";Home.msgT=3;}
+ else if(id==="shop"){go(Shop);}
 }
 
 // ---------- loop ----------
