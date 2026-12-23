@@ -1347,7 +1347,7 @@
   "title": "The Tunnel",
   "date_made": "2026-12-23",
   "frames": 566,
-  "status": "rendering",
+  "status": "stock",
   "night": 1,
   "series": "two-nights-01",
   "clever_move": "Rook squeezes the last train into a tunnel through a snowy cliff, too small for a giant ('Hold the bar. Ten more feet.'); when his lamp is gone inside it steps and its face slams into the tunnel mouth - too big to follow (7 steps). NIGHT 1 sting: the train stops and one pale eye opens outside the last car's door window.",
@@ -1363,6 +1363,12 @@
   "first_comment": "Door or roof - where does it come in?",
   "egg": "LANTERNFOLD lantern on the left end of the stone arch over the tunnel mouth (shots 1, 4, 8)",
   "note": "Film 53 = NIGHT 2 (next PC film): frame 0 = this same door window with the eye already open, step landing at the door inside 8 frames, Rook 1 s recap 'It found our door last night.', tag NIGHT 2, steps restart, ends escape + honest key + loop. post3d.py now supports film.json night_tag + end_text.",
-  "vertical": true
+  "vertical": true,
+  "video": "gloamrun/films/gloamrun_film52_9x16.mp4",
+  "poster": "gloamrun/films/gloamrun_film52_poster.jpg",
+  "moment_video": "gloamrun/films/gloamrun_film52_moment.mp4",
+  "duration": 24.6,
+  "video_sha": "6939325c2264bcd009ff5f56dde15167c8e2e4e3",
+  "finished": "2026-12-23 15:45 JST (render done, 566 frames 720x1280 OK; encode patched to 720x1280; raw.mp4 pulled via Blender base64, md5 ok; voiced; Night 1 sting checked)"
  }
 ]
