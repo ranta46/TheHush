@@ -3175,8 +3175,10 @@
     "facebook": 483921104,
     "threads": 483921137,
     "bluesky": 483921164,
-    "pinterest": 483921189
-   }
+    "pinterest": 483921189,
+    "threads_retry": 483960467
+   },
+   "status_19_10": "published: YT, TT, IG, Bluesky, Pinterest; ERROR: Facebook (Page Access Token), Threads ('Media container not created') -> Threads re-sent 19:17 as 483960467"
   },
   {
    "kind": "altcut",
