@@ -173,8 +173,9 @@ const PASS=[
  {id:"juno",name:"Juno",what:"a girl with a paper map of every line",clue:"My map has a line off the edge. Rook never takes it. Why?",col:"#e8c050"},
  {id:"dot",name:"Dot",what:"a little clockwork mouse",clue:"My key looks like Rook's key. Who wound us both?",col:"#c8b070"},
  {id:"mira",name:"Mira",what:"a girl who never saw the morning",clue:"The sun came up. The Hush went down into the ground. Is it under us now?",col:"#f0a060"},
- {id:"bram",name:"Bram",what:"a little badger porter with a big bag",clue:"It came to the last door. It did not break it. It waited. Why?",col:"#a0886a"}];
-const AWAY=["Pip: I counted the stars. One more than yesterday.","Old Tam: Kesmoor had so many lamps. I lit them all, once.","Wren: Rook sleeps with one eye on. The red one.","Gus: I am slow. But I am still here.","Nan Ivy: Rook hums when he thinks no one can hear.","Bo: Rook blinks his lamp three times at the dark. Like a call.","Finn: I hear the whistle at night. Nobody blows it.","Kit: I kept one eye open all night. Like Rook.","Sola: I hum very, very quietly now. Only in my head.","Mr. Hobb: Rook blinks the call better than I did.","Moss: I found a button. It is brass. Like Rook's coat.","Juno: I drew a new line on my map. It goes to the sea.","Dot: Rook and I wind our keys at the same time. Tick, tick.","Mira: I keep the curtain open now. For the morning.","Bram: I checked the last door ten times. Rook checked it eleven."];
+ {id:"bram",name:"Bram",what:"a little badger porter with a big bag",clue:"It came to the last door. It did not break it. It waited. Why?",col:"#a0886a"},
+ {id:"nell",name:"Nell",what:"a little hedgehog who mends lamps",clue:"Rook always asks me for one more lamp. Who is it for?",col:"#c89a6a"}];
+const AWAY=["Pip: I counted the stars. One more than yesterday.","Old Tam: Kesmoor had so many lamps. I lit them all, once.","Wren: Rook sleeps with one eye on. The red one.","Gus: I am slow. But I am still here.","Nan Ivy: Rook hums when he thinks no one can hear.","Bo: Rook blinks his lamp three times at the dark. Like a call.","Finn: I hear the whistle at night. Nobody blows it.","Kit: I kept one eye open all night. Like Rook.","Sola: I hum very, very quietly now. Only in my head.","Mr. Hobb: Rook blinks the call better than I did.","Moss: I found a button. It is brass. Like Rook's coat.","Juno: I drew a new line on my map. It goes to the sea.","Dot: Rook and I wind our keys at the same time. Tick, tick.","Mira: I keep the curtain open now. For the morning.","Bram: I checked the last door ten times. Rook checked it eleven.","Nell: I mended Rook's red lamp. He said thank you. Two times."];
 function drawPassenger(p,x,y,s,t){ctx.save();ctx.translate(x,y+Math.sin(t*2+x)*1.5);ctx.scale(s,s);
   if(p.id==="pip"){ // moth
     ctx.fillStyle="#d9cdee";for(const sd of [-1,1]){ctx.beginPath();ctx.ellipse(sd*16,-6+Math.sin(t*9)*2,16,11,sd*.5,0,7);ctx.fill();}
@@ -280,6 +281,15 @@ function drawPassenger(p,x,y,s,t){ctx.save();ctx.translate(x,y+Math.sin(t*2+x)*1
     ctx.fillStyle="#4a4a50";ctx.beginPath();ctx.arc(-11,-24,4,0,7);ctx.arc(9,-24,4,0,7);ctx.fill();
     ctx.fillStyle="#8a2f2a";rr(-9,-31,16,6,2);ctx.fill();ctx.fillStyle="#d6a64a";ctx.fillRect(-9,-27,16,2);
     ctx.fillStyle="#fff";ctx.beginPath();ctx.arc(-6,-15,2.6,0,7);ctx.arc(4,-15,2.6,0,7);ctx.fill();ctx.fillStyle="#111";ctx.beginPath();ctx.arc(-6,-15,1.4,0,7);ctx.arc(4,-15,1.4,0,7);ctx.arc(-1,-6,2,0,7);ctx.fill();
+  }else if(p.id==="nell"){ // hedgehog who mends lamps
+    ctx.fillStyle="#6a4a30";for(let i=0;i<9;i++){const a=Math.PI*(.95+i*.13);ctx.beginPath();ctx.moveTo(Math.cos(a-.12)*15,-4+Math.sin(a-.12)*17);ctx.lineTo(Math.cos(a)*26,-4+Math.sin(a)*27);ctx.lineTo(Math.cos(a+.12)*15,-4+Math.sin(a+.12)*17);ctx.fill();}
+    ctx.beginPath();ctx.ellipse(0,0,18,24,0,0,7);ctx.fill();
+    ctx.fillStyle="#e8cfa8";ctx.beginPath();ctx.ellipse(3,4,12,20,0,0,7);ctx.fill();
+    ctx.beginPath();ctx.ellipse(8,-14,10,9,.3,0,7);ctx.fill();
+    ctx.fillStyle="#111";ctx.beginPath();ctx.arc(17,-12,2.4,0,7);ctx.fill();ctx.beginPath();ctx.arc(4,-16,1.8,0,7);ctx.arc(11,-17,1.8,0,7);ctx.fill();
+    ctx.fillStyle="#3a5a8a";rr(-8,8,22,18,5);ctx.fill();ctx.fillStyle="#d6a64a";ctx.fillRect(-2,12,8,3);
+    ctx.fillStyle="#3d4450";rr(-26,6,12,14,3);ctx.fill();ctx.fillStyle=C.candle;ctx.shadowColor=C.candle;ctx.shadowBlur=8;ctx.beginPath();ctx.arc(-20,13,3.5,0,7);ctx.fill();ctx.shadowBlur=0;
+    ctx.strokeStyle="#3d4450";ctx.lineWidth=1.5;ctx.beginPath();ctx.arc(-20,5,4,Math.PI,0);ctx.stroke();
   }else{ // Wren
     ctx.fillStyle="#7a2f3a";ctx.beginPath();ctx.moveTo(-14,28);ctx.lineTo(-10,-4);ctx.lineTo(10,-4);ctx.lineTo(14,28);ctx.fill();
     ctx.fillStyle="#f0d2b4";ctx.beginPath();ctx.arc(0,-15,11,0,7);ctx.fill();
@@ -322,11 +332,12 @@ const NIGHTS=[
  {n:12,pass:11,isNew:"lure",beats:[{k:"lure",time:12,drift:34,pull:24},{k:"return",items:6,time:7,owners:["pip","hobb","wren"]},{k:"count",steps:7,gap:[.4,.8]}]},
  {n:13,pass:12,isNew:"shuffle",beats:[{k:"shuffle",rounds:3,swaps:[3,5,7],dur:[.55,.45,.36],pick:3.5},{k:"hide",opens:4,openT:[.8,1.3],gapT:[1.0,1.5]},{k:"lights",win:6,speed:60,relight:2,dir:-1}]},
  {n:14,pass:13,isNew:"dawn",beats:[{k:"hush",steps:12,listen:[.9,1.7],away:[.7,1.4]},{k:"shuffle",rounds:2,swaps:[5,7],dur:[.42,.36],pick:3.2},{k:"dawn",time:15,listens:3}]},
- {n:15,pass:14,isNew:"door",beats:[{k:"count",steps:6,gap:[.5,1.0]},{k:"door",rounds:5,steps:[1,1,2,2,3],eyeT:[2.0,1.8,1.7,1.6,1.5],gap:[.55,.8],dk:.3},{k:"hide",opens:4,openT:[.8,1.3],gapT:[1.0,1.5]}]}];
-const S1N=14,DOORX=[70,180,290];
-const ENDLINE={7:"...Tomorrow. It knows our door.",10:"...No answer. We keep looking.",12:"...It followed my lamp. Good. Good.",13:"...It looked at the wrong cup. Hmph.",14:"First light. ...It will come back tonight.",15:"...It knows our door. Not tonight."};
-const MAXN=15,FREE_N=4; // nights 1-4 open at once; from night 5 one new night a day (story cadence)
-const NEWTXT={hush:"New: HUSH. When it listens, do not move.",signal:"New: SIGNAL. Pick the safe track.",back:"New: it comes from the other side.",four:"Four beats tonight. Hold the bar.",find:"New: FIND. One stone has eyes.",hum:"New: HUM. Shh them before it hears.",call:"New: CALL. Blink only when its eyes close.",return:"New: RETURN. Give back lost things.",lure:"New: LURE. Pull it away with the lamp.",shuffle:"New: SHUFFLE. Watch the candle.",dawn:"Last night. Run to the morning!",door:"Season 2! New: DOOR. Bolt the door it comes to."};
+ {n:15,pass:14,isNew:"door",beats:[{k:"count",steps:6,gap:[.5,1.0]},{k:"door",rounds:5,steps:[1,1,2,2,3],eyeT:[2.0,1.8,1.7,1.6,1.5],gap:[.55,.8],dk:.3},{k:"hide",opens:4,openT:[.8,1.3],gapT:[1.0,1.5]}]},
+ {n:16,pass:15,isNew:"hang",beats:[{k:"count",steps:7,gap:[.45,.9]},{k:"hang",speed:[55,85],flip:[.9,2.0],half:27},{k:"hush",steps:10,listen:[1.0,1.7],away:[.8,1.5]}]}];
+const S1N=14,DOORX=[70,180,290],POSTX=[40,110,180,250,320];
+const ENDLINE={7:"...Tomorrow. It knows our door.",10:"...No answer. We keep looking.",12:"...It followed my lamp. Good. Good.",13:"...It looked at the wrong cup. Hmph.",14:"First light. ...It will come back tonight.",15:"...It knows our door. Not tonight.",16:"...Five lamps. Maybe a train will see."};
+const MAXN=16,FREE_N=4; // nights 1-4 open at once; from night 5 one new night a day (story cadence)
+const NEWTXT={hush:"New: HUSH. When it listens, do not move.",signal:"New: SIGNAL. Pick the safe track.",back:"New: it comes from the other side.",four:"Four beats tonight. Hold the bar.",find:"New: FIND. One stone has eyes.",hum:"New: HUM. Shh them before it hears.",call:"New: CALL. Blink only when its eyes close.",return:"New: RETURN. Give back lost things.",lure:"New: LURE. Pull it away with the lamp.",shuffle:"New: SHUFFLE. Watch the candle.",dawn:"Last night. Run to the morning!",door:"Season 2! New: DOOR. Bolt the door it comes to.",hang:"New: HANG. Light lamps for lost trains."};
 const PRICES={starter:[99,199],pass:[299,399,499],support:[499],plush:[2499,2999]};
 function price(id){const a=PRICES[id];return a[SAVE.pt%a.length];}
 const money=c=>"$"+(c/100).toFixed(2);
@@ -340,7 +351,8 @@ const INSTR={count:["COUNT","Its feet only move in the dark.","Count its steps."
  lure:["LURE","Rook's lamp can pull it away.","Tap to blink. Keep it in the middle."],
  shuffle:["SHUFFLE","Rook hides the candle. He moves the cups.","Watch it. Tap the cup with the candle."],
  dawn:["MORNING","It sinks in the sun. Run to the morning!","Tap fast. When it listens, do not tap."],
- door:["DOOR","It knows our door. It steps in the dark.","Watch the LAST step. Tap that door!"]};
+ door:["DOOR","It knows our door. It steps in the dark.","Watch the LAST step. Tap that door!"],
+ hang:["HANG","Lamps help lost trains find us. It will not walk into light.","Tap a post to hang a lamp. Never under its shadow!"]};
 const LOST={pip:"Pip's tiny lamp",wren:"Wren's old ticket",finn:"Finn's whistle",ivy:"Nan Ivy's red yarn",hobb:"Mr. Hobb's green flag"};
 function drawLost(id,x,y,s,t){ctx.save();ctx.translate(x,y);ctx.scale(s,s);
  const g=ctx.createRadialGradient(0,0,3,0,0,44);g.addColorStop(0,"rgba(255,210,122,.55)");g.addColorStop(1,"rgba(255,210,122,0)");ctx.fillStyle=g;ctx.beginPath();ctx.arc(0,0,44,0,7);ctx.fill();
@@ -463,7 +475,7 @@ const Home={name:"home",enter(){trk("home-open");this.say="";this.sayT=0;this.ca
   if(this.card)clueCard(this.card,true);
   if(this.msg){this.msgT-=dt;if(this.msgT<=0)this.msg=null;else{ctx.fillStyle="rgba(10,8,14,.94)";rr(30,240,300,130,14);ctx.fill();ctx.strokeStyle=C.brass;ctx.lineWidth=2;ctx.stroke();const ps=this.msg.split("\n");let yy=ps.length>1?270:290;if(ps.length>1){txt(ps[0],180,yy,13,C.brass,"center",SANS,"800");yy+=28;}wrap(ps[ps.length-1],180,yy,260,16,C.fg,22,SANS,"700");}}
  }};
-function seatPos(i){return i<6?{x:30+i*60,y:445}:i<12?{x:[30,82,134,226,278,330][i-6],y:352}:{x:[30,330,82][i-12],y:262};}
+function seatPos(i){return i<6?{x:30+i*60,y:445}:i<12?{x:[30,82,134,226,278,330][i-6],y:352}:{x:[30,330,82,278][i-12],y:262};}
 function starterLeft(){const d=SAVE.dday[3];return d==null?0:(d+2)-localDay();}
 function clueCard(p,withWant){ctx.fillStyle="rgba(0,0,0,.6)";ctx.fillRect(VX,VY,VW,VH);ctx.fillStyle="#f3e6cf";rr(30,150,300,300,14);ctx.fill();
   ctx.strokeStyle=C.brassD;ctx.lineWidth=3;rr(38,158,284,284,10);ctx.stroke();
@@ -473,10 +485,10 @@ function clueCard(p,withWant){ctx.fillStyle="rgba(0,0,0,.6)";ctx.fillRect(VX,VY,
 
 // ---------- NIGHT SELECT ----------
 const Nights={name:"nights",draw(t){nightSky(t);txt("NIGHTS",W/2,44,28,C.brass,"center","Georgia,serif","900");txt("Season 1: Nights on the Last Train",W/2,70,13,C.muted,"center",SANS,"700");
-  for(let n=1;n<=MAXN;n++){const y=80+(n-1)*28+(n>S1N?22:0),open=nightOpen(n),done=SAVE.done.includes(n);
+  for(let n=1;n<=MAXN;n++){const y=80+(n-1)*26+(n>S1N?20:0),open=nightOpen(n),done=SAVE.done.includes(n);
    if(n===S1N+1)txt("Season 2",W/2,y-11,13,C.candle,"center",SANS,"800");
-   if(open)button("night"+n,40,y,280,25,"Night "+n+(done?"  - saved "+PASS[NIGHTS[n].pass].name:""),{size:15,primary:!done});
-   else{ctx.fillStyle="rgba(255,255,255,.06)";rr(40,y,280,25,10);ctx.fill();txt("Night "+n+(waitLock(n)&&SAVE.done.includes(n-1)?" - opens tomorrow":" - locked"),180,y+13,14,C.muted,"center",SANS,"700");}}
+   if(open)button("night"+n,40,y,280,23,"Night "+n+(done?"  - saved "+PASS[NIGHTS[n].pass].name:""),{size:15,primary:!done});
+   else{ctx.fillStyle="rgba(255,255,255,.06)";rr(40,y,280,23,10);ctx.fill();txt("Night "+n+(waitLock(n)&&SAVE.done.includes(n-1)?" - opens tomorrow":" - locked"),180,y+12,14,C.muted,"center",SANS,"700");}}
   txt("More nights soon",W/2,542,12,C.muted,"center",SANS,"700");
   button("shop",40,556,280,38,"Night Pass: all nights now",{size:15,primary:1});
   button("back",130,600,100,30,"Back",{size:14});}};
@@ -629,6 +641,7 @@ const Night={name:"night",
   if(d.k==="return"){b.done=0;b.near=.15;b.flash=0;b.wrong=0;b.ow=d.owners;b.item=null;b.wait=.4;b.fly=0;}
   if(d.k==="shuffle"){b.round=0;this.shufRound(b);}
   if(d.k==="door"){b.round=0;this.doorRound(b);}
+  if(d.k==="hang"){b.lit=[0,0,0,0,0];b.glow=[0,0,0,0,0];b.hx=180;b.dir=Math.random()<.5?-1:1;b.v=d.speed[0];b.flip=rnd(d.flip[0],d.flip[1]);b.cd=0;b.bad=-1;b.bt=0;b.bump=0;b.stop=0;}
   if(d.k==="dawn"){b.spd=.5;b.dist=.7;b.left=d.time;b.state="run";b.lt=0;b.open=.15;b.third=0;b.ls=0;b.timer=rnd(2.6,3.4);b.sk=0;b.pop=0;}
   if(d.k==="lure"){b.hx=180;b.v=-d.drift;b.left=d.time;b.dark=0;b.gust=rnd(1.5,2.5);b.warn=0;}
   if(d.k==="signal"){b.round=0;b.p=0;b.bad=Math.random()<.5?0:1;b.sel=Math.random()<.5?0:1;b.flash=0;}
@@ -656,6 +669,13 @@ const Night={name:"night",
    if(b.ph==="eye"){b.bolt=q;b.pt=0;b.ph="res";if(q===b.at){b.res=1;tone(240,.07,"square",.08);setTimeout(()=>tone(150,.14,"square",.07),70);this.rookSay=["Bolted. Hmph.","Not this door.","Shut. Good.","Not tonight.","Locked. Ha."][b.round%5];this.sayT=1;}else{b.res=-1;SFX.boom();this.rookSay="Wrong door!";this.sayT=1.2;}}
    else if(b.ph==="wait"||b.ph==="dark"){this.rookSay="Wait. Watch the last step.";this.sayT=1;}
    return;}
+  if(b.k==="hang"){if(b.bad>=0||b.end)return;let q=-1;for(let i=0;i<5;i++)if(Math.abs(p.x-POSTX[i])<32&&p.y>200&&p.y<470)q=i;if(q<0||b.lit[q])return;
+   if(b.cd>0){this.rookSay="One lamp at a time.";this.sayT=.8;return;}
+   if(Math.abs(b.hx-POSTX[q])<b.d.half){b.bad=q;b.bt=0;SFX.bad();shake=10;this.rookSay="Under its shadow! It ate it!";this.sayT=1.3;return;}
+   b.lit[q]=1;b.glow[q]=1;b.cd=.45;SFX.ok();keySpeed=8;const n=b.lit.filter(x=>x).length;
+   this.rookSay=["One light. Hmph.","Two. Keep going.","Three. It steps back.","Four. One more...","Five!"][n-1];this.sayT=1;
+   if(n>=5){b.end=1;b.et=0;}
+   return;}
   if(b.k==="shuffle"){if(b.ph!=="pick")return;let cup=-1;for(let i=0;i<3;i++){if(Math.abs(p.x-SLOTX[b.pos[i]])<50&&p.y>360&&p.y<500)cup=i;}if(cup<0)return;
    b.lift=cup;b.ph="res";b.pt=0;if(cup===b.c){b.res=1;b.round++;SFX.ok();this.rookSay=b.round>=b.d.rounds?"Still lit. It lost it.":"There it is. Again!";this.sayT=1.1;}else{b.res=-1;SFX.bad();this.rookSay="Empty... it found the light!";this.sayT=1.2;}}
   if(b.k==="dawn"){if(b.state==="sunk")return;if(b.state==="listen"){if(b.lt>.12){this.rookSay="It heard us!";this.sayT=1;return this.fail("dawn-still");}return;}b.spd=Math.min(1,b.spd+.11);b.pop=1;tone(180+b.spd*160,.05,"square",.03);keySpeed=12;}
@@ -668,7 +688,7 @@ const Night={name:"night",
   this.phase="fail";this.failBeat=beat;SFX.bad();shake=14;trk("fail-"+beat);
   setTimeout(()=>{if(scene===this)go(Fail);},900);},
  beatDone(){SFX.ok();this.bi++;if(this.n===1&&this.bi<this.def.beats.length)trkOnce("n1-b"+(this.bi+1));if(this.bi>=this.def.beats.length){this.win();}else{this.phase="between";this.pt=0;}},
- win(){const n=this.n;const first=!SAVE.done.includes(n);Win.got=first?3:1;SAVE.stars=(SAVE.stars||0)+Win.got;save();if(first){SAVE.done.push(n);SAVE.dday[n]=localDay();save();if(n===1)trk("core-done");if(n===3)trk("ch1-done");if(n===10)trk("ch2-done");if(n===14)trk("season1-done");if(n===15)trk("s2-n1-done");}trk("night-"+n+"-done");go(Win);},
+ win(){const n=this.n;const first=!SAVE.done.includes(n);Win.got=first?3:1;SAVE.stars=(SAVE.stars||0)+Win.got;save();if(first){SAVE.done.push(n);SAVE.dday[n]=localDay();save();if(n===1)trk("core-done");if(n===3)trk("ch1-done");if(n===10)trk("ch2-done");if(n===14)trk("season1-done");if(n===15)trk("s2-n1-done");if(n===16)trk("s2-n2-done");}trk("night-"+n+"-done");go(Win);},
  update(dt){const b=this.beat;this.pt+=dt;
   if(this.phase==="between"&&this.pt>1.1)this.setupBeat();
   if(this.phase==="soft"&&this.pt>1.9)this.setupBeat();
@@ -714,6 +734,14 @@ const Night={name:"night",
    else if(b.ph==="dark"){b.dark-=dt;if(b.dark<=0){b.dark=0;const q=b.seq[b.si++];b.at=q;b.rattle[q]=1;b.puff[q]=1;SFX.boom();shake=9;if(b.si>=b.seq.length){b.ph="eye";b.pt=0;}else{b.ph="wait";b.next=rnd(d.gap[0],d.gap[1]);}}}
    else if(b.ph==="eye"){b.eye=Math.min(1,b.pt/d.eyeT[b.round]);if(b.pt>=d.eyeT[b.round]){this.rookSay="Too slow... it looked in!";this.sayT=1.2;b.ph="res";b.res=-1;b.bolt=-1;b.pt=0;}}
    else if(b.ph==="res"){if(b.res<0){b.eye=1;if(b.pt>.9)return this.fail("door");}else{b.eye=Math.max(0,b.eye-dt*4);if(b.pt>1.0){b.round++;if(b.round>=d.rounds){b.ph="end";this.rookSay="...Not tonight.";this.sayT=1.2;this.beatDone();return;}this.doorRound(b);}}}}
+  if(b.k==="hang"){for(let i=0;i<5;i++)b.glow[i]=Math.max(0,b.glow[i]-dt*1.5);b.cd=Math.max(0,b.cd-dt);b.bump=Math.max(0,b.bump-dt*3);
+   if(b.bad>=0){b.bt+=dt;if(b.bt>1.0)return this.fail("hang");return;}
+   if(b.end){b.et+=dt;if(b.et>1.6){b.end=2;this.rookSay="...Any train out there? Look for us.";this.sayT=1.4;this.beatDone();}return;}
+   // the Hush will not walk into light: its room is between the nearest lit lamps
+   let lo=VX+10,hi=VX+VW-10;for(let i=0;i<5;i++)if(b.lit[i]){if(POSTX[i]<b.hx)lo=Math.max(lo,POSTX[i]+14);else hi=Math.min(hi,POSTX[i]-14);}
+   b.flip-=dt;if(b.flip<=0){b.dir*=-1;b.v=rnd(d.speed[0],d.speed[1]);b.flip=rnd(d.flip[0],d.flip[1]);}
+   if(b.stop>0){b.stop-=dt;return;}
+   b.hx+=b.dir*b.v*dt;if(b.hx<lo){b.hx=lo;b.dir=1;b.bump=1;b.stop=.7;}if(b.hx>hi){b.hx=hi;b.dir=-1;b.bump=1;b.stop=.7;}}
   if(b.k==="shuffle"){b.pt+=dt;
    if(b.ph==="show"){if(b.pt>1.5){b.ph="swap";b.pt=0;}}
    else if(b.ph==="swap"){if(!b.sw){if(b.left<=0){b.ph="pick";b.pt=0;this.rookSay="Where is it? Quick!";this.sayT=1.2;tone(160,.3,"sine",.06);return;}const a=Math.floor(Math.random()*3);let c=(a+1+Math.floor(Math.random()*2))%3;b.sw={a,b:c,k:0};b.left--;tone(400,.05,"triangle",.04);}
@@ -750,7 +778,7 @@ const Night={name:"night",
    wrap("Tonight: get "+PASS[d.pass].name+" to the next light.",W/2,240,280,17,C.fg,22,SANS,"700");
    if(d.isNew){ctx.fillStyle="rgba(216,50,42,.9)";rr(40,268,280,30,8);ctx.fill();txt(NEWTXT[d.isNew],180,283,13,"#fff","center",SANS,"800");}
    drawPassenger(PASS[d.pass],180,345,1.6,t);drawRook(180,475,1,{t,key:keyA});txt("Tap to start",W/2,585,16,C.muted,"center",SANS,"700");return;}
-  if(b.k==="count")this.drawCount(t,b);else if(b.k==="hide")this.drawHide(t,b);else if(b.k==="hush")this.drawHush(t,b);else if(b.k==="signal")this.drawSignal(t,b);else if(b.k==="find")this.drawFind(t,b);else if(b.k==="hum")this.drawHum(t,b);else if(b.k==="call")this.drawCall(t,b);else if(b.k==="return")this.drawReturn(t,b);else if(b.k==="lure")this.drawLure(t,b);else if(b.k==="shuffle")this.drawShuffle(t,b);else if(b.k==="dawn")this.drawDawn(t,b);else if(b.k==="door")this.drawDoor(t,b);else this.drawLights(t,b);
+  if(b.k==="count")this.drawCount(t,b);else if(b.k==="hide")this.drawHide(t,b);else if(b.k==="hush")this.drawHush(t,b);else if(b.k==="signal")this.drawSignal(t,b);else if(b.k==="find")this.drawFind(t,b);else if(b.k==="hum")this.drawHum(t,b);else if(b.k==="call")this.drawCall(t,b);else if(b.k==="return")this.drawReturn(t,b);else if(b.k==="lure")this.drawLure(t,b);else if(b.k==="shuffle")this.drawShuffle(t,b);else if(b.k==="dawn")this.drawDawn(t,b);else if(b.k==="door")this.drawDoor(t,b);else if(b.k==="hang")this.drawHang(t,b);else this.drawLights(t,b);
   // HUD
   ctx.fillStyle="rgba(10,8,14,.7)";ctx.fillRect(VX,VY,VW,38-VY);txt("NIGHT "+this.n,14,19,14,C.brass,"left",SANS,"900");
   for(let i=0;i<d.beats.length;i++){ctx.fillStyle=i<this.bi?C.candle:(i===this.bi?"#fff":"rgba(255,255,255,.25)");ctx.beginPath();ctx.arc(W-60+i*18,19,5,0,7);ctx.fill();}
@@ -931,6 +959,35 @@ const Night={name:"night",
   if(b.dist<.3&&b.state==="run"){ctx.fillStyle="rgba(216,50,42,"+(.15+.1*Math.sin(t*12))+")";ctx.fillRect(VX,VY,VW,VH);}
   const m=b.state==="sunk"?"It sinks in the sun!":b.state==="listen"?"It listens. Do not tap.":"Tap fast! Faster!";
   txt(m,W/2,580,b.state==="listen"?21:19,b.state==="listen"?C.hush:(b.state==="sunk"?"#ffd27a":C.fg),"center",SANS,"900");},
+ drawHang(t,b){const d=b.d;nightSky(t,"#080712","#1a1630");
+  // far hills + rails
+  ctx.fillStyle="#110e1a";ctx.beginPath();ctx.moveTo(VX,330);for(let x=VX;x<=VX+VW;x+=30)ctx.lineTo(x,312-12*Math.sin(x*.04+1));ctx.lineTo(VX+VW,330);ctx.fill();
+  ctx.fillStyle="#0c0a10";ctx.fillRect(VX,330,VW,VY+VH-330);
+  ctx.fillStyle="#2b2522";ctx.fillRect(VX,452,VW,5);ctx.fillRect(VX,472,VW,5);for(let x=VX;x<VX+VW;x+=26){ctx.fillStyle="#1e1916";ctx.fillRect(x,448,12,34);}
+  // lamp glow pools on the ground
+  for(let i=0;i<5;i++)if(b.lit[i]){const x=POSTX[i];const g=ctx.createRadialGradient(x,250,4,x,330,95);g.addColorStop(0,"rgba(255,210,122,.30)");g.addColorStop(1,"rgba(255,210,122,0)");ctx.fillStyle=g;ctx.fillRect(x-95,180,190,240);}
+  // the Hush: big, behind the posts; its shadow on the ground
+  const hy=210;ctx.fillStyle="rgba(0,0,0,.55)";ctx.beginPath();ctx.ellipse(b.hx,428,d.half+6,12,0,0,7);ctx.fill();
+  ctx.fillStyle="rgba(4,3,8,.55)";ctx.beginPath();ctx.moveTo(b.hx-d.half,428);ctx.lineTo(b.hx-d.half*.6,hy);ctx.lineTo(b.hx+d.half*.6,hy);ctx.lineTo(b.hx+d.half,428);ctx.closePath();ctx.fill();
+  drawHush(b.hx,hy,.75,{t,open:b.bad>=0?1:.85,third:b.bad>=0||b.bump>0?1:0,look:b.dir});
+  // posts
+  for(let i=0;i<5;i++){const x=POSTX[i],under=Math.abs(b.hx-x)<d.half&&!b.lit[i];
+   ctx.fillStyle="#3a3036";ctx.fillRect(x-3,250,6,192);ctx.fillRect(x-12,438,24,6);ctx.fillRect(x-3,250,16,4);
+   ctx.save();ctx.translate(x+12,256);
+   if(b.lit[i]){ctx.strokeStyle="#6b5a40";ctx.lineWidth=1.5;ctx.beginPath();ctx.moveTo(0,0);ctx.lineTo(0,8);ctx.stroke();ctx.fillStyle="#3d4450";rr(-8,8,16,20,4);ctx.fill();
+    ctx.fillStyle=C.candle;ctx.shadowColor=C.candle;ctx.shadowBlur=16;ctx.beginPath();ctx.arc(0,18,5+b.glow[i]*3,0,7);ctx.fill();ctx.shadowBlur=0;}
+   else if(b.bad===i){ctx.fillStyle="#3d4450";rr(-8,8,16,20,4);ctx.fill();ctx.fillStyle="#151218";ctx.beginPath();ctx.arc(0,18,5,0,7);ctx.fill();}
+   else{ctx.strokeStyle=under?"rgba(216,50,42,.7)":"rgba(243,230,207,.35)";ctx.setLineDash([3,4]);ctx.lineWidth=2;ctx.beginPath();ctx.arc(0,18,11,0,7);ctx.stroke();ctx.setLineDash([]);}
+   ctx.restore();
+   if(b.bad===i)txt("X",x+12,240,32,C.red,"center",SANS,"900");}
+  // Rook with the lamp basket
+  ctx.fillStyle="#0c0a10";ctx.fillRect(VX,484,VW,VY+VH-484);
+  const left=5-b.lit.filter(x=>x).length;
+  drawRook(70,560,.75,{t,key:keyA,eye:1.2,flinch:shake>4?1:0,look:1,beakUp:b.end?1:0});
+  ctx.fillStyle="#6b4a2a";rr(112,520,64,30,8);ctx.fill();for(let j=0;j<left;j++){ctx.fillStyle="#3d4450";rr(118+j*11,508,9,14,3);ctx.fill();ctx.fillStyle="#7a6a40";ctx.beginPath();ctx.arc(122.5+j*11,515,2.4,0,7);ctx.fill();}
+  for(let i=0;i<5;i++){ctx.fillStyle=b.lit[i]?C.candle:"rgba(255,255,255,.2)";ctx.beginPath();ctx.arc(W/2-56+i*28+40,560,7,0,7);ctx.fill();}
+  const under=b.bad<0&&!b.end&&POSTX.some((x,i)=>!b.lit[i]&&Math.abs(b.hx-x)<d.half);
+  txt(b.end?"Five lights!":"Tap a post. Not in its shadow!",W/2+40,600,b.end?22:15,b.end?C.candle:C.fg,"center",SANS,"900");},
  drawLure(t,b){const dark=b.dark>0;nightSky(t,"#090814","#1b1730");
   ctx.fillStyle="#0b0a10";ctx.fillRect(VX,440,VW,VY+VH-440);ctx.fillStyle="#2b2522";ctx.fillRect(VX,438,VW,4);
   // safe zone
@@ -988,7 +1045,7 @@ const Fail={name:"fail",draw(t){ctx.fillStyle="#020203";ctx.fillRect(VX,VY,VW,VH
   drawHush(180,250,1.6,{t,open:1,third:1,look:Math.sin(t)});
   ctx.fillStyle="rgba(0,0,0,.55)";ctx.fillRect(VX,380,VW,VY+VH-380);
   txt("IT SAW THE LIGHT.",W/2,410,26,C.hush,"center","Georgia,serif","900");
-  const why={count:"Count again. Its feet move only in the dark.",hide:"Hold when its eyes open.","hide-air":"The candle needs air. Let go when its eyes close.",lights:"Every window must be dark when it passes.",hush:"When it listens, do not tap. Wait.",signal:"Watch the tunnels. Pick the one with no eyes.",find:"Watch the stones. Tap the one with eyes.",hum:"Shh them fast. But not when it listens.",call:"Blink only when its eyes are closed.",return:"Look at the thing. Tap who owns it. Fast.",lure:"Blink to pull it. Not too much. Not too little.",shuffle:"Watch the cup with the candle. Do not look away.",dawn:"Tap fast. Keep the train ahead of it.",door:"Watch the LAST step. Tap that door. Fast.","dawn-still":"When it listens, do not tap. Wait."}[Night.failBeat]||"";
+  const why={count:"Count again. Its feet move only in the dark.",hide:"Hold when its eyes open.","hide-air":"The candle needs air. Let go when its eyes close.",lights:"Every window must be dark when it passes.",hush:"When it listens, do not tap. Wait.",signal:"Watch the tunnels. Pick the one with no eyes.",find:"Watch the stones. Tap the one with eyes.",hum:"Shh them fast. But not when it listens.",call:"Blink only when its eyes are closed.",return:"Look at the thing. Tap who owns it. Fast.",lure:"Blink to pull it. Not too much. Not too little.",shuffle:"Watch the cup with the candle. Do not look away.",dawn:"Tap fast. Keep the train ahead of it.",door:"Watch the LAST step. Tap that door. Fast.",hang:"Wait until its shadow moves. Then hang the lamp.","dawn-still":"When it listens, do not tap. Wait."}[Night.failBeat]||"";
   wrap(why,W/2,444,290,15,C.fg,20,SANS,"700");
   button("retry",50,478,260,54,"TRY AGAIN",{primary:1,size:21});
   button("retrywant",50,542,260,42,"Keep going from here",{size:15});
