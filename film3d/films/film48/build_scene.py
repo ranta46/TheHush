@@ -173,7 +173,7 @@ for k in range(40):
     s = rr.uniform(0.4, 1.6); ROCKS.append(((x, y, s * 0.2), (s * 1.3, s, s * 0.7), (rr.uniform(-0.2, 0.2), rr.uniform(0, 3))))
 pboxes("S_Rocks", rockM, ROCKS)
 poleM = newM("S_Pole", (0.12, 0.06, 0.03), rough=0.8)
-PX = list(range(-50, 220, 14))
+PX = [x for x in range(-50, 220, 14) if not (14 < x < 66)]
 pboxes("S_Poles", poleM, [((x, -3.6, CZ + 2.4), (0.14, 0.14, 4.8), (0, 0)) for x in PX] + [((x, -3.6, CZ + 4.4), (0.08, 1.0, 0.08), (0, 0)) for x in PX])
 pineM = newM("S_Pine", (0.02, 0.045, 0.035), rough=1); pineS = newM("S_PineSnow", (0.6, 0.66, 0.8), rough=0.9)
 bm = bmesh.new(); bm2 = bmesh.new()
@@ -560,7 +560,7 @@ zl = (DZ0 + DZ1) / 2 + 0.03
 C1 = cam("Cam_01", 0, (REAR + 1.9, 0.04, 1.74), (REAR, 0.0, zl), 24, LCR)           # inside the dark car: ONE EYE in the door window; 0.25 the step lands
 cam("Cam_02", 0.55, (REAR + 3.0, 0.35, 1.6), (REAR + 1.0, -0.3, 1.45), 20, LCR)     # Rook, the eye in the window behind him: "It found our door last night."
 cam("Cam_03", 2.2, (XD + 3.0, -16.0, 1.4), (XD - 0.5, 2.0, 5.6), 14)                 # wide low: the stopped train by the frozen lake, the giant behind the last car
-cam("Cam_04", 3.9, (TX + P1X + 2.4, -6.5, 1.3), (TX + P1X - 4.5, 0.8, 4.6), 13)      # the coupling: Rook pulls the pin under the leaning giant
+cam("Cam_04", 3.9, (TX + P1X - 0.4, -6.2, 1.2), (TX + P1X - 3.2, 0.5, 4.3), 13)      # the coupling: Rook pulls the pin under the leaning giant
 cam("Cam_05", 5.6, (TX + P1X + 1.3, -3.4, 0.95), tuple(Vector((TX + P1X, 0, 1.6)).lerp(mask_w(5), 0.6)), 12)               # SMALL YOU, GIANT ABOVE (step 4)
 cam("Cam_06", DARK0, (-0.2, -0.72, -0.02), (-0.11, -0.2, 0.3), 30, HP)              # SIGNATURE EYE macro (black, step 5, embers) "...Don't move."
 cam("Cam_07", RELIT, (XD + 8.0, -24.0, 7.0), (XD + 3.0, 2.0, 3.6), 17)              # wide high: the dark train rolls away, the lit last car stays with the giant
