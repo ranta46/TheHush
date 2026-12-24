@@ -4,47 +4,46 @@ Rule of law: copy IDEAS, STRUCTURE, TECHNIQUE, PACING. Never copy characters, de
 sound files, dialogue lines or a scene shot-for-shot. Our characters stay Rook and the Hush (CANON.md, approved models).
 
 ## USE NEXT (top techniques, ranked by evidence x fit x our results; the daily research run re-ranks this list)
-Re-ranked 2026-12-23 - FOLLOW PROBLEM FIRST (owner order 12-22: ~1,400 views/day, subscribers flat 72-73 for 7+ days; Love ~17). No new own rows since 12-22 (Film 50 and
-  alt cut 46 not readable until 12-24). Every Gloamrun short so far is a standalone LOOP: it gives a reason to REWATCH, none to FOLLOW. Benchmark (Socialinsider 2026, 1-5K TikTok
-  accounts): engagement by views 4.4 %, ~40 shares / post, follower growth +150 %/yr - ours ~1.3 %, shares ~0.
-  Our only "Part 2" so far (Film 33, 12-02) put "Part 2." IN THE HOOK -> IG 125 / skip 50 % = a stranger is told he missed something. Lesson: the series label goes at the END
-  (the promise), never as the hook; Night 2 opens on an EVENT, with the recap said by Rook in 1 s.
-Changes 12-23: NEW 3 TWO NIGHTS - END ON THE DOOR, OPEN ON THE RECAP (Vlogmas "Day N" 2.88M videos + "Ricky and the Boss" ep. 1.3M (SocialPilot 12-15); microdrama audiences'
-  #1 request = "complete story / more episodes" 176 of 722 posts, "fantasy creatures earned the most praise" (Animatic 12-03); Shorts series: 40 % of episode views after day 30);
-  THE CALL AND THE ANSWER 3 -> 4 (used in Film 50, read 12-24); HONEST KEY 4 -> 5; A-OR-B 5 -> 6; SIGNATURE EYE 6 -> 7; EYES 8 stays; PLACE + RULE 7 -> bench (49.0 % read,
-  trend -65 %). NEW bench: THE LONELY CALL (Marcus the VR Worm: "both a joke and a tragic figure") = next character-slot candidate 12-27.
-Previous (12-22): 2 sharpened = first frame is the step's effect, NEW CALL AND ANSWER, A-OR-B default, MASK BIG -> bench. (12-21): PLACE + RULE. (12-20): steps -> 1, HONEST KEY (CANON).
-1. IT MOVES WHEN THE LAMP BLINKS - COUNT ITS STEPS, IN A NEW PC FILM (Elf on the Shelf "proof" 73.9M; CANON 12-13; OUR Film 43 27.7 %, Film 44 26.9 %, Film 45 25.9 % / IG 1,234,
-   ALT CUT 35 23.8 %; misses: Film 46 counted LOOKS 39.2 %, Films 48 / 49 35.8 / 49.0 % with a still mask at frame 0 + place titles) - the Hush never moves while Rook's red lamp is
-   lit; the lamp stutters dark 0.15 s and when it is back the mask is one step closer + one boom + glass rattle + lamps swing (readable on mute). Burned ask always "Count its steps."
-   Count 5-7, paid off in the end line.
-2. FIRST FRAME = THE STEP LANDING, NOT THE FACE (OUR Films 44 / 45 26.9 / 25.9 % vs still-mask openers Films 46 / 48 / 49 39.8 / 35.8 / 49.0 %; ALT CUT 35 23.8 % opened on a blink;
-   Remain Calm / Ignore It rule hooks) - frame 0 = Rook small in the lit cab/doorway, and inside 8 frames a GIANT FOOTPRINT slams down right beside the train (boom + sand/snow
-   puff + every lamp swings + glass rattle) = step 1 seen on mute; the lit mask is only revealed with step 2 (~0.8-1.2 s), already closer. Hook = the rule in Rook's "we" voice, 5-7
-   words, flat. Never a still mask, never a sound alone, never "you".
-3. TWO NIGHTS - END ON THE DOOR, OPEN ON THE RECAP (series -> follow; Vlogmas "Day N" #vlogmas 2.88M videos, "Ricky and the Boss" recurring-cast episode 1.3M on 12-09 (SocialPilot
-   12-15); microdrama report 12-03: more episodes = top request, fantasy creatures most praised; ReelShort creature series 136M / ~300M over 79-80 episodes (Geek Vibes 12-01); YouTube
-   Shorts series 40 % of views after day 30; OUR loops = 0 follows; OUR Film 33 "Part 2." as hook = 50 % skip) - pairs of PC films. NIGHT 1: a full steps film (1 + 2 + honest key)
-   whose train ESCAPES, then a 1.5 s sting AFTER the honest key: the lamp settles, and in the dark window of the last car one pale eye OPENS (the Hush is outside, at the door - it
-   never touches the train) + one low boom; Rook, whisper: "...Tomorrow. It knows our door." Burned over the last frame (not a card): "NIGHT 1 of 2 - Night 2 tomorrow". Small tag
-   "NIGHT 1" in the hook strip. NIGHT 2 (next day): frame 0 = that same window, the eye already open, and the step lands at the door inside 8 frames (an event, not a still mask);
-   Rook 1 s recap in "we" voice ("It found our door last night."), small tag "NIGHT 2"; the steps count restarts; ends with the escape + honest key + loop (closed story). Caption
-   line: "Night 2 tomorrow 19:03 - follow so you don't miss it." First comment (Night 1) = either/or about Night 2 ("Door or roof - where does it come in?"). Judge on follows per
-   10,000 views and Night-2 views vs Night 1 (5-post rule from the owner order).
-4. THE CALL AND THE ANSWER - ROOK'S LAMP LURE (Dune: Part Three sandworm-summoning dance, out 12-18, memes on X / IG 12-15..19, Zendaya: "I would love to see what people do with
-   this"; same call-and-response as Monster Dances First 17.3M) - at the peak Rook CHOOSES to blink: he walks away from the passenger car along the track and blinks his lamp in a
-   fixed rhythm (tick - dark - tick - dark - tick - dark, 0.5 s apart); the Hush answers every dark beat with one step TOWARD THE LAMP, away from the train. The small one sets the
-   beat, the giant obeys it - Rook's bravery and the passengers-first rule shown, not said. These lure steps count in "Count its steps." First read: Film 50 (12-24).
-5. ROOK'S HONEST KEY - THE SAME 2 s EVERY FILM (CANON 12-20; Doomsday interview meme 642 creators / 7 d, +7,033 %, still #1 on Virlo 12-22; Aldi's Kevin the Carrot "already famous
-   before the film starts") - after the escape: "Hmph. Too slow." (flat, beak up, turned away) -> 0.3 s -> the back key spins and gives THREE FAST ticks (0.12 s apart) with three cap
-   bobs -> he clamps the key with one wing, side-glance to the lens, whisper "...Not a word." Never vary the words, timing or pose. Judge 12-27 (so far IG likes 0 / 2 / 0 on Films
-   48, alt 45, 49). In a NIGHT 1 film the cliffhanger sting comes AFTER these 2 s.
-6. POSTING TITLE = A-OR-B (Bodi #1 worldwide 1.12B views / week (Tubefilter 12-21); OUR Film 45 IG 1,234 / 25.9 % = the only PC title that passed; place titles 0 of 4) - "Footprint
-   or lamp? It gets six steps 😨" shape: two concrete things from THIS film + the count. A NIGHT film may add " (Night 1)" at the end of the title.
+Re-ranked 2026-12-24 - FOLLOW PROBLEM FIRST (owner order 12-22: ~1,400 views/day, subscribers flat 72-73; Love ~17). Benchmark found today: Shorts average ~16.9 new subs per
+  10,000 views (Ylytic 2026 citing Stripo / Upfluence, ~10,000 videos, 2025) and "1-3 per 1,000 = normal, under 1 = entertaining strangers" (Slushy Bros 10-28). Ours: YT ~7,500
+  views / week with subs flat = ~0 per 10,000 = we entertain strangers and never ask them to come back. Two leaks found: (a) every short is a closed loop; (b) since 12-22 the LAST
+  burned line points AWAY from the channel ("Play tonight's night: ...github.io") - the last second is the only place a follow ask works (Slushy: "Sub, part two tomorrow" beats a
+  generic ask; FluxNote: cliffhanger Shorts 3-5x subscriber conversion - unsourced).
+  OWN ROWS read 12-24 (Metricool IG, ~15-40 h): Film 51 First Light (step landing + race the sunrise) 147 / skip 31.9 % / 1 like = best PC opener since Film 45; Film 50 Follow My Lamp
+  (step landing + lamp lure) 162 / 39.1 % / 0 likes = miss; ALT CUT 46 (same footage, opener = first blink-step) 131 / 37.0 % vs Film 46's still mask 39.8 % = -2.8 pt (A/B 1 of 2 in
+  favour, small); alt cut 47 141 / 41.3 %. Shares 0 and saves 0 on all 8 reels 12-20..23.
+Changes 12-24: TWO NIGHTS 3 -> 1 and sharpened = the last 1.0 s of EVERY film is the follow promise (IvyBears: ep-2 trailer 2.1M views before release, ep 2 1M in ~48 h, 120K subs
+  in 30 days - self-reported); STEPS 1 -> 2; STEP LANDING 2 -> 3 (1 hit, 1 miss, 1 small A/B win); CALL AND ANSWER 4 -> 6 (Film 50 miss x1); HONEST KEY 5 -> 4; A-OR-B 6 -> 5;
+  EYE 7, EYES 8 stay. NEW bench: THREE MOODS IN THREE BEATS (Lalala Pipipi, fresh) = character-slot candidate 12-27 next to THE LONELY CALL.
+Previous (12-23): NEW TWO NIGHTS, CALL AND ANSWER 3 -> 4, PLACE + RULE -> bench. (12-22): first frame = step's effect, NEW CALL AND ANSWER, A-OR-B default. (12-20): steps -> 1, HONEST KEY.
+1. TWO NIGHTS - END ON THE DOOR, OPEN ON THE RECAP, AND THE LAST SECOND ASKS FOR THE FOLLOW (series -> follow; Shorts subs benchmark 16.9 / 10,000 views vs ours ~0 (Ylytic 2026);
+   IvyBears ep-2 trailer 2.1M before release / 120K subs in 30 days (GlobeNewswire 2026-06-08); Vlogmas "Day N" 2.88M videos + "Ricky and the Boss" 1.3M (SocialPilot 12-15);
+   microdrama audiences' #1 request = more episodes (Animatic 12-03); OUR loops = 0 follows; OUR Film 33 "Part 2." as hook = 50 % skip) - pairs of PC films. NIGHT 1: a full steps
+   film whose train ESCAPES, then a 1.5 s sting AFTER the honest key: the lamp settles, and in the dark window of the last car one pale eye OPENS + one low boom; Rook, whisper:
+   "...Tomorrow. It knows our door." NIGHT 2 (next day): frame 0 = that same window, the eye already open, the step lands at the door inside 8 frames; Rook 1 s recap in "we" voice;
+   the count restarts; escape + honest key + loop. NEW 12-24 - THE LAST 1.0 s (end_text) is ALWAYS the follow promise, never the game link: NIGHT 1 = "NIGHT 1 of 2" /
+   "Follow - Night 2 tomorrow"; NIGHT 2 or single film = "NEW NIGHT EVERY DAY" / "Follow - next night 19:03". The game line ("Play tonight's night: ...") moves earlier (over
+   the honest key, small) or to the caption / pinned comment. Judge on YT subs per 10,000 views and Night-2 vs Night-1 views (first read Film 52 12-24 19:03, Film 53 12-25).
+2. IT MOVES WHEN THE LAMP BLINKS - COUNT ITS STEPS, IN A NEW PC FILM (Elf on the Shelf "proof" 73.9M; CANON 12-13; OUR Films 43 / 44 / 45 27.7 / 26.9 / 25.9 %, Film 51 31.9 %,
+   ALT CUT 35 23.8 %; misses: Film 46 counted LOOKS 39.2 %, Films 48 / 49 / 50 35.8 / 49.0 / 39.1 %) - the Hush never moves while Rook's red lamp is lit; the lamp stutters dark
+   0.15 s and when it is back the mask is one step closer + one boom + glass rattle + lamps swing (readable on mute). Burned ask always "Count its steps." Count 5-7, paid off in
+   the end line.
+3. FIRST FRAME = THE STEP LANDING, NOT THE FACE (OUR Films 44 / 45 / 51 26.9 / 25.9 / 31.9 % and ALT CUT 46 37.0 % vs the same footage's still mask 39.8 %; miss: Film 50 39.1 %;
+   still-mask openers Films 46 / 48 / 49 39.8 / 35.8 / 49.0 %) - frame 0 = Rook small in the lit cab/doorway, and inside 8 frames a GIANT FOOTPRINT slams down right beside the
+   train (boom + sand/snow puff + every lamp swings + glass rattle); the lit mask only with step 2 (~0.8-1.2 s), already closer. Film 51 also had a clock in the frame (the dawn
+   line) - a visible deadline may be what helped (1 read; watch it). Hook = the rule in Rook's "we" voice, 5-7 words, flat. Never a still mask, never a sound alone, never "you".
+4. ROOK'S HONEST KEY - THE SAME 2 s EVERY FILM (CANON 12-20; Doomsday interview meme still #1 on Virlo 12-23: 456 creators / 7 d, +126 %) - after the escape: "Hmph. Too slow."
+   (flat, beak up, turned away) -> 0.3 s -> the back key spins and gives THREE FAST ticks with three cap bobs -> he clamps the key with one wing, side-glance to the lens, whisper
+   "...Not a word." Never vary it. Judge 12-27 (IG likes so far 0 / 2 / 0 / 0 / 1 on Films 48, alt 45, 49, 50, 51 - weak). In a NIGHT 1 film the sting comes AFTER these 2 s.
+5. POSTING TITLE = A-OR-B (Bodi #1 worldwide again 1.12B views / week, +78 % (Tubefilter 12-21); OUR Film 45 IG 1,234 / 25.9 %) - "Footprint or lamp? It gets six steps 😨":
+   two concrete things from THIS film + the count. A NIGHT film adds " (Night 1)" / " (Night 2)".
+6. THE CALL AND THE ANSWER - ROOK'S LAMP LURE (Dune: Part Three sandworm dance 12-18; Monster Dances First 17.3M; OUR Film 50 39.1 % = miss x1) - Rook walks away from the passenger
+   car blinking his lamp in a fixed rhythm; the Hush answers every dark beat with one step TOWARD THE LAMP, away from the train. Keep only as the clever move inside a steps film,
+   never as the opener. One more miss -> bench.
 7. SIGNATURE EYE (eye trend 32.8M; Films 37 / 43 / 44 / 45) - macro of Rook's red lamp-eye at the peak (1.0 -> 0.35, the Hush in the glass) + "...Don't move.".
-8. THE HUSH ACTS WITH ITS EYES (Eye trend acting challenge 62.1M / 269 videos, back to FRESH on Virlo 12-22: 148 creators / 7 d, +1,245 %; OUR miss x2 as the count object) - eye changes
-   stay as BEATS inside the steps (eyes open on the lamp at step 2, pupils to the lens at the last step), never the count object. The NIGHT 1 sting (one eye opens in the window) is this.
-Bench (proven elsewhere, lower fit or our misses): THE LONELY CALL (Marcus the VR Worm, VRChat avatar, TikTok clips 500K-millions (Daily Dot 2025-04): a deadpan creature whose lore line "I'm so lonely" makes him "both a joke and a tragic figure" - Rook's canon goal is to find the other trains still running: end-beat candidate = he blinks a call into the dark, "...Any train out there?", no answer; character-slot candidate 12-27); PLACE + RULE IN ONE LINE (Monster Dances First 17.3M, -65 % week on week; OUR Film 49 49.0 %, dropped from USE NEXT 12-23); MASK BIG AT FRAME 0 for PC films (Levi's yeti 6.42M; OUR PC 1 of 4 - only Film 43's breach passed; a still mask is a picture, not an event); CHORE UNDER THE GIANT (Sam & Krampus 12-21: a tiny one and a giant monster do one small holiday chore - only Rook's side fits: he hangs one lantern while the shadow passes; the Hush never helps); NUMBERED SHORTS SERIES (YouTube Shorts series feature 10-27: seasons + episodes + sequential playback; microdramas 6.5B views H1 2026, 40 % of views after day 30 - put the steps films in one YouTube series 'Count Its Steps' when the owner opens Studio; cloud runs cannot set it); THE BEAM SWEEP (Disneyland outage clips; Film 46 miss x1, only as how Rook checks the window); THING LEFT ON THE SEAT (Polo Bear Chronicles II +2.82M YT / week to 12-14; next character-slot candidate 12-27: Rook returns what a passenger forgot, "...You forgot this."); TONAL WHIPLASH (BFF4L lip-sync 298.4M / 534 videos, archived 12-17: a screamed scary line, then a sweet cheerful one, same beat - Rook's whisper peak -> bright "Next stop!" in one cut; already near our story shape); SETBACK BEFORE THE PAYOFF / KNOWN ENDING STILL PEAKS (System1 / shots 11-25; Rook's lamp fails to relight once before the escape); SMALL YOU, GIANT ABOVE (Little Nightmares VR, TGA 2026 Best VR/AR; inside Film 46 - confounded); HOW / WHY TITLE (dropped 12-18, 3 misses); ONE-MINUTE STORY LENGTH (breakoutlens: small animated-horror breakouts at 1:06-1:09; our 22-35 s stays); PASSENGERS PICK TOMORROW'S NIGHT (Fruit Love Island; no replies); YOU ARE IN IT, NIGHT N (2nd-person hooks miss x2 - seat-POV camera only); THE ROOM IS THE MAP (Into the Dead: Crimson Heights VR); MENACE BROKEN BY A SMALL MISHAP (only Rook's key hiccup - now inside 4); SEEN ONLY BY ITS EFFECTS FIRST (Invisible Horse 29.3M; Film 45 passed with it, but only with steps); SIDE EPISODE BETWEEN THE BIG ONES (Digital Circus: SIDESHOW); FIRST TO FLINCH (archived); THE EYES IN THE SMOKE (The Littles ~100M); THE 15-SECOND CUT (miss x1); THE LIT NIGHT EVERYONE ELSE GETS (season-only); HUSH'S ONE CREEPY MOVE; YOUR OWN NOISE IS THE DANGER (Gilla VR); SMALL THING HE PROTECTS as its own beat (Film 41 miss); THE WARNING YOU MISSED; ROOK'S BRAVE HUM; LOOK EXCHANGE; COUNTDOWN parts; ROOK'S MOTIF; SCALE (inside only); ONE QUOTABLE LINE + CLIP-ABLE LAST SHOT; STORY CONTINUES ON THE PROFILE; REACTION-READY POSE; NEAR-MISS ANGLE (Leeds 114.7M); RIDE-REAL CASCADE; LORE IN FRAGMENTS; EASY TO DRAW; PROOF OF WORK (handmade 3D stays).
+8. THE HUSH ACTS WITH ITS EYES (Eye trend acting challenge 105 creators / 7 d on Virlo 12-23, -40 %; OUR miss x2 as the count object) - eye changes stay as BEATS inside the steps,
+   never the count object. The NIGHT 1 sting (one eye opens in the window) is this.
+Bench (proven elsewhere, lower fit or our misses): THREE MOODS IN THREE BEATS (Lalala Pipipi animation, fresh 12-23: 81 creators / 7 d, +8,000 %; ~37,000 videos by 12-20 (unconfirmed) - one character, fixed overhead shot, cross -> sad -> delighted on three beats; for Rook = a 2.5 s character beat in his own clockwork sounds, character-slot candidate 12-27); THE LONELY CALL (Marcus the VR Worm, VRChat avatar, TikTok clips 500K-millions (Daily Dot 2025-04): a deadpan creature whose lore line "I'm so lonely" makes him "both a joke and a tragic figure" - Rook's canon goal is to find the other trains still running: end-beat candidate = he blinks a call into the dark, "...Any train out there?", no answer; character-slot candidate 12-27); PLACE + RULE IN ONE LINE (Monster Dances First 17.3M, -65 % week on week; OUR Film 49 49.0 %, dropped from USE NEXT 12-23); MASK BIG AT FRAME 0 for PC films (Levi's yeti 6.42M; OUR PC 1 of 4 - only Film 43's breach passed; a still mask is a picture, not an event); CHORE UNDER THE GIANT (Sam & Krampus 12-21: a tiny one and a giant monster do one small holiday chore - only Rook's side fits: he hangs one lantern while the shadow passes; the Hush never helps); NUMBERED SHORTS SERIES (YouTube Shorts series feature 10-27: seasons + episodes + sequential playback; microdramas 6.5B views H1 2026, 40 % of views after day 30 - put the steps films in one YouTube series 'Count Its Steps' when the owner opens Studio; cloud runs cannot set it); THE BEAM SWEEP (Disneyland outage clips; Film 46 miss x1, only as how Rook checks the window); THING LEFT ON THE SEAT (Polo Bear Chronicles II +2.82M YT / week to 12-14; next character-slot candidate 12-27: Rook returns what a passenger forgot, "...You forgot this."); TONAL WHIPLASH (BFF4L lip-sync 298.4M / 534 videos, archived 12-17: a screamed scary line, then a sweet cheerful one, same beat - Rook's whisper peak -> bright "Next stop!" in one cut; already near our story shape); SETBACK BEFORE THE PAYOFF / KNOWN ENDING STILL PEAKS (System1 / shots 11-25; Rook's lamp fails to relight once before the escape); SMALL YOU, GIANT ABOVE (Little Nightmares VR, TGA 2026 Best VR/AR; inside Film 46 - confounded); HOW / WHY TITLE (dropped 12-18, 3 misses); ONE-MINUTE STORY LENGTH (breakoutlens: small animated-horror breakouts at 1:06-1:09; our 22-35 s stays); PASSENGERS PICK TOMORROW'S NIGHT (Fruit Love Island; no replies); YOU ARE IN IT, NIGHT N (2nd-person hooks miss x2 - seat-POV camera only); THE ROOM IS THE MAP (Into the Dead: Crimson Heights VR); MENACE BROKEN BY A SMALL MISHAP (only Rook's key hiccup - now inside 4); SEEN ONLY BY ITS EFFECTS FIRST (Invisible Horse 29.3M; Film 45 passed with it, but only with steps); SIDE EPISODE BETWEEN THE BIG ONES (Digital Circus: SIDESHOW); FIRST TO FLINCH (archived); THE EYES IN THE SMOKE (The Littles ~100M); THE 15-SECOND CUT (miss x1); THE LIT NIGHT EVERYONE ELSE GETS (season-only); HUSH'S ONE CREEPY MOVE; YOUR OWN NOISE IS THE DANGER (Gilla VR); SMALL THING HE PROTECTS as its own beat (Film 41 miss); THE WARNING YOU MISSED; ROOK'S BRAVE HUM; LOOK EXCHANGE; COUNTDOWN parts; ROOK'S MOTIF; SCALE (inside only); ONE QUOTABLE LINE + CLIP-ABLE LAST SHOT; STORY CONTINUES ON THE PROFILE; REACTION-READY POSE; NEAR-MISS ANGLE (Leeds 114.7M); RIDE-REAL CASCADE; LORE IN FRAGMENTS; EASY TO DRAW; PROOF OF WORK (handmade 3D stays).
 Dropped 2026-12-06: FOUND-FOOTAGE REALISM. Dropped 2026-12-18: HOW/WHY TITLE. Dropped 2026-12-20: COUNT ITS LOOKS as a count object (inside 8 as beats only); COUNT LIGHTS / LAMPS; SOUND-ONLY FIRST BEAT. Dropped 2026-12-21: PLACE + TIME TITLE (0 of 3: 39.8 / 38.1 / 35.6 %).
 
 ## Entries (evidence first)
@@ -722,6 +721,59 @@ Do not copy: Marcus, his design, voice, lines or lore.
   follower growth +150 % / year. Our Love score uses 5 % engagement as "full" - the benchmark agrees.
 - Sam Chou's "In the Heat" (2D animated Christmas horror, Santa suspected of murder, online 12-18, Cartoon Brew) - festival short, no view count, not added.
 
+### Shorts views -> subscribers benchmarks (Ylytic "YouTube Benchmarks 2026"; Slushy Bros 2026-10-28; FluxNote 2026-03-04) - what a normal conversion is, and where the ask goes (③ follow)
+Evidence: Ylytic (published 2026-04): "approximately 16.9 new subscribers per 10,000 Shorts views", citing Stripo Research / Adam Connell / Upfluence (full-year 2025, ~10,000 videos),
+vs 100-150 per 10,000 for a breakout long video (method not shown). Slushy Bros (2026-10-28, opinion from channels they see, no sample): per 1,000 views "under 1" = "entertaining
+strangers", 1-3 "normal", 4-8 "strong", 10+ "rare"; the ask belongs only in the final second, "Sub, part two tomorrow" beats a generic ask; numbered parts, the same frame and a
+constant prop make a series readable. FluxNote (vendor, unsourced): 1M Shorts views -> 500-5,000 subs; cliffhanger Shorts "3-5x higher subscriber conversion than complete-answer
+Shorts"; on-screen text because 30-40 % watch muted. All secondary sources with a commercial stake - the three figures roughly agree (~1-2 per 1,000).
+What it does: gives us a yardstick. Gloamrun YT ~7,500 views / week (posts 12-14..20) with subs flat at 72-73 = ~0 per 10,000, i.e. below "entertaining strangers". Our shorts
+are closed loops (complete answers) and, since 12-22, the last burned line sends the viewer to the game page instead of asking for the follow.
+Gloamrun use: USE NEXT 1 sharpened - the last 1.0 s of every film = the follow promise in plain words (NIGHT 1: "Follow - Night 2 tomorrow"; others: "Follow - next night 19:03"),
+burned (muted viewers) and said by nobody (Rook's lines stay story). Track YT subs per 10,000 views per post-day as the follow metric (target >= 10 / 10,000 = half the average).
+Do not copy: nothing to copy (data).
+
+### IvyBears (Moontrail Animation Studios for a vitamin-gummy brand, YouTube, ep 1 May 2026 -> ep 2 2026-05-31; OLDER, new to library) - a trailer for the next episode before it airs (③)
+Evidence (company press releases, self-reported): ep 1 "crossed 17.4 million views within four weeks" (EIN Presswire 2026-05-31) and "18 million views within its first month";
+channel "surpassed 120,000 subscribers within 30 days"; the Episode 2 TRAILER "generated more than 2.1 million views ahead of release"; ep 2 "crossed 1 million views within roughly
+48 hours" (GlobeNewswire 2026-06-08). Monthly episode cadence; "content-to-commerce" model (the series sells the gummies; licensing planned). Ep 2 premise: a bullet train loses its
+brakes and the two bears must catch it.
+What it does: the next episode is announced with its own short trailer, so viewers of ep 1 have a dated reason to come back and subscribe; the brand sells a real product beside the
+story (characters -> product). Kids' CG, not horror - kept for the series mechanics and the money model only.
+Gloamrun use: (1) USE NEXT 1 - a NIGHT 1 film is our "trailer": its last 1.0 s promises Night 2 with a time; the pinned comment repeats it. (2) Money note for the IP: the film
+sells the VR ride the way IvyBears' episodes sell the gummies - the honest fake-door shop on the game page is the right shape; keep it out of the film's last second.
+Do not copy: the bears, their names, designs, the train-brakes plot, any shot.
+
+### Lalala Pipipi "three-mood" animation trend (TikTok, sped-up remix by @kphk1005 2026-11-30; overhead lawn animation by @zevy_17.09 2026-12-05; fresh) - a character's range in 3 beats (②)
+Evidence: Virlo 12-23: "Fresh", 81 creators in 7 days, +8,000 % ("81x last week"). Baltimore Chronicle: "approximately 37,000 TikTok videos by December 20" citing Remake the Trend
+(the article says it "has not been independently confirmed"). On4t / MaxiFollowers (12-21..23): fixed high-angle shot, the character looks up into the lens; beat 1 cross (pout,
+arms crossed), beat 2 sad (head down, teary), beat 3 delighted (big grin, sparkles); "usually well under twenty seconds"; spreads because it needs no language and "the joke is how
+quickly a character can go from sulking to looking delighted"; animators drop in their own characters, Roblox avatars, pets. The melody comes from a 2021 song (copyrighted).
+What it does: shows a character's whole emotional range in ~3 s with one camera, which is exactly what makes viewers "know" a character (and why artists use it to show off OCs).
+Gloamrun use: bench -> character-slot candidate 12-27: Rook's THREE MOODS in his own sounds (never the song): seen from above, looking up at the lens on the platform - cross
+("Hmph", beak up, key ticking slow) -> worried (lamp dims to 0.35, cap droops, one tick) -> delighted (lamp flares, key spins fast, cap bob). As a 2.5 s beat after an escape, or the
+loop seam. Today it would collide with the HONEST KEY (judged 12-27), so it waits.
+Do not copy: the song or remix, the lawn set-up as-is, other creators' characters or animations.
+
+### Meta Quest store, holiday 2026 (Meta developer blog, Chris Pruett, 2026-11-10; MIXED 2026-11-15; Android Central 2026-05-28) - free social creature games now earn the most (④ VR)
+Evidence: "For the first time, in-app purchases have passed premium app sales as the largest source of revenue on the Meta Store"; each of the top 50 apps made over $1M after fees
+(Jan-Sep 2026); 12 major new hits in 12 months; the multiplayer social group (Gorilla Tag, UG, Animal Company, I am Cat, Scary Baboon, Yeeps...) "overwhelmingly monetize with IAP";
+advice: for teens and young adults, "creating communities and giving players ways to express themselves". Android Central: the most successful VR games of 2026 are "designed to
+enable players to create and share content" on YouTube Shorts and TikTok (category claim, no per-game data); Scary Baboon ~7M players (summary, unverified).
+What it does: in 2026 a VR title grows when players make the clips (the game is the camera), and it earns from small purchases after a free start, not from the ticket.
+Gloamrun use: owner note for the IP (not a film technique): the Gloamrun ride should hand the player a clip-able moment that looks like our shorts (the lamp blinks, a step lands, the
+count on screen) and a free first night; cosmetics later (a conductor cap colour, a lamp colour) - matches the game page's fake-door shop. For the films: keep the step + count
+grammar identical between films and ride so clips from both look like one IP.
+Do not copy: other games' avatars, names, mechanics' assets.
+
+### NEW FACTS 2026-12-24 for existing entries
+- Bodi: #1 most-viewed channel worldwide again, 1,119,579,434 views in the week to 12-20 (+78 %), Tubefilter 12-21; 39 of the top 50 most-viewed channels are "primarily active on
+  YouTube Shorts". Zack D. Films 352,576,215 (+11 %) same week. -> supports USE NEXT 5.
+- Doomsday interview meme: still #1 on Virlo 12-23, 456 creators / 7 d, +126 % (Rising). Eye trend acting challenge 105 / 7 d, -40 %. -> USE NEXT 4 / 8.
+- Hungry Hollow (Sarah Ruyle, animated, ~6 min, Slamdance 2026; Film Threat 9/10, 2026-03-08): woodland critters party on a grim scene; "the gleefulness makes the whole thing
+  more sinister", designs "deceptively simplistic and mouthwateringly cute" - festival only, no view numbers; supports the cute-x-scary mix, not added as an entry.
+- Leeds near-miss clip (entry above): Newsweek page re-read, figure unchanged (114.7M); no new fact.
+
 ## Weekly technique report (every Sunday)
 ### 2026-12-20 (week 3: refs shorts 12-13..12-19; IG = Metricool reels read 12-20 ~10:00 JST (views / 3 s skip / likes), TT = TikTok views; ages 15 h-7 d)
 | Technique | Our shorts with refs | IG best (views / skip) | TT | Likes / shares / saves | Verdict |
@@ -789,6 +841,13 @@ The gate fails (fix before render) if: no sound-before-sight or scale reference 
 expression instead of a technique.
 
 ## Research log (daily research run appends here, newest first)
+- 2026-12-24: FOCUS = views -> follows. OWN ROWS (Metricool IG to 12-23 evening): Film 51 147 / 31.9 % (best PC opener since 45), Film 50 162 / 39.1 % (lamp lure miss), alt cut 46
+  131 / 37.0 % vs Film 46 39.8 % (step opener +2.8 pt), alt cut 47 141 / 41.3 %; shares / saves 0 on all 8. Angle today: Shorts subscriber-conversion data + episode trailers +
+  character-range trends + VR money. Added: Shorts views->subs benchmarks (16.9 / 10,000; ours ~0 -> two leaks: closed loops + last line = game link), IvyBears (older; ep-2
+  trailer 2.1M, 120K subs / 30 d), Lalala Pipipi three-mood (fresh -> bench, character candidate 12-27), Meta Quest holiday 2026 (IAP > premium; owner note for the ride), NEW FACTS.
+  Re-rank: TWO NIGHTS 1 (+ last 1.0 s = follow promise), STEPS 2, STEP LANDING 3, HONEST KEY 4, A-OR-B 5, CALL AND ANSWER 6, EYE 7, EYES 8. Checked, not added: Tubefilter subs /
+  views charts 12-20 (no animation channel named), Cartoon Brew favourites 2026 (festival shorts, no numbers), Buzzkill (live action), memestand 12-22 (Maid I Made / Chu Chu Chu
+  animation memes, no numbers), KYM Paparazzi animation + firstshowing Angry Birds short (pages refused), Virlo "In this town everybody's easy" (photos, 8.8M, fading), Panem (fading).
 - 2026-12-23: FOCUS = views -> follows (owner order 12-22; subs flat 72-73). No new own rows (Film 50 / alt cut 46 read 12-24). Angle today: series and episode formats that
   convert (SocialPilot / NewEngen / Virlo December boards, Shorts series + microdrama reports, TubeGrade / vidIQ / Tubefilter channel growth) and loved deadpan creatures (VR).
   Added: Vlogmas Day N + Ricky and the Boss (-> NEW 3 TWO NIGHTS), microdrama report Dec 2026 (-> 3), TubeGrade breakout animation channels (facts only), Marcus the VR Worm
