@@ -1,5 +1,12 @@
 # Gloamrun game devlog (newest first)
 
+## 2026-12-24 - first funnel fix (works.gl day 1)
+- Data (play_data 2026-12-23, first gl records): open 3 -> first-tap 2 -> night-1-start 1 -> fail-count 1 -> night-1-done 0. Biggest leak: the only night-1 player failed the first COUNT and left (no retry). Second leak: first-tap -> night-1-start (2 -> 1). Tiny sample, but both fixes are cheap.
+- Built: new players start night 1 by tapping anywhere on the title (title-tap) and skip the night intro card (one fewer screen before play). COUNT in nights 1-2: dark blink longer (0.38 s instead of 0.2 s); night 1 shows footprint marks that light up per step; a first wrong count in nights 1-2 does not fail - Rook says "Watch again. I will mark them." and the steps replay with marks (count-help). New events: title-tap, count-help, retry, n1-b2, n1-b3 (added to TremenVR/tools/vr_collect.py).
+- Research: onboarding/first-session friction (GamineAI 2026-04-17) -> GAME_IP_STRATEGY.md #14.
+- Tested (Playwright, chromium): 390x844 title tap -> night 1 instr directly; bot answers the first count wrong -> help replay -> night 1 won -> night 2 won; reload keeps save [1,2]; 1280x720 title + night 1; no console errors in the game (classic.html only misses the three.js CDN in the cloud, as before).
+- Next: watch works.gl for night-1-done / count-help / retry. If night-1-done is still 0, make HIDE night 1 forgiving too. Then M3: nights 8-14, cosmetics with soft currency, fan wall.
+
 ## 2026-12-23 - M2 playable (nights 1-7) + new title + honest offers
 - Built: title is now "Gloamrun: Rook and the Hush" (<title>, og, title screen). Nights 4-7, each adds one NEW thing (strategy #8): N4 HUSH beat (tap to walk the passenger to Rook; when the Hush listens - third eye warns, green sound rings, Rook whispers "...Don't move." - any tap fails; ends "STILL. Good."), N5 SIGNAL beat (tracks split, pick the tunnel with no eyes; eyes blink, less visible each night), N6 the Hush comes from the other side in LIGHTS OUT, N7 four beats + cliffhanger "...Tomorrow. It knows our door."
   4 new passengers + clue cards (Gus, Nan Ivy, Bo, Finn; clues only ask questions, never explain the Hush's motive - CANON). Carriage holds 7 seats.

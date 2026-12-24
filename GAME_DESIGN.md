@@ -33,7 +33,7 @@ URL stays https://ranta46.github.io/TheHush/ . The old 3D ride (three.js) stays 
 - Demand events: retry-want, clue-want, pass-want, shop-open.
 
 ## Tracking (abacus namespace tremenvr-play, keys gl.v1.<event>)
-open, first-tap, night-N-start, night-N-done, fail-<beat>, ret-d1, ret-w1, home-open, retry-want, clue-want, pass-want, shop-open, src-<source>.
+open, first-tap, night-N-start, night-N-done, fail-<beat>, ret-d1, ret-w1, home-open, retry-want, clue-want, pass-want, shop-open, src-<source>; funnel-fix events (2026-12-24): title-tap, count-help, retry, n1-b2, n1-b3.
 
 ## Milestones
 Status: M1 done 2026-12-22, M2 done 2026-12-23 (nights 1-7, HUSH + SIGNAL, daily unlock from night 5, away notes, share, fake-door shop) (index.html; old ride = classic.html). Log: GAME_DEVLOG.md.
