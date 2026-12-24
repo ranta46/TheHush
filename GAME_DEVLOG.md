@@ -1,5 +1,14 @@
 # Gloamrun game devlog (newest first)
 
+## 2026-12-24 (2nd run) - M3 part 1: nights 8-10
+- Data: no new works.gl since the funnel fix this morning (last file play_data 2026-12-23: open 3 -> first-tap 2 -> night-1-start 1 -> fail-count 1). Nothing new to fix yet.
+- Built: nights 8-10, each adds one NEW beat taken from the shorts: N8 FIND ("One stone has eyes. Find it." - the Hush's eyes open on one stone in a dark field; tap it; wrong stone or 3 missed glints = fail), N9 HUM ("Don't hum. Not one note." - three passengers start to hum, tap to shh them; when it listens, no taps), N10 CALL (THE LONELY CALL - tap to blink Rook's lamp 2/3/3 times, only while its eyes are closed; "...Any train out there?" -> "...No answer."; ends "...No answer. We keep looking." - CANON: no answer shown, motive not explained).
+  New passengers + clue cards: Kit (baby owl), Sola (girl who hums), Mr. Hobb (old signalman). Carriage: 10 seats (6 front, 4 back). Nights list fits 10. Pass offers now say "Night 11". Daily cadence continues (one new night per local day from night 5).
+  New events: fail-find, fail-hum, fail-call, ch2-done, share-n8..10 (TremenVR/tools/vr_collect.py updated).
+- Research: Cult of the Lamb (1M in week 1, cute-vs-dark gap, fans remix a character asset, free + paid DLC, >$90M) -> GAME_IP_STRATEGY.md #17.
+- Tested (Playwright, chromium): 390x844 bot played night 1 (title tap) and nights 8, 9, 10 with scripted taps, all won on the first try; screenshots of every new beat (instructions + play), win screens, carriage with 10 passengers, nights list, fail screens find/hum/call, lock "Night 9: tomorrow"; 1280x720 title + night 10; no console errors in the game (classic.html only misses the three.js CDN in the cloud, as before).
+- Next: read works.gl (night-1-done, count-help, retry); fix the biggest leak first. Then Rook card share (strategy #17), nights 11-14, cosmetics with soft currency.
+
 ## 2026-12-24 - first funnel fix (works.gl day 1)
 - Data (play_data 2026-12-23, first gl records): open 3 -> first-tap 2 -> night-1-start 1 -> fail-count 1 -> night-1-done 0. Biggest leak: the only night-1 player failed the first COUNT and left (no retry). Second leak: first-tap -> night-1-start (2 -> 1). Tiny sample, but both fixes are cheap.
 - Built: new players start night 1 by tapping anywhere on the title (title-tap) and skip the night intro card (one fewer screen before play). COUNT in nights 1-2: dark blink longer (0.38 s instead of 0.2 s); night 1 shows footprint marks that light up per step; a first wrong count in nights 1-2 does not fail - Rook says "Watch again. I will mark them." and the steps replay with marks (count-help). New events: title-tap, count-help, retry, n1-b2, n1-b3 (added to TremenVR/tools/vr_collect.py).
