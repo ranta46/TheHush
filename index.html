@@ -43,6 +43,7 @@ function save(){try{localStorage.setItem(SKEY,JSON.stringify(SAVE));}catch(e){}}
 const today=Math.floor(Date.now()/864e5);
 const localDay=()=>Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5);
 if(SAVE.first==null){SAVE.first=today;save();}
+if(SAVE.stars==null){SAVE.stars=(SAVE.done||[]).length*3;SAVE.own=[];SAVE.sty={f:"f-gold",w:"w-wood",s:"s-red"};save();}
 (function(){const d=today-SAVE.first;
   if(d===1&&!SAVE.ret.d1){SAVE.ret.d1=1;save();trk("ret-d1");}
   if(d>=7&&d<14&&!SAVE.ret.w1){SAVE.ret.w1=1;save();trk("ret-w1");}
@@ -348,12 +349,47 @@ function hoursToMidnight(){const d=new Date();return Math.max(1,Math.ceil((24*60
 // background helpers
 function nightSky(t,top,bot){const g=ctx.createLinearGradient(0,VY,0,VY+VH);g.addColorStop(0,top||"#0c0b18");g.addColorStop(1,bot||"#221d38");ctx.fillStyle=g;ctx.fillRect(VX,VY,VW,VH);
   ctx.fillStyle="rgba(255,255,255,.6)";for(let i=0;i<40;i++){const x=(i*97.3)%W,y=(i*53.7)%(H*.55);ctx.globalAlpha=.3+.3*Math.sin(t+i);ctx.fillRect(x,y,1.4,1.4);}ctx.globalAlpha=1;}
-function candle(x,y,lit,cover){ctx.fillStyle="#efe3c6";rr(x-7,y-26,14,26,3);ctx.fill();ctx.fillStyle="#6b5a40";ctx.fillRect(x-12,y,24,5);
-  if(lit&&cover<.85){const a=1-cover;const g=ctx.createRadialGradient(x,y-34,2,x,y-34,70);g.addColorStop(0,"rgba(255,210,122,"+(.45*a)+")");g.addColorStop(1,"rgba(255,210,122,0)");ctx.fillStyle=g;ctx.beginPath();ctx.arc(x,y-34,70,0,7);ctx.fill();
-    ctx.fillStyle=C.candle;ctx.beginPath();ctx.ellipse(x,y-34+Math.sin(T*20)*.8,4,8,0,0,7);ctx.fill();ctx.fillStyle="#fff6d8";ctx.beginPath();ctx.ellipse(x,y-32,1.8,4,0,0,7);ctx.fill();}}
+function candle(x,y,lit,cover,fc){const FC=fc||[255,210,122],fcs=FC.join(",");ctx.fillStyle="#efe3c6";rr(x-7,y-26,14,26,3);ctx.fill();ctx.fillStyle="#6b5a40";ctx.fillRect(x-12,y,24,5);
+  if(lit&&cover<.85){const a=1-cover;const g=ctx.createRadialGradient(x,y-34,2,x,y-34,70);g.addColorStop(0,"rgba("+fcs+","+(.45*a)+")");g.addColorStop(1,"rgba("+fcs+",0)");ctx.fillStyle=g;ctx.beginPath();ctx.arc(x,y-34,70,0,7);ctx.fill();
+    ctx.fillStyle=fc?"rgb("+fcs+")":C.candle;ctx.beginPath();ctx.ellipse(x,y-34+Math.sin(T*20)*.8,4,8,0,0,7);ctx.fill();ctx.fillStyle="#fff6d8";ctx.beginPath();ctx.ellipse(x,y-32,1.8,4,0,0,7);ctx.fill();}}
 function carriageWindow(x,y,w,h){ctx.fillStyle=C.woodD;rr(x-8,y-8,w+16,h+16,16);ctx.fill();ctx.fillStyle=C.wood;rr(x-4,y-4,w+8,h+8,13);ctx.fill();}
-function interior(){ctx.fillStyle=C.woodD;ctx.fillRect(VX,VY,VW,VH);ctx.fillStyle=C.wood;for(let i=0;i<8;i++)ctx.fillRect(0,i*80+40,W,2);
+function interior(th){const w=th?STY[th]:null;ctx.fillStyle=w?w.c[0]:C.woodD;ctx.fillRect(VX,VY,VW,VH);ctx.fillStyle=w?w.c[1]:C.wood;
+  if(w&&w.stripe){for(let x=-20;x<W+20;x+=36)ctx.fillRect(x,VY,6,470-VY);}else for(let i=0;i<8;i++)ctx.fillRect(0,i*80+40,W,2);
   ctx.fillStyle="#3a2319";ctx.fillRect(VX,470,VW,VY+VH-470);ctx.fillStyle="#5a3a28";ctx.fillRect(VX,468,VW,6);}
+
+// ---------- CARRIAGE STYLE (soft currency: stars from nights; styles the carriage, never Rook - strategy #29) ----------
+const STY={"f-gold":{k:"f",name:"Gold",cost:0,c:[255,210,122]},"f-blue":{k:"f",name:"Blue",cost:6,c:[130,185,255]},"f-rose":{k:"f",name:"Rose",cost:9,c:[255,150,190]},"f-moon":{k:"f",name:"Moon",cost:12,c:[235,240,255]},
+ "w-wood":{k:"w",name:"Old wood",cost:0,c:["#2e1c15","#4a2f22"]},"w-blue":{k:"w",name:"Night blue",cost:8,c:["#18213f","#26345e"]},"w-moss":{k:"w",name:"Moss",cost:10,c:["#1c2b1f","#2c4430"]},"w-brass":{k:"w",name:"Brass",cost:14,c:["#2e1c15","#7a5a26"],stripe:1},
+ "s-red":{k:"s",name:"Red",cost:0,c:["#6e2a2a","#541f1f"]},"s-plum":{k:"s",name:"Plum",cost:6,c:["#5b2f6a","#45224f"]},"s-teal":{k:"s",name:"Teal",cost:8,c:["#24605e","#1a4847"]}};
+const styOf=k=>STY[SAVE.sty[k]]||STY[{f:"f-gold",w:"w-wood",s:"s-red"}[k]];
+const owns=id=>STY[id].cost===0||SAVE.own.includes(id);
+const Style={name:"style",enter(){trkOnce("style-open");this.msg=null;},
+ draw(t,dt){interior(SAVE.sty.w);ctx.fillStyle="rgba(0,0,0,.35)";ctx.fillRect(VX,VY,VW,VH);
+  txt("CARRIAGE STYLE",W/2,36,24,C.brass,"center","Georgia,serif","900");
+  txt("\u2605 "+SAVE.stars+" stars",W/2,64,17,C.candle,"center",SANS,"900");
+  txt("Win a night: +3. Play it again: +1.",W/2,86,12,C.muted,"center",SANS,"700");
+  // preview: window, lantern, seat
+  carriageWindow(40,112,90,90);ctx.save();rr(40,112,90,90,10);ctx.clip();nightSky(t);ctx.restore();
+  candle(180,196,true,0,styOf("f").c);const sc=styOf("s").c;ctx.fillStyle=sc[0];rr(228,160,80,36,8);ctx.fill();ctx.fillStyle=sc[1];rr(228,122,80,40,8);ctx.fill();
+  const rows=[["f","Lantern flame",232],["w","Walls",340],["s","Seats",448]];
+  for(const [k,label,y] of rows){txt(label,30,y,14,C.fg,"left",SANS,"800");
+   const ids=Object.keys(STY).filter(i=>STY[i].k===k);
+   ids.forEach((id,j)=>{const x=24+j*80,yy=y+14,it=STY[id],on=SAVE.sty[k]===id,have=owns(id);
+    ctx.fillStyle=on?C.brass:"rgba(243,230,207,.14)";rr(x,yy,72,82,10);ctx.fill();
+    ctx.fillStyle="#141223";rr(x+6,yy+6,60,44,8);ctx.fill();
+    if(k==="f"){candle(x+36,yy+46,true,0,it.c);}
+    else if(k==="w"){ctx.fillStyle=it.c[0];rr(x+10,yy+10,52,36,6);ctx.fill();ctx.fillStyle=it.c[1];if(it.stripe){for(let q=0;q<4;q++)ctx.fillRect(x+14+q*13,yy+10,4,36);}else{ctx.fillRect(x+10,yy+22,52,2);ctx.fillRect(x+10,yy+34,52,2);}}
+    else{ctx.fillStyle=it.c[0];rr(x+14,yy+30,44,16,5);ctx.fill();ctx.fillStyle=it.c[1];rr(x+14,yy+12,44,20,5);ctx.fill();}
+    txt(it.name,x+36,yy+60,11,on?"#1b1420":C.fg,"center",SANS,"800");
+    txt(on?"ON":have?"Use":"\u2605 "+it.cost,x+36,yy+74,11,on?"#1b1420":have?C.muted:C.candle,"center",SANS,"900");
+    BTN.push({id:"sty:"+id,x,y:yy,w:72,h:82});});}
+  button("adstars",24,560,190,40,"Watch an ad: +3 stars",{size:14});
+  button("home",224,560,112,40,"Back",{size:15});
+  if(this.msg){this.msgT-=dt;if(this.msgT<=0)this.msg=null;else{ctx.fillStyle="rgba(10,8,14,.95)";rr(30,250,300,90,14);ctx.fill();ctx.strokeStyle=C.brass;ctx.lineWidth=2;ctx.stroke();wrap(this.msg,180,284,260,15,C.fg,21,SANS,"700");}}}};
+function styleTap(id){const it=STY[id];if(!it)return;
+  if(owns(id)){SAVE.sty[it.k]=id;save();trkOnce("style-use-"+id);SFX.tick();return;}
+  if(SAVE.stars>=it.cost){SAVE.stars-=it.cost;SAVE.own.push(id);SAVE.sty[it.k]=id;save();trk("style-buy-"+id);Style.msg="New: "+it.name+"! Rook likes it. Hmph.";Style.msgT=2.2;SFX.tick();setTimeout(SFX.tick,120);return;}
+  trkOnce("stars-short");Style.msg="You need "+(it.cost-SAVE.stars)+" more stars. Play a night!";Style.msgT=2.4;}
 
 // ---------- TITLE ----------
 const Title={name:"title",enter(){},
@@ -385,19 +421,19 @@ const Home={name:"home",enter(){trk("home-open");this.say="";this.sayT=0;this.ca
   if(Math.hypot(p.x-180,p.y-310)<60){this.say=ROOK_LINES[Math.floor(Math.random()*ROOK_LINES.length)];this.sayT=2.6;keySpeed=8;SFX.tick();return;}
   if(this.msg){this.msg=null;return;}
   PASS.forEach((ps,i)=>{const q=seatPos(i);if(SAVE.done.includes(i+1)&&Math.hypot(p.x-q.x,p.y-q.y)<30)this.card=ps;});},
- draw(t,dt){interior();
+ draw(t,dt){interior(SAVE.sty.w);
   // windows with night outside
   for(let i=0;i<3;i++){const x=30+i*110,y=110;carriageWindow(x,y,80,110);ctx.save();rr(x,y,80,110,10);ctx.clip();nightSky(t+i);ctx.restore();}
   // hanging lanterns
-  candle(112,262,true,0);candle(248,262,true,0);
+  const fl=SAVE.sty.f==="f-gold"?null:styOf("f").c;candle(112,262,true,0,fl);candle(248,262,true,0,fl);
   drawRook(180,300,1.05,{t,key:keyA,eye:1,beakUp:this.sayT>0&&this.say.startsWith("Hmph")});
   // seats: 6 front, 4 back
-  for(let i=0;i<MAXN;i++){const q=seatPos(i);ctx.fillStyle=i<6?"#6e2a2a":"#5e2424";rr(q.x-26,q.y+14,52,30,7);ctx.fill();ctx.fillStyle=i<6?"#541f1f":"#481b1b";rr(q.x-26,q.y-16,52,32,7);ctx.fill();
+  for(let i=0;i<MAXN;i++){const q=seatPos(i);const sc=styOf("s").c;ctx.fillStyle=sc[0];rr(q.x-26,q.y+14,52,30,7);ctx.fill();ctx.fillStyle=sc[1];rr(q.x-26,q.y-16,52,32,7);ctx.fill();
    if(SAVE.done.includes(i+1))drawPassenger(PASS[i],q.x,q.y+2,.85,t);else{txt("?",q.x,q.y+4,20,"rgba(255,255,255,.25)","center",SANS,"800");}}
   txt("ROOK'S CARRIAGE",W/2,40,20,C.brass,"center","Georgia,serif","900");
   txt("Saved: "+SAVE.done.length+" / 14",W/2,66,14,C.muted,"center",SANS,"700");
   if(SAVE.done.includes(3)&&starterLeft()>0)button("starter",240,76,112,24,"Starter pack!",{size:12,primary:1});
-  if(SAVE.done.length)button("card",8,76,112,24,"Rook card",{size:12});
+  if(SAVE.done.length){button("card",8,76,112,24,"Rook card",{size:12});button("style",8,104,112,24,"Style \u2605"+SAVE.stars,{size:12});}
   if(this.sayT>0){this.sayT-=dt;ctx.fillStyle="rgba(243,230,207,.95)";rr(30,190,300,40,12);ctx.fill();txt(this.say,180,210,15,"#1b1420","center",SANS,"800");}
   else if(SAVE.done.length<MAXN)txt("Tap Rook. Tap a passenger.",W/2,500,13,C.muted,"center",SANS,"600");
   const n=nextNight(),allDone=SAVE.done.length>=MAXN;
@@ -479,7 +515,7 @@ const OFFERS=[
  {id:"support",name:"Supporter pack",what:"A thank-you scene from Rook. Helps us make more nights."},
  {id:"plush",name:"Rook plush",what:"A soft Rook. His key really turns. Made if enough people ask."}];
 const Shop={name:"shop",enter(){trkOnce("shop-open");for(const o of OFFERS)trkOnce("offer-view-"+o.id);this.got=null;},
- draw(t,dt){interior();txt("ROOK'S SHOP",W/2,40,24,C.brass,"center","Georgia,serif","900");
+ draw(t,dt){interior(SAVE.sty.w);txt("ROOK'S SHOP",W/2,40,24,C.brass,"center","Georgia,serif","900");
   txt("Coming soon. No money is taken now.",W/2,68,13,C.muted,"center",SANS,"700");
   OFFERS.forEach((o,i)=>{const y=86+i*106;ctx.fillStyle="rgba(243,230,207,.95)";rr(24,y,312,98,14);ctx.fill();
    if(o.id==="starter"){ctx.save();ctx.translate(66,y+70);ctx.fillStyle="#efe3c6";rr(-7,-26,14,26,3);ctx.fill();const g=ctx.createRadialGradient(0,-34,2,0,-34,40);g.addColorStop(0,"rgba(110,170,255,.6)");g.addColorStop(1,"rgba(110,170,255,0)");ctx.fillStyle=g;ctx.beginPath();ctx.arc(0,-34,40,0,7);ctx.fill();ctx.fillStyle="#8ec0ff";ctx.beginPath();ctx.ellipse(0,-34+Math.sin(t*20)*.8,4.5,9,0,0,7);ctx.fill();ctx.restore();}
@@ -538,7 +574,7 @@ const Night={name:"night",
  fail(beat){if(this.phase==="fail")return;this.phase="fail";this.failBeat=beat;SFX.bad();shake=14;trk("fail-"+beat);
   setTimeout(()=>{if(scene===this)go(Fail);},900);},
  beatDone(){SFX.ok();this.bi++;if(this.n===1&&this.bi<this.def.beats.length)trkOnce("n1-b"+(this.bi+1));if(this.bi>=this.def.beats.length){this.win();}else{this.phase="between";this.pt=0;}},
- win(){const n=this.n;if(!SAVE.done.includes(n)){SAVE.done.push(n);SAVE.dday[n]=localDay();save();if(n===1)trk("core-done");if(n===3)trk("ch1-done");if(n===10)trk("ch2-done");if(n===14)trk("season1-done");}trk("night-"+n+"-done");go(Win);},
+ win(){const n=this.n;const first=!SAVE.done.includes(n);Win.got=first?3:1;SAVE.stars=(SAVE.stars||0)+Win.got;save();if(first){SAVE.done.push(n);SAVE.dday[n]=localDay();save();if(n===1)trk("core-done");if(n===3)trk("ch1-done");if(n===10)trk("ch2-done");if(n===14)trk("season1-done");}trk("night-"+n+"-done");go(Win);},
  update(dt){const b=this.beat;this.pt+=dt;
   if(this.phase==="between"&&this.pt>1.1)this.setupBeat();
   if(this.phase!=="play"||!b)return;b.t+=dt;const d=b.d;
@@ -835,6 +871,7 @@ const Win={name:"win",enter(){this.k=0;this.tk=0;this.shared=0;keySpeed=14;},
   const n=Night.n,p=PASS[NIGHTS[n].pass];
   txt(n===MAXN?"SEASON 1 DONE!":"NIGHT "+n+" SURVIVED",W/2,52,28,C.candle,"center","Georgia,serif","900");
   txt(p.name+" is safe in the carriage.",W/2,84,15,C.fg,"center",SANS,"700");
+  if(this.got)txt("+"+this.got+" \u2605  ("+SAVE.stars+" stars)",W/2,108,14,C.candle,"center",SANS,"900");
   // Rook's honest key: brave words, the key tells the truth
   const tt=this.t;
   drawRook(90,240,1.05,{t,key:keyA,beakUp:tt<2.2,look:tt>2.2?1:-1,eye:1});
@@ -878,6 +915,9 @@ function onButton(id){
  else if(id==="card"){go(RookCard);}
  else if(id.startsWith("mood")){RookCard.m=+id.slice(4);keySpeed=RookCard.m===1?14:4;if(RookCard.m===1){SFX.tick();setTimeout(SFX.tick,120);setTimeout(SFX.tick,240);}}
  else if(id==="cardsave"){cardSave(0);}
+ else if(id==="style"){go(Style);}
+ else if(id.startsWith("sty:")){styleTap(id.slice(4));}
+ else if(id==="adstars"){trkOnce("ad-want-stars");Style.msg="Ads are not ready yet. Play a night again: +1 star.";Style.msgT=2.6;}
  else if(id==="cardshare"){cardSave(1);}
 }
 

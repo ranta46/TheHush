@@ -1,5 +1,13 @@
 # Gloamrun game devlog (newest first)
 
+## 2026-12-24 (6th run) - Carriage Style (stars, first soft currency)
+- Data: no new works.gl (last play_data 2026-12-23: open 3 -> first-tap 2 -> night-1-start 1 -> fail-count 1, already handled by the 12-24 funnel fix). Nothing new to fix.
+- Built: stars (soft currency): win a night first time +3, play it again +1 (shown on the win screen); old saves get 3 per saved night. Carriage Style screen (Carriage button "Style ★N"): 4 lantern flames (Gold, Blue 6, Rose 9, Moon 12), 4 walls (Old wood, Night blue 8, Moss 10, Brass 14), 3 seats (Red, Plum 6, Teal 8); live preview; styles show in the carriage and shop, never on Rook (strategy #29) and never on the night's last candle (stays gold = CANON). Short of stars -> "Play a night!" + fake door "Watch an ad: +3 stars" (honest: not ready yet). Total 73 stars vs 42 from Season 1 = a reason to replay nights.
+  New events: style-open, style-buy-<id>, style-use-<id>, stars-short, ad-want-stars (TremenVR/tools/vr_collect.py updated).
+- Research: Fran Bow -> Little Misfortune (cute-surface horror, hopeful lead; new-lead follow-up 500K-1M owners vs 1M-2M) -> GAME_IP_STRATEGY.md #29: Season 2 keeps Rook and the Hush.
+- Tested (Playwright, chromium): 390x844 + 1280x720 fresh title tap -> night 1, win +3 / replay +1, carriage Style button, too-few-stars message, buying flame/walls/seats (stars 40 -> 18), ad fake door, carriage with all 14 + new style, reload keeps style, shop themed, night 4 instructions unchanged; no console errors in the game (classic.html only misses the three.js CDN in the cloud, as before).
+- Next: read works.gl (night-1-done, retry, style-*, s2-want) and fix the biggest leak first. Then fan wall, Season 2 plan (same leads, one night per day).
+
 ## 2026-12-24 (5th run) - M3 part 4: nights 13-14, Season 1 complete
 - Data: no new works.gl (last play_data 2026-12-23: open 3 -> first-tap 2 -> night-1-start 1 -> fail-count 1). Nothing new to fix.
 - Built: N13 SHUFFLE (library hook "hide the candle": Rook hides the candle under one of 3 brass cups and swaps them 3/5/7 times while the Hush's eyes are closed; then its eyes open - tap the cup with the candle within 3.5 s; wrong cup = the real cup lifts, "Empty... it found the light!"). N14 MORNING (season finale, CANON "sinks in the morning sun", Film 51 First Light was the best PC opener): tap fast to keep the train ahead of the Hush while the sky turns to dawn; 3 times Rook whispers "...Don't move." (signature) and any tap fails; at sunrise the Hush sinks into the ground. End lines: N13 "...It looked at the wrong cup. Hmph.", N14 "First light. ...It will come back tonight."; win title "SEASON 1 DONE!".
