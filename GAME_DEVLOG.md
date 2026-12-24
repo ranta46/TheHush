@@ -1,5 +1,12 @@
 # Gloamrun game devlog (newest first)
 
+## 2026-12-25 (9th run) - Plush vote: which character do fans love most?
+- Data: no new works.gl (latest play_data vr_2026-12-24: open 8 -> first-tap 3 -> night-1-start 2 -> night-1-done 0). Both leaks were fixed in runs 7-8 and wait for data. Night 21 not built (4 nights already added today; players only see 1 new night a day).
+- Built: "Plush vote!" in Rook's Carriage (red until you vote, then "Plush vote ✓"). Screen "WHO GETS A PLUSH?": Rook, the Hush and every passenger you saved (grid of 4, up to 22 cells), tap one = your vote (saved in gl.v1.save as pv, can change), Rook: "Hmph. ...Good pick."; honest line "Not made yet. No money. We only count votes." Gives the owner a character-love signal (the product is the characters). New events: pv-open, pv-vote, pv-change, pv-<rook|hush|20 passenger ids> (TremenVR/tools/vr_collect.py updated).
+- Research: Makeship plush petitions (Dead Plate Rody: 200 pledges x $2 in one week, refund if it fails; The Bunny Graveyard Boxers = fan-favourite from chapter 1) -> GAME_IP_STRATEGY.md #67.
+- Tested (Playwright, chromium): 390x844 + 1280x720 with saves [1,2,3] and [1..20]: title -> Carriage -> Plush vote -> vote the Hush -> message -> Back (button shows ✓) -> reload keeps the vote; fresh save title tap -> night 1; no console errors in the game (classic.html only misses the three.js CDN in the cloud, as before).
+- Next: read works.gl (title-v2, night-1-done, soft2/n1-assist, pv-*) and fix the biggest leak. Then night 21 (daily). If one character leads pv-* clearly, give that character the next short / night.
+
 ## 2026-12-25 (8th run) - Funnel fix 4: the title moves at once (open -> first-tap)
 - Data: no new works.gl (latest play_data vr_2026-12-24: open 8 -> first-tap 3 -> night-1-start 2 -> night-1-done 0). Night 1 was fixed last run; the biggest ratio leak left is open -> first-tap (5 of 8 left before any tap).
 - Built: for new players the title is now a live hook (shorts hook "count its steps"): in the first second the Hush takes STEP 1 toward Rook's candle (screen dims, big "STEP n" on its body, glowing footprints), steps 2..5 every 1.1 s, its third eye opens at step 4, at step 5 Rook whispers "...Don't move."; loops every 9 s. Line: "It is coming for the candle. Count its steps!" PLAY pulse ring starts at 0.4 s (was 2.2 s). Tap anywhere still starts night 1. Returning players keep the old title. New event: title-v2 (TremenVR/tools/vr_collect.py updated).
