@@ -1,5 +1,13 @@
 # Gloamrun game devlog (newest first)
 
+## 2026-12-24 (7th run) - Shorts bridge: deep link ?n=N + "Watch story" button
+- Data: no new works.gl (last play_data 2026-12-23: open 3 -> first-tap 2 -> night-1-start 1 -> fail-count 1). The biggest leak is BEFORE the game: ~1,400 short views/day vs 3 opens. So this run makes the short -> game step shorter and the game -> films step exist.
+- Built: deep link ranta46.github.io/TheHush/?n=N opens night N straight away (nights 1-4 always, later nights only if already open; new players skip the title; locked -> title + deep-lock). Title has a "Watch story" button (new players: "Watch story" + "Classic ride"; returning: Carriage / Story / Classic) that opens the latest weekly Gloamrun film (WATCH_URL = youtube 1h1aXfM7Udc, from film3d/vshort_log.json; update it when a new week posts).
+  New events: deep-n1..14, deep-lock, watch-story (TremenVR/tools/vr_collect.py updated).
+- Research: Lucas the Spider x The Ants (short-video character as a 5-chapter in-game event: downloads +30%, DAU +21%, best revenue in the last chapter) -> GAME_IP_STRATEGY.md #34.
+- Tested (Playwright, chromium): 390x844 + 1280x720 fresh title (2 buttons), returning title (3 buttons), Watch opens a YouTube tab, Classic -> classic.html, Carriage -> home, ?n=1 -> night 1 COUNT play (no title), ?n=4 -> night 4 card -> tapping plays COUNT, ?n=9 fresh -> title; no console errors in the game (only blocked YouTube/CDN hosts in the cloud).
+- Next: shorts captions/pinned comments use ?n=N&src=yt (rule added to RUNBOOK_3D). Read works.gl for deep-n*, src-*, watch-story; fix the biggest leak. Then Season 2 night 15 (daily cadence), remove-a-drawing on the wall.
+
 ## 2026-12-24 (6th run) - M3 part 6: Fan wall (draw a passenger)
 - Data: no new works.gl (last play_data 2026-12-23, already read: open 3 -> first-tap 2 -> night-1-start 1 -> fail-count 1). Nothing new to fix.
 - Built: Carriage button "Fan wall" (after night 1). Draw pad (paper, 7 inks, thin/thick, undo, clear; Rook: "...Hmph. Good face.") -> "Give them a seat" puts the drawing in one of 4 frames on the Fan wall (saved in localStorage gl.v1.fan; the Hush's eyes watch from a dark window, never touch). Share / Save picture makes a 600x800 PNG card "A NEW PASSENGER" with the drawing, Rook, "...Hmph. Sit. Stay quiet." and ranta46.github.io/TheHush (?src=fan). Rook himself is never drawn/changed by players (CANON).

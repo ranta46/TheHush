@@ -30,6 +30,7 @@ const C={ink:"#0b0a10",night:"#141223",night2:"#1d1a33",brass:"#d6a64a",brassD:"
 
 // ---------- tracking (abacus, namespace tremenvr-play, keys gl.v1.<event>) ----------
 const QS=new URLSearchParams(location.search);
+const WATCH_URL="https://www.youtube.com/watch?v=1h1aXfM7Udc"; // latest weekly Gloamrun film (film3d/vshort_log.json); update when a new week posts
 const TRK={off:!!navigator.webdriver||QS.has("notrack"),sent:{}};
 function trk(ev){if(TRK.off)return;try{fetch("https://abacus.jasoncameron.dev/hit/tremenvr-play/"+("gl.v1."+ev).replace(/[^A-Za-z0-9_.-]/g,".").slice(0,64),{mode:"no-cors",keepalive:true}).catch(()=>{});}catch(e){}}
 function trkOnce(ev){if(TRK.sent[ev])return;TRK.sent[ev]=1;trk(ev);}
@@ -409,8 +410,8 @@ const Title={name:"title",enter(){},
   const lk=!all&&waitLock(n);
   button(all||lk?"home":"play",60,500,240,62,all||lk?"ROOK'S CARRIAGE":(SAVE.done.length?"PLAY NIGHT "+n:"PLAY"),{primary:1,size:all||lk?21:24});
   if(lk)txt("Night "+n+" opens tomorrow.",W/2,484,14,C.candle,"center",SANS,"800");
-  if(SAVE.done.length)button(all?"nights":"home",60,574,115,42,all?"Nights":"Carriage",{size:16});
-  button("classic",SAVE.done.length?185:110,574,SAVE.done.length?115:140,42,"Classic ride",{size:16});
+  if(SAVE.done.length){button(all?"nights":"home",60,574,76,42,all?"Nights":"Carriage",{size:14});button("watch",142,574,76,42,"\u25B6 Story",{size:14});button("classic",224,574,76,42,"Classic",{size:14});}
+  else{button("watch",60,574,115,42,"\u25B6 Watch story",{size:15});button("classic",185,574,115,42,"Classic ride",{size:15});}
  }};
 
 // ---------- HOME: Rook's Carriage ----------
@@ -960,6 +961,7 @@ function onButton(id){
  if(id==="play"){playNight(nextNight());}
  else if(id==="home"){go(Home);}
  else if(id==="classic"){location.href="classic.html";}
+ else if(id==="watch"){trk("watch-story");try{window.open(WATCH_URL,"_blank","noopener");}catch(e){location.href=WATCH_URL;}}
  else if(id==="nights"){go(Nights);}
  else if(id==="back"){go(Home);}
  else if(id.startsWith("night")){playNight(+id.slice(5));}
@@ -1002,7 +1004,11 @@ function frame(now){const dt=Math.min(.05,(now-last)/1000);last=now;T+=dt;scene.
  ctx.setTransform(S*DPR,0,0,S*DPR,(OX+sx*S)*DPR,(OY+sy*S)*DPR);
  ctx.save();BTN=[];scene.draw(scene.t,dt);ctx.restore();
  requestAnimationFrame(frame);}
-go(Title);requestAnimationFrame(frame);
+// deep link from a short: ?n=4 opens that night (nights 1..FREE_N always, later nights only if open)
+(function(){const dn=parseInt(QS.get("n")||QS.get("night")||"",10);
+  if(dn>=1&&dn<=MAXN&&(dn<=FREE_N||nightOpen(dn)||SAVE.done.includes(dn))){trk("deep-n"+dn);Night.start(dn);}
+  else{if(dn>=1&&dn<=MAXN)trk("deep-lock");go(Title);}})();
+requestAnimationFrame(frame);
 </script>
 </body>
 </html>
