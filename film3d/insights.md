@@ -9,6 +9,17 @@
 
 # Gloamrun 3D films: insights (newest first)
 
+## 2026-12-24 18:50 JST (posting run)
+| | YT subs | TT | IG | total | 7-d views (posts) | Love |
+|---|---|---|---|---|---|---|
+| 12-24 | 74 | 47 | 2 | 123 (+3) | YT ~4,800 (12-16..22 rows) / TT 2,994 / IG 3,052 (12-17..23) | ~17 (=) |
+- No hit. First subscriber growth in 9 days: YT 72 -> 74 on 12-23 (TT 46 -> 47); too early to credit any single lever.
+- Opener A/B #1 (FIRST FRAME = STEP LANDING): alt cut 46 IG 131 / skip 37.0 % vs Film 46 215 / 39.8 % (-2.8 pt), TT 238 vs 285 = small skip win, no reach win. Film 51 (step landing baked) 31.9 % = best PC opener since Film 45. Alt cut 48 not in rows yet (Metricool rows end 12-23 ~10:07).
+- YT shorts per post 12-19..22: 600-1,016 (alt cut 44 1,016 best); alt cut 45 only 176. Weekly 1h1aXfM7Udc 30 views (long-form watch hours ~0). IG shares/saves 0 on all 16 reels.
+- Tonight 19:03: PC Film 52 The Tunnel = NIGHT 1 of 2 (first TWO NIGHTS read). Tomorrow 10:43: ALT CUT Film 49 The Crossing - opens on blink-dark + mask arriving, window crash 0.4 s later (Film 49's still mask = IG 49.5 % skip, worst); 'Snowman or run? It gets six steps 😨'. 12-25 19:03 = Film 53 NIGHT 2 (in stock).
+- Change (one lever): altcut.py takes "end_text" -> last 1.0 s of every ALT CUT = follow panel 'NEW NIGHT EVERY DAY / Follow - next night 19:03' (USE NEXT 1 extended to morning alt cuts). Judge on YT subs per 10,000 views 12-25..27 vs 12-16..22.
+- Ops: Facebook ERROR on every post since 12-12 (Page Access Token) - owner must reconnect FB in Metricool. YouTube 10:43 uploads failed 12-23 and 12-24 (Metricool project 'Video Uploads per day' quota). IG trial reels skipped (2 followers). Ride page/open 33, gl open 3. Both PC tasks enabled. Stock after 12-25 19:03: 0 vertical.
+
 ## 2026-12-23 18:50 JST (posting run)
 | | YT subs | TT | IG | total | 7-d views | Love |
 |---|---|---|---|---|---|---|
