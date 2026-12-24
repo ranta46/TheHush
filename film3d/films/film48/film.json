@@ -1,0 +1,51 @@
+{
+ "film_no": 53,
+ "title": "The Door",
+ "night": 2,
+ "series": "two-nights-01",
+ "night_tag": "NIGHT 2",
+ "end_text": [23.0, "NEW NIGHT EVERY DAY", "Follow - next night 19:03"],
+ "answers": "Film 52's cliffhanger (one eye at the last car's door window): frame 0 is that same picture; Rook gives it the door - uncouples the empty last car and rolls away dark.",
+ "pattern": "P7 PART 2 (answer in frame 0) + P4 THE RULE (it steps when our lamp blinks, CANON) + FIRST FRAME = THE STEP LANDING (at the door, 6 frames) + COUNT ITS STEPS (7) + SIGNATURE EYE + ROOK'S HONEST KEY + LOOP (last shot = first shot) + last-second FOLLOW promise",
+ "loop": true,
+ "hook": "It found our door. It steps.",
+ "hook_corner": "top",
+ "ask": "Count its steps.",
+ "title_suggestion": "It found our door... so Rook gave it the door 😨 (Night 2)",
+ "question": "Would you keep the door, or let it go?",
+ "caption_line": "New night every day 19:03 - follow so you don't miss it.",
+ "synopsis": "Night 2 of 2. Last night one pale eye opened at the last car's door. Now it is still there - and every time Rook's clockwork eye blinks, the Hush takes one step. 'It found our door last night.' Rook moves everyone to the front car, then pulls the coupling pin: 'It wants this door? Keep it.' '...Don't move.' The dark train rolls away in silence across the snowy flat by the frozen lake. The empty last car stays behind - and its loose lamp keeps blinking, so the giant steps for THAT lamp. Its face slams the empty door window. 'Seven steps. Did you get seven?' Hmph - the key ticks - '...Not a word.' Back at the empty car, the eye is still at the door. '...It got the door. Not us.'",
+ "poster_t": 14.8,
+ "hush_reveal": "frame 0 = Night 1's last picture: inside the dark last car, ONE pale eye open in the door window; 0.25 s the lamps blink and the step LANDS at the door (jolt, boom, eye closer); 2.4 s wide: it stands behind the last car by the frozen lake; 4.3 s leaning over it, finger at its mouth; 5.9 s over the roof toward Rook; 7.3 s step 5 in the black; 11.0 s it turns back to the blinking lamp of the left-behind car; 14.6 s its face slams the empty car's door window; 21.9 s the empty car goes dark = frame 0 (loop)",
+ "steps": [0.25, 2.4, 4.3, 5.9, 7.3, 11.0, 14.6],
+ "ticks": [19.8, 19.92, 20.04],
+ "lines": [
+  [0.55, 1.95, "It found our door last night."],
+  [2.7, 3.9, "Everyone, front car. Quietly."],
+  [4.45, 5.6, "It wants this door? Keep it."],
+  [7.8, 8.9, "...Don't move."],
+  [10.2, 11.6, "It follows the blinking lamp."],
+  [16.4, 18.0, "Seven steps. Did you get seven?"],
+  [18.6, 19.5, "Hmph. Too slow."],
+  [20.7, 21.6, "...Not a word."],
+  [21.95, 22.9, "...It got the door. Not us."]
+ ],
+ "hums": [[9.0, 0, 0.35]],
+ "moment": {"t0": 13.5, "t1": 16.5, "word": "EMPTY"},
+ "refs": [
+  {"ref": "IvyBears ep-2 trailer + Slushy Bros 'part two tomorrow' + research 12-24 (USE NEXT 1: TWO NIGHTS + last-second follow promise)", "technique": "TWO NIGHTS - PART 2 ANSWERS IN FRAME 0, LAST SECOND = FOLLOW", "how_here": "Frame 0 is exactly Night 1's last picture (the eye in the door window); the answer comes in the first 6 frames (the step lands at the door). Last 1.0 s: 'NEW NIGHT EVERY DAY / Follow - next night 19:03' (end_text), the game link stays out of the last second."},
+  {"ref": "Elf on the Shelf proof + CANON 12-13 (USE NEXT 2)", "technique": "IT MOVES WHEN THE LAMP BLINKS - COUNT ITS STEPS", "how_here": "Seven steps, restarted for Night 2: four on Rook's blinks, one in the black, two on the left-behind car's loose lamp. Paid off truthfully: 'Seven steps. Did you get seven?'"},
+  {"ref": "own Films 44/45/50/51 (USE NEXT 3)", "technique": "FIRST FRAME = THE STEP LANDING", "how_here": "The first step lands at 0.25 s at the door (car jolt, boom, the eye jumps closer in the window)."},
+  {"ref": "Doomsday meme / own Film 48 (USE NEXT 4)", "technique": "ROOK'S HONEST KEY", "how_here": "Same 2 s as Films 48-52 on car 2's rear platform, before the loop shot."}
+ ],
+ "clever_move": "Rook doesn't fight for the door - he moves everyone to the front car, pulls the coupling pin and lets the dark train roll away in silence. The empty last car stays behind with its loose lamp still blinking, so the giant steps for THAT lamp and slams its face into an empty door.",
+ "love_beat": "Rook to the camera after the escape: 'Seven steps. Did you get seven?' -> 'Hmph. Too slow.' -> the key spins and ticks fast -> wing on the key -> '...Not a word.'",
+ "egg": "LANTERNFOLD lantern on a snow rock at the frozen lake's edge, beside the last car (shots 3, 7: 2.2-3.9 s, 9.2-12.4 s)",
+ "gate": {
+  "premise": "The Hush found the last car's door, and it steps every time Rook's lamp blinks - so Rook gives it the door: he uncouples the empty car and rolls away dark.",
+  "pattern": "P7 Part 2 + rule + step landing at frame 0 + live step count (7) + signature eye + honest key + loop + follow promise",
+  "frame0": "Inside the dark last car: one pale eye fills the door window (= Night 1's last frame); by 0.25 s the step lands (jolt + boom); hook 'It found our door. It steps.' then 'Count its steps.' + NIGHT 2 tag",
+  "comment_moment": "Counting the seven steps; the face slamming into the EMPTY door; the loop (the eye is still at the door) -> 'Would you keep the door, or let it go?' (ritual reply: STILL)."
+ },
+ "vertical": true
+}

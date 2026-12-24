@@ -1371,5 +1371,29 @@
   "duration": 24.6,
   "video_sha": "6939325c2264bcd009ff5f56dde15167c8e2e4e3",
   "finished": "2026-12-23 15:45 JST (render done, 566 frames 720x1280 OK; encode patched to 720x1280; raw.mp4 pulled via Blender base64, md5 ok; voiced; Night 1 sting checked)"
+ },
+ {
+  "film_no": 53,
+  "folder": "films/film48",
+  "title": "The Door",
+  "date_made": "2026-12-24",
+  "frames": 577,
+  "status": "rendering",
+  "night": 2,
+  "series": "two-nights-01",
+  "clever_move": "Rook gives it the door: everyone to the front car, he pulls the coupling pin and the dark train rolls away in silence; the empty last car's loose lamp keeps blinking, so the giant steps for THAT lamp and slams its face into an empty door (7 steps).",
+  "places": [
+   "the snowy flat past the tunnel, a frozen lake beside the line (tunnel cliff far behind); inside the empty last car (door window)"
+  ],
+  "render_started": "2026-12-24 10:52 PC clock, 720x1280 vertical checked (~10 s/frame incl. rest, done ~12:30-12:50)",
+  "pattern": "P7 PART 2 + P4 THE RULE + STEP LANDING at frame 0 + COUNT ITS STEPS (7) + SIGNATURE EYE + HONEST KEY + LOOP + last-second FOLLOW promise",
+  "hook": "It found our door. It steps.",
+  "ask": "Count its steps.",
+  "title_suggestion": "It found our door... so Rook gave it the door 😨 (Night 2)",
+  "caption_line": "New night every day 19:03 - follow so you don't miss it.",
+  "first_comment": "Would you keep the door, or let it go?",
+  "egg": "LANTERNFOLD lantern on a snow rock at the frozen lake's edge beside the last car (shots 3, 7)",
+  "note": "NIGHT 2 of Film 52 -> must post 12-25 19:03. end_text = NEW NIGHT EVERY DAY / Follow - next night 19:03 (last 1.0 s). Loop: last shot = first shot.",
+  "vertical": true
  }
 ]
