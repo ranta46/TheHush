@@ -1,5 +1,13 @@
 # Gloamrun game devlog (newest first)
 
+## 2026-12-24 (9th run) - Funnel fix 2: first fail is soft, bounce diagnostics
+- Data (play_data 2026-12-24, cumulative): open 8 -> first-tap 3 -> night-1-start 2 -> night-1-done 0 (fail-count 1, fail-hide 1, retry 0), src-yt 4, ret-d1 1, deep-n* 0. Biggest leak: open -> first-tap (5 of 8 never tapped; 4 opens came from YouTube). Second: every night-1 player failed once and left.
+- Built: (1) nights 1-2, first play: the first fail of any beat no longer opens the fail screen - "CLOSE! Again. Rook will help." and the same beat restarts easier (HIDE: 0.6 s grace instead of 0.22; LIGHTS OUT: Hush 30% slower, no relights). A second fail shows the fail screen as before. (2) Title for new players: after 2 s a gold ring pulses around PLAY with a tap dot. (3) Diagnostics for the open -> first-tap leak: notap-5s (still looking after 5 s, no tap) and left-notap-3/10/30/long (left before any tap, by seconds) - next run can tell "left at once" (preview/in-app browser) from "looked and left" (title not convincing).
+  New events: notap-5s, left-notap-*, soft-count/hide/hide-air/lights (TremenVR/tools/vr_collect.py updated).
+- Research: onboarding drop-off articles only repeated strategy #14 (nothing new added).
+- Tested (Playwright, chromium): 390x844 + 1280x720 fresh title (ring + dot), title tap -> night 1, bot lets HIDE fail -> CLOSE! screen -> HIDE restarts -> night 1 won; bot answers every count wrong -> count-help -> soft fail -> help -> fail screen; no console errors in the game (classic.html only misses the three.js CDN in the cloud, as before).
+- Next: read notap-5s / left-notap-* / soft-* / night-1-done. If most leave in <3 s, the problem is the link/in-app browser (make shorts link ?n=1&src=yt so play starts at once); if they look and leave, try a title that starts as a live COUNT moment. Then night 16.
+
 ## 2026-12-24 (8th run) - Season 2 opens: night 15 DOOR
 - Data: no new works.gl (last play_data 2026-12-23: open 3 -> first-tap 2 -> night-1-start 1 -> fail-count 1). Ride: 33 opens total. Nothing new to fix in the game; the leak is still short views -> opens.
 - Built: night 15 = Season 2, night 1 (daily cadence keeps going, Sally Face lesson #26). NEW beat DOOR (matches the shorts' Night 1 sting "...Tomorrow. It knows our door."): inside the last car, 3 doors with round windows; Rook's lamps go dark, and when they come back a step has landed beside one door (BOOM, the door rattles, its lamp swings, sand puffs in under it - readable on mute). Rounds of 1/1/2/2/3 steps: bolt the door of the LAST step before the Hush's eyes open in its window (2.0 -> 1.5 s). Wrong door or too slow = it looks in (fail "door"). Night 15 = COUNT -> DOOR -> HIDE; end line "...It knows our door. Not tonight."

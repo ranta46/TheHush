@@ -55,6 +55,10 @@ if(!SAVE.sty||typeof SAVE.sty!=="object")SAVE.sty={f:"f-gold",w:"w-wood",s:"s-re
   let src=(QS.get("src")||QS.get("utm_source")||"").toLowerCase().replace(/[^a-z0-9]/g,"").slice(0,12);
   if(!src){const r=document.referrer||"";const m=[["youtube","yt"],["youtu.be","yt"],["tiktok","tt"],["instagram","ig"],["threads","th"],["bsky","bs"],["facebook","fb"],["pinterest","pin"],["t.co","x"],["twitter","x"]];for(const [k,v] of m)if(r.includes(k)){src=v;break;}}
   trk("open");if(src)trk("src-"+src);
+  // bounce diagnostics (2026-12-24 run 9): did people who never tapped look and leave, or leave at once?
+  const t0=Date.now();setTimeout(()=>{try{if(!firstTap&&!document.hidden)trk("notap-5s");}catch(e){}},5000);
+  const leave=()=>{try{if(firstTap)return;}catch(e){}if(TRK.sent.left)return;TRK.sent.left=1;const s=(Date.now()-t0)/1000;trk("left-notap-"+(s<3?"3":s<10?"10":s<30?"30":"long"));};
+  addEventListener("pagehide",leave);document.addEventListener("visibilitychange",()=>{if(document.hidden)leave();});
 })();
 
 // ---------- audio (tiny WebAudio, starts on first tap) ----------
@@ -422,6 +426,8 @@ const Title={name:"title",enter(){},
   const all=SAVE.done.length>=MAXN;
   const lk=!all&&waitLock(n);
   button(all||lk?"home":"play",60,500,240,62,all||lk?"ROOK'S CARRIAGE":(SAVE.done.length?"PLAY NIGHT "+n:"PLAY"),{primary:1,size:all||lk?21:24});
+  if(!SAVE.done.length&&t>2.2){const k=(t*1.1)%1;ctx.strokeStyle="rgba(255,210,122,"+(1-k)*.9+")";ctx.lineWidth=3;rr(60-k*10,500-k*10,240+k*20,62+k*20,14+k*6);ctx.stroke();
+   const q=(t*1.4)%1;ctx.fillStyle="rgba(239,233,220,.9)";ctx.beginPath();ctx.arc(268,548,7,0,7);ctx.fill();ctx.strokeStyle="rgba(239,233,220,"+(1-q)+")";ctx.lineWidth=2.5;ctx.beginPath();ctx.arc(268,548,8+q*16,0,7);ctx.stroke();}
   if(lk)txt("Night "+n+" opens tomorrow.",W/2,484,14,C.candle,"center",SANS,"800");
   if(SAVE.done.length){button(all?"nights":"home",60,574,76,42,all?"Nights":"Carriage",{size:14});button("watch",142,574,76,42,"\u25B6 Story",{size:14});button("classic",224,574,76,42,"Classic",{size:14});}
   else{button("watch",60,574,115,42,"\u25B6 Watch story",{size:15});button("classic",185,574,115,42,"Classic ride",{size:15});}
@@ -614,8 +620,8 @@ const Night={name:"night",
  setupBeat(){const d=this.def.beats[this.bi];this.phase="instr";this.pt=0;
   const b={k:d.k,d,t:0};
   if(d.k==="count"){b.steps=0;b.target=d.steps;b.next=rnd(1.2,1.6);b.dark=0;b.scale=.35;b.done=false;b.ask=null;b.help=this.n===1;b.helped=0;b.dk=this.n<=2?.38:.22;}
-  if(d.k==="hide"){b.opens=0;b.state="closed";b.timer=rnd(d.gapT[0],d.gapT[1])+.6;b.air=1;b.cover=0;b.open=0;b.third=0;b.seen=0;}
-  if(d.k==="lights"){b.wins=[];const n=d.win,sp=(W-30)/n;for(let i=0;i<n;i++)b.wins.push({x:15+sp*i+sp/2,lit:true,rel:0});b.dir=d.dir||1;b.hx=b.dir>0?-90:W+90;b.relights=d.relight;b.relT=rnd(2,3.5);}
+  if(d.k==="hide"){b.opens=0;b.state="closed";b.timer=rnd(d.gapT[0],d.gapT[1])+.6;b.air=1;b.cover=0;b.open=0;b.third=0;b.seen=0;b.easy=this.help?1:0;}
+  if(d.k==="lights"){b.wins=[];const n=d.win,sp=(W-30)/n;for(let i=0;i<n;i++)b.wins.push({x:15+sp*i+sp/2,lit:true,rel:0});b.dir=d.dir||1;b.hx=b.dir>0?-90:W+90;b.relights=this.help?0:d.relight;b.relT=rnd(2,3.5);b.easy=this.help?1:0;}
   if(d.k==="hush"){b.steps=0;b.target=d.steps;b.state="away";b.timer=rnd(1.3,1.8);b.lt=0;b.open=.15;b.third=0;b.pop=0;}
   if(d.k==="find"){b.round=0;this.findRound(b);}
   if(d.k==="hum"){b.done=0;b.state="away";b.timer=rnd(1.6,2.2);b.lt=0;b.open=.15;b.third=0;b.m=[0,0,0];b.who=-1;b.wait=1.2;b.shh=[0,0,0];b.who2=-1;}
@@ -656,12 +662,16 @@ const Night={name:"night",
   if(b.k==="lure"){if(b.dark>0||b.left<=0)return;b.dark=.16;b.hx+=b.d.pull;b.v=-b.d.drift;SFX.boom();keySpeed=10;if(b.hx>300){this.rookSay="Too close to me!";this.sayT=1;return this.fail("lure");}}
   if(b.k==="signal"){if(p.y<90)return;const s=p.x<W/2?0:1;if(s!==b.sel){b.sel=s;SFX.tick();shake=2;}}
  },
- fail(beat){if(this.phase==="fail")return;this.phase="fail";this.failBeat=beat;SFX.bad();shake=14;trk("fail-"+beat);
+ fail(beat){if(this.phase==="fail"||this.phase==="soft")return;
+  if(this.n<=2&&!SAVE.done.includes(this.n)&&!this.soft){this.soft=1;this.help=1;this.phase="soft";this.pt=0;SFX.bad();shake=8;trk("soft-"+beat);trk("fail-"+beat);
+   this.rookSay=this.n===1?"Close! Again. I will help.":"Close! One more time.";this.sayT=2.2;return;}
+  this.phase="fail";this.failBeat=beat;SFX.bad();shake=14;trk("fail-"+beat);
   setTimeout(()=>{if(scene===this)go(Fail);},900);},
  beatDone(){SFX.ok();this.bi++;if(this.n===1&&this.bi<this.def.beats.length)trkOnce("n1-b"+(this.bi+1));if(this.bi>=this.def.beats.length){this.win();}else{this.phase="between";this.pt=0;}},
  win(){const n=this.n;const first=!SAVE.done.includes(n);Win.got=first?3:1;SAVE.stars=(SAVE.stars||0)+Win.got;save();if(first){SAVE.done.push(n);SAVE.dday[n]=localDay();save();if(n===1)trk("core-done");if(n===3)trk("ch1-done");if(n===10)trk("ch2-done");if(n===14)trk("season1-done");if(n===15)trk("s2-n1-done");}trk("night-"+n+"-done");go(Win);},
  update(dt){const b=this.beat;this.pt+=dt;
   if(this.phase==="between"&&this.pt>1.1)this.setupBeat();
+  if(this.phase==="soft"&&this.pt>1.9)this.setupBeat();
   if(this.phase!=="play"||!b)return;b.t+=dt;const d=b.d;
   if(b.k==="count"){
    if(b.ask)return;
@@ -674,7 +684,7 @@ const Night={name:"night",
    if(b.cover>.7){b.air-=dt/3.4;if(b.air<=0)return this.fail("hide-air");}else b.air=Math.min(1,b.air+dt/1.1);
    b.timer-=dt;
    if(b.state==="closed"){b.open=Math.max(0,b.open-dt*6);b.third=b.timer<.6?1:0;if(b.timer<=0){b.state="open";b.timer=rnd(d.openT[0],d.openT[1]);b.seen=0;}}
-   else{b.open=Math.min(1,b.open+dt*8);b.third=1;if(b.open>.6&&b.cover<.7){b.seen+=dt;if(b.seen>.22)return this.fail("hide");}
+   else{b.open=Math.min(1,b.open+dt*8);b.third=1;if(b.open>.6&&b.cover<.7){b.seen+=dt;if(b.seen>(b.easy?.6:.22))return this.fail("hide");}
     if(b.timer<=0){b.state="closed";b.opens++;b.timer=rnd(d.gapT[0],d.gapT[1]);if(b.opens>=d.opens){b.state="end";this.beatDone();}}}
   }
   if(b.k==="hush"){b.pop=Math.max(0,b.pop-dt*5);b.timer-=dt;
@@ -727,7 +737,7 @@ const Night={name:"night",
    if(b.p>=1){if(b.sel===b.bad)return this.fail("signal");b.round++;b.flash=1;tone(880,.08,"triangle",.1);
     if(b.round>=d.sw){b.p=1;this.beatDone();}else{b.p=0;b.bad=Math.random()<.5?0:1;}}}
   if(b.k==="lights"){
-   b.hx+=d.speed*dt*b.dir;
+   b.hx+=d.speed*dt*b.dir*(b.easy?.7:1);
    if(b.relights>0){b.relT-=dt;if(b.relT<=0){const cand=b.wins.filter(w=>!w.lit&&(b.dir>0?w.x>b.hx+70:w.x<b.hx-70));if(cand.length){const w=cand[Math.floor(Math.random()*cand.length)];w.lit=true;w.rel=1;b.relights--;this.rookSay="Someone lit a lamp!";this.sayT=1.4;}b.relT=rnd(2,3);}}
    for(const w of b.wins){w.rel=Math.max(0,w.rel-dt);if(w.lit&&Math.abs(b.hx-w.x)<14)return this.fail("lights");}
    if(b.dir>0?b.hx>W+40:b.hx<-40)this.beatDone();
@@ -745,6 +755,7 @@ const Night={name:"night",
   ctx.fillStyle="rgba(10,8,14,.7)";ctx.fillRect(VX,VY,VW,38-VY);txt("NIGHT "+this.n,14,19,14,C.brass,"left",SANS,"900");
   for(let i=0;i<d.beats.length;i++){ctx.fillStyle=i<this.bi?C.candle:(i===this.bi?"#fff":"rgba(255,255,255,.25)");ctx.beginPath();ctx.arc(W-60+i*18,19,5,0,7);ctx.fill();}
   if(this.sayT>0){this.sayT-=dt;ctx.fillStyle="rgba(243,230,207,.95)";rr(60,52,240,34,10);ctx.fill();txt(this.rookSay,180,70,15,"#1b1420","center",SANS,"800");}
+  if(this.phase==="soft"){ctx.fillStyle="rgba(5,4,8,"+Math.min(.6,this.pt*.8)+")";ctx.fillRect(VX,VY,VW,VH);txt("CLOSE!",W/2,250,40,C.brass,"center","Georgia,serif","900");txt(this.n===1?"Again. Rook will help.":"One more time.",W/2,290,18,C.fg,"center",SANS,"700");}
   if(this.phase==="instr"){const I=INSTR[b.k];ctx.fillStyle="rgba(5,4,8,.78)";ctx.fillRect(VX,VY,VW,VH);ctx.fillStyle="rgba(20,16,26,.95)";rr(30,200,300,220,16);ctx.fill();ctx.strokeStyle=C.brass;ctx.lineWidth=2;ctx.stroke();
    txt(I[0],180,240,30,C.red,"center","Georgia,serif","900");wrap(I[1],180,286,260,17,C.fg,23,SANS,"700");wrap(I[2],180,336,260,17,C.candle,23,SANS,"800");txt("Tap to begin",180,396,14,C.muted,"center",SANS,"700");}
   if(this.phase==="between"){txt("Good.",W/2,H/2,40,C.candle,"center","Georgia,serif","900");}
