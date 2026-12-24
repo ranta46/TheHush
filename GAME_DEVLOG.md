@@ -1,5 +1,13 @@
 # Gloamrun game devlog (newest first)
 
+## 2026-12-25 (7th run) - Funnel fix 3: night 1 can not be lost ("ROOK HELPS")
+- Data: no new works.gl (latest play_data vr_2026-12-24: open 8 -> first-tap 3 -> night-1-start 2 -> night-1-done 0; fail-count 1, fail-hide 1). Biggest measured leak with players inside the game = night-1-start -> night-1-done (2 -> 0).
+- Built: first-time night 1 never shows the fail screen. Each beat gets 2 soft retries ("CLOSE! Again. Rook will help." / "Last try. Rook is ready."), help mode stays on; a 3rd fail = "ROOK HELPS - Hmph. Too slow. I did it. Next!" and the beat counts as done (full win, stars, no mark - strategy #61 Celeste Assist Mode). Night 2 keeps one soft retry. Bug fixed: soft/help flags never reset between nights in one session (a soft fail in night 1 removed night 2's soft retry and kept later nights in help mode); now reset on every night start.
+  New events: soft2-<beat>, n1-assist-<beat> (count/hide/hide-air/lights; TremenVR/tools/vr_collect.py updated).
+- Research: Celeste Assist Mode (renamed from "Cheat Mode", wording softened, mark removed; 1.7M sold by Jan 2025) -> GAME_IP_STRATEGY.md #61.
+- Tested (Playwright, chromium): 390x844 and 1280x720 fresh save, title tap -> night 1, bot failed every beat on purpose (count wrong answers, no hide, no taps) -> soft, soft, ROOK HELPS for COUNT, HIDE and LIGHTS OUT -> Win, save [1]; night 2 fail -> one soft -> fail screen (unchanged); screenshots of soft/last try/assist; no console errors in the game (classic.html only misses the three.js CDN in the cloud, as before). Fixed after looking: assist overlay showed two Rooks and a cut-off speech bubble.
+- Next: read works.gl (night-1-done, soft2-*, n1-assist-*, notap/left-notap) and fix the biggest leak; if open -> first-tap stays the biggest, make the title move at once (the Hush takes a step in the first second). Then night 21 (daily).
+
 ## 2026-12-25 (6th run) - Link preview + home-screen icon (Rook's face first)
 - Data: no new works.gl (latest play_data vr_2026-12-24, already read: open 8 -> first-tap 3 -> night-1-start 2 -> night-1-done 0, src-yt 4). No new data to fix.
 - Built: the game link had NO preview picture (strategy #57: the first thing a stranger sees must be the character's face). New og.png 1200x630 (Rook + the Hush, "GLOAMRUN / ROOK AND THE HUSH / Count its steps. Don't move. / PLAY FREE"), og:url/og:image/twitter:card summary_large_image, Rook icons 180/192/512 (favicon + apple-touch-icon), manifest.json (standalone portrait, start_url ./?src=pwa) so "Add to Home Screen" makes a Rook app icon (return path for the daily night). All images drawn with the game's own drawRook/drawHush (CANON look). New event: src-pwa (TremenVR/tools/vr_collect.py updated).

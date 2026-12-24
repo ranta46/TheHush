@@ -688,7 +688,7 @@ const Shop={name:"shop",enter(){trkOnce("shop-open");for(const o of OFFERS)trkOn
 
 // ---------- NIGHT (beats) ----------
 const Night={name:"night",
- start(n,fromBeat){this.n=n;this.def=NIGHTS[n];this.bi=fromBeat||0;if(!fromBeat)trk(n===0?"my-start":"night-"+n+"-start");go(this);if(n===1&&!SAVE.done.length&&!fromBeat)this.setupBeat();},
+ start(n,fromBeat){this.n=n;this.soft=0;this.softB=0;this.help=0;this.def=NIGHTS[n];this.bi=fromBeat||0;if(!fromBeat)trk(n===0?"my-start":"night-"+n+"-start");go(this);if(n===1&&!SAVE.done.length&&!fromBeat)this.setupBeat();},
  enter(){this.phase="intro";this.pt=0;this.beat=null;this.rookSay="";},
  setupBeat(){const d=this.def.beats[this.bi];this.phase="instr";this.pt=0;
   const b={k:d.k,d,t:0};
@@ -779,16 +779,20 @@ const Night={name:"night",
     const left=b.pr.filter(o=>!o.gone).length;this.rookSay=left?["Good. Rub, rub.","Gone. Next one.","Hmph. Clean.","Keep going."][left%4]:"All gone!";this.sayT=.8;
     if(!left){b.end=1;b.et=0;this.rookSay="...It lost the trail.";this.sayT=1.6;SFX.ok();}}}}},
  up(){const b=this.beat;if(b&&b.k==="snow")b.last=null;},
- fail(beat){if(this.phase==="fail"||this.phase==="soft")return;
-  if(this.n<=2&&!SAVE.done.includes(this.n)&&!this.soft){this.soft=1;this.help=1;this.phase="soft";this.pt=0;SFX.bad();shake=8;trk("soft-"+beat);trk("fail-"+beat);
+ fail(beat){if(this.phase==="fail"||this.phase==="soft"||this.phase==="assist")return;
+  const fresh=this.n>=1&&!SAVE.done.includes(this.n);
+  // night 1 (first time) never shows the fail screen: 2 soft retries per beat, then Rook does the beat (data 12-24: night-1-start 2 -> night-1-done 0)
+  if(fresh&&this.n===1&&this.softB>=2){this.phase="assist";this.pt=0;SFX.bad();shake=6;trk("fail-"+beat);trkOnce("n1-assist-"+beat);this.rookSay="";this.sayT=0;return;}
+  if(fresh&&(this.n===1||(this.n===2&&!this.soft))){this.soft++;this.softB++;this.help=1;this.phase="soft";this.pt=0;SFX.bad();shake=8;if(this.softB===1)trk("soft-"+beat);else trkOnce("soft2-"+beat);trk("fail-"+beat);
    this.rookSay=this.n===1?"Close! Again. I will help.":"Close! One more time.";this.sayT=2.2;return;}
   this.phase="fail";this.failBeat=beat;SFX.bad();shake=14;trk("fail-"+beat);
   setTimeout(()=>{if(scene===this)go(Fail);},900);},
- beatDone(){SFX.ok();this.bi++;if(this.n===1&&this.bi<this.def.beats.length)trkOnce("n1-b"+(this.bi+1));if(this.bi>=this.def.beats.length){this.win();}else{this.phase="between";this.pt=0;}},
+ beatDone(){SFX.ok();this.bi++;this.softB=0;if(this.n===1&&this.bi<this.def.beats.length)trkOnce("n1-b"+(this.bi+1));if(this.bi>=this.def.beats.length){this.win();}else{this.phase="between";this.pt=0;}},
  win(){const n=this.n;if(n===0){trk("my-done");go(MyWin);return;}const first=!SAVE.done.includes(n);Win.got=first?3:1;SAVE.stars=(SAVE.stars||0)+Win.got;save();if(first){SAVE.done.push(n);SAVE.dday[n]=localDay();save();if(n===1)trk("core-done");if(n===3)trk("ch1-done");if(n===10)trk("ch2-done");if(n===14)trk("season1-done");if(n===15)trk("s2-n1-done");if(n===16)trk("s2-n2-done");if(n===17)trk("s2-n3-done");if(n===18)trk("s2-n4-done");if(n===19)trk("s2-n5-done");if(n===20)trk("s2-n6-done");}trk("night-"+n+"-done");go(Win);},
  update(dt){const b=this.beat;this.pt+=dt;
   if(this.phase==="between"&&this.pt>1.1)this.setupBeat();
   if(this.phase==="soft"&&this.pt>1.9)this.setupBeat();
+  if(this.phase==="assist"&&this.pt>1.8){this.beatDone();return;}
   if(this.phase!=="play"||!b)return;b.t+=dt;const d=b.d;
   if(b.k==="count"){
    if(b.ask)return;
@@ -927,7 +931,8 @@ const Night={name:"night",
   ctx.fillStyle="rgba(10,8,14,.7)";ctx.fillRect(VX,VY,VW,38-VY);txt(this.n===0?"FAN NIGHT":"NIGHT "+this.n,14,19,14,C.brass,"left",SANS,"900");
   for(let i=0;i<d.beats.length;i++){ctx.fillStyle=i<this.bi?C.candle:(i===this.bi?"#fff":"rgba(255,255,255,.25)");ctx.beginPath();ctx.arc(W-60+i*18,19,5,0,7);ctx.fill();}
   if(this.sayT>0){this.sayT-=dt;ctx.fillStyle="rgba(243,230,207,.95)";rr(60,52,240,34,10);ctx.fill();txt(this.rookSay,180,70,15,"#1b1420","center",SANS,"800");}
-  if(this.phase==="soft"){ctx.fillStyle="rgba(5,4,8,"+Math.min(.6,this.pt*.8)+")";ctx.fillRect(VX,VY,VW,VH);txt("CLOSE!",W/2,250,40,C.brass,"center","Georgia,serif","900");txt(this.n===1?"Again. Rook will help.":"One more time.",W/2,290,18,C.fg,"center",SANS,"700");}
+  if(this.phase==="soft"){ctx.fillStyle="rgba(5,4,8,"+Math.min(.6,this.pt*.8)+")";ctx.fillRect(VX,VY,VW,VH);txt("CLOSE!",W/2,250,40,C.brass,"center","Georgia,serif","900");txt(this.n===1?(this.softB>=2?"Last try. Rook is ready.":"Again. Rook will help."):"One more time.",W/2,290,18,C.fg,"center",SANS,"700");}
+  if(this.phase==="assist"){ctx.fillStyle="rgba(5,4,8,"+Math.min(.9,this.pt*1.6)+")";ctx.fillRect(VX,VY,VW,VH);drawRook(180,390,1.2,{t,key:keyA,eye:1,look:1});txt("ROOK HELPS",W/2,200,34,C.brass,"center","Georgia,serif","900");txt("Hmph. Too slow. I did it. Next!",W/2,240,17,C.fg,"center",SANS,"700");}
   if(this.phase==="instr"){const I=INSTR[b.k];ctx.fillStyle="rgba(5,4,8,.78)";ctx.fillRect(VX,VY,VW,VH);ctx.fillStyle="rgba(20,16,26,.95)";rr(30,200,300,220,16);ctx.fill();ctx.strokeStyle=C.brass;ctx.lineWidth=2;ctx.stroke();
    txt(I[0],180,240,30,C.red,"center","Georgia,serif","900");wrap(I[1],180,286,260,17,C.fg,23,SANS,"700");wrap(I[2],180,336,260,17,C.candle,23,SANS,"800");txt("Tap to begin",180,396,14,C.muted,"center",SANS,"700");}
   if(this.phase==="between"){txt("Good.",W/2,H/2,40,C.candle,"center","Georgia,serif","900");}
