@@ -511,7 +511,7 @@ const Home={name:"home",enter(){trk("home-open");this.say="";this.sayT=0;this.ca
   txt("ROOK'S CARRIAGE",W/2,40,20,C.brass,"center","Georgia,serif","900");
   txt("Saved: "+SAVE.done.length+" / "+MAXN,W/2,66,14,C.muted,"center",SANS,"700");
   if(SAVE.done.includes(3)&&starterLeft()>0)button("starter",240,76,112,24,"Starter pack!",{size:12,primary:1});
-  if(SAVE.done.length){button("card",8,76,112,24,"Rook card",{size:12});button("style",8,104,112,24,"Style \u2605"+SAVE.stars,{size:12});button("fanwall",8,132,112,24,"Fan wall"+(FAN.length?" ("+FAN.length+")":""),{size:12});}
+  if(SAVE.done.length){button("card",8,76,112,24,"Rook card",{size:12});button("style",8,104,112,24,"Style \u2605"+SAVE.stars,{size:12});button("fanwall",8,132,112,24,"Fan wall"+(FAN.length?" ("+FAN.length+")":""),{size:12});if(SAVE.done.length>=3)button("maker",8,160,112,24,"Make a night",{size:12});}
   if(this.sayT>0){this.sayT-=dt;ctx.fillStyle="rgba(243,230,207,.95)";rr(30,190,300,40,12);ctx.fill();txt(this.say,180,210,15,"#1b1420","center",SANS,"800");}
   else if(SAVE.done.length<MAXN)txt("Tap Rook. Tap a passenger.",W/2,500,13,C.muted,"center",SANS,"600");
   const n=nextNight(),allDone=SAVE.done.length>=MAXN;
@@ -675,7 +675,7 @@ const Shop={name:"shop",enter(){trkOnce("shop-open");for(const o of OFFERS)trkOn
 
 // ---------- NIGHT (beats) ----------
 const Night={name:"night",
- start(n,fromBeat){this.n=n;this.def=NIGHTS[n];this.bi=fromBeat||0;if(!fromBeat)trk("night-"+n+"-start");go(this);if(n===1&&!SAVE.done.length&&!fromBeat)this.setupBeat();},
+ start(n,fromBeat){this.n=n;this.def=NIGHTS[n];this.bi=fromBeat||0;if(!fromBeat)trk(n===0?"my-start":"night-"+n+"-start");go(this);if(n===1&&!SAVE.done.length&&!fromBeat)this.setupBeat();},
  enter(){this.phase="intro";this.pt=0;this.beat=null;this.rookSay="";},
  setupBeat(){const d=this.def.beats[this.bi];this.phase="instr";this.pt=0;
   const b={k:d.k,d,t:0};
@@ -772,7 +772,7 @@ const Night={name:"night",
   this.phase="fail";this.failBeat=beat;SFX.bad();shake=14;trk("fail-"+beat);
   setTimeout(()=>{if(scene===this)go(Fail);},900);},
  beatDone(){SFX.ok();this.bi++;if(this.n===1&&this.bi<this.def.beats.length)trkOnce("n1-b"+(this.bi+1));if(this.bi>=this.def.beats.length){this.win();}else{this.phase="between";this.pt=0;}},
- win(){const n=this.n;const first=!SAVE.done.includes(n);Win.got=first?3:1;SAVE.stars=(SAVE.stars||0)+Win.got;save();if(first){SAVE.done.push(n);SAVE.dday[n]=localDay();save();if(n===1)trk("core-done");if(n===3)trk("ch1-done");if(n===10)trk("ch2-done");if(n===14)trk("season1-done");if(n===15)trk("s2-n1-done");if(n===16)trk("s2-n2-done");if(n===17)trk("s2-n3-done");if(n===18)trk("s2-n4-done");if(n===19)trk("s2-n5-done");if(n===20)trk("s2-n6-done");}trk("night-"+n+"-done");go(Win);},
+ win(){const n=this.n;if(n===0){trk("my-done");go(MyWin);return;}const first=!SAVE.done.includes(n);Win.got=first?3:1;SAVE.stars=(SAVE.stars||0)+Win.got;save();if(first){SAVE.done.push(n);SAVE.dday[n]=localDay();save();if(n===1)trk("core-done");if(n===3)trk("ch1-done");if(n===10)trk("ch2-done");if(n===14)trk("season1-done");if(n===15)trk("s2-n1-done");if(n===16)trk("s2-n2-done");if(n===17)trk("s2-n3-done");if(n===18)trk("s2-n4-done");if(n===19)trk("s2-n5-done");if(n===20)trk("s2-n6-done");}trk("night-"+n+"-done");go(Win);},
  update(dt){const b=this.beat;this.pt+=dt;
   if(this.phase==="between"&&this.pt>1.1)this.setupBeat();
   if(this.phase==="soft"&&this.pt>1.9)this.setupBeat();
@@ -905,13 +905,13 @@ const Night={name:"night",
   else{this.rookSay="No... it was "+b.target+".";this.sayT=1.5;b.ask=null;this.fail("count");}},
  draw(t,dt){this.update(dt);const b=this.beat,d=this.def;
   if(!b||this.phase==="intro"){nightSky(t);drawHush(300,100,.6,{t,open:.15,look:-1});ctx.fillStyle="rgba(0,0,0,.45)";ctx.fillRect(VX,VY,VW,VH);
-   txt("NIGHT "+this.n,W/2,190,44,C.brass,"center","Georgia,serif","900");
+   if(this.n===0){txt("A FAN NIGHT",W/2,182,38,C.brass,"center","Georgia,serif","900");txt(d.beats.map(q=>INSTR[q.k][0]).join("  \u00b7  "),W/2,214,13,C.candle,"center",SANS,"900");}else txt("NIGHT "+this.n,W/2,190,44,C.brass,"center","Georgia,serif","900");
    wrap("Tonight: get "+PASS[d.pass].name+" to the next light.",W/2,240,320,16,C.fg,22,SANS,"700");
    if(d.isNew){ctx.fillStyle="rgba(216,50,42,.9)";rr(40,268,280,30,8);ctx.fill();txt(NEWTXT[d.isNew],180,283,13,"#fff","center",SANS,"800");}
    drawPassenger(PASS[d.pass],180,345,1.6,t);drawRook(180,475,1,{t,key:keyA});txt("Tap to start",W/2,585,16,C.muted,"center",SANS,"700");return;}
   if(b.k==="count")this.drawCount(t,b);else if(b.k==="hide")this.drawHide(t,b);else if(b.k==="hush")this.drawHush(t,b);else if(b.k==="signal")this.drawSignal(t,b);else if(b.k==="find")this.drawFind(t,b);else if(b.k==="hum")this.drawHum(t,b);else if(b.k==="call")this.drawCall(t,b);else if(b.k==="return")this.drawReturn(t,b);else if(b.k==="lure")this.drawLure(t,b);else if(b.k==="shuffle")this.drawShuffle(t,b);else if(b.k==="dawn")this.drawDawn(t,b);else if(b.k==="door")this.drawDoor(t,b);else if(b.k==="hang")this.drawHang(t,b);else if(b.k==="ticket")this.drawTicket(t,b);else if(b.k==="snow")this.drawSnow(t,b);else if(b.k==="bells")this.drawBells(t,b);else if(b.k==="beam")this.drawBeam(t,b);else this.drawLights(t,b);
   // HUD
-  ctx.fillStyle="rgba(10,8,14,.7)";ctx.fillRect(VX,VY,VW,38-VY);txt("NIGHT "+this.n,14,19,14,C.brass,"left",SANS,"900");
+  ctx.fillStyle="rgba(10,8,14,.7)";ctx.fillRect(VX,VY,VW,38-VY);txt(this.n===0?"FAN NIGHT":"NIGHT "+this.n,14,19,14,C.brass,"left",SANS,"900");
   for(let i=0;i<d.beats.length;i++){ctx.fillStyle=i<this.bi?C.candle:(i===this.bi?"#fff":"rgba(255,255,255,.25)");ctx.beginPath();ctx.arc(W-60+i*18,19,5,0,7);ctx.fill();}
   if(this.sayT>0){this.sayT-=dt;ctx.fillStyle="rgba(243,230,207,.95)";rr(60,52,240,34,10);ctx.fill();txt(this.rookSay,180,70,15,"#1b1420","center",SANS,"800");}
   if(this.phase==="soft"){ctx.fillStyle="rgba(5,4,8,"+Math.min(.6,this.pt*.8)+")";ctx.fillRect(VX,VY,VW,VH);txt("CLOSE!",W/2,250,40,C.brass,"center","Georgia,serif","900");txt(this.n===1?"Again. Rook will help.":"One more time.",W/2,290,18,C.fg,"center",SANS,"700");}
@@ -1325,6 +1325,57 @@ function share(){const n=Night.n,url="https://ranta46.github.io/TheHush/?src=sha
   try{if(navigator.share){navigator.share({title:"Gloamrun: Rook and the Hush",text,url}).catch(()=>{});return;}}catch(e){}
   try{navigator.clipboard.writeText(text+" "+url).then(()=>{Win.shared=2;}).catch(()=>{});}catch(e){}}
 
+// ---------- MAKE A NIGHT (fan tool, strategy #38: fans make and share their own night) ----------
+const BK=["count","hide","lights","hush","signal","find","hum","call","return","lure","shuffle","dawn","door","hang","ticket","snow","bells","beam"];
+// beat settings = the latest story night that has this beat (so a fan night is as hard as the story)
+function beatP(k){for(let n=MAXN;n>=1;n--){const q=NIGHTS[n].beats.find(o=>o.k===k);if(q)return JSON.parse(JSON.stringify(q));}return null;}
+function beatSeen(k){return SAVE.done.some(n=>NIGHTS[n]&&NIGHTS[n].beats.some(o=>o.k===k));}
+function setMy(ks,p){NIGHTS[0]={n:0,pass:p,my:1,beats:ks.map(beatP)};}
+function myUrl(ks,p){return"https://ranta46.github.io/TheHush/?my="+ks.join(".")+"-"+p+"&src=my";}
+function myShare(ks,p,sc){const url=myUrl(ks,p),text="I made a Gloamrun night: "+ks.map(k=>INSTR[k][0]).join(", ")+". Can you get "+PASS[p].name+" through it?";
+  trk("my-share");
+  try{if(navigator.share){navigator.share({title:"Gloamrun: a fan night",text,url}).catch(()=>{});return;}}catch(e){}
+  try{navigator.clipboard.writeText(text+" "+url).then(()=>{sc.msg="Link copied! Send it to a friend.";sc.msgT=2.2;}).catch(()=>{sc.msg=url;sc.msgT=4;});}catch(e){sc.msg=url;sc.msgT=4;}}
+const Maker={name:"maker",sl:[],p:0,enter(){trk("maker-open");this.msg=null;if(!SAVE.done.includes(this.p+1))this.p=(SAVE.done[0]||1)-1;},
+ add(k){if(!beatSeen(k)){this.msg="Play more nights to open this beat.";this.msgT=1.6;return;}if(this.sl.length>=3){this.msg="3 beats is a night. Tap a slot to take one out.";this.msgT=1.8;return;}this.sl.push(k);SFX.tick();keySpeed=8;},
+ cycle(d){const ds=SAVE.done.slice().sort((a,b)=>a-b);if(!ds.length)return;let i=ds.indexOf(this.p+1);i=(i+d+ds.length)%ds.length;this.p=ds[i]-1;SFX.tick();},
+ draw(t,dt){nightSky(t);
+  txt("MAKE A NIGHT",W/2,36,26,C.brass,"center","Georgia,serif","900");
+  txt("Pick 3 beats. Pick who to save. Share it!",W/2,60,13,C.muted,"center",SANS,"700");
+  BK.forEach((k,i)=>{const x=12+(i%3)*114,y=76+Math.floor(i/3)*34,open=beatSeen(k),used=this.sl.includes(k);
+   if(open)button("mk-"+k,x,y,108,28,INSTR[k][0],{size:12,bg:used?"rgba(90,60,20,.95)":null,col:used?C.candle:C.fg});
+   else{BTN.push({id:"mk-"+k,x,y,w:108,h:28});ctx.fillStyle="rgba(255,255,255,.05)";rr(x,y,108,28,10);ctx.fill();txt("?",x+54,y+15,14,"rgba(255,255,255,.25)","center",SANS,"800");}});
+  // the 3 slots = tonight's order
+  txt("TONIGHT",W/2,294,12,C.candle,"center",SANS,"900");
+  for(let i=0;i<3;i++){const x=12+i*114,y=306,k=this.sl[i];
+   if(k)button("slot"+i,x,y,108,44,(i+1)+". "+INSTR[k][0],{size:12,bg:"rgba(216,50,42,.85)"});
+   else{ctx.strokeStyle="rgba(214,166,74,.5)";ctx.setLineDash([5,4]);ctx.lineWidth=1.5;rr(x,y,108,44,10);ctx.stroke();ctx.setLineDash([]);txt((i+1)+".",x+54,y+23,16,"rgba(243,230,207,.35)","center",SANS,"800");}}
+  if(this.sl.length)txt("Tap a red slot to take it out.",W/2,362,11,C.muted,"center",SANS,"600");
+  // passenger
+  const ps=PASS[this.p];txt("SAVE",W/2,384,12,C.candle,"center",SANS,"900");
+  button("mkprev",40,404,48,48,"<",{size:22});button("mknext",272,404,48,48,">",{size:22});
+  drawPassenger(ps,180,430,1.15,t);txt(ps.name,W/2,470,15,C.fg,"center",SANS,"800");
+  // Rook watches the plan
+  drawRook(290,598,.46,{t,key:keyA,look:-1});
+  button("mkplay",40,492,280,52,"PLAY IT",{primary:this.sl.length===3,size:21});
+  button("mkshare",40,552,180,40,"Share link",{size:15});
+  button("back",40,600,110,32,"Carriage",{size:13});
+  if(this.msg){this.msgT-=dt;if(this.msgT<=0)this.msg=null;else{ctx.fillStyle="rgba(10,8,14,.94)";rr(30,250,300,64,14);ctx.fill();ctx.strokeStyle=C.brass;ctx.lineWidth=2;ctx.stroke();wrap(this.msg,180,276,270,14,C.fg,19,SANS,"700");}}}};
+const MyWin={name:"mywin",enter(){this.tk=0;keySpeed=14;this.msg=null;},
+ draw(t,dt){const g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,"#1d1a33");g.addColorStop(.6,"#5a3550");g.addColorStop(1,"#d9925a");ctx.fillStyle=g;ctx.fillRect(VX,VY,VW,VH);
+  const d=NIGHTS[0],p=PASS[d.pass],tt=this.t;
+  txt("FAN NIGHT SURVIVED",W/2,52,26,C.candle,"center","Georgia,serif","900");
+  txt(d.beats.map(q=>INSTR[q.k][0]).join("  \u00b7  "),W/2,80,13,C.fg,"center",SANS,"800");
+  drawRook(90,220,1.0,{t,key:keyA,beakUp:tt<2.2,look:tt>2.2?1:-1,eye:1});
+  ctx.fillStyle="rgba(243,230,207,.95)";rr(150,150,180,40,12);ctx.fill();txt(tt<1.6?"Hmph. Easy.":(tt<2.2?"*tick tick tick*":"...Who made that?"),240,170,15,"#1b1420","center",SANS,"800");
+  if(tt>1.6&&tt<2.2&&!this.tk){this.tk=1;SFX.tick();setTimeout(SFX.tick,120);setTimeout(SFX.tick,240);}
+  drawPassenger(p,180,345,1.5,t);txt(p.name+" is safe.",W/2,405,17,C.fg,"center",SANS,"800");
+  if(!SAVE.done.length){txt("Now play the real story.",W/2,440,15,C.candle,"center",SANS,"800");button("myn1",50,460,260,56,"PLAY NIGHT 1",{primary:1,size:22});}
+  else if(SAVE.done.length>=3)button("maker",50,460,260,56,"MAKE YOUR OWN",{primary:1,size:21});
+  else button("myn1",50,460,260,56,"PLAY NIGHT "+nextNight(),{primary:1,size:21});
+  button("myshare",50,528,164,44,"Share this night",{size:14});button("home",224,528,86,44,"Carriage",{size:13});
+  if(this.msg){this.msgT-=dt;if(this.msgT<=0)this.msg=null;else wrap(this.msg,W/2,596,300,13,C.candle,17,SANS,"800");}}};
+
 // ---------- button routing ----------
 function onButton(id){
  if(id==="play"){playNight(nextNight());}
@@ -1339,6 +1390,14 @@ function onButton(id){
  else if(id==="retrywant"){trkOnce("retry-want");Night.start(Night.n,Night.bi);}
  else if(id==="next"){playNight(Night.n+1);}
  else if(id==="share"){share();}
+ else if(id==="maker"){go(Maker);}
+ else if(id.startsWith("mk-")){Maker.add(id.slice(3));}
+ else if(id.startsWith("slot")){Maker.sl[+id.slice(4)]=null;Maker.sl=Maker.sl.filter(Boolean);SFX.tick();}
+ else if(id==="mkprev"||id==="mknext"){Maker.cycle(id==="mknext"?1:-1);}
+ else if(id==="mkplay"){if(Maker.sl.length<3){Maker.msg="Pick 3 beats first.";Maker.msgT=1.6;}else{trk("my-play");Maker.sl.forEach(k=>trkOnce("mk-"+k));setMy(Maker.sl,Maker.p);Night.start(0);}}
+ else if(id==="mkshare"){if(Maker.sl.length<3){Maker.msg="Pick 3 beats first.";Maker.msgT=1.6;}else{Maker.sl.forEach(k=>trkOnce("mk-"+k));myShare(Maker.sl,Maker.p,Maker);}}
+ else if(id==="myshare"){myShare(NIGHTS[0].beats.map(q=>q.k),NIGHTS[0].pass,MyWin);}
+ else if(id==="myn1"){trk("my-to-n1");playNight(nextNight());}
  else if(id==="starter"){go(Shop);}
  else if(id.startsWith("offer-")){const o=id.slice(6),c=price(o);trk("offer-tap-"+o);trkOnce("buy-intent-"+o+"-"+c);Shop.got=o;Shop.gotT=3.2;}
  else if(id==="adunlock"){trkOnce("ad-want-unlock");Lock.msg="Ads are not ready yet. Night "+Lock.n+" opens tomorrow - free!";Lock.msgT=3;}
@@ -1374,7 +1433,10 @@ function frame(now){const dt=Math.min(.05,(now-last)/1000);last=now;T+=dt;scene.
  ctx.save();BTN=[];scene.draw(scene.t,dt);ctx.restore();
  requestAnimationFrame(frame);}
 // deep link from a short: ?n=4 opens that night (nights 1..FREE_N always, later nights only if open)
-(function(){const dn=parseInt(QS.get("n")||QS.get("night")||"",10);
+(function(){const my=QS.get("my");
+  if(my!=null){const m=/^([a-z]+)\.([a-z]+)\.([a-z]+)-(\d{1,2})$/.exec(my),ks=m?[m[1],m[2],m[3]]:null,pi=m?+m[4]:-1;
+   if(ks&&ks.every(k=>BK.includes(k))&&pi>=0&&pi<MAXN){trk("my-open");setMy(ks,pi);Night.start(0);return;}trk("my-bad");}
+  const dn=parseInt(QS.get("n")||QS.get("night")||"",10);
   if(dn>=1&&dn<=MAXN&&(dn<=FREE_N||nightOpen(dn)||SAVE.done.includes(dn))){trk("deep-n"+dn);Night.start(dn);}
   else{if(dn>=1&&dn<=MAXN)trk("deep-lock");go(Title);}})();
 requestAnimationFrame(frame);
