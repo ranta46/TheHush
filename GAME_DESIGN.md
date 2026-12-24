@@ -38,4 +38,4 @@ open, first-tap, night-N-start, night-N-done, fail-<beat>, ret-d1, ret-w1, home-
 ## Milestones
 Status: M1 done 2026-12-22, M2 done 2026-12-23 (nights 1-7, HUSH + SIGNAL, daily unlock from night 5, away notes, share, fake-door shop), M3 part 1 done 2026-12-24 (nights 8-10: FIND, HUM, CALL beats; passengers Kit, Sola, Mr. Hobb; 10 seats) (index.html; old ride = classic.html). Log: GAME_DEVLOG.md.
 M1: title -> night 1-3 playable with COUNT/HIDE/LIGHTS OUT beats, Rook's Carriage home, 3 passengers + clues, save, tracking, "Classic ride" link.
-M2: nights 4-7, HUSH + SIGNAL beats, away loop + daily unlock, share card. M3: nights 8-14 (8-10 done), cosmetics (soft currency), Rook card to share/remix (strategy #17), fan wall. M4: real monetization when the owner says.
+M2: nights 4-7, HUSH + SIGNAL beats, away loop + daily unlock, share card. M3: nights 8-14 (8-10 done), cosmetics (soft currency), Rook card to share/remix (strategy #18), fan wall. M4: real monetization when the owner says.
