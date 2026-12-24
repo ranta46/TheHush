@@ -488,16 +488,31 @@ const Title={name:"title",enter(){},
   ctx.fillStyle="#0a0910";ctx.fillRect(VX,470,VW,VY+VH-470);
   for(let i=0;i<6;i++){ctx.fillStyle="rgba(255,210,122,.8)";ctx.fillRect(20+i*58,440,24,16);}
   ctx.fillStyle="#111017";ctx.fillRect(0,425,W,45);for(let i=0;i<6;i++){ctx.fillStyle="rgba(255,210,122,"+(.6+.3*Math.sin(t*2+i))+")";rr(18+i*58,434,26,18,3);ctx.fill();}
+  const nw=!SAVE.done.length;
+  if(nw){// funnel fix 4: the title moves at once - the Hush takes a step in the first second, toward Rook's candle (count its steps)
+   if(!this.v2){this.v2=1;trkOnce("title-v2");}
+   const cy=(t%9),st=Math.min(5,Math.floor((cy+0.6)/1.1)),u=Math.min(1,((cy+0.6)%1.1)/0.25);
+   const hx=330-st*18,hy=232+st*14,hs=.78+st*.06;
+   if(st>0&&st<=5&&u<1){ctx.fillStyle="rgba(0,0,0,"+(.35*(1-u))+")";ctx.fillRect(VX,VY,VW,VH);}
+   for(let i=1;i<=st;i++){const fx=318-i*22,fy=486-(i%2)*7;ctx.fillStyle="rgba(190,230,210,"+(.25+.5*(i===st?1-u*.5:.3))+")";ctx.beginPath();ctx.ellipse(fx,fy,7,3.5,0,0,7);ctx.fill();}
+   drawHush(hx,hy+(u<1?(1-u)*-6:0),hs,{t,open:st>=5?1:(u<1?1:.7),third:st>=4?1:0,look:-1});
+   drawRook(100,370,1.15,{t,key:keyA,eye:1.3,look:1,flinch:u<1&&st>0?.6:0});
+   candle(168,438,true,0);
+   if(st>0&&st<5){const a=u<1?1:.85;txt("STEP "+st,hx,hy+105*hs+(u<1?(1-u)*8:0),26,"rgba(255,210,122,"+a+")","center",SANS,"900");}
+   if(st>=5)txt("...Don't move.",100,282,16,C.fg,"center","Georgia,serif","italic 700");
+   this.st=st;
+  }else{
   drawHush(285,250,.95,{t,open:.5+.5*Math.sin(t*.7)>.3?1:.2,look:-1});
-  drawRook(110,370,1.15,{t,key:keyA,eye:1.2,look:1});
+  drawRook(110,370,1.15,{t,key:keyA,eye:1.2,look:1});}
   txt("GLOAMRUN",W/2,86,46,C.brass,"center","Georgia,serif","900");
   txt("ROOK AND THE HUSH",W/2,124,17,C.fg,"center",SANS,"800");
-  wrap("Rook guards the last candle. The Hush eats every light it sees.",W/2,160,300,15,C.muted,20,SANS,"600");
+  if(nw)wrap("It is coming for the candle. Count its steps!",W/2,160,300,16,C.candle,21,SANS,"800");
+  else wrap("Rook guards the last candle. The Hush eats every light it sees.",W/2,160,300,15,C.muted,20,SANS,"600");
   const n=nextNight();
   const all=SAVE.done.length>=MAXN;
   const lk=!all&&waitLock(n);
   button(all||lk?"home":"play",60,500,240,62,all||lk?"ROOK'S CARRIAGE":(SAVE.done.length?"PLAY NIGHT "+n:"PLAY"),{primary:1,size:all||lk?21:24});
-  if(!SAVE.done.length&&t>2.2){const k=(t*1.1)%1;ctx.strokeStyle="rgba(255,210,122,"+(1-k)*.9+")";ctx.lineWidth=3;rr(60-k*10,500-k*10,240+k*20,62+k*20,14+k*6);ctx.stroke();
+  if(!SAVE.done.length&&t>0.4){const k=(t*1.1)%1;ctx.strokeStyle="rgba(255,210,122,"+(1-k)*.9+")";ctx.lineWidth=3;rr(60-k*10,500-k*10,240+k*20,62+k*20,14+k*6);ctx.stroke();
    const q=(t*1.4)%1;ctx.fillStyle="rgba(239,233,220,.9)";ctx.beginPath();ctx.arc(268,548,7,0,7);ctx.fill();ctx.strokeStyle="rgba(239,233,220,"+(1-q)+")";ctx.lineWidth=2.5;ctx.beginPath();ctx.arc(268,548,8+q*16,0,7);ctx.stroke();}
   if(lk)txt("Night "+n+" opens tomorrow.",W/2,484,14,C.candle,"center",SANS,"800");
   if(SAVE.done.length){button(all?"nights":"home",60,574,76,42,all?"Nights":"Carriage",{size:14});button("watch",142,574,76,42,"\u25B6 Story",{size:14});button("classic",224,574,76,42,"Classic",{size:14});}

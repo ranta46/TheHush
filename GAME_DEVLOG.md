@@ -1,5 +1,12 @@
 # Gloamrun game devlog (newest first)
 
+## 2026-12-25 (8th run) - Funnel fix 4: the title moves at once (open -> first-tap)
+- Data: no new works.gl (latest play_data vr_2026-12-24: open 8 -> first-tap 3 -> night-1-start 2 -> night-1-done 0). Night 1 was fixed last run; the biggest ratio leak left is open -> first-tap (5 of 8 left before any tap).
+- Built: for new players the title is now a live hook (shorts hook "count its steps"): in the first second the Hush takes STEP 1 toward Rook's candle (screen dims, big "STEP n" on its body, glowing footprints), steps 2..5 every 1.1 s, its third eye opens at step 4, at step 5 Rook whispers "...Don't move."; loops every 9 s. Line: "It is coming for the candle. Count its steps!" PLAY pulse ring starts at 0.4 s (was 2.2 s). Tap anywhere still starts night 1. Returning players keep the old title. New event: title-v2 (TremenVR/tools/vr_collect.py updated).
+- Research: Google Play "first ten minutes" (Flats / Gorge, lobby must make instinctive sense) -> GAME_IP_STRATEGY.md #64.
+- Tested (Playwright, chromium): 390x844 + 1280x720 fresh save, screenshots at 0.7 s / 2.9 s / 6 s (STEP 1, STEP 3, step 5 + "Don't move."), tap -> night (scene=night), returning save [1] -> old title "PLAY NIGHT 2"; classic.html opens; no console errors. Fixed after looking: Hush barely moved and STEP text overlapped the subtitle.
+- Next: compare title-v2 -> first-tap and night-1-done when works.gl arrives; fix the biggest leak. Then night 21 (daily).
+
 ## 2026-12-25 (7th run) - Funnel fix 3: night 1 can not be lost ("ROOK HELPS")
 - Data: no new works.gl (latest play_data vr_2026-12-24: open 8 -> first-tap 3 -> night-1-start 2 -> night-1-done 0; fail-count 1, fail-hide 1). Biggest measured leak with players inside the game = night-1-start -> night-1-done (2 -> 0).
 - Built: first-time night 1 never shows the fail screen. Each beat gets 2 soft retries ("CLOSE! Again. Rook will help." / "Last try. Rook is ready."), help mode stays on; a 3rd fail = "ROOK HELPS - Hmph. Too slow. I did it. Next!" and the beat counts as done (full win, stars, no mark - strategy #61 Celeste Assist Mode). Night 2 keeps one soft retry. Bug fixed: soft/help flags never reset between nights in one session (a soft fail in night 1 removed night 2's soft retry and kept later nights in help mode); now reset on every night start.
