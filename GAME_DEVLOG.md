@@ -1,5 +1,13 @@
 # Gloamrun game devlog (newest first)
 
+## 2026-12-24 (3rd run) - Rook card (fan picture) + plush intent
+- Data: still no new works.gl after the funnel fix (last file play_data 2026-12-23: open 3 -> first-tap 2 -> night-1-start 1 -> fail-count 1). Nothing new to fix.
+- Built: Rook card (strategy #18, Cult of the Lamb: fans remix a character asset): Carriage button "Rook card" (after night 1). Pick one of 3 moods = the honest key in 3 beats (Hmph / Tick / Shh: "Hmph. Too slow." / "*tick tick tick*" / "...Not a word."), the Hush's eyes in the window behind, saved count, URL on the card. "Save picture" downloads a 700x975 PNG; "Share" shares the PNG file (or link ?src=card). Rook's Shop: 4th honest offer "Rook plush" ($24.99 / $29.99 by device tier; strategy #21 Baby in Yellow: the plush is what makes fans buy). Shop cards made compact.
+  New events: card-open, card-save, card-share, card-m0..2, src-card, offer-view/tap-plush, buy-intent-plush-2499/2999 (TremenVR/tools/vr_collect.py updated).
+- Research: Team Terrible / The Baby in Yellow (400M downloads; plush = "catalyst for purchase", in-game plush model links to the store, merch "not a major revenue stream") + Naavik on fandom IP (Backrooms: open meme + one standout creator) -> GAME_IP_STRATEGY.md #21.
+- Tested (Playwright, chromium): 390x844 + 1280x720 carriage -> Rook card, all 3 moods, Save picture (PNG checked), shop with 4 offers + plush thank-you; fresh save title tap -> night 1 COUNT; no console errors in the game (classic.html only misses the three.js CDN in the cloud, as before).
+- Next: read works.gl (night-1-done, count-help, retry, card-*, plush intent); fix the biggest leak first. Then nights 11-14 (one NEW beat each), cosmetics with soft currency, fan wall.
+
 ## 2026-12-24 (2nd run) - M3 part 1: nights 8-10
 - Data: no new works.gl since the funnel fix this morning (last file play_data 2026-12-23: open 3 -> first-tap 2 -> night-1-start 1 -> fail-count 1). Nothing new to fix yet.
 - Built: nights 8-10, each adds one NEW beat taken from the shorts: N8 FIND ("One stone has eyes. Find it." - the Hush's eyes open on one stone in a dark field; tap it; wrong stone or 3 missed glints = fail), N9 HUM ("Don't hum. Not one note." - three passengers start to hum, tap to shh them; when it listens, no taps), N10 CALL (THE LONELY CALL - tap to blink Rook's lamp 2/3/3 times, only while its eyes are closed; "...Any train out there?" -> "...No answer."; ends "...No answer. We keep looking." - CANON: no answer shown, motive not explained).

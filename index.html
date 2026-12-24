@@ -20,7 +20,7 @@ canvas{position:fixed;inset:0;width:100%;height:100%;display:block}
 // ---------- Gloamrun: Rook and the Hush (M2: nights 1-7) ----------
 // Logical portrait space 360 x 640, scaled to fit. Characters follow film_kit/CANON.md.
 const W=360,H=640;
-const cv=document.getElementById("c"),ctx=cv.getContext("2d");
+const cv=document.getElementById("c");let ctx=cv.getContext("2d");
 let S=1,OX=0,OY=0,DPR=1,VX=0,VY=0,VW=W,VH=H;
 function resize(){DPR=Math.min(window.devicePixelRatio||1,2);const w=innerWidth,h=innerHeight;cv.width=w*DPR;cv.height=h*DPR;S=Math.min(w/W,h/H);OX=(w-W*S)/2;OY=(h-H*S)/2;VX=-OX/S;VY=-OY/S;VW=w/S;VH=h/S;}
 addEventListener("resize",resize);resize();
@@ -269,7 +269,7 @@ const NIGHTS=[
 const ENDLINE={7:"...Tomorrow. It knows our door.",10:"...No answer. We keep looking."};
 const MAXN=10,FREE_N=4; // nights 1-4 open at once; from night 5 one new night a day (story cadence)
 const NEWTXT={hush:"New: HUSH. When it listens, do not move.",signal:"New: SIGNAL. Pick the safe track.",back:"New: it comes from the other side.",four:"Four beats tonight. Hold the bar.",find:"New: FIND. One stone has eyes.",hum:"New: HUM. Shh them before it hears.",call:"New: CALL. Blink only when its eyes close."};
-const PRICES={starter:[99,199],pass:[299,399,499],support:[499]};
+const PRICES={starter:[99,199],pass:[299,399,499],support:[499],plush:[2499,2999]};
 function price(id){const a=PRICES[id];return a[SAVE.pt%a.length];}
 const money=c=>"$"+(c/100).toFixed(2);
 const INSTR={count:["COUNT","Its feet only move in the dark.","Count its steps."],hide:["HIDE","When its eyes open, HOLD.","Let go when they close. The candle needs air."],lights:["LIGHTS OUT","It eats every light it sees.","Tap the windows dark before it comes."],
@@ -344,6 +344,7 @@ const Home={name:"home",enter(){trk("home-open");this.say="";this.sayT=0;this.ca
   txt("ROOK'S CARRIAGE",W/2,40,20,C.brass,"center","Georgia,serif","900");
   txt("Saved: "+SAVE.done.length+" / 14",W/2,66,14,C.muted,"center",SANS,"700");
   if(SAVE.done.includes(3)&&starterLeft()>0)button("starter",240,76,112,24,"Starter pack!",{size:12,primary:1});
+  if(SAVE.done.length)button("card",8,76,112,24,"Rook card",{size:12});
   if(this.sayT>0){this.sayT-=dt;ctx.fillStyle="rgba(243,230,207,.95)";rr(30,190,300,40,12);ctx.fill();txt(this.say,180,210,15,"#1b1420","center",SANS,"800");}
   else txt("Tap Rook. Tap a passenger.",W/2,500,13,C.muted,"center",SANS,"600");
   const n=nextNight(),allDone=SAVE.done.length>=MAXN;
@@ -383,22 +384,59 @@ const Lock={name:"lock",enter(){trkOnce("lock-seen");this.msg=null;},
   button("home",40,554,280,44,"OK. See you tomorrow",{size:16});
   if(this.msg){this.msgT-=dt;if(this.msgT<=0)this.msg=null;else{ctx.fillStyle="rgba(10,8,14,.94)";rr(30,250,300,110,14);ctx.fill();ctx.strokeStyle=C.brass;ctx.lineWidth=2;ctx.stroke();wrap(this.msg,180,285,260,16,C.fg,22,SANS,"700");}}}};
 
+// ---------- ROOK CARD (strategy #18: a character picture fans keep, share and remix) ----------
+const MOODS=[{say:"Hmph. Too slow.",o:{beakUp:1,look:-1}},{say:"*tick tick tick*",o:{flinch:1,eye:1.25}},{say:"...Not a word.",o:{look:1,eye:.8}}];
+function drawCard(t,m,still){const x0=40,y0=86,w=280,h=390,md=MOODS[m];
+  ctx.save();rr(x0,y0,w,h,16);ctx.clip();
+  const g=ctx.createLinearGradient(0,y0,0,y0+h);g.addColorStop(0,"#151227");g.addColorStop(1,"#2c2142");ctx.fillStyle=g;ctx.fillRect(x0,y0,w,h);
+  for(let i=0;i<22;i++){ctx.fillStyle="rgba(255,255,255,"+(.15+.25*((i*7)%5)/5)+")";ctx.fillRect(x0+(i*97)%w,y0+(i*53)%170,1.6,1.6);}
+  // window with the Hush's eyes far behind (CANON: it watches, never touches)
+  ctx.fillStyle=C.woodD;rr(x0+180,y0+40,80,96,10);ctx.fill();ctx.fillStyle="#07060c";rr(x0+186,y0+46,68,84,8);ctx.fill();
+  const bl=still?1:(Math.sin(t*1.3)>-.9?1:.1);ctx.fillStyle=C.hush;ctx.shadowColor=C.hushG;ctx.shadowBlur=8;ctx.beginPath();ctx.ellipse(x0+210,y0+84,4,3*bl,0,0,7);ctx.ellipse(x0+230,y0+84,4,3*bl,0,0,7);ctx.fill();ctx.shadowBlur=0;
+  // floor + candle
+  ctx.fillStyle=C.wood;ctx.fillRect(x0,y0+300,w,90);ctx.fillStyle=C.woodD;ctx.fillRect(x0,y0+300,w,6);
+  candle(x0+228,y0+318,true,0);
+  drawRook(x0+100,y0+224,1.35,Object.assign({t,key:keyA,eye:1,still:!!still},md.o));
+  ctx.fillStyle="rgba(243,230,207,.96)";rr(x0+14,y0+56,156,36,11);ctx.fill();ctx.beginPath();ctx.moveTo(x0+80,y0+92);ctx.lineTo(x0+96,y0+92);ctx.lineTo(x0+90,y0+104);ctx.fill();txt(md.say,x0+92,y0+74,14,"#1b1420","center",SANS,"800");
+  ctx.restore();
+  ctx.strokeStyle=C.brass;ctx.lineWidth=3;rr(x0+1.5,y0+1.5,w-3,h-3,15);ctx.stroke();
+  txt("ROOK",x0+w/2,y0+24,22,C.brass,"center","Georgia,serif","900");
+  txt("Conductor of the last train",x0+w/2,y0+330,12,C.fg,"center",SANS,"700");
+  txt("Saved "+SAVE.done.length+" of 14  -  GLOAMRUN",x0+w/2,y0+350,11,C.candle,"center",SANS,"800");
+  txt("ranta46.github.io/TheHush",x0+w/2,y0+372,11,C.muted,"center",SANS,"700");}
+function cardBlob(cb){try{const off=document.createElement("canvas");off.width=700;off.height=975;const old=ctx;ctx=off.getContext("2d");ctx.setTransform(2.5,0,0,2.5,-100,-215);drawCard(T,RookCard.m,1);ctx=old;off.toBlob(b=>cb(b),"image/png");}catch(e){cb(null);}}
+const RookCard={name:"card",m:0,enter(){trkOnce("card-open");this.msg=null;},
+ draw(t,dt){nightSky(t);txt("YOUR ROOK CARD",W/2,40,22,C.brass,"center","Georgia,serif","900");txt("Pick his mood. Keep it. Share it.",W/2,66,13,C.muted,"center",SANS,"700");
+  drawCard(t,this.m);
+  MOODS.forEach((md,i)=>button("mood"+i,40+i*96,488,88,34,["Hmph","Tick","Shh"][i],{size:14,primary:this.m===i}));
+  button("cardsave",40,532,134,44,"Save picture",{size:15,primary:1});button("cardshare",186,532,134,44,"Share",{size:15,primary:1});
+  button("back",130,588,100,34,"Back",{size:14});
+  if(this.msg){this.msgT-=dt;if(this.msgT<=0)this.msg=null;else{ctx.fillStyle="rgba(10,8,14,.94)";rr(40,250,280,70,14);ctx.fill();ctx.strokeStyle=C.brass;ctx.lineWidth=2;ctx.stroke();wrap(this.msg,180,278,250,15,C.fg,20,SANS,"700");}}}};
+function cardSave(share){trk(share?"card-share":"card-save");trkOnce("card-m"+RookCard.m);
+  cardBlob(b=>{if(!b){RookCard.msg="Sorry. Try a screenshot!";RookCard.msgT=2.5;return;}
+   const name="rook-card.png",url="https://ranta46.github.io/TheHush/?src=card",text="My Rook card from Gloamrun. Can you keep the candle lit?";
+   if(share){try{const f=new File([b],name,{type:"image/png"});if(navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f],title:"Gloamrun: Rook and the Hush",text:text+" "+url}).catch(()=>{});return;}
+     if(navigator.share){navigator.share({title:"Gloamrun: Rook and the Hush",text,url}).catch(()=>{});return;}}catch(e){}}
+   try{const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove();},1500);RookCard.msg="Saved! Draw your own Rook too.";RookCard.msgT=2.5;}catch(e){RookCard.msg="Sorry. Try a screenshot!";RookCard.msgT=2.5;}});}
+
 // ---------- SHOP (honest "coming soon" offers: records interest + price, never takes money) ----------
 const OFFERS=[
  {id:"starter",name:"Starter pack",what:"Blue lantern flame + 3 clue keys",once:1},
  {id:"pass",name:"Night Pass",what:"Play every new night at once. All of Season 1."},
- {id:"support",name:"Supporter pack",what:"A thank-you scene from Rook. Helps us make more nights."}];
+ {id:"support",name:"Supporter pack",what:"A thank-you scene from Rook. Helps us make more nights."},
+ {id:"plush",name:"Rook plush",what:"A soft Rook. His key really turns. Made if enough people ask."}];
 const Shop={name:"shop",enter(){trkOnce("shop-open");for(const o of OFFERS)trkOnce("offer-view-"+o.id);this.got=null;},
  draw(t,dt){interior();txt("ROOK'S SHOP",W/2,40,24,C.brass,"center","Georgia,serif","900");
   txt("Coming soon. No money is taken now.",W/2,68,13,C.muted,"center",SANS,"700");
-  OFFERS.forEach((o,i)=>{const y=92+i*138;ctx.fillStyle="rgba(243,230,207,.95)";rr(24,y,312,124,14);ctx.fill();
-   if(o.id==="starter"){ctx.save();ctx.translate(66,y+80);ctx.fillStyle="#efe3c6";rr(-7,-26,14,26,3);ctx.fill();const g=ctx.createRadialGradient(0,-34,2,0,-34,40);g.addColorStop(0,"rgba(110,170,255,.6)");g.addColorStop(1,"rgba(110,170,255,0)");ctx.fillStyle=g;ctx.beginPath();ctx.arc(0,-34,40,0,7);ctx.fill();ctx.fillStyle="#8ec0ff";ctx.beginPath();ctx.ellipse(0,-34+Math.sin(t*20)*.8,4.5,9,0,0,7);ctx.fill();ctx.restore();}
-   else if(o.id==="pass"){ctx.fillStyle="#1d1a33";rr(40,y+30,52,66,6);ctx.fill();txt("14",66,y+56,22,C.candle,"center","Georgia,serif","900");txt("NIGHTS",66,y+80,9,C.fg,"center",SANS,"900");}
-   else drawRook(66,y+60,.55,{t,key:keyA,eye:1});
-   txt(o.name,214,y+24,19,"#2a1b14","center","Georgia,serif","900");wrap(o.what,214,y+50,200,13,"#6b5a4a",17,SANS,"700");
-   button("offer-"+o.id,128,y+80,172,34,money(price(o.id))+" - tell me",{size:15,primary:1});});
-  button("back",110,510,140,40,"Back",{size:16});
-  if(SAVE.done.includes(3)&&starterLeft()>0)txt("Starter pack: "+starterLeft()*24+" h left",W/2,568,13,C.candle,"center",SANS,"800");
+  OFFERS.forEach((o,i)=>{const y=86+i*106;ctx.fillStyle="rgba(243,230,207,.95)";rr(24,y,312,98,14);ctx.fill();
+   if(o.id==="starter"){ctx.save();ctx.translate(66,y+70);ctx.fillStyle="#efe3c6";rr(-7,-26,14,26,3);ctx.fill();const g=ctx.createRadialGradient(0,-34,2,0,-34,40);g.addColorStop(0,"rgba(110,170,255,.6)");g.addColorStop(1,"rgba(110,170,255,0)");ctx.fillStyle=g;ctx.beginPath();ctx.arc(0,-34,40,0,7);ctx.fill();ctx.fillStyle="#8ec0ff";ctx.beginPath();ctx.ellipse(0,-34+Math.sin(t*20)*.8,4.5,9,0,0,7);ctx.fill();ctx.restore();}
+   else if(o.id==="pass"){ctx.fillStyle="#1d1a33";rr(42,y+16,48,62,6);ctx.fill();txt("14",66,y+40,22,C.candle,"center","Georgia,serif","900");txt("NIGHTS",66,y+64,9,C.fg,"center",SANS,"900");}
+   else if(o.id==="plush"){ctx.fillStyle="#e7d7bf";ctx.beginPath();ctx.ellipse(66,y+50,32,38,0,0,7);ctx.fill();drawRook(66,y+44,.42,{t,key:keyA,eye:1,still:1});}
+   else drawRook(66,y+44,.45,{t,key:keyA,eye:1});
+   txt(o.name,214,y+18,18,"#2a1b14","center","Georgia,serif","900");wrap(o.what,214,y+38,210,12,"#6b5a4a",14,SANS,"700");
+   button("offer-"+o.id,128,y+64,172,28,money(price(o.id))+" - tell me",{size:14,primary:1});});
+  button("back",110,518,140,38,"Back",{size:16});
+  if(SAVE.done.includes(3)&&starterLeft()>0)txt("Starter pack: "+starterLeft()*24+" h left",W/2,574,13,C.candle,"center",SANS,"800");
   if(this.got){this.gotT-=dt;if(this.gotT<=0)this.got=null;else{ctx.fillStyle="rgba(10,8,14,.95)";rr(30,220,300,150,14);ctx.fill();ctx.strokeStyle=C.brass;ctx.lineWidth=2;ctx.stroke();
    txt("Thank you!",180,252,22,C.candle,"center","Georgia,serif","900");wrap("It is not ready yet. No money was taken. We will make it soon - you asked first.",180,290,260,15,C.fg,21,SANS,"700");}}}};
 
@@ -679,6 +717,10 @@ function onButton(id){
  else if(id==="cluewant"){trkOnce("clue-want");Home.card=null;Home.msg="More story comes with the next nights. Thank you for wanting it!";Home.msgT=2.6;}
  else if(id==="pass"){trkOnce("pass-want");if(scene!==Home)go(Home);Home.msg="Night "+(MAXN+1)+" is coming. Rook is keeping the candle lit for you.";Home.msgT=3;}
  else if(id==="shop"){go(Shop);}
+ else if(id==="card"){go(RookCard);}
+ else if(id.startsWith("mood")){RookCard.m=+id.slice(4);keySpeed=RookCard.m===1?14:4;if(RookCard.m===1){SFX.tick();setTimeout(SFX.tick,120);setTimeout(SFX.tick,240);}}
+ else if(id==="cardsave"){cardSave(0);}
+ else if(id==="cardshare"){cardSave(1);}
 }
 
 // ---------- loop ----------
