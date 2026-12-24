@@ -3127,6 +3127,152 @@
     "bluesky": 482037905,
     "pinterest": 482037939
    }
+  },
+  {
+   "kind": "pc",
+   "film_no": 52,
+   "date": "2026-12-24 19:03 JST",
+   "source": "PC vertical film (film_log stock, oldest; NIGHT 1 of 2 -> 19:03 slot per 12-23 rule)",
+   "video": "gloamrun/films/gloamrun_film52_9x16.mp4",
+   "cover": "gloamrun/films/gloamrun_film52_poster.jpg",
+   "media_sha": "48214f70408fc3ef18bebf43946728db43ff1587",
+   "length_s": 24.6,
+   "hook": "Our lamp blinks. It steps.",
+   "hook_b": null,
+   "ask": "Count its steps.",
+   "answer": 7,
+   "title_aorb": "Night 1: Tunnel or lamp? It gets seven steps 😨",
+   "question": "Door or roof - where does it come in?",
+   "voice": "in film",
+   "night": 1,
+   "trial_reel": "skipped (IG follower requirement, IG 2 followers)",
+   "refs": [
+    {
+     "ref": "IvyBears / Slushy Bros (USE NEXT 1)",
+     "technique": "TWO NIGHTS + LAST-SECOND FOLLOW PROMISE",
+     "how_here": "Night 1 sting (eye opens at the last door), end_text 'NIGHT 1 of 2 / Follow - Night 2 tomorrow'; caption line 'Night 2 tomorrow 19:03'"
+    },
+    {
+     "ref": "Elf on the Shelf 'proof' + CANON (USE NEXT 2)",
+     "technique": "COUNT ITS STEPS",
+     "how_here": "7 blink-steps, end line 'Seven steps. Did you get seven?'"
+    },
+    {
+     "ref": "own Films 44/45/51 (USE NEXT 3)",
+     "technique": "FIRST FRAME = THE STEP LANDING",
+     "how_here": "baked"
+    },
+    {
+     "ref": "Bodi A-OR-B (USE NEXT 5)",
+     "technique": "A-OR-B POSTING TITLE",
+     "how_here": "'Tunnel or lamp? It gets seven steps 😨'"
+    }
+   ],
+   "post_ids": {
+    "youtube": 483921039,
+    "tiktok": 483921057,
+    "instagram": 483921083,
+    "facebook": 483921104,
+    "threads": 483921137,
+    "bluesky": 483921164,
+    "pinterest": 483921189
+   }
+  },
+  {
+   "kind": "altcut",
+   "film_no": 49,
+   "date": "2026-12-25 10:43 JST",
+   "source": "ALT CUT (re-band) of PC Film 49 The Crossing: opens on the blink-dark + mask arriving (src 0.08-0.5), jumps to the window-crash step (src 2.42); still-mask 0.5-2.42 cut; all 6 steps kept; first alt cut with the last-1.0 s follow promise (end_text)",
+   "video": "gloamrun/shorts/gloamrun_altcut_film49.mp4",
+   "cover": "gloamrun/shorts/gloamrun_altcut_film49_cover.jpg",
+   "cut": "film3d/films/film44/altcut_film49.json",
+   "media_sha": "40506abe211a5930d25294ec44e4d72a41206a5a",
+   "length_s": 21.5,
+   "segs": [
+    [
+     0.08,
+     0.5
+    ],
+    [
+     2.42,
+     22.4
+    ]
+   ],
+   "hook": "We can't stop blinking. So the snowman watches.",
+   "hook_b": "Six steps to the crossing. Our friend never blinks.",
+   "ask": "Count its steps.",
+   "answer": 6,
+   "title_aorb": "Snowman or run? It gets six steps 😨",
+   "question": "Would you trust the snowman, or run for the train?",
+   "refs": [
+    {
+     "ref": "own Films 44/45/51 vs still-mask 46/48/49 (USE NEXT 3)",
+     "technique": "FIRST FRAME = THE STEP LANDING",
+     "how_here": "Film 49 opened on a still mask (49.0 % skip); the cut opens on the blink-dark + boom with the mask arriving, then the window-crash step 0.4 s later - same footage, clean A/B of the opener"
+    },
+    {
+     "ref": "Elf on the Shelf 'proof' + CANON 12-13 (USE NEXT 2)",
+     "technique": "IT MOVES WHEN THE LAMP BLINKS - COUNT ITS STEPS",
+     "how_here": "band ask 'Count its steps.' = all 6 blink-steps, paid off by Rook's 'Six steps. My friend never blinks.'"
+    },
+    {
+     "ref": "Slushy Bros / IvyBears (USE NEXT 1)",
+     "technique": "THE LAST SECOND ASKS FOR THE FOLLOW",
+     "how_here": "end_text panel 'NEW NIGHT EVERY DAY / Follow - next night 19:03' over the last 1.0 s before the ident (first alt cut with it)"
+    },
+    {
+     "ref": "Bodi A-OR-B (USE NEXT 5)",
+     "technique": "A-OR-B POSTING TITLE",
+     "how_here": "'Snowman or run? It gets six steps 😨'"
+    }
+   ],
+   "voice_lines": [
+    [
+     0.6,
+     2.4,
+     "The last train crosses here. (in film)"
+    ],
+    [
+     3.2,
+     4.6,
+     "My eye can't stop blinking. (in film)"
+    ],
+    [
+     5.6,
+     7.0,
+     "You. Watch it for me. (in film)"
+    ],
+    [
+     10.0,
+     11.2,
+     "...Don't move. (in film)"
+    ],
+    [
+     14.5,
+     15.8,
+     "Six steps. My friend never blinks. (in film)"
+    ],
+    [
+     16.4,
+     17.4,
+     "Hmph. Too slow. (in film)"
+    ],
+    [
+     18.4,
+     19.4,
+     "...Not a word. (in film)"
+    ]
+   ],
+   "trial_reel": "skipped (IG follower requirement)",
+   "post_ids": {
+    "youtube": 483924788,
+    "tiktok": 483924805,
+    "instagram": 483924818,
+    "facebook": 483924826,
+    "threads": 483924844,
+    "bluesky": 483924862,
+    "pinterest": 483924879
+   }
   }
  ],
  "weekly": [

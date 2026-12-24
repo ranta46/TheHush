@@ -39,7 +39,19 @@ def main():
     text_png(os.path.join(tmp, "ask.png"), [cfg["ask"]], 86, band, (255, 226, 140))
     flt = (f"[0:v]drawbox=x=0:y=0:w={W}:h={band}:color=0x07080f@1:t=fill[bg];"
            f"[bg][1:v]overlay=0:0:enable='lt(t,{hu})'[a];[a][2:v]overlay=0:0:enable='gte(t,{hu})',format=yuv420p[v]")
-    run(["ffmpeg", "-y", "-loglevel", "error", "-i", body, "-i", os.path.join(tmp, "hook.png"), "-i", os.path.join(tmp, "ask.png"),
+    ins = ["-i", body, "-i", os.path.join(tmp, "hook.png"), "-i", os.path.join(tmp, "ask.png")]
+    if cfg.get("end_text"):  # 2026-12-24 rule: the LAST 1.0 s is the follow promise (["NEW NIGHT EVERY DAY", "Follow - next night 19:03"])
+        dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", body],
+                                   capture_output=True, text=True).stdout)
+        im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        d.rectangle([0, H // 2 - 210, W, H // 2 + 210], fill=(7, 8, 15, 225))
+        for j, (t, sz, col) in enumerate(zip(cfg["end_text"], (92, 70), ((255, 255, 255), (255, 226, 140)))):
+            f = ImageFont.truetype(FONT, sz)
+            while d.textlength(t, font=f) > W * 0.9: sz -= 4; f = ImageFont.truetype(FONT, sz)
+            d.text(((W - d.textlength(t, font=f)) / 2, H // 2 - 150 + j * 150), t, font=f, fill=col, stroke_width=6, stroke_fill=(8, 10, 20))
+        im.save(os.path.join(tmp, "end.png")); ins += ["-i", os.path.join(tmp, "end.png")]
+        flt = flt.replace(",format=yuv420p[v]", f"[b];[b][3:v]overlay=0:0:enable='gte(t,{dur - 1.0:.2f})',format=yuv420p[v]")
+    run(["ffmpeg", "-y", "-loglevel", "error"] + ins + [
          "-filter_complex", flt, "-map", "[v]", "-map", "0:a", "-c:v", "libx264", "-crf", "20", "-preset", "medium",
          "-c:a", "copy", "-movflags", "+faststart", out])
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import lanternfold; lanternfold.safe_brand(out)
