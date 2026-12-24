@@ -161,6 +161,7 @@ for 2 weeks. Write the change under "Current rules" with the date.
 
 ## Current rules (auto-updated)
 
+- BOOK STILL REQUEST 2026-12-24 (books task, gloam-F1 v1.1; LOW priority - render only when no film render is running, GPU safety rules; never delays a film): 3 stills, 1080x1440 PNG, no burned text, Lanternfold egg kept, canon engine models only -> commit to TremenVR/books/gloam-F1/art/stills/: (1) "kesmoor": Kesmoor town of steep roofs with station + bell tower, lights on, night, wide, camera at track level; (2) "longback": the Long Back (sky whale, blue spots glowing) over the hills, the last train small below, camera low looking up; (3) "morning": first sunrise over Gloamrun hills, the train in warm light, Rook small in flight above it (only in light), no Hush.
 - 2026-12-22 OWNER ORDER "If there are no results, change to a form that gets results" (top priority until subscribers grow):
   Fact: ~1,400 views/day but subscribers flat at 72-73 for 7+ days (12-15..12-21). Views do not turn into follows.
   Every short must give a REASON to follow, and the form may change a lot if data supports it (Rook and the Hush stay consistent):
