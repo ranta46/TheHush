@@ -1,5 +1,13 @@
 # Gloamrun game devlog (newest first)
 
+## 2026-12-24 (6th run) - M3 part 6: Fan wall (draw a passenger)
+- Data: no new works.gl (last play_data 2026-12-23, already read: open 3 -> first-tap 2 -> night-1-start 1 -> fail-count 1). Nothing new to fix.
+- Built: Carriage button "Fan wall" (after night 1). Draw pad (paper, 7 inks, thin/thick, undo, clear; Rook: "...Hmph. Good face.") -> "Give them a seat" puts the drawing in one of 4 frames on the Fan wall (saved in localStorage gl.v1.fan; the Hush's eyes watch from a dark window, never touch). Share / Save picture makes a 600x800 PNG card "A NEW PASSENGER" with the drawing, Rook, "...Hmph. Sit. Stay quiet." and ranta46.github.io/TheHush (?src=fan). Rook himself is never drawn/changed by players (CANON).
+  New events: wall-open, draw-open, draw-save, draw-n1..4, draw-share, draw-card-save, src-fan (TremenVR/tools/vr_collect.py updated).
+- Research: Undertale (Kickstarter $51,124, millions sold, fandom/memes drove it; criticism: toxic play-style fights) -> GAME_IP_STRATEGY.md #32.
+- Tested (Playwright, chromium): 390x844 + 1280x720 carriage -> Fan wall (empty) -> draw 5 strokes in 4 inks -> seat -> wall with 1 drawing -> Save picture (PNG checked) -> reload keeps it; fresh save title tap -> night 1; no console errors in the game (classic.html only misses the three.js CDN in the cloud, as before). Fixed: frames were stretched (now square).
+- Next: read works.gl (night-1-done, count-help, draw-*, card-*); fix the biggest leak first. Then Season 2 plan (one night a day), remove-a-drawing on the wall.
+
 ## 2026-12-24 (6th run) - Carriage Style (stars, first soft currency)
 - Data: no new works.gl (last play_data 2026-12-23: open 3 -> first-tap 2 -> night-1-start 1 -> fail-count 1, already handled by the 12-24 funnel fix). Nothing new to fix.
 - Built: stars (soft currency): win a night first time +3, play it again +1 (shown on the win screen); old saves get 3 per saved night. Carriage Style screen (Carriage button "Style ★N"): 4 lantern flames (Gold, Blue 6, Rose 9, Moon 12), 4 walls (Old wood, Night blue 8, Moss 10, Brass 14), 3 seats (Red, Plum 6, Teal 8); live preview; styles show in the carriage and shop, never on Rook (strategy #29) and never on the night's last candle (stays gold = CANON). Short of stars -> "Play a night!" + fake door "Watch an ad: +3 stars" (honest: not ready yet). Total 73 stars vs 42 from Season 1 = a reason to replay nights.

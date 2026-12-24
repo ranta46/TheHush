@@ -433,7 +433,7 @@ const Home={name:"home",enter(){trk("home-open");this.say="";this.sayT=0;this.ca
   txt("ROOK'S CARRIAGE",W/2,40,20,C.brass,"center","Georgia,serif","900");
   txt("Saved: "+SAVE.done.length+" / 14",W/2,66,14,C.muted,"center",SANS,"700");
   if(SAVE.done.includes(3)&&starterLeft()>0)button("starter",240,76,112,24,"Starter pack!",{size:12,primary:1});
-  if(SAVE.done.length){button("card",8,76,112,24,"Rook card",{size:12});button("style",8,104,112,24,"Style \u2605"+SAVE.stars,{size:12});}
+  if(SAVE.done.length){button("card",8,76,112,24,"Rook card",{size:12});button("style",8,104,112,24,"Style \u2605"+SAVE.stars,{size:12});button("fanwall",8,132,112,24,"Fan wall"+(FAN.length?" ("+FAN.length+")":""),{size:12});}
   if(this.sayT>0){this.sayT-=dt;ctx.fillStyle="rgba(243,230,207,.95)";rr(30,190,300,40,12);ctx.fill();txt(this.say,180,210,15,"#1b1420","center",SANS,"800");}
   else if(SAVE.done.length<MAXN)txt("Tap Rook. Tap a passenger.",W/2,500,13,C.muted,"center",SANS,"600");
   const n=nextNight(),allDone=SAVE.done.length>=MAXN;
@@ -507,6 +507,69 @@ function cardSave(share){trk(share?"card-share":"card-save");trkOnce("card-m"+Ro
    if(share){try{const f=new File([b],name,{type:"image/png"});if(navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f],title:"Gloamrun: Rook and the Hush",text:text+" "+url}).catch(()=>{});return;}
      if(navigator.share){navigator.share({title:"Gloamrun: Rook and the Hush",text,url}).catch(()=>{});return;}}catch(e){}}
    try{const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove();},1500);RookCard.msg="Saved! Draw your own Rook too.";RookCard.msgT=2.5;}catch(e){RookCard.msg="Sorry. Try a screenshot!";RookCard.msgT=2.5;}});}
+
+// ---------- FAN WALL: draw your own passenger; it rides with Rook (strategy #18 remix + #29 style the world, never Rook) ----------
+const FKEY="gl.v1.fan",PADX=40,PADY=84,PADS=280,INKS=["#2a1b14","#d8322a","#2f56a8","#d6a64a","#5aa06a","#c9b8e8","#efe9dc"];
+let FAN=[];try{const f=JSON.parse(localStorage.getItem(FKEY)||"[]");if(Array.isArray(f))FAN=f.filter(s=>typeof s==="string"&&s.startsWith("data:image/")).slice(0,4);}catch(e){}
+const FANIMG=[];function fanImgs(){FANIMG.length=0;FAN.forEach(s=>{const im=new Image();im.src=s;FANIMG.push(im);});}fanImgs();
+function fanSave(){try{localStorage.setItem(FKEY,JSON.stringify(FAN));return true;}catch(e){return false;}}
+const pad=document.createElement("canvas");pad.width=PADS;pad.height=PADS;const pctx=pad.getContext("2d");
+const Draw={name:"draw",enter(){trkOnce("draw-open");this.ink=0;this.big=0;this.undo=[];this.msg=null;this.last=null;this.lines=0;pctx.fillStyle="#f3e6cf";pctx.fillRect(0,0,PADS,PADS);},
+ inPad(p){return p.x>=PADX&&p.x<=PADX+PADS&&p.y>=PADY&&p.y<=PADY+PADS;},
+ tap(p){if(!this.inPad(p))return;if(this.undo.length>12)this.undo.shift();this.undo.push(pctx.getImageData(0,0,PADS,PADS));this.last={x:p.x-PADX,y:p.y-PADY};this.dot(this.last);this.lines++;},
+ move(p){if(!this.last)return;const q={x:Math.max(0,Math.min(PADS,p.x-PADX)),y:Math.max(0,Math.min(PADS,p.y-PADY))};
+  pctx.strokeStyle=INKS[this.ink];pctx.lineWidth=this.big?12:5;pctx.lineCap="round";pctx.lineJoin="round";pctx.beginPath();pctx.moveTo(this.last.x,this.last.y);pctx.lineTo(q.x,q.y);pctx.stroke();this.last=q;},
+ up(){this.last=null;},
+ dot(q){pctx.fillStyle=INKS[this.ink];pctx.beginPath();pctx.arc(q.x,q.y,(this.big?12:5)/2,0,7);pctx.fill();},
+ draw(t,dt){interior(SAVE.sty.w);txt("DRAW A PASSENGER",W/2,36,22,C.brass,"center","Georgia,serif","900");txt("They get a seat on the Fan wall.",W/2,62,13,C.muted,"center",SANS,"700");
+  ctx.fillStyle=C.brassD;rr(PADX-6,PADY-6,PADS+12,PADS+12,12);ctx.fill();ctx.drawImage(pad,PADX,PADY);
+  if(!this.lines){txt("Draw here",W/2,PADY+PADS/2-10,18,"rgba(42,27,20,.35)","center",SANS,"800");txt("a face, a lamp, a hat...",W/2,PADY+PADS/2+14,13,"rgba(42,27,20,.35)","center",SANS,"700");}
+  INKS.forEach((c,i)=>{const x=54+i*42,y=392;BTN.push({id:"ink"+i,x:x-18,y:y-18,w:36,h:36});ctx.beginPath();ctx.arc(x,y,14,0,7);ctx.fillStyle=c;ctx.fill();ctx.lineWidth=this.ink===i?4:1.5;ctx.strokeStyle=this.ink===i?"#fff":"rgba(0,0,0,.5)";ctx.stroke();});
+  button("thin",40,422,64,34,"Thin",{size:13,primary:!this.big});button("thick",110,422,64,34,"Thick",{size:13,primary:this.big});
+  button("undo",186,422,64,34,"Undo",{size:13});button("clear",256,422,64,34,"Clear",{size:13});
+  button("drawdone",60,470,240,52,FAN.length>=4?"Wall full (4)":"Give them a seat",{primary:FAN.length<4,size:19});
+  drawRook(62,568,.55,{t,key:keyA,eye:1});
+  if(this.lines>4){ctx.fillStyle="rgba(243,230,207,.95)";rr(100,548,150,30,10);ctx.fill();txt("...Hmph. Good face.",175,563,12,"#1b1420","center",SANS,"800");}
+  button("wall",256,584,90,36,"Back",{size:14});
+  fanMsg(this,dt);}};
+const Wall={name:"wall",sel:0,enter(){trkOnce("wall-open");this.msg=null;if(this.sel>=FAN.length)this.sel=0;},
+ tap(p){for(let i=0;i<4;i++){const f=wallFrame(i);if(p.x>=f.x&&p.x<=f.x+f.w&&p.y>=f.y&&p.y<=f.y+f.h){if(i<FAN.length)this.sel=i;else if(FAN.length<4)go(Draw);return;}}},
+ draw(t,dt){interior(SAVE.sty.w);txt("FAN WALL",W/2,36,24,C.brass,"center","Georgia,serif","900");txt("Your passengers ride with Rook.",W/2,62,13,C.muted,"center",SANS,"700");
+  for(let i=0;i<4;i++){const f=wallFrame(i);ctx.fillStyle=C.brassD;rr(f.x-5,f.y-5,f.w+10,f.h+10,10);ctx.fill();
+   if(i<FAN.length){const im=FANIMG[i];ctx.fillStyle="#f3e6cf";ctx.fillRect(f.x,f.y,f.w,f.h);if(im&&im.complete)ctx.drawImage(im,f.x,f.y,f.w,f.h);
+    if(this.sel===i){ctx.lineWidth=4;ctx.strokeStyle="#fff";rr(f.x-5,f.y-5,f.w+10,f.h+10,10);ctx.stroke();}}
+   else{ctx.fillStyle="rgba(10,8,14,.75)";ctx.fillRect(f.x,f.y,f.w,f.h);txt(i===FAN.length?"+ Draw":"empty seat",f.x+f.w/2,f.y+f.h/2,i===FAN.length?20:13,i===FAN.length?C.candle:"rgba(255,255,255,.3)","center",SANS,"800");}}
+  // the Hush watches from the dark window (CANON: never touches)
+  const bl=Math.sin(t*1.1)>-.92?1:.1;ctx.fillStyle="#07060c";rr(252,452,80,60,8);ctx.fill();ctx.fillStyle=C.hush;ctx.shadowColor=C.hushG;ctx.shadowBlur=8;ctx.beginPath();ctx.ellipse(280,482,4,3*bl,0,0,7);ctx.ellipse(302,482,4,3*bl,0,0,7);ctx.fill();ctx.shadowBlur=0;
+  drawRook(70,500,.6,{t,key:keyA,eye:1});
+  if(FAN.length){button("fanshare",130,448,110,40,"Share",{size:15,primary:1});button("fansave",130,494,110,34,"Save picture",{size:13});}
+  else wrap("Draw someone for the last train. They get a seat here.",180,470,200,13,C.fg,18,SANS,"700");
+  button("drawnew",50,540,260,40,FAN.length>=4?"Wall full":"Draw a passenger",{size:16,primary:FAN.length<4&&FAN.length>0});
+  button("back",130,592,100,34,"Back",{size:14});
+  fanMsg(this,dt);}};
+function wallFrame(i){return{x:i%2?194:26,y:i<2?90:258,w:140,h:140};}
+function fanMsg(s,dt){if(!s.msg)return;s.msgT-=dt;if(s.msgT<=0){s.msg=null;return;}ctx.fillStyle="rgba(10,8,14,.94)";rr(40,250,280,70,14);ctx.fill();ctx.strokeStyle=C.brass;ctx.lineWidth=2;ctx.stroke();wrap(s.msg,180,278,250,15,C.fg,20,SANS,"700");}
+function fanDone(){if(FAN.length>=4){Draw.msg="The wall is full. Remove one first? (Soon)";Draw.msgT=2.4;return;}
+  if(Draw.lines<1){Draw.msg="Draw something first!";Draw.msgT=1.8;return;}
+  let d;try{d=pad.toDataURL("image/png");}catch(e){}if(!d)return;FAN.push(d);if(!fanSave()){FAN.pop();Draw.msg="No room to save. Try Save picture!";Draw.msgT=2.4;return;}
+  fanImgs();trk("draw-save");trkOnce("draw-n"+FAN.length);Wall.sel=FAN.length-1;go(Wall);Wall.msg="...Hmph. A new passenger. Sit. Stay quiet.";Wall.msgT=2.8;keySpeed=10;}
+function fanCardDraw(im){const x0=0,y0=0,w=300,h=400;
+  const g=ctx.createLinearGradient(0,0,0,h);g.addColorStop(0,"#151227");g.addColorStop(1,"#2c2142");ctx.fillStyle=g;ctx.fillRect(x0,y0,w,h);
+  for(let i=0;i<18;i++){ctx.fillStyle="rgba(255,255,255,.3)";ctx.fillRect((i*97)%w,(i*53)%120,1.6,1.6);}
+  ctx.fillStyle=C.brassD;rr(36,46,228,228,10);ctx.fill();ctx.fillStyle="#f3e6cf";ctx.fillRect(42,52,216,216);if(im)ctx.drawImage(im,42,52,216,216);
+  txt("A NEW PASSENGER",w/2,24,16,C.brass,"center","Georgia,serif","900");
+  drawRook(56,340,.5,{t:0,key:0,eye:1,still:1});
+  txt("...Hmph. Sit. Stay quiet.",180,312,12,C.fg,"center",SANS,"800");
+  txt("Gloamrun: Rook and the Hush",180,346,12,C.candle,"center",SANS,"900");txt("ranta46.github.io/TheHush",180,366,11,C.muted,"center",SANS,"700");}
+function fanCard(share){const im=FANIMG[Wall.sel];if(!im)return;trk(share?"draw-share":"draw-card-save");
+  try{const off=document.createElement("canvas");off.width=600;off.height=800;const old=ctx;ctx=off.getContext("2d");ctx.setTransform(2,0,0,2,0,0);fanCardDraw(im);ctx=old;
+   off.toBlob(b=>{if(!b){Wall.msg="Sorry. Try a screenshot!";Wall.msgT=2.5;return;}
+    const name="gloamrun-passenger.png",url="https://ranta46.github.io/TheHush/?src=fan",text="I drew a passenger for Rook's last train. Draw yours!";
+    if(share){try{const f=new File([b],name,{type:"image/png"});if(navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f],title:"Gloamrun: Rook and the Hush",text:text+" "+url}).catch(()=>{});return;}
+      if(navigator.share){navigator.share({title:"Gloamrun: Rook and the Hush",text,url}).catch(()=>{});return;}}catch(e){}}
+    try{const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove();},1500);Wall.msg="Saved! Post it with #Gloamrun";Wall.msgT=2.5;}catch(e){Wall.msg="Sorry. Try a screenshot!";Wall.msgT=2.5;}},"image/png");}catch(e){Wall.msg="Sorry. Try a screenshot!";Wall.msgT=2.5;}}
+cv.addEventListener("pointermove",e=>{if(holding&&scene.move){e.preventDefault();scene.move(toLogical(e));}});
+addEventListener("pointerup",()=>{scene&&scene.up&&scene.up();});
 
 // ---------- SHOP (honest "coming soon" offers: records interest + price, never takes money) ----------
 const OFFERS=[
@@ -919,6 +982,14 @@ function onButton(id){
  else if(id.startsWith("sty:")){styleTap(id.slice(4));}
  else if(id==="adstars"){trkOnce("ad-want-stars");Style.msg="Ads are not ready yet. Play a night again: +1 star.";Style.msgT=2.6;}
  else if(id==="cardshare"){cardSave(1);}
+ else if(id==="fanwall"||id==="wall"){go(Wall);}
+ else if(id==="drawnew"){if(FAN.length<4)go(Draw);}
+ else if(id.startsWith("ink")){Draw.ink=+id.slice(3);}
+ else if(id==="thin"){Draw.big=0;}else if(id==="thick"){Draw.big=1;}
+ else if(id==="undo"){const u=Draw.undo.pop();if(u){pctx.putImageData(u,0,0);Draw.lines=Math.max(0,Draw.lines-1);}}
+ else if(id==="clear"){Draw.undo.push(pctx.getImageData(0,0,PADS,PADS));pctx.fillStyle="#f3e6cf";pctx.fillRect(0,0,PADS,PADS);Draw.lines=0;}
+ else if(id==="drawdone"){fanDone();}
+ else if(id==="fanshare"){fanCard(1);}else if(id==="fansave"){fanCard(0);}
 }
 
 // ---------- loop ----------
