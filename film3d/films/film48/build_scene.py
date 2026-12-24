@@ -559,12 +559,12 @@ PL = Vector((P1X, 0.0, 0.45))
 zl = (DZ0 + DZ1) / 2 + 0.03
 C1 = cam("Cam_01", 0, (REAR + 1.9, 0.04, 1.74), (REAR, 0.0, zl), 24, LCR)           # inside the dark car: ONE EYE in the door window; 0.25 the step lands
 cam("Cam_02", 0.55, (REAR + 3.0, 0.35, 1.6), (REAR + 1.0, -0.3, 1.45), 20, LCR)     # Rook, the eye in the window behind him: "It found our door last night."
-cam("Cam_03", 2.2, (XD + 5.0, -15.0, 1.6), (XD + 1.5, 2.0, 5.2), 16)                 # wide low: the stopped train by the frozen lake, the giant behind the last car
-cam("Cam_04", 3.9, (TX + P1X + 0.6, -4.2, 1.5), (TX + P1X - 2.2, 0.6, 4.2), 14)      # the coupling: Rook pulls the pin under the leaning giant
-cam("Cam_05", 5.6, (TX + P1X + 2.2, -1.7, 1.15), tuple(mask_w(5)), 12)               # SMALL YOU, GIANT ABOVE (step 4)
+cam("Cam_03", 2.2, (XD + 3.0, -16.0, 1.4), (XD - 0.5, 2.0, 5.6), 14)                 # wide low: the stopped train by the frozen lake, the giant behind the last car
+cam("Cam_04", 3.9, (TX + P1X + 2.4, -6.5, 1.3), (TX + P1X - 4.5, 0.8, 4.6), 13)      # the coupling: Rook pulls the pin under the leaning giant
+cam("Cam_05", 5.6, (TX + P1X + 1.3, -3.4, 0.95), tuple(Vector((TX + P1X, 0, 1.6)).lerp(mask_w(5), 0.6)), 12)               # SMALL YOU, GIANT ABOVE (step 4)
 cam("Cam_06", DARK0, (-0.2, -0.72, -0.02), (-0.11, -0.2, 0.3), 30, HP)              # SIGNATURE EYE macro (black, step 5, embers) "...Don't move."
-cam("Cam_07", RELIT, (XD + 9.0, -24.0, 7.5), (XD + 7.0, 2.0, 2.4), 18)              # wide high: the dark train rolls away, the lit last car stays with the giant
-cam("Cam_08", 12.4, (TX + 34.0, -5.5, 2.4), (XD + 6.0, 0.0, 3.2), 20)               # ahead, looking back: the dark train coming, the giant far behind at the lit car
+cam("Cam_07", RELIT, (XD + 8.0, -24.0, 7.0), (XD + 3.0, 2.0, 3.6), 17)              # wide high: the dark train rolls away, the lit last car stays with the giant
+cam("Cam_08", 12.4, (TX + 17.0, -4.6, 1.8), (XD + 2.0, 0.5, 4.2), 26)               # ahead, looking back: the dark train coming, the giant far behind at the lit car
 cam("Cam_09", 13.5, (REAR + 2.7, 0.35, 1.6), (REAR, 0.0, zl), 19, LCR)              # inside the EMPTY car: 14.6 its face slams the door window
 cam("Cam_10", 16.4, tuple(PL + Vector((0.08, -0.95, 0.85))), tuple(PL + Vector((0, 0, 1.05))), 18, TRIG)     # Rook to us: "Seven steps. Did you get seven?"
 cam("Cam_11", 18.3, tuple(PL + Vector((-1.45, -1.0, 1.05))), tuple(PL + Vector((0, 0.05, 0.85))), 26, TRIG)  # HONEST KEY
