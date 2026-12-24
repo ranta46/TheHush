@@ -1,5 +1,14 @@
 # Gloamrun game devlog (newest first)
 
+## 2026-12-24 (4th run) - M3 part 3: nights 11-12
+- Data: no new works.gl (last play_data 2026-12-23, already read: open 3 -> first-tap 2 -> night-1-start 1 -> fail-count 1). Nothing new to fix.
+- Built: N11 RETURN ("Lost things glow. It comes for the light." - a lost thing (Wren's ticket, Finn's whistle, Nan Ivy's yarn, Pip's lamp, Mr. Hobb's flag) glows; tap the passenger who owns it before the Hush gets close; wrong owner = it comes closer; uses the CANON 12-27 candidate "return the forgotten thing" as play, and makes players learn the passengers). N12 LURE ("Rook's lamp can pull it away" - CANON 12-22: the blinking lamp calls the Hush; tap to blink and keep it in the gold zone between the passenger car and Rook; it sometimes turns to the train; too close to either side = fail). End line N12: "...It followed my lamp. Good. Good."
+  New passengers + clue cards (questions only): Moss (mole who keeps lost things: "One ticket says Kesmoor. No one came back for it."), Juno (girl with a map: "My map has a line off the edge. Rook never takes it. Why?"). Carriage: 12 seats (6 + 6). Nights list fits 12. Pass offers say "Night 13".
+  New events: fail-return, fail-lure, share-n11..12 (TremenVR/tools/vr_collect.py updated; share-n now 1..14).
+- Research: Garten of Banban (free ch1 -> ~$9.99 chapters, carried by YouTubers + little kids, called padded / cash grab) -> GAME_IP_STRATEGY.md #23: never pad a night.
+- Tested (Playwright, chromium): 390x844 bot played nights 11 and 12 with scripted taps, both won on the first try; screenshots of intro, every instruction + play screen, win, carriage with 12 passengers, clue cards Moss/Juno, nights list (fixed: 12 rows overflowed), fail screens return/lure, title lock; 1280x720 title + night 11; fresh save title tap -> night 1; no console errors in the game (classic.html only misses the three.js CDN in the cloud, as before).
+- Next: read works.gl (night-1-done, count-help, retry, card-*, plush intent); fix the biggest leak first. Then nights 13-14 (season 1 end), cosmetics with soft currency, fan wall.
+
 ## 2026-12-24 (3rd run) - Rook card (fan picture) + plush intent
 - Data: still no new works.gl after the funnel fix (last file play_data 2026-12-23: open 3 -> first-tap 2 -> night-1-start 1 -> fail-count 1). Nothing new to fix.
 - Built: Rook card (strategy #18, Cult of the Lamb: fans remix a character asset): Carriage button "Rook card" (after night 1). Pick one of 3 moods = the honest key in 3 beats (Hmph / Tick / Shh: "Hmph. Too slow." / "*tick tick tick*" / "...Not a word."), the Hush's eyes in the window behind, saved count, URL on the card. "Save picture" downloads a 700x975 PNG; "Share" shares the PNG file (or link ?src=card). Rook's Shop: 4th honest offer "Rook plush" ($24.99 / $29.99 by device tier; strategy #21 Baby in Yellow: the plush is what makes fans buy). Shop cards made compact.
