@@ -1402,5 +1402,30 @@
   "duration": 25.0,
   "video_sha": "5a7b6435668e8df5fe2c940bddccdc6b84bea511",
   "finished": "2026-12-24 15:45 JST (render done 12:36, 577 frames 720x1280 OK; encode patched to 720x1280; raw.mp4 pulled via Blender base64 (folder hush not connected to device tools), md5 ok; voiced (piper-tts installed); NIGHT 2 tag + end_text follow promise checked)"
+ },
+ {
+  "film_no": 54,
+  "folder": "films/film49",
+  "title": "Five Steps - Night 2",
+  "date_made": "2026-12-25",
+  "frames": 544,
+  "status": "rendering",
+  "night": 2,
+  "series": "five-steps",
+  "sequel_of": 45,
+  "clever_move": "Rook's lamp-eye can't stop blinking and the oil lamps die, so he kicks the guard's stove door open: 'My eye blinks. A fire doesn't.' The steady firelight holds the giant still through his blinks until the van pulls away; far behind, out of the fire's reach, it takes one useless step (6 steps).",
+  "places": [
+   "the guard's van at the back of the stopped last train (same set as Film 45: rear window, brake wheel, stove), snowy track behind"
+  ],
+  "render_started": "2026-12-25 10:54 PC clock, 720x1280 vertical checked (~10.6 s/frame incl. rest, done ~12:30-12:45)",
+  "pattern": "P7 SEQUEL (Film 45) + P4 THE RULE + STEP LANDING at 0.25 s + COUNT ITS STEPS (6) + SIGNATURE EYE + HONEST KEY + LOOP + last-second FOLLOW promise (NIGHT 2)",
+  "hook": "It found our train again.",
+  "ask": "Count its steps.",
+  "title_suggestion": "Five Steps, Night 2: lamp or fire? It gets six steps 😨",
+  "caption_line": "New night every day 19:03 - follow so you don't miss it.",
+  "first_comment": "Would you open the stove, or keep the lamp on?",
+  "egg": "LANTERNFOLD lantern on top of the crate beside the stove (8.6-10.8 s)",
+  "note": "Sequel per research 12-25 rule. end_text = NIGHT 2 / Follow - next night 19:03 (last 1.0 s). Posting: pinned/first comment on YouTube Film 45 = 'Night 2 is out - it found the train again.'; owner sets Film 45 Related video -> this film.",
+  "vertical": true
  }
 ]
