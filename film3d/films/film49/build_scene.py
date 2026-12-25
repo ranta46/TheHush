@@ -369,7 +369,7 @@ def mpos(d, dx=0.0, dz=0.0):
     ray = (WC - C2).normalized(); s = (W + d - C2.y) / ray.y; p = C2 + ray * s; return Vector((p.x + dx, p.y, p.z + dz))
 def c1pos(d, wx, wz):                                                               # on the ray from shot 1's camera through window point (wx, W, wz)
     P = Vector((wx, W, wz)); s = (W + d - C1.y) / (W - C1.y); return C1 + (P - C1) * s
-FARM = c1pos(62.0, 0.45, 1.95)                                                       # frame 0 / loop: small, frozen, far back on the track (Film 45's end)
+FARM = c1pos(62.0, 0.8, 1.95)                                                       # frame 0 / loop: small, frozen, far back on the track (Film 45's end)
 HK = [(0.0, FARM, 0, 0, 0),
       (FOOT1, c1pos(11.0, 0.3, 2.05), 30, 0, 0),                                    # 1: the footprint lands - it is suddenly close
       (BSTEPS[0], mpos(9.0), 22, 0, 0), (BSTEPS[1], mpos(7.2), 34, -4, 0), (BSTEPS[2], mpos(5.4), 36, -4, 0),   # 2 head down, 3 finger, 4
