@@ -43,6 +43,8 @@ const C={ink:"#0b0a10",night:"#141223",night2:"#1d1a33",brass:"#d6a64a",brassD:"
 
 // ---------- tracking (abacus, namespace tremenvr-play, keys gl.v1.<event>) ----------
 const QS=new URLSearchParams(location.search);
+// YouTube Playables adapter (strategy #81): no-op on the web; inside Playables the SDK gives cloud save, pause and mute.
+const YTG=(window.ytgame&&window.ytgame.IN_PLAYABLES_ENV)?window.ytgame:null;let YT_LOADED=false,YT_PAUSED=false,YT_MUTED=false,YT_ST=null;
 const WATCH_URL="https://www.youtube.com/watch?v=1h1aXfM7Udc"; // latest weekly Gloamrun film (film3d/vshort_log.json); update when a new week posts
 const TRK={off:!!navigator.webdriver||QS.has("notrack"),sent:{}};
 function trk(ev){if(TRK.off)return;try{fetch("https://abacus.jasoncameron.dev/hit/tremenvr-play/"+("gl.v1."+ev).replace(/[^A-Za-z0-9_.-]/g,".").slice(0,64),{mode:"no-cors",keepalive:true}).catch(()=>{});}catch(e){}}
@@ -52,8 +54,8 @@ window.GL_TRACKED=TRK.sent; // for tests
 // ---------- save ----------
 const SKEY="gl.v1.save";
 let SAVE={done:[],first:null,ret:{},seen:{},dday:{},pt:null,lastDay:null,away:null};
-try{const s=JSON.parse(localStorage.getItem(SKEY)||"null");if(s&&typeof s==="object")SAVE=Object.assign(SAVE,s);}catch(e){}
-function save(){try{localStorage.setItem(SKEY,JSON.stringify(SAVE));}catch(e){}}
+if(!YTG)try{const s=JSON.parse(localStorage.getItem(SKEY)||"null");if(s&&typeof s==="object")SAVE=Object.assign(SAVE,s);}catch(e){}
+function save(){if(YTG){if(!YT_LOADED)return;clearTimeout(YT_ST);YT_ST=setTimeout(()=>{try{YTG.game.saveData(JSON.stringify(SAVE)).catch(()=>{});}catch(e){}},250);return;}try{localStorage.setItem(SKEY,JSON.stringify(SAVE));}catch(e){}}
 const today=Math.floor(Date.now()/864e5);
 const localDay=()=>Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5);
 if(SAVE.first==null){SAVE.first=today;save();}
@@ -67,17 +69,17 @@ if(!SAVE.sty||typeof SAVE.sty!=="object")SAVE.sty={f:"f-gold",w:"w-wood",s:"s-re
   if(SAVE.pt==null){SAVE.pt=Math.floor(Math.random()*6);save();}
   let src=(QS.get("src")||QS.get("utm_source")||"").toLowerCase().replace(/[^a-z0-9]/g,"").slice(0,12);
   if(!src){const r=document.referrer||"";const m=[["youtube","yt"],["youtu.be","yt"],["tiktok","tt"],["instagram","ig"],["threads","th"],["bsky","bs"],["facebook","fb"],["pinterest","pin"],["t.co","x"],["twitter","x"]];for(const [k,v] of m)if(r.includes(k)){src=v;break;}}
-  trk("open");if(src)trk("src-"+src);
+  if(YTG)src="ytp";trk("open");if(src)trk("src-"+src);
   // bounce diagnostics (2026-12-24 run 9): did people who never tapped look and leave, or leave at once?
   const t0=Date.now();setTimeout(()=>{try{if(!firstTap&&!document.hidden)trk("notap-5s");}catch(e){}},5000);
   const leave=()=>{try{if(firstTap)return;}catch(e){}if(TRK.sent.left)return;TRK.sent.left=1;const s=(Date.now()-t0)/1000;trk("left-notap-"+(s<3?"3":s<10?"10":s<30?"30":"long"));};
-  addEventListener("pagehide",leave);document.addEventListener("visibilitychange",()=>{if(document.hidden)leave();});
+  addEventListener("pagehide",leave);if(!YTG)document.addEventListener("visibilitychange",()=>{if(document.hidden)leave();});
 })();
 
 // ---------- audio (tiny WebAudio, starts on first tap) ----------
 let AC=null;
 function audio(){if(!AC){try{AC=new (window.AudioContext||window.webkitAudioContext)();}catch(e){}}if(AC&&AC.state==="suspended")AC.resume();}
-function tone(f,d,type,vol,slide){if(!AC)return;const t=AC.currentTime,o=AC.createOscillator(),g=AC.createGain();o.type=type||"sine";o.frequency.setValueAtTime(f,t);if(slide)o.frequency.exponentialRampToValueAtTime(slide,t+d);g.gain.setValueAtTime(vol||.2,t);g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(g);g.connect(AC.destination);o.start(t);o.stop(t+d+.02);}
+function tone(f,d,type,vol,slide){if(!AC||YT_MUTED||YT_PAUSED)return;const t=AC.currentTime,o=AC.createOscillator(),g=AC.createGain();o.type=type||"sine";o.frequency.setValueAtTime(f,t);if(slide)o.frequency.exponentialRampToValueAtTime(slide,t+d);g.gain.setValueAtTime(vol||.2,t);g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(g);g.connect(AC.destination);o.start(t);o.stop(t+d+.02);}
 const SFX={boom:()=>{tone(70,.5,"sine",.5,32);tone(140,.12,"triangle",.12,60);},tick:()=>tone(1800,.03,"square",.05),
   ok:()=>{tone(587,.12,"triangle",.15);setTimeout(()=>tone(698,.12,"triangle",.15),110);setTimeout(()=>tone(880,.25,"triangle",.15),220);},
   bad:()=>{tone(220,.6,"sawtooth",.12,80);},puff:()=>tone(400,.15,"triangle",.08,120),tap:()=>tone(660,.05,"triangle",.08)};
@@ -529,7 +531,8 @@ const Title={name:"title",enter(){},
   if(!SAVE.done.length&&t>0.4){const k=(t*1.1)%1;ctx.strokeStyle="rgba(255,210,122,"+(1-k)*.9+")";ctx.lineWidth=3;rr(60-k*10,500-k*10,240+k*20,62+k*20,14+k*6);ctx.stroke();
    const q=(t*1.4)%1;ctx.fillStyle="rgba(239,233,220,.9)";ctx.beginPath();ctx.arc(268,548,7,0,7);ctx.fill();ctx.strokeStyle="rgba(239,233,220,"+(1-q)+")";ctx.lineWidth=2.5;ctx.beginPath();ctx.arc(268,548,8+q*16,0,7);ctx.stroke();}
   if(lk)txt("Night "+n+" opens tomorrow.",W/2,484,14,C.candle,"center",SANS,"800");
-  if(SAVE.done.length){button(all?"nights":"home",60,574,76,42,all?"Nights":"Carriage",{size:14});button("watch",142,574,76,42,"\u25B6 Story",{size:14});button("classic",224,574,76,42,"Classic",{size:14});}
+  if(YTG){if(SAVE.done.length)button(all?"nights":"home",100,574,160,42,all?"Nights":"Rook's Carriage",{size:15});}
+  else if(SAVE.done.length){button(all?"nights":"home",60,574,76,42,all?"Nights":"Carriage",{size:14});button("watch",142,574,76,42,"\u25B6 Story",{size:14});button("classic",224,574,76,42,"Classic",{size:14});}
   else{button("watch",60,574,115,42,"\u25B6 Watch story",{size:15});button("classic",185,574,115,42,"Classic ride",{size:15});}
  }};
 
@@ -705,7 +708,7 @@ const Vote={name:"vote",enter(){trkOnce("v"+VOTE.n+"-open");this.msg=null;this.r
 const FKEY="gl.v1.fan",PADX=40,PADY=84,PADS=280,INKS=["#2a1b14","#d8322a","#2f56a8","#d6a64a","#5aa06a","#c9b8e8","#efe9dc"];
 let FAN=[];try{const f=JSON.parse(localStorage.getItem(FKEY)||"[]");if(Array.isArray(f))FAN=f.filter(s=>typeof s==="string"&&s.startsWith("data:image/")).slice(0,4);}catch(e){}
 const FANIMG=[];function fanImgs(){FANIMG.length=0;FAN.forEach(s=>{const im=new Image();im.src=s;FANIMG.push(im);});}fanImgs();
-function fanSave(){try{localStorage.setItem(FKEY,JSON.stringify(FAN));return true;}catch(e){return false;}}
+function fanSave(){if(YTG)return true;try{localStorage.setItem(FKEY,JSON.stringify(FAN));return true;}catch(e){return false;}}
 const pad=document.createElement("canvas");pad.width=PADS;pad.height=PADS;const pctx=pad.getContext("2d");
 const Draw={name:"draw",enter(){trkOnce("draw-open");this.ink=0;this.big=0;this.undo=[];this.msg=null;this.last=null;this.lines=0;pctx.fillStyle="#f3e6cf";pctx.fillRect(0,0,PADS,PADS);},
  inPad(p){return p.x>=PADX&&p.x<=PADX+PADS&&p.y>=PADY&&p.y<=PADY+PADS;},
@@ -1666,16 +1669,18 @@ const KeepLoad={name:"keepload",o:null,enter(){},
  no(){trk("keep-load-no");clearHash();go(Title);}};
 // ---------- loop ----------
 let last=performance.now();
-function frame(now){const dt=Math.min(.05,(now-last)/1000);last=now;T+=dt;scene.t+=dt;
+let FF=false;
+function frame(now){if(YT_PAUSED){last=now;requestAnimationFrame(frame);return;}const dt=Math.min(.05,(now-last)/1000);last=now;T+=dt;scene.t+=dt;
  keySpeed=lerp(keySpeed,2,dt*1.5);const before=Math.floor(keyA/(Math.PI/2));keyA+=keySpeed*dt;if(Math.floor(keyA/(Math.PI/2))!==before&&keySpeed>6)SFX.tick();
  shake=Math.max(0,shake-dt*30);
  ctx.setTransform(1,0,0,1,0,0);ctx.fillStyle=C.ink;ctx.fillRect(0,0,cv.width,cv.height);
  const sx=(Math.random()-.5)*shake,sy=(Math.random()-.5)*shake;
  ctx.setTransform(S*DPR,0,0,S*DPR,(OX+sx*S)*DPR,(OY+sy*S)*DPR);
  ctx.save();BTN=[];scene.draw(scene.t,dt);ctx.restore();
+ if(!FF){FF=true;if(YTG)try{YTG.game.firstFrameReady();}catch(e){}}
  requestAnimationFrame(frame);}
 // deep link from a short: ?n=4 opens that night (nights 1..FREE_N always, later nights only if open)
-(function(){const ko=keepParse(location.hash);if(location.hash.indexOf("#save-")===0&&!ko){trk("keep-bad");clearHash();}
+function boot(){const ko=keepParse(location.hash);if(location.hash.indexOf("#save-")===0&&!ko){trk("keep-bad");clearHash();}
   if(ko){KeepLoad.o=ko;trk("keep-open-link");go(KeepLoad);return;}
   const my=QS.get("my");
   if(my!=null){const m=/^([a-z]+)\.([a-z]+)\.([a-z]+)-(\d{1,2})$/.exec(my),ks=m?[m[1],m[2],m[3]]:null,pi=m?+m[4]:-1;
@@ -1683,7 +1688,12 @@ function frame(now){const dt=Math.min(.05,(now-last)/1000);last=now;T+=dt;scene.
   if(QS.has("vote")&&voteOpen()){trk("v"+VOTE.n+"-link");go(Vote);return;}
   const dn=parseInt(QS.get("n")||QS.get("night")||"",10);
   if(dn>=1&&dn<=MAXN&&(dn<=FREE_N||nightOpen(dn)||SAVE.done.includes(dn))){trk("deep-n"+dn);Night.start(dn);}
-  else{if(dn>=1&&dn<=MAXN)trk("deep-lock");go(Title);}})();
+  else{if(dn>=1&&dn<=MAXN)trk("deep-lock");go(Title);}}
+if(YTG){try{YT_MUTED=!YTG.system.isAudioEnabled();YTG.system.onAudioEnabledChange(on=>{YT_MUTED=!on;});
+  YTG.system.onPause(()=>{YT_PAUSED=true;try{AC&&AC.suspend();}catch(e){}});YTG.system.onResume(()=>{YT_PAUSED=false;try{AC&&AC.resume();}catch(e){}});}catch(e){}
+ const yb=d=>{try{const o=d?JSON.parse(d):null;if(o&&typeof o==="object")SAVE=Object.assign(SAVE,o);}catch(e){}YT_LOADED=true;save();boot();try{YTG.game.gameReady();}catch(e){}};
+ go(Title);YTG.game.loadData().then(yb,()=>yb(null));}
+else boot();
 if(navigator.webdriver)window.GL_T={go,Vote,Win,Night,NameAsk,Home,Title,SAVE:()=>SAVE,scene:()=>scene};
 requestAnimationFrame(frame);
 </script>
