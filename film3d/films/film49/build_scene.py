@@ -308,15 +308,15 @@ for n_ in ("R_Head", "R_Beak", "R_EyeL", "R_PupL", "R_EyeR", "R_Ring", "R_Hat", 
     o = O[n_]; o.parent = HP; o.location = o.location - Vector((0, -0.02, 0.98))
 SIGL = light("T_SignalGlow", "POINT", 4, (1, 0.08, 0.04), (-0.11, -0.45, 1.04), R)
 O["Fill"].parent = None; FILL = O["Fill"]; FILL.location = (0.8, -1.2, 2.2); FILL.data.energy = 25
-# body yaw: 180 = faces the window (+y); 0 = faces us (-y); 40 = at the stove; 150 = by the stove, watching the window; 100 = hmph (turned away)
-for t, a in ((0, 180), (SNAP1, 40), (10.8, 150), (SNAP2, 0), (SNAP3, 100), (LOOP_T, 180)):
+# body yaw: 180 = faces the window (+y); 0 = faces us (-y); 230 = at the stove, facing the camera; 150 = by the stove, watching the window; 100 = hmph (turned away)
+for t, a in ((0, 180), (SNAP1, 230), (10.8, 150), (SNAP2, 0), (SNAP3, 100), (LOOP_T, 180)):
     key(R, "rotation_euler", F(t), math.radians(a), 2)
 interp(R, "CONSTANT")
 # head yaw (+ = his left) / pitch (+ down, - up)
 HY = [(0, 0), (3.95, 0), (4.1, 120), (5.25, 120), (5.35, 0), (7.0, 0), (7.1, 178), (SNAP1 - 0.01, 178), (SNAP1, 0), (FIRE, 0),
-      (12.3, 0), (12.45, -60), (13.5, -60), (13.65, 0), (SNAP2, 0), (SNAP3, -35), (18.9, -35), (19.0, 70), (19.6, 70), (19.72, -62), (20.8, -62), (20.95, 0), (LOOP_T, 0)]
+      (12.3, 0), (12.45, -60), (13.5, -60), (13.65, 0), (SNAP2, 0), (SNAP3 - 0.05, 0), (SNAP3, -35), (18.9, -35), (19.0, 70), (19.6, 70), (19.72, -62), (20.8, -62), (20.95, 0), (LOOP_T, 0)]
 HPt = [(0, -6), (3.95, -6), (4.1, 0), (5.25, 0), (5.35, -10), (7.0, -10), (7.1, -6), (SNAP1 - 0.01, -6), (SNAP1, 8), (9.9, 8), (10.0, 18), (10.5, 18), (10.6, -6),
-       (SNAP2, -4), (SNAP3, -28), (18.9, -28), (19.0, 2), (19.6, 2), (19.72, -4), (20.95, -4), (LOOP_T, -6)]
+       (SNAP2, -4), (SNAP3 - 0.05, -4), (SNAP3, -28), (18.9, -28), (19.0, 2), (19.6, 2), (19.72, -4), (20.95, -4), (LOOP_T, -6)]
 for t, a in HY: key(HP, "rotation_euler", F(t), math.radians(a), 2)
 for t, a in HPt: key(HP, "rotation_euler", F(t), math.radians(a), 0)
 interp(HP, "BEZIER")
@@ -432,7 +432,7 @@ def green_f(t):
     if DARK1 <= t < FIRE: return 16
     return 14
 GR = ksF(1, green_f)
-keyE(greenL, [(t, e * 11.5) for t, e in GR], "CONSTANT")
+keyE(greenL, [(t, e * (1.5 if DARK0 <= t < FIRE else 11.5)) for t, e in GR], "CONSTANT")
 gm = M("H_Green").node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]; keyval(gm, M("H_Green").node_tree, GR, "CONSTANT")
 for mn in ("H_Bone", "H_Pale"):
     bs = M(mn).node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]; e0 = bs.default_value * (0.55 if mn == "H_Bone" else 1.0)
@@ -477,8 +477,8 @@ cam("Cam_02", 1.7, tuple(C2), (-0.05, 1.6, 2.0), 22)                            
 cam("Cam_03", 3.9, (-0.05, -0.95, 1.05), (-0.36, 1.2, 1.55), 26)                    # Rook side-on + it behind: "The engine needs one more minute." (step 4)
 cam("Cam_04", 5.65, (0.35, -1.3, 0.75), (-0.1, 1.6, 1.9), 24)                       # YOUR view: the lamps gutter out - black - step 5
 cam("Cam_05", DARK1, (-0.3, -1.25, -0.02), (-0.11, -0.2, 0.3), 32, HP)              # SIGNATURE EYE macro (0.35), the mask at the glass behind: "...Don't move."
-cam("Cam_06", SNAP1, (1.2, -1.4, 1.05), (2.55, -0.65, 0.6), 20)                     # at the stove: "My eye blinks. A fire doesn't." - kicks it open
-cam("Cam_07", 10.8, (-1.3, -1.3, 0.85), (0.5, 1.6, 1.75), 16)                       # firelight on the mask; his eye blinks twice - it can NOT step
+cam("Cam_06", SNAP1, (0.95, 0.65, 0.95), (2.5, -0.5, 0.65), 22)                     # at the stove: "My eye blinks. A fire doesn't." - kicks it open
+cam("Cam_07", 10.8, (-1.3, -1.3, 0.85), (-0.3, 1.6, 1.8), 16)                       # firelight on the mask; his eye blinks twice - it can NOT step
 cam("Cam_08", GO - 0.1, (1.1, -1.35, 1.2), (-0.4, 3.0, 2.0), 16)                    # whistle: the van pulls away; far behind, step 6 (too late)
 cam("Cam_09", SNAP2, (-0.32, -0.75, 1.1), (-0.32, 0.9, 1.25), 30)                   # Rook to us: "Six steps. Did you get six?"
 cam("Cam_10", SNAP3, (0.75, -0.6, 0.95), (-0.32, 0.9, 1.05), 28)                    # HONEST KEY
