@@ -1,0 +1,23 @@
+{
+ "source": "gloamrun/films/gloamrun_film45_9x16.mp4",
+ "kind": "altcut",
+ "segs": [[0.45, 24.45]],
+ "hook": ["The train stopped.", "It didn't."],
+ "hook_b": ["Five steps.", "Night 2 is coming."],
+ "ask": "Count its steps.",
+ "answer": 5,
+ "end_text": ["NIGHT 2 IS COMING", "Follow so you don't miss it"],
+ "title_aorb": "Night 1: Watch or blink? It gets five steps 😨",
+ "question": "Could you watch it without blinking, or would you look away?",
+ "band_px": 440,
+ "hook_until_s": 3.2,
+ "brand": "lanternfold.safe_brand",
+ "note": "2nd alt cut of PC Film 45 Five Steps (our best PC film, IG 1,234 / 25.9 % skip with its own opener + 'The train stopped. It didn't.'). Posted the morning before its sequel Film 54 'Five Steps - Night 2' is due, as NIGHT 1. Unlike alt cut 45 (12-21: 2x crop zoom on the footprint, first line cut, PLACE + TIME title, YT 176), this keeps the original's winning opener and its original hook; only the band, the A-OR-B 'Night 1' title and the last-1.0 s follow panel change. end_text is honest either way: Film 54 had a GPU failure mid-render on 12-25, so the panel says 'NIGHT 2 IS COMING', not a time.",
+ "voice_lines": [[0.65, 1.95, "Hold still. It's on the tracks. (in film)"], [4.45, 5.75, "It only steps when I blink. (in film)"], [6.25, 7.45, "You watch it. Don't look away. (in film)"], [8.45, 9.75, "See? You're holding it still. (in film)"], [11.55, 12.95, "...Don't move. (in film)"], [14.05, 15.45, "Keep watching. We're going! (in film)"], [16.45, 17.75, "Hmph. Too slow. (in film)"], [20.55, 22.95, "Five steps. Did you get five? (in film)"]],
+ "refs": [
+  {"ref": "WATLAS Shorts guide + IvyBears ep-2 trailer (USE NEXT 1)", "technique": "TWO NIGHTS / SEQUEL TO OUR BIGGEST SHORT + LAST SECOND = FOLLOW", "how_here": "Film 45 re-posted as NIGHT 1 right before its sequel (Film 54); title 'Night 1: ...', last 1.0 s panel 'NIGHT 2 IS COMING / Follow so you don't miss it'"},
+  {"ref": "Elf on the Shelf 'proof' + CANON 12-13 (USE NEXT 2)", "technique": "IT MOVES WHEN THE LAMP BLINKS - COUNT ITS STEPS", "how_here": "all 5 steps kept (src 0.6 / 2.5 / 3.5 / 4.4 / 11.2), paid off by 'Five steps. Did you get five?'"},
+  {"ref": "own Film 45 (USE NEXT 3)", "technique": "FIRST FRAME = THE STEP LANDING", "how_here": "opens 0.15 s before the footprint lands (src 0.45), the original opener that gave our best skip rate 25.9 %"},
+  {"ref": "Bodi A-OR-B (USE NEXT 5)", "technique": "A-OR-B POSTING TITLE", "how_here": "'Night 1: Watch or blink? It gets five steps 😨'"}
+ ]
+}

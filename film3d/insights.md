@@ -9,6 +9,16 @@
 
 # Gloamrun 3D films: insights (newest first)
 
+## 2026-12-25 18:45 JST (posting run)
+| | YT subs | TT | IG | total | 7-d views (posts) | Love |
+|---|---|---|---|---|---|---|
+| 12-25 | 74 | 48 | 2 | 124 (+1) | YT 5,782 (rows 12-18..22) / TT 2,858 / IG 3,131 (12-18..24) | ~17 (=) |
+- No hit. Metricool TT/IG post rows still end 12-24 ~10:07 (nothing newer than the research read: Film 52 IG 151 / skip ~37 %, TT 74; alt cut 48 IG 155, TT 67). YT rows end 12-22 (alt cut 47 784, alt cut 49's source Film 49 810, Film 48 719). Subs YT 74 / TT 48.
+- Tonight 19:03: PC Film 53 The Door = NIGHT 2 (first Night-2-vs-Night-1 read on 12-27) - 'Night 2: Door or run? It gets seven steps 😨', 7 networks. Tomorrow 10:43: 2nd ALT CUT of Film 45 Five Steps as 'Night 1: Watch or blink? It gets five steps 😨' with its own winning opener + hook (alt cut 45 on 12-21 changed both and got YT 176).
+- Change (one lever): THE HIT GOES OUT AGAIN AS NIGHT 1 RIGHT BEFORE ITS SEQUEL - same footage as our best PC film, only the band, the 'Night 1' title and the last-1.0 s panel 'NIGHT 2 IS COMING / Follow so you don't miss it'. Judge 12-28: alt cut2 45 vs alt cut 45 (YT 176 / IG 147) and YT subs per 1,000 views on 12-26..27.
+- PC: Film 54 (Five Steps - Night 2) GPU broke mid-render 12-25 15:44 (frames 228-544 empty) -> owner must close and reopen Blender. Stock after tonight: 0 vertical -> 12-26 19:03 needs Film 54; else the 19:03 run posts an alt cut whose caption says 'Night 2 is coming - follow'.
+- Ops: Facebook ERROR on every post since 12-12 (Page Access Token) - owner must reconnect FB in Metricool. Threads ERROR on 12-24 19:03 (re-sent). IG trial reels skipped (2 followers; hook_b file made). Ride page/open 33, gl open 8 / first-tap 3 / ret-d1 1. Both PC tasks enabled.
+
 ## 2026-12-24 18:50 JST (posting run)
 | | YT subs | TT | IG | total | 7-d views (posts) | Love |
 |---|---|---|---|---|---|---|

@@ -1379,7 +1379,7 @@
   "title": "The Door",
   "date_made": "2026-12-24",
   "frames": 577,
-  "status": "stock",
+  "status": "posted",
   "night": 2,
   "series": "two-nights-01",
   "clever_move": "Rook gives it the door: everyone to the front car, he pulls the coupling pin and the dark train rolls away in silence; the empty last car's loose lamp keeps blinking, so the giant steps for THAT lamp and slams its face into an empty door (7 steps).",
@@ -1401,7 +1401,8 @@
   "moment_video": "gloamrun/films/gloamrun_film53_moment.mp4",
   "duration": 25.0,
   "video_sha": "5a7b6435668e8df5fe2c940bddccdc6b84bea511",
-  "finished": "2026-12-24 15:45 JST (render done 12:36, 577 frames 720x1280 OK; encode patched to 720x1280; raw.mp4 pulled via Blender base64 (folder hush not connected to device tools), md5 ok; voiced (piper-tts installed); NIGHT 2 tag + end_text follow promise checked)"
+  "finished": "2026-12-24 15:45 JST (render done 12:36, 577 frames 720x1280 OK; encode patched to 720x1280; raw.mp4 pulled via Blender base64 (folder hush not connected to device tools), md5 ok; voiced (piper-tts installed); NIGHT 2 tag + end_text follow promise checked)",
+  "posted": "2026-12-25 19:03 JST (Metricool 485347500 YT / 485347509 TT / 485347521 IG / 485347533 FB / 485347544 Threads / 485347551 Bluesky / 485347565 Pinterest)"
  },
  {
   "film_no": 54,
