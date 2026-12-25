@@ -1,5 +1,12 @@
 # Gloamrun game devlog (newest first)
 
+## 2026-12-25 (13th run) - Daily lost thing: "...You forgot this."
+- Data: no new works.gl (latest play_data vr_2026-12-24: open 8 -> first-tap 3 -> night-1-start 2 -> night-1-done 0, ret-d1 1). Funnel fixes from runs 7-12 still wait for data; night 22 comes tomorrow (one new night a day).
+- Built: a 30-second daily reason to come back (strategy #39 TAKE, Neko Atsume: no wait timer, small free reward) that is also a character moment from the shorts library (THING LEFT ON THE SEAT, character-slot candidate 12-27). Once per local day a saved passenger's lost thing (Pip's lamp, Wren's ticket, Finn's whistle, Nan Ivy's yarn, Mr. Hobb's flag - same art as the RETURN beat) glows on the Carriage floor ("Something glows on the floor..."). Tap it: Rook "Hmph. ...You forgot this." (sometimes "Hmph. Mia found it."), the thing flies to its owner's seat, "Lost thing back home! +1 star" + the owner's thank-you line. Saved as lostDay / lostN in gl.v1.save; gone until tomorrow.
+  New events: lost-seen, lost-return, lost-pip/wren/finn/ivy/hobb (TremenVR/tools/vr_collect.py updated).
+- Tested (Playwright, chromium): 390x844 with saves [1..3] and [1..21], 1280x720 with [1..7]: item shows, tap -> fly -> thank-you message, stars +1, reload = no item today; with 21 saved the hint does not overlap "All 21 safe"; fresh title tap -> night 1; no console errors in the game (classic.html only misses the three.js CDN in the cloud, as before).
+- Next: night 22 (daily, tomorrow). Read works.gl (lost-return vs ret-d1, name-set, title-v2, night-1-done) and fix the biggest leak.
+
 ## 2026-12-25 (12th run) - Rook remembers your name
 - Data: no new works.gl (latest play_data vr_2026-12-24: open 8 -> first-tap 3 -> night-1-start 2 -> night-1-done 0, ret-d1 1). Funnel fixes from runs 7-10 still wait for data; no night 22 (one new night per day, night 21 already added today).
 - Built: character warmth (strategy #74 Bside + #75 Zoonomaly). After the FIRST night-1 win, tapping Next or Rook's Carriage opens "ONE THING...": Rook "Hmph. You did not run. ...What do I call you?", a name box (max 12 letters, symbols removed, "Only on this phone. Nobody else sees it."), THAT'S ME / Skip. Asked once (never before play). Then: "Hmph. Mia. ...I will remember." Win screen "...Not a word, Mia." (font shrinks for long names), Carriage greets "Hmph. Mia. You came back." once per session, 40% of Rook's tap lines use the name. Name is in gl.v1.save (travels in the Keep link). Test hook window.GL_T only when navigator.webdriver.

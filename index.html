@@ -432,6 +432,8 @@ function drawLost(id,x,y,s,t){ctx.save();ctx.translate(x,y);ctx.scale(s,s);
  else if(id==="ivy"){ctx.fillStyle="#d8322a";ctx.beginPath();ctx.arc(0,0,12,0,7);ctx.fill();ctx.strokeStyle="#a82018";ctx.lineWidth=1.5;for(let k=-1;k<=1;k++){ctx.beginPath();ctx.arc(0,0,12,-1+k,1+k);ctx.stroke();}ctx.strokeStyle="#c9b48a";ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(-14,-10);ctx.lineTo(10,14);ctx.moveTo(14,-10);ctx.lineTo(-10,14);ctx.stroke();}
  else{ctx.strokeStyle="#6a5a40";ctx.lineWidth=2.5;ctx.beginPath();ctx.moveTo(-8,16);ctx.lineTo(-8,-16);ctx.stroke();ctx.fillStyle="#5aa070";ctx.beginPath();ctx.moveTo(-8,-16);ctx.lineTo(14,-9);ctx.lineTo(-8,-1);ctx.fill();}
  ctx.restore();}
+const LOST_THANKS={pip:"My lamp! Now I can count the stars again.",wren:"My ticket! It still says: Driver - none.",finn:"My whistle! I will not blow it. Promise.",ivy:"My yarn! I will knit you a scarf, Rook.",hobb:"My green flag. Thank you, sir."};
+function lostToday(){const ld=localDay();if(SAVE.lostDay===ld)return null;const A=Object.keys(LOST).filter(id=>{const i=PASS.findIndex(p=>p.id===id);return i>=0&&SAVE.done.includes(i+1);});return A.length?A[ld%A.length]:null;}
 const ROOK_NAMED=["{n}. Passengers first.","Stay close, {n}.","{n}... don't move.","Hmph. Good eyes, {n}."];
 const ROOK_LINES=["Hold the bar!","Lights out. Not one sound.","It will be back. It always is.","Hmph. Too slow.","Passengers first. Always.","Keep moving. Moving lights stay lit.","...Don't move.","Any train out there? ...No? Next time."];
 
@@ -536,9 +538,13 @@ const Home={name:"home",enter(){trk("home-open");this.say="";this.sayT=0;this.ca
   // away loop: once a day, a saved passenger leaves a note
   const ld=localDay();if(IN_APP&&SAVE.done.length>=1&&!SAVE.kept&&!SAVE.knudge){SAVE.knudge=1;save();this.msg="Careful!\nThis app can lose your nights. Tap \"Keep my nights\" to save a link.";this.msgT=5;trk("keep-nudge");}
   else if(SAVE.done.length>=2&&SAVE.away!==ld){SAVE.away=ld;save();const i=SAVE.done[Math.floor(Math.random()*SAVE.done.length)]-1;this.msg="While you were away...\n"+AWAY[i];this.msgT=4;trkOnce("away-seen");}
+  this.lost=lostToday();this.fly=null;if(this.lost)trkOnce("lost-seen");
   if(SAVE.name&&!Home.greeted){Home.greeted=1;this.say="Hmph. "+SAVE.name+". You came back.";this.sayT=2.8;trkOnce("name-greet");}},
  tap(p){if(this.card){this.card=null;return;}
   if(Math.hypot(p.x-180,p.y-310)<60){this.say=SAVE.name&&Math.random()<.4?ROOK_NAMED[Math.floor(Math.random()*ROOK_NAMED.length)].replace("{n}",SAVE.name):ROOK_LINES[Math.floor(Math.random()*ROOK_LINES.length)];this.sayT=2.6;keySpeed=8;SFX.tick();return;}
+  if(this.lost&&!this.fly&&Math.hypot(p.x-180,p.y-404)<34){const id=this.lost,i=PASS.findIndex(q=>q.id===id);this.fly={id,i,t:0};this.lost=null;this.msg=null;
+   SAVE.lostDay=localDay();SAVE.lostN=(SAVE.lostN||0)+1;SAVE.stars=(SAVE.stars||0)+1;save();trk("lost-return");trkOnce("lost-"+id);
+   this.say=SAVE.name&&Math.random()<.3?"Hmph. "+SAVE.name+" found it.":"Hmph. ...You forgot this.";this.sayT=2.4;keySpeed=8;SFX.tick();return;}
   if(this.msg){this.msg=null;return;}
   PASS.forEach((ps,i)=>{const q=seatPos(i);if(SAVE.done.includes(i+1)&&Math.hypot(p.x-q.x,p.y-q.y)<(q.w<46?19:30)){this.card=ps;trkOnce("clue-"+ps.id);}});},
  draw(t,dt){interior(SAVE.sty.w);
@@ -550,11 +556,16 @@ const Home={name:"home",enter(){trk("home-open");this.say="";this.sayT=0;this.ca
   // seats: 6 front, 4 back
   for(let i=0;i<MAXN;i++){const q=seatPos(i);const sc=styOf("s").c;ctx.fillStyle=sc[0];rr(q.x-q.w/2,q.y+14,q.w,30,7);ctx.fill();ctx.fillStyle=sc[1];rr(q.x-q.w/2,q.y-16,q.w,32,7);ctx.fill();
    if(SAVE.done.includes(i+1))drawPassenger(PASS[i],q.x,q.y+2,.85,t);else{txt("?",q.x,q.y+4,20,"rgba(255,255,255,.25)","center",SANS,"800");}}
+  if(this.lost){const pu=.5+.5*Math.sin(t*3);drawLost(this.lost,180,404+Math.sin(t*2.4)*2,.8+pu*.06,t);ctx.strokeStyle="rgba(255,210,122,"+(.35+.4*pu)+")";ctx.lineWidth=2;ctx.beginPath();ctx.arc(180,404,22+pu*5,0,7);ctx.stroke();}
+  if(this.fly){const f=this.fly;f.t+=dt;const q=seatPos(f.i),u=Math.min(1,f.t/.9),e=u*u*(3-2*u);
+   if(u<1)drawLost(f.id,180+(q.x-180)*e,404+(q.y-404)*e-Math.sin(u*Math.PI)*60,.8-.3*u,t);
+   else if(!f.done){f.done=1;this.msg="Lost thing back home!  +1 \u2605\n"+PASS[f.i].name+": "+LOST_THANKS[f.id];this.msgT=4;SFX.tick();}}
   txt("ROOK'S CARRIAGE",W/2,40,20,C.brass,"center","Georgia,serif","900");
   txt("Saved: "+SAVE.done.length+" / "+MAXN,W/2,66,14,C.muted,"center",SANS,"700");
   if(SAVE.done.includes(3)&&starterLeft()>0)button("starter",240,76,112,24,"Starter pack!",{size:12,primary:1});
   if(SAVE.done.length){button("card",8,76,112,24,"Rook card",{size:12});button("style",8,104,112,24,"Style \u2605"+SAVE.stars,{size:12});button("fanwall",8,132,112,24,"Fan wall"+(FAN.length?" ("+FAN.length+")":""),{size:12});if(SAVE.done.length>=3)button("maker",8,160,112,24,"Make a night",{size:12});button("plushvote",8,SAVE.done.length>=3?188:160,112,24,SAVE.pv?"Plush vote ✓":"Plush vote!",{size:12,primary:!SAVE.pv});button("keep",240,104,112,24,SAVE.kept?"My nights ✓":"Keep my nights",{size:12,primary:IN_APP&&!SAVE.kept});}
   if(this.sayT>0){this.sayT-=dt;ctx.fillStyle="rgba(243,230,207,.95)";rr(30,190,300,40,12);ctx.fill();txt(this.say,180,210,15,"#1b1420","center",SANS,"800");}
+  else if(this.lost&&SAVE.done.length<MAXN)txt("Something glows on the floor...",W/2,500,13,C.candle,"center",SANS,"800");
   else if(SAVE.done.length<MAXN)txt("Tap Rook. Tap a passenger.",W/2,500,13,C.muted,"center",SANS,"600");
   const n=nextNight(),allDone=SAVE.done.length>=MAXN;
   if(!allDone)button("play",50,515,260,58,waitLock(n)?"NIGHT "+n+": TOMORROW":"PLAY NIGHT "+n,{primary:!waitLock(n),size:waitLock(n)?19:22});
