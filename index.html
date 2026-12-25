@@ -432,11 +432,12 @@ function drawLost(id,x,y,s,t){ctx.save();ctx.translate(x,y);ctx.scale(s,s);
  else if(id==="ivy"){ctx.fillStyle="#d8322a";ctx.beginPath();ctx.arc(0,0,12,0,7);ctx.fill();ctx.strokeStyle="#a82018";ctx.lineWidth=1.5;for(let k=-1;k<=1;k++){ctx.beginPath();ctx.arc(0,0,12,-1+k,1+k);ctx.stroke();}ctx.strokeStyle="#c9b48a";ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(-14,-10);ctx.lineTo(10,14);ctx.moveTo(14,-10);ctx.lineTo(-10,14);ctx.stroke();}
  else{ctx.strokeStyle="#6a5a40";ctx.lineWidth=2.5;ctx.beginPath();ctx.moveTo(-8,16);ctx.lineTo(-8,-16);ctx.stroke();ctx.fillStyle="#5aa070";ctx.beginPath();ctx.moveTo(-8,-16);ctx.lineTo(14,-9);ctx.lineTo(-8,-1);ctx.fill();}
  ctx.restore();}
+const ROOK_NAMED=["{n}. Passengers first.","Stay close, {n}.","{n}... don't move.","Hmph. Good eyes, {n}."];
 const ROOK_LINES=["Hold the bar!","Lights out. Not one sound.","It will be back. It always is.","Hmph. Too slow.","Passengers first. Always.","Keep moving. Moving lights stay lit.","...Don't move.","Any train out there? ...No? Next time."];
 
 // ---------- scenes ----------
 let scene=null,T=0,shake=0,keyA=0,keySpeed=2;
-function go(s){scene=s;BTN=[];s.t=0;s.enter&&s.enter();window.GL_SCENE=s.name;}
+function go(s){if(scene&&scene!==s&&scene.leave)scene.leave();scene=s;BTN=[];s.t=0;s.enter&&s.enter();window.GL_SCENE=s.name;}
 window.GL={get scene(){return scene;},get save(){return SAVE;},toScreen:(x,y)=>({x:x*S+OX,y:y*S+OY}),get night(){return Night;}};
 
 function nextNight(){for(let n=1;n<=MAXN;n++)if(!SAVE.done.includes(n))return n;return MAXN;}
@@ -534,9 +535,10 @@ const Title={name:"title",enter(){},
 const Home={name:"home",enter(){trk("home-open");this.say="";this.sayT=0;this.card=null;
   // away loop: once a day, a saved passenger leaves a note
   const ld=localDay();if(IN_APP&&SAVE.done.length>=1&&!SAVE.kept&&!SAVE.knudge){SAVE.knudge=1;save();this.msg="Careful!\nThis app can lose your nights. Tap \"Keep my nights\" to save a link.";this.msgT=5;trk("keep-nudge");}
-  else if(SAVE.done.length>=2&&SAVE.away!==ld){SAVE.away=ld;save();const i=SAVE.done[Math.floor(Math.random()*SAVE.done.length)]-1;this.msg="While you were away...\n"+AWAY[i];this.msgT=4;trkOnce("away-seen");}},
+  else if(SAVE.done.length>=2&&SAVE.away!==ld){SAVE.away=ld;save();const i=SAVE.done[Math.floor(Math.random()*SAVE.done.length)]-1;this.msg="While you were away...\n"+AWAY[i];this.msgT=4;trkOnce("away-seen");}
+  if(SAVE.name&&!Home.greeted){Home.greeted=1;this.say="Hmph. "+SAVE.name+". You came back.";this.sayT=2.8;trkOnce("name-greet");}},
  tap(p){if(this.card){this.card=null;return;}
-  if(Math.hypot(p.x-180,p.y-310)<60){this.say=ROOK_LINES[Math.floor(Math.random()*ROOK_LINES.length)];this.sayT=2.6;keySpeed=8;SFX.tick();return;}
+  if(Math.hypot(p.x-180,p.y-310)<60){this.say=SAVE.name&&Math.random()<.4?ROOK_NAMED[Math.floor(Math.random()*ROOK_NAMED.length)].replace("{n}",SAVE.name):ROOK_LINES[Math.floor(Math.random()*ROOK_LINES.length)];this.sayT=2.6;keySpeed=8;SFX.tick();return;}
   if(this.msg){this.msg=null;return;}
   PASS.forEach((ps,i)=>{const q=seatPos(i);if(SAVE.done.includes(i+1)&&Math.hypot(p.x-q.x,p.y-q.y)<(q.w<46?19:30)){this.card=ps;trkOnce("clue-"+ps.id);}});},
  draw(t,dt){interior(SAVE.sty.w);
@@ -1427,7 +1429,7 @@ const Win={name:"win",enter(){this.k=0;this.tk=0;this.shared=0;keySpeed=14;},
   // Rook's honest key: brave words, the key tells the truth
   const tt=this.t;
   drawRook(90,240,1.05,{t,key:keyA,beakUp:tt<2.2,look:tt>2.2?1:-1,eye:1});
-  ctx.fillStyle="rgba(243,230,207,.95)";rr(150,170,180,40,12);ctx.fill();txt(tt<1.6?"Hmph. Too slow.":(tt<2.2?"*tick tick tick*":"...Not a word."),240,190,15,"#1b1420","center",SANS,"800");
+  ctx.fillStyle="rgba(243,230,207,.95)";rr(150,170,180,40,12);ctx.fill();const wl=tt<1.6?"Hmph. Too slow.":(tt<2.2?"*tick tick tick*":"...Not a word"+(SAVE.name?", "+SAVE.name:"")+".");let wfs=15;ctx.font="800 15px "+SANS;while(wfs>10&&ctx.measureText(wl).width*wfs/15>168)wfs--;txt(wl,240,190,wfs,"#1b1420","center",SANS,"800");
   if(tt>1.6&&tt<2.2&&!this.tk){this.tk=1;SFX.tick();setTimeout(SFX.tick,120);setTimeout(SFX.tick,240);}
   // clue card (compact)
   ctx.fillStyle="#f3e6cf";rr(30,300,300,175,14);ctx.fill();drawPassenger(p,75,362,1.3,t);
@@ -1495,8 +1497,36 @@ const MyWin={name:"mywin",enter(){this.tk=0;keySpeed=14;this.msg=null;},
   button("myshare",50,528,164,44,"Share this night",{size:14});button("home",224,528,86,44,"Carriage",{size:13});
   if(this.msg){this.msgT-=dt;if(this.msgT<=0)this.msg=null;else wrap(this.msg,W/2,596,300,13,C.candle,17,SANS,"800");}}};
 
+
+// ---------- ROOK REMEMBERS YOU (strategy #74 Bside: a name = warmth; asked once, after night 1, never before play) ----------
+function cleanName(v){return(v||"").replace(/[^\p{L}\p{N} '\-]/gu,"").replace(/\s+/g," ").trim().slice(0,12);}
+const NameAsk={name:"nameask",after:"home",enter(){trk("name-ask");SAVE.nameAsked=1;save();this.said=null;this.sayT=0;
+  const el=document.createElement("input");el.id="glname";el.type="text";el.maxLength=12;el.placeholder="Your name";el.autocomplete="off";el.setAttribute("enterkeyhint","done");
+  el.style.cssText="position:fixed;z-index:5;box-sizing:border-box;border:3px solid #d6a64a;border-radius:12px;background:#f3e6cf;color:#1b1420;text-align:center;font:800 18px system-ui,sans-serif;outline:none;padding:0 8px;";
+  el.addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();this.ok();}});
+  document.body.appendChild(el);this.el=el;this.place();},
+ place(){const el=this.el;if(!el)return;const r=cv.getBoundingClientRect();el.style.left=(r.left+OX+60*S)+"px";el.style.top=(r.top+OY+372*S)+"px";el.style.width=(240*S)+"px";el.style.height=(50*S)+"px";el.style.fontSize=Math.max(16,20*S)+"px";},
+ leave(){if(this.el){this.el.remove();this.el=null;}},
+ ok(){if(this.said)return;const v=cleanName(this.el&&this.el.value);if(!v){this.msg="Type a name. Or tap Skip.";this.msgT=1.8;return;}
+  SAVE.name=v;save();trk("name-set");Home.greeted=1;if(this.el)this.el.blur();this.leave();this.said="Hmph. "+v+". ...I will remember.";this.sayT=2.2;keySpeed=8;SFX.tick();},
+ skip(){trk("name-skip");this.leave();this.cont();},
+ cont(){const a=this.after;if(a==="next")playNight(2);else go(Home);},
+ draw(t,dt){nightSky(t);this.place();
+  txt("ONE THING...",W/2,60,26,C.brass,"center","Georgia,serif","900");
+  drawRook(180,250,1.15,{t,key:keyA,eye:1,beakUp:!this.said||this.sayT>1});
+  ctx.fillStyle="rgba(243,230,207,.95)";rr(40,100,280,64,14);ctx.fill();
+  if(this.said){txt(this.said,180,132,this.said.length>30?14:16,"#1b1420","center",SANS,"800");this.sayT-=dt;if(this.sayT<=0){this.said=null;this.cont();}return;}
+  txt("Hmph. You did not run.",180,120,16,"#1b1420","center",SANS,"800");txt("...What do I call you?",180,145,16,"#1b1420","center",SANS,"800");
+  ctx.strokeStyle=C.brass;ctx.lineWidth=3;rr(60,372,240,50,12);ctx.stroke();
+  txt("Only on this phone. Nobody else sees it.",W/2,440,12,C.muted,"center",SANS,"700");
+  button("nameok",70,462,220,54,"THAT'S ME",{primary:1,size:20});button("nameskip",120,530,120,40,"Skip",{size:15});
+  if(this.msg){this.msgT-=dt;if(this.msgT<=0)this.msg=null;else txt(this.msg,W/2,592,14,C.candle,"center",SANS,"800");}}};
+
 // ---------- button routing ----------
 function onButton(id){
+ if((id==="next"||id==="home")&&scene===Win&&Night.n===1&&SAVE.done.includes(1)&&!SAVE.name&&!SAVE.nameAsked){NameAsk.after=id;go(NameAsk);return;}
+ if(id==="nameok"){NameAsk.ok();return;}
+ if(id==="nameskip"){NameAsk.skip();return;}
  if(id==="plushvote"){go(PlushVote);return;}
  if(id==="keep"){go(Keep);return;}
  if(id==="kcopy"){Keep.copy();return;}
@@ -1597,6 +1627,7 @@ function frame(now){const dt=Math.min(.05,(now-last)/1000);last=now;T+=dt;scene.
   const dn=parseInt(QS.get("n")||QS.get("night")||"",10);
   if(dn>=1&&dn<=MAXN&&(dn<=FREE_N||nightOpen(dn)||SAVE.done.includes(dn))){trk("deep-n"+dn);Night.start(dn);}
   else{if(dn>=1&&dn<=MAXN)trk("deep-lock");go(Title);}})();
+if(navigator.webdriver)window.GL_T={go,Win,Night,NameAsk,Home,Title,SAVE:()=>SAVE,scene:()=>scene};
 requestAnimationFrame(frame);
 </script>
 </body>
