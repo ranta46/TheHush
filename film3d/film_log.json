@@ -1426,6 +1426,7 @@
   "first_comment": "Would you open the stove, or keep the lamp on?",
   "egg": "LANTERNFOLD lantern on top of the crate beside the stove (8.6-10.8 s)",
   "note": "Sequel per research 12-25 rule. end_text = NIGHT 2 / Follow - next night 19:03 (last 1.0 s). Posting: pinned/first comment on YouTube Film 45 = 'Night 2 is out - it found the train again.'; owner sets Film 45 Related video -> this film.",
-  "vertical": true
+  "vertical": true,
+  "render_issue": "2026-12-25 15:5x PC run: GPU broke at 11:33 PC clock - frames 228-544 came out empty in ~1 s each (timer said done). Good frames 1-227 kept in frames\\; bad 228-544 moved to film49\\frames_bad\\ (plus raw_bad.mp4). After Blender is reopened: open hush_film49.blend, start blender_render_timer start(dir, 544) + 720x1280 in the same call -> it resumes at 228 (~55 min). Status stays rendering."
  }
 ]
