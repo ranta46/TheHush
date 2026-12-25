@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build a YouTube Playables bundle of Gloamrun (strategy #81).
+"""Build a YouTube Playables bundle of Gloamrun (strategy #82).
 The web game (index.html) already has a guarded Playables adapter (cloud save via
 ytgame.game.saveData/loadData, onPause/onResume, mute, firstFrameReady/gameReady).
 This script only adds the required SDK tag before any game code and zips the bundle.

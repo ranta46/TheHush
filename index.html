@@ -43,7 +43,7 @@ const C={ink:"#0b0a10",night:"#141223",night2:"#1d1a33",brass:"#d6a64a",brassD:"
 
 // ---------- tracking (abacus, namespace tremenvr-play, keys gl.v1.<event>) ----------
 const QS=new URLSearchParams(location.search);
-// YouTube Playables adapter (strategy #81): no-op on the web; inside Playables the SDK gives cloud save, pause and mute.
+// YouTube Playables adapter (strategy #82): no-op on the web; inside Playables the SDK gives cloud save, pause and mute.
 const YTG=(window.ytgame&&window.ytgame.IN_PLAYABLES_ENV)?window.ytgame:null;let YT_LOADED=false,YT_PAUSED=false,YT_MUTED=false,YT_ST=null;
 const WATCH_URL="https://www.youtube.com/watch?v=1h1aXfM7Udc"; // latest weekly Gloamrun film (film3d/vshort_log.json); update when a new week posts
 const TRK={off:!!navigator.webdriver||QS.has("notrack"),sent:{}};
