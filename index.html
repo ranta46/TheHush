@@ -522,7 +522,8 @@ const Title={name:"title",enter(){},
 // ---------- HOME: Rook's Carriage ----------
 const Home={name:"home",enter(){trk("home-open");this.say="";this.sayT=0;this.card=null;
   // away loop: once a day, a saved passenger leaves a note
-  const ld=localDay();if(SAVE.done.length>=2&&SAVE.away!==ld){SAVE.away=ld;save();const i=SAVE.done[Math.floor(Math.random()*SAVE.done.length)]-1;this.msg="While you were away...\n"+AWAY[i];this.msgT=4;trkOnce("away-seen");}},
+  const ld=localDay();if(IN_APP&&SAVE.done.length>=1&&!SAVE.kept&&!SAVE.knudge){SAVE.knudge=1;save();this.msg="Careful!\nThis app can lose your nights. Tap \"Keep my nights\" to save a link.";this.msgT=5;trk("keep-nudge");}
+  else if(SAVE.done.length>=2&&SAVE.away!==ld){SAVE.away=ld;save();const i=SAVE.done[Math.floor(Math.random()*SAVE.done.length)]-1;this.msg="While you were away...\n"+AWAY[i];this.msgT=4;trkOnce("away-seen");}},
  tap(p){if(this.card){this.card=null;return;}
   if(Math.hypot(p.x-180,p.y-310)<60){this.say=ROOK_LINES[Math.floor(Math.random()*ROOK_LINES.length)];this.sayT=2.6;keySpeed=8;SFX.tick();return;}
   if(this.msg){this.msg=null;return;}
@@ -539,7 +540,7 @@ const Home={name:"home",enter(){trk("home-open");this.say="";this.sayT=0;this.ca
   txt("ROOK'S CARRIAGE",W/2,40,20,C.brass,"center","Georgia,serif","900");
   txt("Saved: "+SAVE.done.length+" / "+MAXN,W/2,66,14,C.muted,"center",SANS,"700");
   if(SAVE.done.includes(3)&&starterLeft()>0)button("starter",240,76,112,24,"Starter pack!",{size:12,primary:1});
-  if(SAVE.done.length){button("card",8,76,112,24,"Rook card",{size:12});button("style",8,104,112,24,"Style \u2605"+SAVE.stars,{size:12});button("fanwall",8,132,112,24,"Fan wall"+(FAN.length?" ("+FAN.length+")":""),{size:12});if(SAVE.done.length>=3)button("maker",8,160,112,24,"Make a night",{size:12});button("plushvote",8,SAVE.done.length>=3?188:160,112,24,SAVE.pv?"Plush vote ✓":"Plush vote!",{size:12,primary:!SAVE.pv});}
+  if(SAVE.done.length){button("card",8,76,112,24,"Rook card",{size:12});button("style",8,104,112,24,"Style \u2605"+SAVE.stars,{size:12});button("fanwall",8,132,112,24,"Fan wall"+(FAN.length?" ("+FAN.length+")":""),{size:12});if(SAVE.done.length>=3)button("maker",8,160,112,24,"Make a night",{size:12});button("plushvote",8,SAVE.done.length>=3?188:160,112,24,SAVE.pv?"Plush vote ✓":"Plush vote!",{size:12,primary:!SAVE.pv});button("keep",240,104,112,24,SAVE.kept?"My nights ✓":"Keep my nights",{size:12,primary:IN_APP&&!SAVE.kept});}
   if(this.sayT>0){this.sayT-=dt;ctx.fillStyle="rgba(243,230,207,.95)";rr(30,190,300,40,12);ctx.fill();txt(this.say,180,210,15,"#1b1420","center",SANS,"800");}
   else if(SAVE.done.length<MAXN)txt("Tap Rook. Tap a passenger.",W/2,500,13,C.muted,"center",SANS,"600");
   const n=nextNight(),allDone=SAVE.done.length>=MAXN;
@@ -1432,6 +1433,11 @@ const MyWin={name:"mywin",enter(){this.tk=0;keySpeed=14;this.msg=null;},
 // ---------- button routing ----------
 function onButton(id){
  if(id==="plushvote"){go(PlushVote);return;}
+ if(id==="keep"){go(Keep);return;}
+ if(id==="kcopy"){Keep.copy();return;}
+ if(id==="kshare"){Keep.share();return;}
+ if(id==="kyes"){KeepLoad.yes();return;}
+ if(id==="kno"){KeepLoad.no();return;}
  if(id.startsWith("pv-")){PlushVote.vote(id.slice(3));return;}
  if(id==="play"){playNight(nextNight());}
  else if(id==="home"){go(Home);}
@@ -1477,6 +1483,36 @@ function onButton(id){
  else if(id==="fanshare"){fanCard(1);}else if(id==="fansave"){fanCard(0);}
 }
 
+// ---------- KEEP MY NIGHTS: save link for in-app browsers that lose localStorage (strategy #69) ----------
+const IN_APP=/FBAN|FBAV|Instagram|TikTok|musical_ly|BytedanceWebview|Line\/|Snapchat|YouTube|; wv\)|GSA\//i.test(navigator.userAgent||"");
+function b64e(str){return btoa(unescape(encodeURIComponent(str))).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");}
+function b64d(c){c=c.replace(/-/g,"+").replace(/_/g,"/");while(c.length%4)c+="=";return decodeURIComponent(escape(atob(c)));}
+function keepLink(){const o=Object.assign({},SAVE);delete o.knudge;return location.origin+location.pathname+"?src=keep#save-"+b64e(JSON.stringify(o));}
+function keepParse(h){try{if(!h||h.indexOf("#save-")!==0)return null;const o=JSON.parse(b64d(h.slice(6)));if(o&&typeof o==="object"&&Array.isArray(o.done)&&o.done.every(n=>Number.isInteger(n)&&n>=1&&n<=99))return o;}catch(e){}return null;}
+function clearHash(){try{history.replaceState(null,"",location.pathname+location.search);}catch(e){}}
+const Keep={name:"keep",enter(){trk("keep-open");this.msg=null;},
+ draw(t,dt){nightSky(t);txt("KEEP MY NIGHTS",W/2,48,26,C.brass,"center","Georgia,serif","900");
+  drawRook(180,250,1.0,{t,key:keyA,eye:1});
+  ctx.fillStyle="rgba(243,230,207,.95)";rr(30,330,300,96,12);ctx.fill();
+  wrap("Some apps lose your nights. Keep this link. Open it in Chrome or Safari. Your nights come back.",180,356,270,15,"#1b1420",20,SANS,"800");
+  txt("Saved: "+SAVE.done.length+(SAVE.done.length===1?" night":" nights")+"  \u2605"+(SAVE.stars||0),W/2,450,14,C.candle,"center",SANS,"800");
+  button("kcopy",50,470,260,50,"Copy my link",{primary:1,size:19});
+  if(navigator.share)button("kshare",50,530,260,40,"Send it to me",{size:16});
+  button("back",130,588,100,34,"Back",{size:14});
+  if(this.msg){this.msgT-=dt;if(this.msgT<=0)this.msg=null;else{ctx.fillStyle="rgba(10,8,14,.95)";rr(30,250,300,80,14);ctx.fill();ctx.strokeStyle=C.brass;ctx.lineWidth=2;ctx.stroke();wrap(this.msg,180,280,260,15,C.fg,21,SANS,"700");}}},
+ done(ev,m){if(!SAVE.kept){SAVE.kept=1;save();}trk(ev);this.msg=m;this.msgT=2.6;SFX.tick();},
+ copy(){const l=keepLink(),ok=()=>this.done("keep-copy","Link copied! Paste it in notes or a chat to you."),bad=()=>{try{prompt("Copy this link:",l);this.done("keep-copy-prompt","Keep this link safe.");}catch(e){this.msg="Could not copy. Try \"Send it to me\".";this.msgT=2.4;}};
+  try{if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(l).then(ok,bad);else bad();}catch(e){bad();}},
+ share(){try{navigator.share({title:"My Gloamrun nights",text:"My nights with Rook:",url:keepLink()}).then(()=>this.done("keep-share","Sent! Open it in Chrome or Safari."),()=>{});}catch(e){}}};
+const KeepLoad={name:"keepload",o:null,enter(){},
+ draw(t){nightSky(t);txt("YOUR NIGHTS",W/2,60,28,C.brass,"center","Georgia,serif","900");
+  drawRook(180,250,1.0,{t,key:keyA,eye:1});const n=this.o.done.length;
+  ctx.fillStyle="rgba(243,230,207,.95)";rr(30,330,300,90,12);ctx.fill();
+  txt("This link has "+n+" night"+(n===1?"":"s")+".",180,358,18,"#1b1420","center",SANS,"900");
+  txt(SAVE.done.length?"This phone has "+SAVE.done.length+". Use the link?":"Load them here?",180,390,15,"#6b5a4a","center",SANS,"800");
+  button("kyes",50,450,260,56,"YES, LOAD",{primary:1,size:20});button("kno",50,520,260,44,"No",{size:16});},
+ yes(){SAVE=Object.assign(SAVE,this.o);delete SAVE.knudge;SAVE.kept=1;save();trk("keep-load");clearHash();go(SAVE.done.length?Home:Title);},
+ no(){trk("keep-load-no");clearHash();go(Title);}};
 // ---------- loop ----------
 let last=performance.now();
 function frame(now){const dt=Math.min(.05,(now-last)/1000);last=now;T+=dt;scene.t+=dt;
@@ -1488,7 +1524,9 @@ function frame(now){const dt=Math.min(.05,(now-last)/1000);last=now;T+=dt;scene.
  ctx.save();BTN=[];scene.draw(scene.t,dt);ctx.restore();
  requestAnimationFrame(frame);}
 // deep link from a short: ?n=4 opens that night (nights 1..FREE_N always, later nights only if open)
-(function(){const my=QS.get("my");
+(function(){const ko=keepParse(location.hash);if(location.hash.indexOf("#save-")===0&&!ko){trk("keep-bad");clearHash();}
+  if(ko){KeepLoad.o=ko;trk("keep-open-link");go(KeepLoad);return;}
+  const my=QS.get("my");
   if(my!=null){const m=/^([a-z]+)\.([a-z]+)\.([a-z]+)-(\d{1,2})$/.exec(my),ks=m?[m[1],m[2],m[3]]:null,pi=m?+m[4]:-1;
    if(ks&&ks.every(k=>BK.includes(k))&&pi>=0&&pi<MAXN){trk("my-open");setMy(ks,pi);Night.start(0);return;}trk("my-bad");}
   const dn=parseInt(QS.get("n")||QS.get("night")||"",10);
