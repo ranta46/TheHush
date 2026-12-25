@@ -414,7 +414,7 @@ const NIGHTS=[
 const BELLX=[70,180,290],BELLNOTE=[523,659,784];
 const TKZ=[84,156],TKX0=410,S1N=14,DOORX=[70,180,290],POSTX=[40,110,180,250,320];
 const ENDLINE={22:"...It walked us right to him. Hmph. Why?",21:"...The rails are quiet now. Good hands.",7:"...Tomorrow. It knows our door.",10:"...No answer. We keep looking.",12:"...It followed my lamp. Good. Good.",13:"...It looked at the wrong cup. Hmph.",14:"First light. ...It will come back tonight.",15:"...It knows our door. Not tonight.",16:"...Five lamps. Maybe a train will see.",17:"...A black ticket. No name. Not on my train.",18:"...Snow on our prints. It lost us. Tonight.",19:"...Kesmoor's song. Someone still knows it.",20:"...Found you. Hmph. Took long enough."};
-const MAXN=21,FREE_N=4; // nights 1-4 open at once; from night 5 one new night a day (story cadence)
+const MAXN=22,FREE_N=4; // nights 1-4 open at once; from night 5 one new night a day (story cadence)
 const NEWTXT={hush:"New: HUSH. When it listens, do not move.",signal:"New: SIGNAL. Pick the safe track.",back:"New: it comes from the other side.",four:"Four beats tonight. Hold the bar.",find:"New: FIND. One stone has eyes.",hum:"New: HUM. Shh them before it hears.",call:"New: CALL. Blink only when its eyes close.",return:"New: RETURN. Give back lost things.",lure:"New: LURE. Pull it away with the lamp.",shuffle:"New: SHUFFLE. Watch the candle.",dawn:"Last night. Run to the morning!",door:"Season 2! New: DOOR. Bolt the door it comes to.",hang:"New: HANG. Light lamps for lost trains.",ticket:"New: TICKET. Never punch the black one.",snow:"New: SNOW. Rub out our prints.",bells:"New: BELLS. Ring Kesmoor's song.",beam:"New: BEAM. Find Fern. Not its face!",sway:"New: SWAY. Keep the candle up!",follow:"You chose it! FOLLOW its steps."};
 const PRICES={s1pack:[499,699],starter:[99,199],pass:[299,399,499],support:[499],plush:[2499,2999]};
 function price(id){const a=PRICES[id];return a[SAVE.pt%a.length];}
@@ -918,6 +918,8 @@ const Night={name:"night",
  win(){const n=this.n;if(n===0){trk("my-done");go(MyWin);return;}const first=!SAVE.done.includes(n);Win.got=first?3:1;SAVE.stars=(SAVE.stars||0)+Win.got;save();if(first){SAVE.done.push(n);SAVE.dday[n]=localDay();save();if(n===1)trk("core-done");if(n===3)trk("ch1-done");if(n===10)trk("ch2-done");if(n===14)trk("season1-done");if(n===15)trk("s2-n1-done");if(n===22)trk("s2-n8-done");if(n===16)trk("s2-n2-done");if(n===17)trk("s2-n3-done");if(n===18)trk("s2-n4-done");if(n===19)trk("s2-n5-done");if(n===20)trk("s2-n6-done");if(n===21)trk("s2-n7-done");}trk("night-"+n+"-done");go(Win);},
  update(dt){const b=this.beat;this.pt+=dt;
   if(this.phase==="between"&&this.pt>1.1)this.setupBeat();
+  if(!firstTap&&this.phase==="intro"&&this.pt>2.2){trk("auto-intro");this.setupBeat();return;}
+  if(!firstTap&&this.phase==="instr"&&b&&b.k==="count"&&this.pt>2.6){trk("auto-start");this.phase="play";this.pt=0;return;}
   if(this.phase==="soft"&&this.pt>1.9)this.setupBeat();
   if(this.phase==="assist"&&this.pt>1.8){this.beatDone();return;}
   if(this.phase!=="play"||!b)return;b.t+=dt;const d=b.d;
@@ -1080,7 +1082,7 @@ const Night={name:"night",
    if(this.n===0){txt("A FAN NIGHT",W/2,182,38,C.brass,"center","Georgia,serif","900");txt(d.beats.map(q=>INSTR[q.k][0]).join("  \u00b7  "),W/2,214,13,C.candle,"center",SANS,"900");}else txt("NIGHT "+this.n,W/2,190,44,C.brass,"center","Georgia,serif","900");
    wrap("Tonight: get "+PASS[d.pass].name+" to the next light.",W/2,240,320,16,C.fg,22,SANS,"700");
    if(d.isNew){ctx.fillStyle="rgba(216,50,42,.9)";rr(40,268,280,30,8);ctx.fill();txt(d.vote&&SAVE["v"+d.n]!==d.vote?"Players chose it! FOLLOW its steps.":NEWTXT[d.isNew],180,283,13,"#fff","center",SANS,"800");}
-   drawPassenger(PASS[d.pass],180,345,1.6,t);drawRook(180,475,1,{t,key:keyA});txt("Tap to start",W/2,585,16,C.muted,"center",SANS,"700");return;}
+   drawPassenger(PASS[d.pass],180,345,1.6,t);drawRook(180,475,1,{t,key:keyA});{const pu=.75+.25*Math.sin(t*5);ctx.fillStyle="rgba(255,196,90,"+pu+")";rr(105,566,150,36,18);ctx.fill();txt("TAP TO START",W/2,584,15,"#1b1420","center",SANS,"900");}return;}
   if(b.k==="count")this.drawCount(t,b);else if(b.k==="hide")this.drawHide(t,b);else if(b.k==="hush")this.drawHush(t,b);else if(b.k==="signal")this.drawSignal(t,b);else if(b.k==="find")this.drawFind(t,b);else if(b.k==="hum")this.drawHum(t,b);else if(b.k==="call")this.drawCall(t,b);else if(b.k==="return")this.drawReturn(t,b);else if(b.k==="lure")this.drawLure(t,b);else if(b.k==="shuffle")this.drawShuffle(t,b);else if(b.k==="dawn")this.drawDawn(t,b);else if(b.k==="door")this.drawDoor(t,b);else if(b.k==="hang")this.drawHang(t,b);else if(b.k==="ticket")this.drawTicket(t,b);else if(b.k==="snow")this.drawSnow(t,b);else if(b.k==="bells")this.drawBells(t,b);else if(b.k==="beam")this.drawBeam(t,b);else if(b.k==="sway")this.drawSway(t,b);else if(b.k==="follow")this.drawFollow(t,b);else this.drawLights(t,b);
   // HUD
   ctx.fillStyle="rgba(10,8,14,.7)";ctx.fillRect(VX,VY,VW,38-VY);txt(this.n===0?"FAN NIGHT":"NIGHT "+this.n,14,19,14,C.brass,"left",SANS,"900");
@@ -1088,8 +1090,9 @@ const Night={name:"night",
   if(this.sayT>0){this.sayT-=dt;ctx.fillStyle="rgba(243,230,207,.95)";rr(60,52,240,34,10);ctx.fill();txt(this.rookSay,180,70,15,"#1b1420","center",SANS,"800");}
   if(this.phase==="soft"){ctx.fillStyle="rgba(5,4,8,"+Math.min(.6,this.pt*.8)+")";ctx.fillRect(VX,VY,VW,VH);txt("CLOSE!",W/2,250,40,C.brass,"center","Georgia,serif","900");txt(this.n===1?(this.softB>=2?"Last try. Rook is ready.":"Again. Rook will help."):"One more time.",W/2,290,18,C.fg,"center",SANS,"700");}
   if(this.phase==="assist"){ctx.fillStyle="rgba(5,4,8,"+Math.min(.9,this.pt*1.6)+")";ctx.fillRect(VX,VY,VW,VH);drawRook(180,390,1.2,{t,key:keyA,eye:1,look:1});txt("ROOK HELPS",W/2,200,34,C.brass,"center","Georgia,serif","900");txt("Hmph. Too slow. I did it. Next!",W/2,240,17,C.fg,"center",SANS,"700");}
-  if(this.phase==="instr"){const I=INSTR[b.k];ctx.fillStyle="rgba(5,4,8,.78)";ctx.fillRect(VX,VY,VW,VH);ctx.fillStyle="rgba(20,16,26,.95)";rr(30,200,300,220,16);ctx.fill();ctx.strokeStyle=C.brass;ctx.lineWidth=2;ctx.stroke();
-   txt(I[0],180,240,30,C.red,"center","Georgia,serif","900");wrap(I[1],180,286,260,17,C.fg,23,SANS,"700");wrap(I[2],180,336,260,17,C.candle,23,SANS,"800");txt("Tap to begin",180,396,14,C.muted,"center",SANS,"700");}
+  if(this.phase==="instr"){const I=INSTR[b.k];ctx.fillStyle="rgba(5,4,8,"+(firstTap?.78:.5)+")";ctx.fillRect(VX,VY,VW,VH);ctx.fillStyle="rgba(20,16,26,.95)";rr(30,200,300,220,16);ctx.fill();ctx.strokeStyle=C.brass;ctx.lineWidth=2;ctx.stroke();
+   txt(I[0],180,240,30,C.red,"center","Georgia,serif","900");wrap(I[1],180,286,260,17,C.fg,23,SANS,"700");wrap(I[2],180,336,260,17,C.candle,23,SANS,"800");const pu=.75+.25*Math.sin(t*5);ctx.fillStyle="rgba(255,196,90,"+pu+")";rr(95,376,170,34,17);ctx.fill();txt(firstTap||b.k!=="count"?"TAP TO BEGIN":"WATCH...",180,393,15,"#1b1420","center",SANS,"900");
+   if(!firstTap&&b.k==="count"){ctx.fillStyle="rgba(255,255,255,.2)";rr(95,414,170,4,2);ctx.fill();ctx.fillStyle=C.candle;rr(95,414,Math.max(4,170*Math.min(1,this.pt/2.6)),4,2);ctx.fill();}}
   if(this.phase==="between"){txt("Good.",W/2,H/2,40,C.candle,"center","Georgia,serif","900");}
  },
  drawCount(t,b){const dark=b.dark>0;
@@ -1570,7 +1573,7 @@ function share(){const n=Night.n,url="https://ranta46.github.io/TheHush/?src=sha
   try{navigator.clipboard.writeText(text+" "+url).then(()=>{Win.shared=2;}).catch(()=>{});}catch(e){}}
 
 // ---------- MAKE A NIGHT (fan tool, strategy #38: fans make and share their own night) ----------
-const BK=["count","hide","lights","hush","signal","find","hum","call","return","lure","shuffle","dawn","door","hang","ticket","snow","bells","beam","sway"];
+const BK=["count","hide","lights","hush","signal","find","hum","call","return","lure","shuffle","dawn","door","hang","ticket","snow","bells","beam","sway","follow"];
 // beat settings = the latest story night that has this beat (so a fan night is as hard as the story)
 function beatP(k){for(let n=MAXN;n>=1;n--){const q=NIGHTS[n].beats.find(o=>o.k===k);if(q)return JSON.parse(JSON.stringify(q));}return null;}
 function beatSeen(k){return SAVE.done.some(n=>NIGHTS[n]&&NIGHTS[n].beats.some(o=>o.k===k));}
