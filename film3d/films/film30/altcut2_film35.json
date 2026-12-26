@@ -1,0 +1,64 @@
+{
+ "source": "gloamrun/films/gloamrun_film35_9x16.mp4",
+ "segs": [
+  [
+   19.9,
+   24.45,
+   {
+    "crop": [
+     830,
+     1476,
+     235,
+     162
+    ]
+   }
+  ],
+  [
+   0.0,
+   19.9
+  ]
+ ],
+ "hook": [
+  "It blinks.",
+  "That's when we run."
+ ],
+ "hook_b": [
+  "Four blinks.",
+  "Four chances to run."
+ ],
+ "ask": "Count its blinks.",
+ "band_px": 400,
+ "hook_until_s": 3.2,
+ "brand": "lanternfold.safe_brand",
+ "kind": "altcut2",
+ "note": "2nd alt cut of PC Film 35 = repeat of our best alt cut (alt cut 35, 12-14 10:43: IG 1,448 / skip 23.9 % / 11 likes, YT 1,129). Same segs + same hook (rule 12-10: repeat the best by numbers); new: A-OR-B title + last-1.0 s follow panel (12-24 rule). Posted 12-26 19:03 because Film 54 (Night 2 of Five Steps) is still rendering after the GPU failure; caption keeps the promise 'Night 2 is coming - follow'.",
+ "refs": [
+  {
+   "ref": "own alt cut 35 (IG 1,448 / 23.9 %) + RUNBOOK 12-10 'repeat the best by 48 h numbers'",
+   "technique": "REPEAT THE HIT (same footage, same hook)",
+   "how_here": "identical segs and burned hook as alt cut 35; only the title and last-second panel change"
+  },
+  {
+   "ref": "Elf on the Shelf 'proof' + CANON 12-13 (USE NEXT 2)",
+   "technique": "IT MOVES WHEN THE LAMP BLINKS - LIVE COUNT",
+   "how_here": "4 blinks = 4 dashes at 0.3 / 1.7 / 3.1 / 4.4 s, 'Count its blinks.'"
+  },
+  {
+   "ref": "WATLAS + IvyBears (USE NEXT 1)",
+   "technique": "LAST SECOND = FOLLOW PROMISE",
+   "how_here": "end_text 'NEW NIGHT EVERY DAY / Follow - next night 19:03' over the last 1.0 s"
+  },
+  {
+   "ref": "Bodi A-OR-B (USE NEXT 6)",
+   "technique": "A-OR-B POSTING TITLE",
+   "how_here": "'Run or hide? It blinks four times 😨'"
+  }
+ ],
+ "end_text": [
+  "NEW NIGHT EVERY DAY",
+  "Follow - next night 19:03"
+ ],
+ "title_aorb": "Run or hide? It blinks four times 😨",
+ "question": "Would you run on its blinks, or stay in the cave?",
+ "answer": 4
+}

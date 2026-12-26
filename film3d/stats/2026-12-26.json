@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-26",
+ "run": "posting 18:33 (Saturday, weekly)",
+ "accounts": {
+  "youtube_subs": 74,
+  "tiktok_followers": 48,
+  "instagram_followers": 2,
+  "total": 124
+ },
+ "week_posts_12_19_25": {
+  "ig_reels": 14,
+  "ig_views": 2096,
+  "ig_likes": 7,
+  "ig_shares_saves": 1,
+  "tt_posts": 14,
+  "tt_views": 2677,
+  "tt_likes": 65,
+  "yt_shorts_rows_12_17_23": 13,
+  "yt_views": 9333,
+  "yt_likes": 42
+ },
+ "yt_channel": {
+  "YTEV02_views_12_22": 743,
+  "YTEV03_revenue": 0,
+  "note": "YTEV rows end 12-22, subs 74 flat 12-23..25"
+ },
+ "weekly_longform": {
+  "1h1aXfM7Udc_views": 34,
+  "SXeUzJaFacs_views": 21
+ },
+ "game_gl": {
+  "open": 13,
+  "first-tap": 3,
+  "night-1-start": 7,
+  "ret-d1": 1,
+  "src-yt": 8,
+  "deep-n1": 5
+ },
+ "ride": {
+  "page/open": 33,
+  "ride/again": 5
+ },
+ "love_score_approx": 12.7,
+ "love_inputs": {
+  "eng_per_100": 0.82,
+  "follows_per_1000": 0.0,
+  "shares_saves_per_1000": 0.07,
+  "ig_avg_watch_s": 9.3
+ },
+ "latest_reads": {
+  "alt_cut2_45_12_26": "not in rows yet",
+  "film53_night2": "IG 108 / 49.5 %, TT 53",
+  "alt_cut49": "IG 132 / 38.0 %, TT 188"
+ }
+}

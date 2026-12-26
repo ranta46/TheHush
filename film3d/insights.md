@@ -9,6 +9,18 @@
 
 # Gloamrun 3D films: insights (newest first)
 
+## 2026-12-26 18:50 JST (posting run, Saturday = weekly)
+| | YT subs | TT | IG | total | 7-d views (posts 12-19..25) | Love |
+|---|---|---|---|---|---|---|
+| 12-26 | 74 | 48 | 2 | 124 (=) | YT 9,333 (13 shorts, rows 12-17..23) / TT 2,677 / IG 2,096 = ~14,100 | ~13 (approx; eng 0.8 / 100 views, shares+saves 0.07 / 1,000, follows ~0) |
+- No hit this week (target 10,000 on one network: best single post = Film 45 IG 1,234 on 12-18). Subs flat 74 since 12-23. YT Shorts give ~700-1,000 views per post but ~0 follows; IG likes 0-1 per reel.
+- Best ever by numbers: alt cut 35 'It blinks. That's when we run.' (12-14 10:43: IG 1,448 / 23.9 % / 11 likes, YT 1,129) and Film 43 'The window shakes. It's not the wind.' (12-12: IG 919 / 27.8 %, YT 1,061). Their re-bands with NEW openers/hooks did far worse (alt cut 43 IG 126 / 38.0 %, alt cut 45 YT 176).
+- Tonight 19:03: 2nd alt cut Film 35 = exact repeat of alt cut 35 (+ A-OR-B title 'Run or hide? It blinks four times 😨' + follow panel), caption keeps 'Night 2 of Five Steps is coming' (Film 54 still rendering). Tomorrow 10:43: 2nd alt cut Film 43 with its OWN opener + hook ('Stare or blink? It gets seven steps 😨').
+- Weekly 12-20..26 (14 nights, 5:44) -> YouTube + Facebook 12-27 15:33. Last two weeklies got 34 / 21 views: long-form watch hours still ~0.
+- Change (one lever): when stock is 0, the slots re-run our TOP hits with their ORIGINAL opener + hook (only title + last-second panel change) instead of new re-bands. Judge 12-28/29: alt cut2 35 vs alt cut 35 (IG 1,448), alt cut2 43 vs Film 43 (IG 919) and alt cut 43 (126).
+- Game: gl src-yt 8 / deep-n1 5 = the YouTube caption link is the only link that brings players. Ride page/open 33.
+- Ops: Facebook ERROR on every post since 12-12 (Page Access Token) - owner must reconnect FB in Metricool. IG trial reels skipped (2 followers). PC Film 54 still 'rendering' (GPU failure 12-25). Both PC tasks enabled.
+
 ## 2026-12-25 18:45 JST (posting run)
 | | YT subs | TT | IG | total | 7-d views (posts) | Love |
 |---|---|---|---|---|---|---|

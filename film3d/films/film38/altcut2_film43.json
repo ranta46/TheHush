@@ -1,0 +1,92 @@
+{
+ "source": "gloamrun/films/gloamrun_film43_9x16.mp4",
+ "kind": "altcut2",
+ "segs": [
+  [
+   0.0,
+   17.9
+  ],
+  [
+   20.0,
+   24.8
+  ],
+  [
+   26.6,
+   27.45
+  ]
+ ],
+ "hook": [
+  "The window shakes.",
+  "It's not the wind."
+ ],
+ "hook_b": [
+  "Seven steps.",
+  "Can you count them all?"
+ ],
+ "ask": "Count its steps.",
+ "answer": 7,
+ "end_text": [
+  "NEW NIGHT EVERY DAY",
+  "Follow - next night 19:03"
+ ],
+ "title_aorb": "Stare or blink? It gets seven steps 😨",
+ "question": "Would you keep your eyes open, or shut them?",
+ "band_px": 400,
+ "hook_until_s": 3.2,
+ "brand": "lanternfold.safe_brand",
+ "note": "2nd alt cut of PC Film 43 Seven Steps (IG 919 / 27.8 %, YT 1,061 as posted 12-12 with its own opener + hook). Alt cut 43 (12-19) changed opener (crop zoom) + hook and got IG 126 / 38.0 %. This keeps the original opener and burned hook (12-25 rule: a hit goes out again with its own opener), cuts the slow '...Was it too slow?' beat (17.9-20.0) and the empty tail (24.8-26.6), adds the A-OR-B title and last-1.0 s follow panel.",
+ "voice_lines": [
+  [
+   1.2,
+   2.9,
+   "It only moves when I blink. (in film)"
+  ],
+  [
+   4.0,
+   5.8,
+   "Lamps out, folks. Hide with me. (in film)"
+  ],
+  [
+   6.7,
+   8.2,
+   "My eye keeps blinking. Stop it! (in film)"
+  ],
+  [
+   11.4,
+   12.8,
+   "...Don't move. (in film)"
+  ],
+  [
+   15.6,
+   17.0,
+   "Hmph. Too slow. (in film)"
+  ],
+  [
+   19.9,
+   22.5,
+   "Seven steps. Did you get seven? (in film)"
+  ]
+ ],
+ "refs": [
+  {
+   "ref": "own Film 43 (IG 919 / 27.8 %) + RUNBOOK 12-25 'hit as Night 1 keeps its own opener'",
+   "technique": "REPEAT THE HIT WITH ITS OWN OPENER",
+   "how_here": "original frame 0 (mask at the shaking window, lamp blink-step at 0.8 s) and original hook kept"
+  },
+  {
+   "ref": "Elf on the Shelf 'proof' + CANON 12-13 (USE NEXT 2)",
+   "technique": "IT MOVES WHEN THE LAMP BLINKS - COUNT ITS STEPS",
+   "how_here": "all 7 steps kept (0.8-10.6 s), paid off by 'Seven steps. Did you get seven?'"
+  },
+  {
+   "ref": "WATLAS + IvyBears (USE NEXT 1)",
+   "technique": "LAST SECOND = FOLLOW PROMISE",
+   "how_here": "end_text over the last 1.0 s"
+  },
+  {
+   "ref": "Bodi A-OR-B (USE NEXT 6)",
+   "technique": "A-OR-B POSTING TITLE",
+   "how_here": "'Stare or blink? It gets seven steps 😨'"
+  }
+ ]
+}

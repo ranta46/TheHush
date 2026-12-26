@@ -3423,6 +3423,170 @@
     "bluesky": 485349059,
     "pinterest": 485349067
    }
+  },
+  {
+   "kind": "altcut2",
+   "film_no": 35,
+   "date": "2026-12-26 19:03 JST",
+   "source": "2nd ALT CUT of PC Film 35 = repeat of our best alt cut (alt cut 35: IG 1,448 / 23.9 %, YT 1,129); stock 0 because Film 54 is still rendering",
+   "video": "gloamrun/shorts/gloamrun_altcut2_film35.mp4",
+   "video_b": "gloamrun/shorts/gloamrun_altcut2_film35_b.mp4",
+   "cover": "gloamrun/shorts/gloamrun_altcut2_film35_cover.jpg",
+   "cut": "film3d/films/film30/altcut2_film35.json",
+   "media_sha": "7b90f5c147ae75722c4d1efaa5e399313460493a",
+   "length_s": 25.5,
+   "segs": [
+    [
+     19.9,
+     24.45,
+     {
+      "crop": [
+       830,
+       1476,
+       235,
+       162
+      ]
+     }
+    ],
+    [
+     0.0,
+     19.9
+    ]
+   ],
+   "hook": "It blinks. That's when we run.",
+   "hook_b": "Four blinks. Four chances to run.",
+   "ask": "Count its blinks.",
+   "answer": 4,
+   "title_aorb": "Run or hide? It blinks four times 😨",
+   "question": "Would you run on its blinks, or stay in the cave?",
+   "refs": [
+    {
+     "ref": "own alt cut 35 (IG 1,448 / 23.9 %) + RUNBOOK 12-10 'repeat the best by 48 h numbers'",
+     "technique": "REPEAT THE HIT (same footage, same hook)",
+     "how_here": "identical segs and burned hook as alt cut 35; only the title and last-second panel change"
+    },
+    {
+     "ref": "Elf on the Shelf 'proof' + CANON 12-13 (USE NEXT 2)",
+     "technique": "IT MOVES WHEN THE LAMP BLINKS - LIVE COUNT",
+     "how_here": "4 blinks = 4 dashes at 0.3 / 1.7 / 3.1 / 4.4 s, 'Count its blinks.'"
+    },
+    {
+     "ref": "WATLAS + IvyBears (USE NEXT 1)",
+     "technique": "LAST SECOND = FOLLOW PROMISE",
+     "how_here": "end_text 'NEW NIGHT EVERY DAY / Follow - next night 19:03' over the last 1.0 s"
+    },
+    {
+     "ref": "Bodi A-OR-B (USE NEXT 6)",
+     "technique": "A-OR-B POSTING TITLE",
+     "how_here": "'Run or hide? It blinks four times 😨'"
+    }
+   ],
+   "trial_reel": "skipped (IG follower requirement); hook_b file made",
+   "post_ids": {
+    "youtube": 486545807,
+    "tiktok": 486545827,
+    "instagram": 486545844,
+    "facebook": 486545855,
+    "threads": 486545879,
+    "bluesky": 486545893,
+    "pinterest": 486545913
+   }
+  },
+  {
+   "kind": "altcut2",
+   "film_no": 43,
+   "date": "2026-12-27 10:43 JST",
+   "source": "2nd ALT CUT of PC Film 43 Seven Steps with its OWN opener + hook (Film 43: IG 919 / 27.8 %, YT 1,061; alt cut 43 with a new opener got IG 126)",
+   "video": "gloamrun/shorts/gloamrun_altcut2_film43.mp4",
+   "video_b": "gloamrun/shorts/gloamrun_altcut2_film43_b.mp4",
+   "cover": "gloamrun/shorts/gloamrun_altcut2_film43_cover.jpg",
+   "cut": "film3d/films/film38/altcut2_film43.json",
+   "media_sha": "7b90f5c147ae75722c4d1efaa5e399313460493a",
+   "length_s": 24.7,
+   "segs": [
+    [
+     0.0,
+     17.9
+    ],
+    [
+     20.0,
+     24.8
+    ],
+    [
+     26.6,
+     27.45
+    ]
+   ],
+   "hook": "The window shakes. It's not the wind.",
+   "hook_b": "Seven steps. Can you count them all?",
+   "ask": "Count its steps.",
+   "answer": 7,
+   "title_aorb": "Stare or blink? It gets seven steps 😨",
+   "question": "Would you keep your eyes open, or shut them?",
+   "refs": [
+    {
+     "ref": "own Film 43 (IG 919 / 27.8 %) + RUNBOOK 12-25 'hit as Night 1 keeps its own opener'",
+     "technique": "REPEAT THE HIT WITH ITS OWN OPENER",
+     "how_here": "original frame 0 (mask at the shaking window, lamp blink-step at 0.8 s) and original hook kept"
+    },
+    {
+     "ref": "Elf on the Shelf 'proof' + CANON 12-13 (USE NEXT 2)",
+     "technique": "IT MOVES WHEN THE LAMP BLINKS - COUNT ITS STEPS",
+     "how_here": "all 7 steps kept (0.8-10.6 s), paid off by 'Seven steps. Did you get seven?'"
+    },
+    {
+     "ref": "WATLAS + IvyBears (USE NEXT 1)",
+     "technique": "LAST SECOND = FOLLOW PROMISE",
+     "how_here": "end_text over the last 1.0 s"
+    },
+    {
+     "ref": "Bodi A-OR-B (USE NEXT 6)",
+     "technique": "A-OR-B POSTING TITLE",
+     "how_here": "'Stare or blink? It gets seven steps 😨'"
+    }
+   ],
+   "voice_lines": [
+    [
+     1.2,
+     2.9,
+     "It only moves when I blink. (in film)"
+    ],
+    [
+     4.0,
+     5.8,
+     "Lamps out, folks. Hide with me. (in film)"
+    ],
+    [
+     6.7,
+     8.2,
+     "My eye keeps blinking. Stop it! (in film)"
+    ],
+    [
+     11.4,
+     12.8,
+     "...Don't move. (in film)"
+    ],
+    [
+     15.6,
+     17.0,
+     "Hmph. Too slow. (in film)"
+    ],
+    [
+     19.9,
+     22.5,
+     "Seven steps. Did you get seven? (in film)"
+    ]
+   ],
+   "trial_reel": "skipped (IG follower requirement); hook_b file made",
+   "post_ids": {
+    "youtube": 486546397,
+    "tiktok": 486546422,
+    "instagram": 486546437,
+    "facebook": 486546452,
+    "threads": 486546468,
+    "bluesky": 486546486,
+    "pinterest": 486546497
+   }
   }
  ],
  "weekly": [
@@ -3467,6 +3631,19 @@
    "note": "use 1h1aXfM7Udc in shorts descriptions from 12-20 19:03",
    "youtube_url": "https://www.youtube.com/watch?v=1h1aXfM7Udc",
    "published": "2026-12-20 15:33 JST YouTube OK (1h1aXfM7Udc); Facebook ERROR (Object 1081415088384576 / permissions)"
+  },
+  {
+   "week": "2026-12-20..12-26",
+   "video": "gloamrun/weekly/gloamrun_week_2026-12-20_12-26.mp4",
+   "duration": 344.3,
+   "nights": 14,
+   "media_sha": "7b90f5c147ae75722c4d1efaa5e399313460493a",
+   "scheduled": "2026-12-27 15:33 JST",
+   "metricool_ids": {
+    "youtube": 486546798,
+    "facebook": 486546826
+   },
+   "note": "next run: fill youtube_url after publish; until then keep 1h1aXfM7Udc in shorts descriptions"
   }
  ]
 }
