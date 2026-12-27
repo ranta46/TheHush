@@ -138,6 +138,12 @@ duration s, YTVP09 likes, YTVP11 comments, YTVP12 shares) for every "Gloamrun Fi
 Save film3d/stats/YYYY-MM-DD.json. Compare each film's views and avg view duration / length (retention %) with
 the others. Write 1-3 findings + the change made at the top of film3d/insights.md (keep all past entries).
 Then APPLY the change right away by editing "Current rules (auto-updated)" below (the PC run reads it every film):
+- 2026-12-27 OWNER ASK "how do people get to know the CHANNEL itself" + DATA: YT subs 67 -> 75 in 14 days at ~1,400 views/day; follow CTAs, Part 2 and the weekly compilation did NOT move it. Shorts viewers watch the loop, not the channel. CHANGE THE FORM (top priority, judge by subs per 10,000 views weekly):
+  (a) ROOK ANSWERS YOU: 3 of every 7 shorts are Rook replying to a real viewer comment (comment text shown as a card at 0 s, Rook reacts in character; never mock the viewer; pick from YouTube/TikTok/IG comments the posting run can read; if none can be read, use a question from the first-comment polls). Caption: "Comment a question - Rook may answer it next." Viewers follow to see if they get picked.
+  (b) BINGE EPISODE: replace the weekly compilation with a 5-8 min story episode (16:9 + vertical) that stitches the week's nights into one story with a beginning, a cliffhanger and Rook's voice lines; title "Gloamrun Episode N: <story>". Every short of that week links to it (caption + first comment). Long videos turn viewers into subscribers far more than loops.
+  (c) ONE NAME EVERYWHERE: every title starts "Gloamrun |", every short ends on the same 1 s brand card (logo + "New night every day"), so viewers remember the channel, not just one clip.
+  (d) CHANNEL PAGE KIT: make launch_kit/youtube/ (banner 2560x1440 safe area, 30 s channel trailer = best moments + "New night every day / Play the game", playlist names + descriptions, About text EN/JA). The owner sets it once in YouTube Studio.
+  Keep (a)/(b)/(c) if subs per 10,000 views rises within 2 weeks; otherwise change again.
 allowed = cold open choice, story pace (when the Hush appears), shot length, line count/wording, title style
 (posting title "Gloamrun Film N: <title> | Rook and the Hush" may get a short hook before it), thumbnail/poster
 choice, description text. Never change: canon, the approved 3D models, GPU safety, one film per day, posting time.
