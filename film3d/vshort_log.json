@@ -3587,6 +3587,118 @@
     "bluesky": 486546486,
     "pinterest": 486546497
    }
+  },
+  {
+   "kind": "altcut2",
+   "film_no": 30,
+   "date": "2026-12-27 19:03 JST",
+   "source": "2nd ALT CUT of PC Film 30 Two Green Lights = our biggest IG read (IG 1,668 @48h, 11-29) with its OWN opener + hook; stock 0 (Film 54 still rendering)",
+   "video": "gloamrun/shorts/gloamrun_altcut2_film30.mp4",
+   "video_b": "gloamrun/shorts/gloamrun_altcut2_film30_b.mp4",
+   "cover": "gloamrun/shorts/gloamrun_altcut2_film30_cover.jpg",
+   "cut": "film3d/films/film25/altcut2_film30.json",
+   "media_sha": "49a446a1f31ff6ad2823b1b4a445a1bf3d7c1f40",
+   "length_s": 26.9,
+   "segs": [
+    [
+     0.0,
+     25.9
+    ]
+   ],
+   "hook": "Green means go. Count the lights.",
+   "hook_b": "Red means stop. Then it turned green.",
+   "ask": "How many green lights?",
+   "answer": 2,
+   "title_aorb": "Stop or go? The signal turns green 😨",
+   "question": "Would you wait at the red light, or go on the green?",
+   "refs": [
+    {
+     "ref": "own Film 30 (IG 1,668 @48h) + RUNBOOK 12-26 'RE-RUN THE TOP HITS AS THEY WERE'",
+     "technique": "REPEAT THE HIT WITH ITS OWN OPENER",
+     "how_here": "original frame 0 (the Hush over the red signal, Rook in front) and the original burned hook 'Green means go. Count the lights.' kept, whole loop kept"
+    },
+    {
+     "ref": "Elf on the Shelf 'proof' + CANON 12-13 (USE NEXT 2)",
+     "technique": "LIVE COUNT",
+     "how_here": "'How many green lights?' = the giant's two eyes, paid off by Rook's 'Wait. Two green lights?'"
+    },
+    {
+     "ref": "WATLAS + IvyBears (USE NEXT 1)",
+     "technique": "LAST SECOND = FOLLOW PROMISE",
+     "how_here": "end_text over the last 1.0 s"
+    },
+    {
+     "ref": "Bodi A-OR-B (USE NEXT 6)",
+     "technique": "A-OR-B POSTING TITLE",
+     "how_here": "'Stop or go? The signal turns green 😨'"
+    }
+   ],
+   "trial_reel": "skipped (IG follower requirement); hook_b file made",
+   "post_ids": {
+    "youtube": 487943767,
+    "tiktok": 487943782,
+    "instagram": 487943798,
+    "facebook": 487943816,
+    "threads": 487943834,
+    "bluesky": 487943850,
+    "pinterest": 487943863
+   }
+  },
+  {
+   "kind": "altcut2",
+   "film_no": 37,
+   "date": "2026-12-28 10:43 JST",
+   "source": "2nd ALT CUT of PC Film 37 Not One Tick (IG 671 / skip 26.4 %, TT 284, YT ~1,000) with its OWN opener + hook; altcut15 37 (re-ordered, new hook) got IG 138",
+   "video": "gloamrun/shorts/gloamrun_altcut2_film37.mp4",
+   "video_b": "gloamrun/shorts/gloamrun_altcut2_film37_b.mp4",
+   "cover": "gloamrun/shorts/gloamrun_altcut2_film37_cover.jpg",
+   "cut": "film3d/films/film32/altcut2_film37.json",
+   "media_sha": "49529ce06f25a3812a0f0d311a54287660a74da5",
+   "length_s": 29.0,
+   "segs": [
+    [
+     0.0,
+     27.95
+    ]
+   ],
+   "hook": "Lights out? Not one sound.",
+   "hook_b": "One tick and it finds us.",
+   "ask": "Count the ticks.",
+   "answer": null,
+   "title_aorb": "Hold it or hide? Rook's key won't stop ticking 😨",
+   "question": "Would you hold the key still, or jump off the train?",
+   "refs": [
+    {
+     "ref": "own Film 37 (IG 671 / skip 26.4 %, TT 284) + RUNBOOK 12-26 'RE-RUN THE TOP HITS AS THEY WERE'",
+     "technique": "REPEAT THE HIT WITH ITS OWN OPENER",
+     "how_here": "original frame 0 (mask over the engine) + original burned hook kept, whole loop"
+    },
+    {
+     "ref": "Unloved 2 / Punch the Monkey (USE NEXT, 12-27)",
+     "technique": "SMALL ONE THE VIEWER WANTS TO PROTECT",
+     "how_here": "the loved beat = Rook holding his own ticking key still with both wings under the giant's face ('Uh oh. My key ticks!')"
+    },
+    {
+     "ref": "WATLAS + IvyBears (USE NEXT 1)",
+     "technique": "LAST SECOND = FOLLOW PROMISE",
+     "how_here": "end_text over the last 1.0 s, after Rook's 'Ride with me tomorrow?'"
+    },
+    {
+     "ref": "Bodi A-OR-B (USE NEXT 6)",
+     "technique": "A-OR-B POSTING TITLE",
+     "how_here": "'Hold it or hide? Rook's key won't stop ticking 😨'"
+    }
+   ],
+   "trial_reel": "skipped (IG follower requirement); hook_b file made",
+   "post_ids": {
+    "youtube": 487945809,
+    "tiktok": 487945825,
+    "instagram": 487945838,
+    "facebook": 487945860,
+    "threads": 487945881,
+    "bluesky": 487945895,
+    "pinterest": 487945919
+   }
   }
  ],
  "weekly": [
@@ -3643,7 +3755,8 @@
     "youtube": 486546798,
     "facebook": 486546826
    },
-   "note": "next run: fill youtube_url after publish; until then keep 1h1aXfM7Udc in shorts descriptions"
+   "note": "next run: fill youtube_url after publish; until then keep 1h1aXfM7Udc in shorts descriptions",
+   "published": "2026-12-27 15:33 JST YouTube PUBLISHED (486546798, URL not in Metricool rows yet); Facebook ERROR (Object 1081415088384576 / permissions)"
   }
  ]
 }

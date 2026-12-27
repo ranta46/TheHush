@@ -1,0 +1,23 @@
+{
+ "source": "gloamrun/films/gloamrun_film30_9x16.mp4",
+ "kind": "altcut2",
+ "segs": [[0.0, 25.9]],
+ "hook": ["Green means go.", "Count the lights."],
+ "hook_b": ["Red means stop.", "Then it turned green."],
+ "ask": "How many green lights?",
+ "answer": 2,
+ "end_text": ["NEW NIGHT EVERY DAY", "Follow - next night 19:03"],
+ "title_aorb": "Stop or go? The signal turns green 😨",
+ "question": "Would you wait at the red light, or go on the green?",
+ "band_px": 450,
+ "hook_until_s": 3.2,
+ "brand": "lanternfold.safe_brand",
+ "note": "2nd alt cut of PC Film 30 Two Green Lights = our biggest IG read ever (IG 1,668 @48h, avg 16.0 s, 11-29 20:33) with its OWN opener + hook (alt cut 30 12-11 changed the hook to 'The signal turned green. Then it blinked.' and got IG 139 / 36.5 %). 12-26 rule: stock 0 -> re-run a top hit >= 10 days old as it was; only the A-OR-B title, the band ask and the last-1.0 s follow panel change.",
+ "voice_lines": [[1.0, 3.0, "Red light. We stop and wait. (in film)"], [7.0, 9.0, "Green means go. That's the rule. (in film)"], [10.0, 12.0, "Green! ...Wait. Two green lights? (in film)"], [14.0, 16.0, "That's not a signal! Full steam! (in film)"], [19.0, 22.0, "...Don't look up. Keep rolling. (in film)"], [22.5, 25.0, "...The next signal is red too. (in film)"]],
+ "refs": [
+  {"ref": "own Film 30 (IG 1,668 @48h) + RUNBOOK 12-26 'RE-RUN THE TOP HITS AS THEY WERE'", "technique": "REPEAT THE HIT WITH ITS OWN OPENER", "how_here": "original frame 0 (the Hush over the red signal, Rook in front) and the original burned hook 'Green means go. Count the lights.' kept, whole loop kept"},
+  {"ref": "Elf on the Shelf 'proof' + CANON 12-13 (USE NEXT 2)", "technique": "LIVE COUNT", "how_here": "'How many green lights?' = the giant's two eyes, paid off by Rook's 'Wait. Two green lights?'"},
+  {"ref": "WATLAS + IvyBears (USE NEXT 1)", "technique": "LAST SECOND = FOLLOW PROMISE", "how_here": "end_text over the last 1.0 s"},
+  {"ref": "Bodi A-OR-B (USE NEXT 6)", "technique": "A-OR-B POSTING TITLE", "how_here": "'Stop or go? The signal turns green 😨'"}
+ ]
+}

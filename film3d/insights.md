@@ -9,6 +9,17 @@
 
 # Gloamrun 3D films: insights (newest first)
 
+## 2026-12-27 18:45 JST (posting run, Sunday = weekly table)
+| | YT subs | TT | IG | total | 7-d views (posts 12-21..26) | Love |
+|---|---|---|---|---|---|---|
+| 12-27 | 75 | 49 | 2 | 126 (+2) | YT 3,428 (5 posts, rows to 12-23) / TT 2,011 / IG 1,726 = ~7,200 + YT lag | ~13 (=) |
+- No hit (best of week: Film 49 YT 976; IG best = alt cut2 35 197). Subs +3 YT / +3 TT in 7 days (72->75, 46->49) = ~0.6 follows per 1,000 views.
+- Re-run lever, first 24 h read: alt cut2 35 IG 197 / skip **23.4 %** (= lowest skip this week, same as the original's 23.8 %) / 3 likes, TT 61; original alt cut 35 was IG 1,442 @32h. The opener still holds people, but reach is ~14 % of the original so far. Alt cut2 45 (Night 1) IG 130 / 36.4 %, TT 125. Judge at 48 h (12-28/29) when YT rows land.
+- Tonight 19:03: 2nd alt cut Film 30 Two Green Lights (our biggest IG ever, 1,668) with its own opener + hook, 7 networks. Tomorrow 10:43: 2nd alt cut Film 37 Not One Tick (own opener + hook, Rook's key-hold beat), 7 networks.
+- Change: none new (lever stays = re-run top hits as they were; 5-film rotation = 35, 43, 45, 30, 37).
+- Voice (12-04+) vs before and slot move (12-06): no new signal this week (all shorts voiced, all at 10:43 / 19:03).
+- Ops: Facebook ERROR on every post since 12-12 (Page Access Token) incl. the weekly 12-27 15:33 - owner must reconnect FB in Metricool. IG trial reels skipped (2 followers). Film 54 still 'rendering' since the 12-25 GPU failure -> stock 0. Ride page/open 33 (=), gl open 14 / src-yt 8.
+
 ## 2026-12-26 18:50 JST (posting run, Saturday = weekly)
 | | YT subs | TT | IG | total | 7-d views (posts 12-19..25) | Love |
 |---|---|---|---|---|---|---|

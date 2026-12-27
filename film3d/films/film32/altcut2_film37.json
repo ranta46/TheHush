@@ -1,0 +1,23 @@
+{
+ "source": "gloamrun/films/gloamrun_film37_9x16.mp4",
+ "kind": "altcut2",
+ "segs": [[0.0, 27.95]],
+ "hook": ["Lights out?", "Not one sound."],
+ "hook_b": ["One tick", "and it finds us."],
+ "ask": "Count the ticks.",
+ "answer": null,
+ "end_text": ["NEW NIGHT EVERY DAY", "Follow - next night 19:03"],
+ "title_aorb": "Hold it or hide? Rook's key won't stop ticking 😨",
+ "question": "Would you hold the key still, or jump off the train?",
+ "band_px": 450,
+ "hook_until_s": 3.2,
+ "brand": "lanternfold.safe_brand",
+ "note": "2nd alt cut of PC Film 37 Not One Tick (12-06 19:03: IG 671 / 16.3 s / skip 26.4 %, TT 284 / 13 likes = best TT then, YT ~1,000) with its OWN opener (the Hush's face over the dark engine, frame 0) and its own hook. ALTCUT15 Film 37 (12-12, re-ordered 15 s, new hook 'One tick and it finds us.') got IG 138 / 35.8 %. 12-26 rule: stock 0 -> re-run a top hit as it was; whole loop kept, only A-OR-B title, ask band and last-1.0 s follow panel.",
+ "voice_lines": [[0.0, 2.9, "...Lights out? Not one sound. (in film)"], [3.0, 5.9, "Steam off. We glide past it. (in film)"], [10.0, 11.9, "Uh oh. My key ticks! (in film)"], [16.0, 17.9, "...Not one tick. (in film)"], [22.0, 23.9, "It's going. Breathe. (in film)"], [25.0, 26.9, "So quiet! Ride with me tomorrow? (in film)"]],
+ "refs": [
+  {"ref": "own Film 37 (IG 671 / skip 26.4 %, TT 284) + RUNBOOK 12-26 'RE-RUN THE TOP HITS AS THEY WERE'", "technique": "REPEAT THE HIT WITH ITS OWN OPENER", "how_here": "original frame 0 (mask over the engine) + original burned hook kept, whole loop"},
+  {"ref": "Unloved 2 / Punch the Monkey (USE NEXT, 12-27)", "technique": "SMALL ONE THE VIEWER WANTS TO PROTECT", "how_here": "the loved beat = Rook holding his own ticking key still with both wings under the giant's face ('Uh oh. My key ticks!')"},
+  {"ref": "WATLAS + IvyBears (USE NEXT 1)", "technique": "LAST SECOND = FOLLOW PROMISE", "how_here": "end_text over the last 1.0 s, after Rook's 'Ride with me tomorrow?'"},
+  {"ref": "Bodi A-OR-B (USE NEXT 6)", "technique": "A-OR-B POSTING TITLE", "how_here": "'Hold it or hide? Rook's key won't stop ticking 😨'"}
+ ]
+}
