@@ -80,7 +80,7 @@ if(!SAVE.sty||typeof SAVE.sty!=="object")SAVE.sty={f:"f-gold",w:"w-wood",s:"s-re
 let AC=null;
 function audio(){if(!AC){try{AC=new (window.AudioContext||window.webkitAudioContext)();}catch(e){}}if(AC&&AC.state==="suspended")AC.resume();}
 function tone(f,d,type,vol,slide){if(!AC||YT_MUTED||YT_PAUSED)return;const t=AC.currentTime,o=AC.createOscillator(),g=AC.createGain();o.type=type||"sine";o.frequency.setValueAtTime(f,t);if(slide)o.frequency.exponentialRampToValueAtTime(slide,t+d);g.gain.setValueAtTime(vol||.2,t);g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(g);g.connect(AC.destination);o.start(t);o.stop(t+d+.02);}
-const SFX={boom:()=>{tone(70,.5,"sine",.5,32);tone(140,.12,"triangle",.12,60);},tick:()=>tone(1800,.03,"square",.05),
+const SFX={boom:()=>{tone(70,.5,"sine",.5,32);tone(140,.12,"triangle",.12,60);},tick:()=>tone(1800,.03,"square",.05),peep:()=>tone(2300,.07,"sine",.07,3100),
   ok:()=>{tone(587,.12,"triangle",.15);setTimeout(()=>tone(698,.12,"triangle",.15),110);setTimeout(()=>tone(880,.25,"triangle",.15),220);},
   bad:()=>{tone(220,.6,"sawtooth",.12,80);},puff:()=>tone(400,.15,"triangle",.08,120),tap:()=>tone(660,.05,"triangle",.08)};
 
@@ -95,6 +95,7 @@ const SANS="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif";
 
 // ---------- characters ----------
 // Rook: brass clockwork crow conductor. Right eye = red signal lamp (steel ring), left eye = white with black pupil.
+let DEWPOCKET=true;
 function drawRook(x,y,s,o){o=o||{};const t=o.t||0,eye=o.eye==null?1:o.eye,wing=o.wing||0,keyA=o.key||0,bob=Math.sin(t*3)*2*(o.still?0:1),flinch=o.flinch||0;
   ctx.save();ctx.translate(x,y+bob);ctx.scale(s*(o.flip?-1:1),s);ctx.rotate(flinch*-.08);
   // shadow
@@ -139,6 +140,10 @@ function drawRook(x,y,s,o){o=o||{};const t=o.t||0,eye=o.eye==null?1:o.eye,wing=o
   ctx.fillStyle=C.coat;rr(-16,-58,32,20,6);ctx.fill();
   ctx.fillStyle=C.red;ctx.fillRect(-16,-45,32,5);
   ctx.fillStyle="#f2cf6a";ctx.beginPath();ctx.arc(0,-51,3.2,0,7);ctx.fill();
+  // Dew rides in Rook's coat pocket (CANON 2026-12-27: Rook is never alone on screen)
+  if(o.dew!==0&&DEWPOCKET){const duck=(o.still||wing>.5||eye<.5)?1:0,hop=o.dewBob?Math.abs(Math.sin(o.dewBob*Math.PI*3))*5:0;
+   ctx.save();ctx.beginPath();ctx.rect(-40,-80,80,111);ctx.clip();drawDew(13,33+duck*6-hop,.8,t,0,duck,0);ctx.restore();
+   ctx.fillStyle=C.coatD;rr(1,33,26,14,4);ctx.fill();ctx.strokeStyle="#f2cf6a";ctx.lineWidth=1;ctx.setLineDash([2,2]);ctx.beginPath();ctx.moveTo(3,36);ctx.lineTo(25,36);ctx.stroke();ctx.setLineDash([]);}
   ctx.restore();}
 
 // The Hush: bone mask, slanted black eye holes with pale green pupils, small third eye, vertical slit mouth,
@@ -489,7 +494,7 @@ const ROOK_LINES=["Hold the bar!","Lights out. Not one sound.","It will be back.
 // ---------- scenes ----------
 let scene=null,T=0,shake=0,keyA=0,keySpeed=2;
 function go(s){if(scene&&scene!==s&&scene.leave)scene.leave();scene=s;BTN=[];s.t=0;s.enter&&s.enter();window.GL_SCENE=s.name;}
-window.GL={get scene(){return scene;},get save(){return SAVE;},toScreen:(x,y)=>({x:x*S+OX,y:y*S+OY}),get night(){return Night;}};
+window.GL={get scene(){return scene;},get save(){return SAVE;},toScreen:(x,y)=>({x:x*S+OX,y:y*S+OY}),get night(){return Night;},go:n=>{const m={title:Title,home:Home,win:Win,card:RookCard,shop:Shop,nights:Nights};if(m[n])go(m[n]);}};
 
 function nextNight(){for(let n=1;n<=MAXN;n++)if(!SAVE.done.includes(n))return n;return MAXN;}
 // open = previous night done, and (n<=FREE_N or the previous night was finished on an earlier local day)
@@ -673,7 +678,7 @@ function drawCard(t,m,still){const x0=40,y0=86,w=280,h=390,md=MOODS[m];
   ctx.strokeStyle=C.brass;ctx.lineWidth=3;rr(x0+1.5,y0+1.5,w-3,h-3,15);ctx.stroke();
   txt("ROOK",x0+w/2,y0+24,22,C.brass,"center","Georgia,serif","900");
   txt("Conductor of the last train",x0+w/2,y0+330,12,C.fg,"center",SANS,"700");
-  txt("Saved "+SAVE.done.length+" of 14  -  GLOAMRUN",x0+w/2,y0+350,11,C.candle,"center",SANS,"800");
+  txt("Saved "+SAVE.done.length+" of "+MAXN+"  -  GLOAMRUN",x0+w/2,y0+350,11,C.candle,"center",SANS,"800");
   txt("ranta46.github.io/TheHush",x0+w/2,y0+372,11,C.muted,"center",SANS,"700");}
 function cardBlob(cb){try{const off=document.createElement("canvas");off.width=700;off.height=975;const old=ctx;ctx=off.getContext("2d");ctx.setTransform(2.5,0,0,2.5,-100,-215);drawCard(T,RookCard.m,1);ctx=old;off.toBlob(b=>cb(b),"image/png");}catch(e){cb(null);}}
 const RookCard={name:"card",m:0,enter(){trkOnce("card-open");this.msg=null;},
@@ -1529,7 +1534,7 @@ const Night={name:"night",
   // home: Rook's coat on the floor
   const hg=look||warn?"rgba(125,224,168,.28)":"rgba(255,210,122,.16)";ctx.fillStyle=hg;ctx.beginPath();ctx.ellipse(180,540,58,14,0,0,7);ctx.fill();
   txt("HOME",180,566,12,look||warn?"rgba(125,224,168,.9)":"rgba(243,230,207,.6)","center",SANS,"900");
-  drawRook(112,480,.82,{t,key:keyA,eye:b.third?1.4:1.1,look:1,wing:look?1:0,still:look?1:0,beakUp:b.end?1:0});
+  drawRook(112,480,.82,{dew:0,t,key:keyA,eye:b.third?1.4:1.1,look:1,wing:look?1:0,still:look?1:0,beakUp:b.end?1:0});
   candle(152,524,true,0,SAVE.sty.f==="f-gold"?null:styOf("f").c);
   // Dew
   const walking=b.st==="walk"&&!look&&!b.fly&&!b.end,hop=b.fly>0?Math.sin((1-b.fly/.4)*Math.PI)*46:0;
@@ -1697,7 +1702,7 @@ const Fail={name:"fail",draw(t){ctx.fillStyle="#020203";ctx.fillRect(VX,VY,VW,VH
   button("home",120,594,120,34,"Carriage",{size:14});}};
 
 // ---------- WIN ----------
-const Win={name:"win",enter(){this.k=0;this.tk=0;this.shared=0;keySpeed=14;},
+const Win={name:"win",enter(){this.pp=0;this.k=0;this.tk=0;this.shared=0;keySpeed=14;},
  draw(t,dt){const g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,"#1d1a33");g.addColorStop(.6,"#5a3550");g.addColorStop(1,"#d9925a");ctx.fillStyle=g;ctx.fillRect(VX,VY,VW,VH);
   const n=Night.n,p=PASS[NIGHTS[n].pass];
   txt(n===S1N?"SEASON 1 DONE!":"NIGHT "+n+" SURVIVED",W/2,52,28,C.candle,"center","Georgia,serif","900");
@@ -1705,7 +1710,8 @@ const Win={name:"win",enter(){this.k=0;this.tk=0;this.shared=0;keySpeed=14;},
   if(this.got)txt("+"+this.got+" \u2605  ("+SAVE.stars+" stars)",W/2,108,14,C.candle,"center",SANS,"900");
   // Rook's honest key: brave words, the key tells the truth
   const tt=this.t;
-  drawRook(90,240,1.05,{t,key:keyA,beakUp:tt<2.2,look:tt>2.2?1:-1,eye:1});
+  drawRook(90,240,1.05,{t,key:keyA,beakUp:tt<2.2,look:tt>2.2?1:-1,eye:1,dewBob:tt>2.6&&tt<3.6?tt-2.6:0});
+  if(tt>3.65&&tt<5){ctx.globalAlpha=Math.min(1,(5-tt)*2);txt("peep!",140,268,12,C.candle,"center",SANS,"900");ctx.globalAlpha=1;if(!this.pp){this.pp=1;try{SFX.peep?SFX.peep():SFX.tick();}catch(e){}}}
   ctx.fillStyle="rgba(243,230,207,.95)";rr(150,170,180,40,12);ctx.fill();const wl=tt<1.6?"Hmph. Too slow.":(tt<2.2?"*tick tick tick*":"...Not a word"+(SAVE.name?", "+SAVE.name:"")+".");let wfs=15;ctx.font="800 15px "+SANS;while(wfs>10&&ctx.measureText(wl).width*wfs/15>168)wfs--;txt(wl,240,190,wfs,"#1b1420","center",SANS,"800");
   if(tt>1.6&&tt<2.2&&!this.tk){this.tk=1;SFX.tick();setTimeout(SFX.tick,120);setTimeout(SFX.tick,240);}
   // clue card (compact)
@@ -1898,7 +1904,7 @@ function frame(now){if(YT_PAUSED){last=now;requestAnimationFrame(frame);return;}
  ctx.setTransform(1,0,0,1,0,0);ctx.fillStyle=C.ink;ctx.fillRect(0,0,cv.width,cv.height);
  const sx=(Math.random()-.5)*shake,sy=(Math.random()-.5)*shake;
  ctx.setTransform(S*DPR,0,0,S*DPR,(OX+sx*S)*DPR,(OY+sy*S)*DPR);
- ctx.save();BTN=[];scene.draw(scene.t,dt);ctx.restore();
+ ctx.save();BTN=[];DEWPOCKET=!(scene===Home&&(SAVE.done||[]).includes(24));scene.draw(scene.t,dt);ctx.restore();
  if(!FF){FF=true;if(YTG)try{YTG.game.firstFrameReady();}catch(e){}}
  requestAnimationFrame(frame);}
 // deep link from a short: ?n=4 opens that night (nights 1..FREE_N always, later nights only if open)
