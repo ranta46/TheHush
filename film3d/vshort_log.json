@@ -3699,6 +3699,118 @@
     "bluesky": 487945895,
     "pinterest": 487945919
    }
+  },
+  {
+   "kind": "altcut2",
+   "film_no": 44,
+   "date": "2026-12-28 19:03 JST",
+   "source": "2nd alt cut of PC Film 44 Six Steps (12-13 19:03, its own opener = Rook at the lamp-room window + the footprint outside, original hook). Stock 0 (Film 54 still not rendered since the 12-25 GPU failure",
+   "video": "gloamrun/shorts/gloamrun_altcut2_film44.mp4",
+   "video_b": "gloamrun/shorts/gloamrun_altcut2_film44_b.mp4",
+   "cover": "gloamrun/shorts/gloamrun_altcut2_film44_cover.jpg",
+   "cut": "film3d/films/film39/altcut2_film44.json",
+   "media_sha": "ef447f797bd484395597c4576132594d765e74cc",
+   "length_s": 25.4,
+   "segs": [
+    [
+     0.0,
+     24.4
+    ]
+   ],
+   "hook": "Something stepped. It's not a man.",
+   "hook_b": "It only steps when he blinks.",
+   "ask": "Count its steps.",
+   "answer": 6,
+   "title_aorb": "Blink or light? It gets six steps 😨",
+   "question": "Would you keep every lamp on it, or run for the train?",
+   "refs": [
+    {
+     "ref": "own Film 44 + RUNBOOK 12-26/12-27 stock-0 rotation",
+     "technique": "REPEAT THE HIT WITH ITS OWN OPENER (USE NEXT 7, fallback)",
+     "how_here": "original frame 0 + burned hook kept, whole loop to 24.4 s"
+    },
+    {
+     "ref": "miimii 12-06 + rakkoma (USE NEXT 2, 12-28)",
+     "technique": "MEET AGAIN - ROOK CHOOSES FOR SOMEONE",
+     "how_here": "the kept beat 6.6-8.1 s: Rook turns every station lamp onto the giant ('Then every lamp stays on it!') so the station is safe; the caption names it"
+    },
+    {
+     "ref": "WATLAS + IvyBears (USE NEXT 1)",
+     "technique": "LAST SECOND = FOLLOW PROMISE",
+     "how_here": "end_text over the last 1.0 s"
+    },
+    {
+     "ref": "Bodi A-OR-B (USE NEXT 8)",
+     "technique": "A-OR-B POSTING TITLE",
+     "how_here": "'Blink or light? It gets six steps 😨'"
+    }
+   ],
+   "metricool_ids": {
+    "youtube": 489615454,
+    "tiktok": 489615481,
+    "instagram": 489615504,
+    "facebook": 489615537,
+    "threads": 489615561,
+    "bluesky": 489615584,
+    "pinterest": 489615615
+   },
+   "trial_reel": "skipped (IG 2 followers; _b file made)"
+  },
+  {
+   "kind": "altcut2",
+   "film_no": 36,
+   "date": "2026-12-29 10:43 JST",
+   "source": "2nd alt cut of PC Film 36 The Stone Arches (12-05: YT 1,029; first PC film with Rook talking to the viewer at the end). Stock 0 (Film 54 not rendered). Last film of the 12-27 rotation (44 -> 36). Whol",
+   "video": "gloamrun/shorts/gloamrun_altcut2_film36.mp4",
+   "video_b": "gloamrun/shorts/gloamrun_altcut2_film36_b.mp4",
+   "cover": "gloamrun/shorts/gloamrun_altcut2_film36_cover.jpg",
+   "cut": "film3d/films/film31/altcut2_film36.json",
+   "media_sha": "1dc74912e510f93b9cdd4d68066d88d31105d48c",
+   "length_s": 26.9,
+   "segs": [
+    [
+     0.0,
+     25.9
+    ]
+   ],
+   "hook": "It can't reach under stone. Yet.",
+   "hook_b": "One long gap. Can we make it?",
+   "ask": "Count down with Rook.",
+   "answer": 1,
+   "title_aorb": "Stone or steam? Count down with Rook 😨",
+   "question": "Would you stay under the stones, or go full steam for the tunnel?",
+   "refs": [
+    {
+     "ref": "miimii 12-06 + rakkoma (USE NEXT 2, 12-28)",
+     "technique": "MEET AGAIN - A 2-3 s LOOK AT ROOK'S FACE + HIS CHOICE FOR YOU",
+     "how_here": "kept ending 22.9-25.9 s: Rook's face fills the frame and he speaks to the viewer ('You were brave. Ride again tomorrow?'); the countdown is done WITH the viewer"
+    },
+    {
+     "ref": "own Film 36 + RUNBOOK 12-27 stock-0 rotation",
+     "technique": "REPEAT THE HIT WITH ITS OWN OPENER (USE NEXT 7, fallback)",
+     "how_here": "original frame 0 (mask big over the arches) + burned hook kept"
+    },
+    {
+     "ref": "WATLAS + IvyBears (USE NEXT 1)",
+     "technique": "LAST SECOND = FOLLOW PROMISE",
+     "how_here": "end_text over the last 1.0 s"
+    },
+    {
+     "ref": "Bodi A-OR-B (USE NEXT 8)",
+     "technique": "A-OR-B POSTING TITLE",
+     "how_here": "'Stone or steam? Count down with Rook 😨'"
+    }
+   ],
+   "metricool_ids": {
+    "youtube": 489619100,
+    "tiktok": 489619120,
+    "instagram": 489619144,
+    "facebook": 489619182,
+    "threads": 489619206,
+    "bluesky": 489619227,
+    "pinterest": 489619245
+   },
+   "trial_reel": "skipped (IG 2 followers; _b file made)"
   }
  ],
  "weekly": [

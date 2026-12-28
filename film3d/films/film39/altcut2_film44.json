@@ -1,0 +1,23 @@
+{
+ "source": "gloamrun/films/gloamrun_film44_9x16.mp4",
+ "kind": "altcut2",
+ "segs": [[0.0, 24.4]],
+ "hook": ["Something stepped.", "It's not a man."],
+ "hook_b": ["It only steps", "when he blinks."],
+ "ask": "Count its steps.",
+ "answer": 6,
+ "end_text": ["NEW NIGHT EVERY DAY", "Follow - next night 19:03"],
+ "title_aorb": "Blink or light? It gets six steps 😨",
+ "question": "Would you keep every lamp on it, or run for the train?",
+ "band_px": 450,
+ "hook_until_s": 3.2,
+ "brand": "lanternfold.safe_brand",
+ "note": "2nd alt cut of PC Film 44 Six Steps (12-13 19:03, its own opener = Rook at the lamp-room window + the footprint outside, original hook). Stock 0 (Film 54 still not rendered since the 12-25 GPU failure). Rotation from RUNBOOK 12-27 (35, 43, 45, 30, 37 -> 44 -> 36). Research 12-28 moved REPEAT to USE NEXT 7 (reach 15-25 % of originals) - kept only as the stock-0 fallback; the loved beat is Rook's choice 'Then every lamp stays on it!' (MEET AGAIN, USE NEXT 2).",
+ "voice_lines": [[1.1, 2.4, "Hold still. Something's out there. (in film)"], [4.9, 6.2, "It steps when my eye blinks. (in film)"], [6.6, 8.1, "Then every lamp stays on it! (in film)"], [11.4, 12.8, "...Don't move. (in film)"], [14.3, 15.5, "Blink all I want. It's stuck. (in film)"], [15.9, 17.2, "Hmph. Too slow. (in film)"], [18.1, 19.5, "...Was it too slow? (in film)"], [21.0, 23.4, "Six steps. Did you get six? (in film)"]],
+ "refs": [
+  {"ref": "own Film 44 + RUNBOOK 12-26/12-27 stock-0 rotation", "technique": "REPEAT THE HIT WITH ITS OWN OPENER (USE NEXT 7, fallback)", "how_here": "original frame 0 + burned hook kept, whole loop to 24.4 s"},
+  {"ref": "miimii 12-06 + rakkoma (USE NEXT 2, 12-28)", "technique": "MEET AGAIN - ROOK CHOOSES FOR SOMEONE", "how_here": "the kept beat 6.6-8.1 s: Rook turns every station lamp onto the giant ('Then every lamp stays on it!') so the station is safe; the caption names it"},
+  {"ref": "WATLAS + IvyBears (USE NEXT 1)", "technique": "LAST SECOND = FOLLOW PROMISE", "how_here": "end_text over the last 1.0 s"},
+  {"ref": "Bodi A-OR-B (USE NEXT 8)", "technique": "A-OR-B POSTING TITLE", "how_here": "'Blink or light? It gets six steps 😨'"}
+ ]
+}

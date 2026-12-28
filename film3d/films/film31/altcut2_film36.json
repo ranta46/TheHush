@@ -1,0 +1,23 @@
+{
+ "source": "gloamrun/films/gloamrun_film36_9x16.mp4",
+ "kind": "altcut2",
+ "segs": [[0.0, 25.9]],
+ "hook": ["It can't reach", "under stone. Yet."],
+ "hook_b": ["One long gap.", "Can we make it?"],
+ "ask": "Count down with Rook.",
+ "answer": 1,
+ "end_text": ["NEW NIGHT EVERY DAY", "Follow - next night 19:03"],
+ "title_aorb": "Stone or steam? Count down with Rook 😨",
+ "question": "Would you stay under the stones, or go full steam for the tunnel?",
+ "band_px": 450,
+ "hook_until_s": 3.2,
+ "brand": "lanternfold.safe_brand",
+ "note": "2nd alt cut of PC Film 36 The Stone Arches (12-05: YT 1,029; first PC film with Rook talking to the viewer at the end). Stock 0 (Film 54 not rendered). Last film of the 12-27 rotation (44 -> 36). Whole loop with its own opener + hook; the ending keeps the 3 s face close-up 'You were brave. Ride again tomorrow?' = MEET AGAIN (c).",
+ "voice_lines": [[0.3, 2.6, "...Under the stones. Don't look up. (in film)"], [3.4, 5.6, "It can't reach under stone! (in film)"], [9.8, 12.0, "One long gap. Full steam! (in film)"], [14.6, 17.4, "Count with me. Three... two... (in film)"], [18.4, 19.8, "...One! (in film)"], [23.4, 25.6, "You were brave. Ride again tomorrow? (in film)"]],
+ "refs": [
+  {"ref": "miimii 12-06 + rakkoma (USE NEXT 2, 12-28)", "technique": "MEET AGAIN - A 2-3 s LOOK AT ROOK'S FACE + HIS CHOICE FOR YOU", "how_here": "kept ending 22.9-25.9 s: Rook's face fills the frame and he speaks to the viewer ('You were brave. Ride again tomorrow?'); the countdown is done WITH the viewer"},
+  {"ref": "own Film 36 + RUNBOOK 12-27 stock-0 rotation", "technique": "REPEAT THE HIT WITH ITS OWN OPENER (USE NEXT 7, fallback)", "how_here": "original frame 0 (mask big over the arches) + burned hook kept"},
+  {"ref": "WATLAS + IvyBears (USE NEXT 1)", "technique": "LAST SECOND = FOLLOW PROMISE", "how_here": "end_text over the last 1.0 s"},
+  {"ref": "Bodi A-OR-B (USE NEXT 8)", "technique": "A-OR-B POSTING TITLE", "how_here": "'Stone or steam? Count down with Rook 😨'"}
+ ]
+}

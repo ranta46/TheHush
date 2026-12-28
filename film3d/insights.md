@@ -9,6 +9,16 @@
 
 # Gloamrun 3D films: insights (newest first)
 
+## 2026-12-28 18:45 JST (posting run)
+| | YT subs | TT | IG | total | 7-d views (posts 12-21..27) | Love |
+|---|---|---|---|---|---|---|
+| 12-28 | 75 | 49 | 2 | 126 (=) | YT 3,295 (rows 12-21..23 only) / TT 2,190 / IG 2,257 = ~7,700 + YT lag | ~13 (=) |
+- No hit. Metricool rows did not move since the 10:30 research read (TT/IG end 12-27 ~19:05, YT 12-23). Subs flat 3rd day (YT 75 / TT 49 / IG 2).
+- Re-run lever judged at ~48 h: alt cut2 35 IG 357 / 28.8 % = 25 % of the original's reach; alt cut2 30 237 (14 %), alt cut2 43 133 (14 %); TT 57-76. Old openers still hold (~29 % skip) but reach = a new film's -> REPEAT closed as a reach lever.
+- Tonight 19:03: 2nd alt cut Film 44 Six Steps (own opener + hook 'Something stepped. It's not a man.', Rook's choice 'Then every lamp stays on it!'), 7 networks. Tomorrow 10:43: 2nd alt cut Film 36 The Stone Arches (own opener + hook, ends on Rook's face 'You were brave. Ride again tomorrow?'), 7 networks. Both carry MEET AGAIN (USE NEXT 2) refs.
+- Change (one lever): from 12-29 19:03 the stock-0 slot carries the character instead of a repeat: MEET AGAIN alt cuts (Film 41 / Film 42 care lines), judged on likes+comments per 1,000 views and subs per 10,000 views (Current rules 12-28).
+- Ops: Facebook ERROR on every post since 12-12 (Page Access Token) - owner must reconnect FB in Metricool. IG trial reels skipped (2 followers; _b files made). Film 54 still 'rendering' (GPU failure 12-25) -> stock 0. Both PC tasks enabled. Ride page/open 33 (=), gl open 16 (+2) / src-yt 8.
+
 ## 2026-12-27 18:45 JST (posting run, Sunday = weekly table)
 | | YT subs | TT | IG | total | 7-d views (posts 12-21..26) | Love |
 |---|---|---|---|---|---|---|

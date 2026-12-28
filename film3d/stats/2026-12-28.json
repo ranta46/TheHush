@@ -1,0 +1,288 @@
+{
+ "date": "2026-12-28",
+ "read_jst": "18:45",
+ "followers": {
+  "youtube": 75,
+  "tiktok": 49,
+  "instagram": 2
+ },
+ "note": "Metricool TT/IG post rows end 12-27 ~19:05 JST (same as research read 12-28); YT video rows end 12-23",
+ "tiktok_posts": [
+  {
+   "utc": "20261227100509",
+   "title": "Stop or go? The signal turns green 😨 Green means go. Count t",
+   "views": "57",
+   "likes": "0",
+   "comments": "0",
+   "shares": "0"
+  },
+  {
+   "utc": "20261227014317",
+   "title": "Stare or blink? It gets seven steps 😨 The window shakes. It'",
+   "views": "74",
+   "likes": "4",
+   "comments": "0",
+   "shares": "0"
+  },
+  {
+   "utc": "20261226100459",
+   "title": "Run or hide? It blinks four times 😨 It blinks. That's when w",
+   "views": "76",
+   "likes": "1",
+   "comments": "0",
+   "shares": "0"
+  },
+  {
+   "utc": "20261226014317",
+   "title": "Watch or blink? It gets five steps 😨 The train stopped. It d",
+   "views": "158",
+   "likes": "4",
+   "comments": "0",
+   "shares": "0"
+  },
+  {
+   "utc": "20261225100530",
+   "title": "Door or run? It gets seven steps 😨 It found our door. It ste",
+   "views": "145",
+   "likes": "1",
+   "comments": "0",
+   "shares": "0"
+  },
+  {
+   "utc": "20261225014317",
+   "title": "Snowman or run? It gets six steps 😨 We can't stop blinking. ",
+   "views": "212",
+   "likes": "5",
+   "comments": "0",
+   "shares": "0"
+  },
+  {
+   "utc": "20261224100633",
+   "title": "Tunnel or lamp? It gets seven steps 😨 Our lamp blinks. It st",
+   "views": "208",
+   "likes": "5",
+   "comments": "0",
+   "shares": "0"
+  },
+  {
+   "utc": "20261224014317",
+   "title": "Bait or hide? It gets five steps 😨 We can't stop blinking. S",
+   "views": "76",
+   "likes": "0",
+   "comments": "0",
+   "shares": "0"
+  },
+  {
+   "utc": "20261223100605",
+   "title": "Lamp or sun? It gets six steps 😨 It steps when our lamp blin",
+   "views": "213",
+   "likes": "5",
+   "comments": "0",
+   "shares": "0"
+  },
+  {
+   "utc": "20261223014317",
+   "title": "Lever or hide? It gets three steps 😨 It only steps in the da",
+   "views": "239",
+   "likes": "9",
+   "comments": "0",
+   "shares": "0"
+  },
+  {
+   "utc": "20261222100625",
+   "title": "Lamp or train? It gets seven steps 😨 It steps when the lamp ",
+   "views": "266",
+   "likes": "8",
+   "comments": "0",
+   "shares": "0"
+  },
+  {
+   "utc": "20261222014317",
+   "title": "Mirror or coal? It gets four steps 😨 In the engine cab, it s",
+   "views": "104",
+   "likes": "3",
+   "comments": "0",
+   "shares": "0"
+  },
+  {
+   "utc": "20261221100555",
+   "title": "At the crossing, it only steps in the dark 😨 On this line, i",
+   "views": "102",
+   "likes": "3",
+   "comments": "1",
+   "shares": "0"
+  },
+  {
+   "utc": "20261221014317",
+   "title": "The Guard's Van After Midnight 🚂 It steps when we blink. So ",
+   "views": "260",
+   "likes": "5",
+   "comments": "0",
+   "shares": "0"
+  }
+ ],
+ "instagram_reels": [
+  {
+   "utc": "20261227100536",
+   "title": "Stop or go? The signal turns green 😨 Green means go. Count t",
+   "views": "237",
+   "avg_watch_s": "13.331",
+   "skip_pct": "29.3"
+  },
+  {
+   "utc": "20261227014349",
+   "title": "Stare or blink? It gets seven steps 😨 The window shakes. It'",
+   "views": "133",
+   "avg_watch_s": "9.309",
+   "skip_pct": "28.8"
+  },
+  {
+   "utc": "20261226100527",
+   "title": "Run or hide? It blinks four times 😨 It blinks. That's when w",
+   "views": "357",
+   "avg_watch_s": "13.052",
+   "skip_pct": "28.8"
+  },
+  {
+   "utc": "20261226014349",
+   "title": "Watch or blink? It gets five steps 😨 The train stopped. It d",
+   "views": "131",
+   "avg_watch_s": "11.229",
+   "skip_pct": "36.1"
+  },
+  {
+   "utc": "20261225100632",
+   "title": "Door or run? It gets seven steps 😨 It found our door. It ste",
+   "views": "108",
+   "avg_watch_s": "5.592",
+   "skip_pct": "49.5"
+  },
+  {
+   "utc": "20261225014348",
+   "title": "Snowman or run? It gets six steps 😨 We can't stop blinking. ",
+   "views": "133",
+   "avg_watch_s": "8.497",
+   "skip_pct": "38.5"
+  },
+  {
+   "utc": "20261224100756",
+   "title": "Tunnel or lamp? It gets seven steps 😨 Our lamp blinks. It st",
+   "views": "151",
+   "avg_watch_s": "9.867",
+   "skip_pct": "37.8"
+  },
+  {
+   "utc": "20261224014350",
+   "title": "Bait or hide? It gets five steps 😨 We can't stop blinking. S",
+   "views": "155",
+   "avg_watch_s": "8.902",
+   "skip_pct": "36.7"
+  },
+  {
+   "utc": "20261223100704",
+   "title": "Lamp or sun? It gets six steps 😨 It steps when our lamp blin",
+   "views": "150",
+   "avg_watch_s": "10.561",
+   "skip_pct": "33.6"
+  },
+  {
+   "utc": "20261223014350",
+   "title": "Lever or hide? It gets three steps 😨\nIt only steps in the da",
+   "views": "132",
+   "avg_watch_s": "8.929",
+   "skip_pct": "37.6"
+  },
+  {
+   "utc": "20261222100843",
+   "title": "Lamp or train? It gets seven steps 😨\nIt steps when the lamp ",
+   "views": "162",
+   "avg_watch_s": "11.066",
+   "skip_pct": "39.1"
+  },
+  {
+   "utc": "20261222014349",
+   "title": "Mirror or coal? It gets four steps 😨\nIn the engine cab, it s",
+   "views": "141",
+   "avg_watch_s": "9.258",
+   "skip_pct": "41.3"
+  },
+  {
+   "utc": "20261221100629",
+   "title": "At the crossing, it only steps in the dark 😨\nOn this line, i",
+   "views": "120",
+   "avg_watch_s": "6.668",
+   "skip_pct": "49.5"
+  },
+  {
+   "utc": "20261221014349",
+   "title": "The Guard's Van After Midnight 🚂\nIt steps when we blink. So ",
+   "views": "147",
+   "avg_watch_s": "8.364",
+   "skip_pct": "40.7"
+  },
+  {
+   "utc": "20261220100539",
+   "title": "The Iron Walkway After Midnight 🌉\nEvery blink, it steps clos",
+   "views": "186",
+   "avg_watch_s": "11.994",
+   "skip_pct": "35.8"
+  },
+  {
+   "utc": "20261220014349",
+   "title": "The Lamp Room After Midnight 🕯️\nIt steps in the dark. So the",
+   "views": "171",
+   "avg_watch_s": "10.536",
+   "skip_pct": "38.5"
+  }
+ ],
+ "youtube_videos": [
+  {
+   "utc": "20261223100632",
+   "title": "Lamp or sun? It gets six steps 😨 It steps when our lamp blin",
+   "views": "768.0"
+  },
+  {
+   "utc": "20261222100638",
+   "title": "Lamp or train? It gets seven steps 😨 It follows the lamp... ",
+   "views": "721.0"
+  },
+  {
+   "utc": "20261222014341",
+   "title": "Mirror or coal? It gets four steps 😨 In the engine cab... co",
+   "views": "782.0"
+  },
+  {
+   "utc": "20261221100618",
+   "title": "At the crossing, it only steps in the dark 😨... count its st",
+   "views": "976.0"
+  },
+  {
+   "utc": "20261221014337",
+   "title": "The Guard's Van After Midnight 🚂 It steps when we blink... c",
+   "views": "48.0"
+  }
+ ],
+ "youtube_ev": {
+  "subs": 75,
+  "views_12-21": 1953,
+  "views_12-22": 743,
+  "views_12-23": 945,
+  "views_12-24": 1118
+ },
+ "sum_posts_12-21_27": {
+  "tiktok": 2190.0,
+  "instagram": 2257.0,
+  "youtube_rows_12-21_23": 3295.0
+ },
+ "ride": {
+  "page/open": 33,
+  "ride/again": 5
+ },
+ "gl": {
+  "open": 16,
+  "first-tap": 3,
+  "ret-d1": 1,
+  "src-yt": 8,
+  "deep-n1": 5
+ }
+}
