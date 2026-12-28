@@ -1,6 +1,6 @@
 # Gloamrun: Rook and the Hush - character-first rebuild (owner decision 2026-12-22)
 
-> NEXT PRIORITY (2026-12-27): build streamer mode + creator press kit from TremenVR/INFLUENCE_STRATEGY.md before night 26.
+> DONE 2026-12-28: streamer mode (?streamer=NAME) + press.html creator page. NEXT: creator LIST.md + outreach drafts (owner sends), 30 s trailer GIF, Nights list in 2 columns, then night 26.
 
 > TOP RULE (owner 2026-12-25): the purpose is to maximise the customer's experience value. Read https://github.com/ranta46/TremenVR/blob/main/CUSTOMER_VALUE.md (the whole journey: finding us, first minute, use, paying, after buying, staying, sharing) and do at least one customer-value improvement per run.
 Owner: "Since we now add paid elements, rebuild Gloamrun too." Strategy: TremenVR/GAME_IP_STRATEGY.md.

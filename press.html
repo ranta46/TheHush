@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b0a10">
+<title>Gloamrun: Rook and the Hush - for streamers and creators</title>
+<meta name="description" content="Free web horror-cute game. You may stream it, record it and earn money from your videos. Streamer link inside.">
+<meta property="og:title" content="Gloamrun - for streamers and creators">
+<meta property="og:description" content="Free. No install. 2-4 minute nights. You may stream and monetize freely.">
+<meta property="og:image" content="https://ranta46.github.io/TheHush/og.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<style>
+:root{--ink:#0b0a10;--card:#171427;--brass:#d6a64a;--fg:#f3e6cf;--muted:#a89a8c;--red:#d8322a;--hush:#bfe8d2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--fg);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 18px 60px}
+h1{font:900 clamp(34px,7vw,56px)/1.05 Georgia,serif;color:var(--brass);margin:0}
+h2{font:800 22px/1.2 Georgia,serif;color:var(--brass);margin:38px 0 10px}
+.sub{font-weight:800;letter-spacing:.08em;margin:6px 0 18px}
+.card{background:var(--card);border:1px solid #3a3150;border-radius:16px;padding:18px}
+.big{font-size:19px;font-weight:700}
+.ok{border-color:var(--brass)}
+a{color:var(--brass)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+input{flex:1;min-width:180px;font:inherit;padding:12px;border-radius:10px;border:2px solid var(--brass);background:#0f0d1a;color:var(--fg)}
+button,.btn{font:800 17px system-ui,sans-serif;padding:12px 18px;border-radius:12px;border:0;background:var(--red);color:#fff;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.alt{background:#2a2440;color:var(--fg);border:1px solid var(--brass)}
+code{background:#0f0d1a;padding:3px 7px;border-radius:6px;word-break:break-all;color:var(--hush)}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.shots.wide{grid-template-columns:1fr 1fr}
+.shots img{width:100%;border-radius:12px;border:1px solid #3a3150;display:block}
+.shots figure{margin:0}.shots figcaption{font-size:13px;color:var(--muted);margin-top:4px}
+ul{padding-left:20px}li{margin:4px 0}
+.ja{color:#d8cdbd;font-size:15px}
+.who{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+small{color:var(--muted)}
+@media (max-width:560px){.shots.wide{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+<h1>GLOAMRUN</h1>
+<div class="sub">ROOK AND THE HUSH &middot; FOR STREAMERS AND CREATORS</div>
+
+<div class="card ok big">
+You may stream it, record it and earn money from your videos. You do not need to ask us.<br>
+<span class="ja">配信・録画・収益化は自由です。許可は要りません。</span>
+</div>
+
+<h2>The game in one line</h2>
+<p>A tiny clockwork crow guards the last candle on the last train. The Hush eats every light it sees. Count its steps. Hide the candle. And when it listens... <b>don't move.</b></p>
+<ul>
+<li>Free. Plays in the browser on phone and PC. No install, no account.</li>
+<li>25 nights. One night = 2-4 minutes. Night 1 is about 3 minutes.</li>
+<li>Cute-scary. Jump moments, never gore. OK for family channels.</li>
+</ul>
+<p class="ja">無料・ブラウザで遊べるかわいくて怖いゲーム。1夜2〜4分、全25夜。グロ表現なし。</p>
+
+<h2>Your streamer link</h2>
+<div class="card">
+<p>Streamer mode: your own save (starts at night 1), <b>all nights open</b> (no waiting a day), no shop, no name question, big side panels with the game link on wide screens, and <b>Rook says your name</b> when you win.</p>
+<div class="row"><input id="nm" maxlength="14" placeholder="Your name (on screen)" aria-label="Your name"><button id="mk">Make my link</button></div>
+<p style="margin:12px 0 6px">Your link:</p>
+<p><code id="out">https://ranta46.github.io/TheHush/?streamer=1</code></p>
+<div class="row"><button id="cp" class="btn">Copy</button><a id="go" class="btn alt" href="index.html?streamer=1" target="_blank" rel="noopener">Open it</a></div>
+<p><small>Only letters, numbers, space, _ . - are kept. The name stays on your computer and in the link. We see only how many people came from a link, not who they are.</small></p>
+<p class="ja">名前を入れて「Make my link」。配信モード：専用セーブ、全夜すぐ遊べる、ショップなし、横画面ではURLパネル表示、クリア時にルークがあなたの名前を呼びます。</p>
+</div>
+
+<h2>What stream mode looks like</h2>
+<div class="shots wide">
+<figure><img src="press/stream-mode.png" alt="Stream mode on a wide screen: the game in the middle, the game link on the left, the night number on the right" loading="lazy"><figcaption>Title in stream mode (1280x720)</figcaption></figure>
+<figure><img src="press/stream-win.png" alt="Win screen: Rook says Not a word, and the streamer's name" loading="lazy"><figcaption>Win: Rook says your name</figcaption></figure>
+</div>
+
+<h2>Good moments for clips</h2>
+<ul>
+<li><b>Night 1 - COUNT:</b> it walks only in the dark. "How many steps?" Chat can count with you.</li>
+<li><b>Night 4 - HUSH:</b> its third eye opens. Rook whispers "...Don't move." Do not touch anything.</li>
+<li><b>Night 13 - SHUFFLE:</b> the candle goes under one of 3 cups. Chat will shout the wrong cup.</li>
+<li><b>Night 14 - MORNING:</b> race to first light. The season 1 ending.</li>
+<li><b>Night 25 - WISH:</b> catch falling stars... but not while it looks.</li>
+</ul>
+<div class="shots">
+<figure><img src="press/phone-count.png" alt="Night 1: How many steps? with three number buttons" loading="lazy"><figcaption>Night 1: How many steps?</figcaption></figure>
+<figure><img src="press/phone-fail.png" alt="The Hush, a pale mask in a dark hood: It saw the light." loading="lazy"><figcaption>When it finds the light</figcaption></figure>
+</div>
+
+<h2>Who is who</h2>
+<div class="who">
+<div class="card"><b>Rook</b><br>A small brass clockwork crow in a blue conductor coat. One eye is a red signal lamp. Says "Hmph." and acts brave. He never lies: the wind-up key on his back ticks fast when he is scared.</div>
+<div class="card"><b>The Hush</b><br>A tall pale mask in a dark hood with a third eye. It eats every light. It moves only in the dark. Nobody knows why it follows the train.</div>
+<div class="card"><b>Dew</b><br>A tiny duckling in an eggshell hat. Rides in Rook's coat pocket. Says only "peep!"</div>
+</div>
+
+<h2>Files you can use</h2>
+<p>Use these in thumbnails, overlays and videos.</p>
+<div class="row">
+<a class="btn alt" href="press/logo-512.png" download>Icon (512 px)</a>
+<a class="btn alt" href="og.png" download>Banner (1200x630)</a>
+<a class="btn alt" href="press/stream-mode.png" download>Stream screenshot</a>
+<a class="btn alt" href="press/phone-count.png" download>Phone screenshot</a>
+</div>
+
+<h2>Rules (short)</h2>
+<ul>
+<li>Stream, record, edit, react and monetize: yes, free.</li>
+<li>Please put the link in your description: <code>ranta46.github.io/TheHush</code> (nice, not required).</li>
+<li>Say what you really think. We never pay for good words and never write fake reviews.</li>
+<li>Please do not sell Rook, the Hush or Dew as your own products (shirts, toys).</li>
+</ul>
+<p class="ja">説明欄にリンクを貼ってもらえると嬉しいです（必須ではありません）。感想は正直にどうぞ。キャラクターの無断グッズ販売はご遠慮ください。</p>
+
+<h2>Story shorts</h2>
+<p>Rook and the Hush also live in short films on YouTube. The game nights use the same rules as the shorts.</p>
+<p><a class="btn" href="index.html?src=press">Play Night 1</a> <a class="btn alt" href="index.html?streamer=1">Stream mode</a></p>
+
+<h2>Contact</h2>
+<p>Contact address: coming soon. <span class="ja">連絡先：準備中</span></p>
+</main>
+<script>
+"use strict";
+const TRK=!navigator.webdriver&&!location.search.includes("notrack");
+function trk(e){if(!TRK)return;try{fetch("https://abacus.jasoncameron.dev/hit/tremenvr-play/gl.v1."+e,{mode:"no-cors",keepalive:true}).catch(()=>{});}catch(x){}}
+trk("press-open");
+const nm=document.getElementById("nm"),out=document.getElementById("out"),go=document.getElementById("go");
+function clean(v){return v.replace(/[^A-Za-z0-9 _.-]/g,"").trim().slice(0,14);}
+function link(){const n=clean(nm.value),slug=n.toLowerCase().replace(/[^a-z0-9]/g,"").slice(0,10);
+ const q=n?"?streamer="+encodeURIComponent(n)+(slug?"&s=cr-"+slug:""):"?streamer=1";
+ out.textContent="https://ranta46.github.io/TheHush/"+q;go.href="index.html"+q;return out.textContent;}
+document.getElementById("mk").onclick=link;nm.addEventListener("input",link);
+document.getElementById("cp").onclick=function(){const t=link();trk("press-copy");
+ const done=()=>{this.textContent="Copied!";setTimeout(()=>this.textContent="Copy",1600);};
+ if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(done,()=>{prompt("Copy this link:",t);});else prompt("Copy this link:",t);};
+</script>
+</body>
+</html>

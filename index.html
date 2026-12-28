@@ -46,19 +46,24 @@ const QS=new URLSearchParams(location.search);
 // YouTube Playables adapter (strategy #82): no-op on the web; inside Playables the SDK gives cloud save, pause and mute.
 const YTG=(window.ytgame&&window.ytgame.IN_PLAYABLES_ENV)?window.ytgame:null;let YT_LOADED=false,YT_PAUSED=false,YT_MUTED=false,YT_ST=null;
 const WATCH_URL="https://www.youtube.com/watch?v=1h1aXfM7Udc"; // latest weekly Gloamrun film (film3d/vshort_log.json); update when a new week posts
+// Streamer mode (TremenVR/INFLUENCE_STRATEGY.md, 2026-12-28): ?streamer=1 or ?streamer=YourName. Own save (starts at night 1, no personal data),
+// all released nights open (no daily wait), no name ask, no shop / fake doors, no auto start, Rook says the streamer's name, URL panels on wide screens.
+const STREAM=QS.has("streamer")&&!(window.ytgame&&window.ytgame.IN_PLAYABLES_ENV);
+const STREAM_NAME=(v=>(v&&v!=="1"&&v!=="true")?v.replace(/[^A-Za-z0-9 _.-]/g,"").trim().slice(0,14):"")(QS.get("streamer")||"");
 const TRK={off:!!navigator.webdriver||QS.has("notrack"),sent:{}};
 function trk(ev){if(TRK.off)return;try{fetch("https://abacus.jasoncameron.dev/hit/tremenvr-play/"+("gl.v1."+ev).replace(/[^A-Za-z0-9_.-]/g,".").slice(0,64),{mode:"no-cors",keepalive:true}).catch(()=>{});}catch(e){}}
 function trkOnce(ev){if(TRK.sent[ev])return;TRK.sent[ev]=1;trk(ev);}
 window.GL_TRACKED=TRK.sent; // for tests
 
 // ---------- save ----------
-const SKEY="gl.v1.save";
+const SKEY=STREAM?"gl.v1.save.st":"gl.v1.save";
 let SAVE={done:[],first:null,ret:{},seen:{},dday:{},pt:null,lastDay:null,away:null};
 if(!YTG)try{const s=JSON.parse(localStorage.getItem(SKEY)||"null");if(s&&typeof s==="object")SAVE=Object.assign(SAVE,s);}catch(e){}
 function save(){if(YTG){if(!YT_LOADED)return;clearTimeout(YT_ST);YT_ST=setTimeout(()=>{try{YTG.game.saveData(JSON.stringify(SAVE)).catch(()=>{});}catch(e){}},250);return;}try{localStorage.setItem(SKEY,JSON.stringify(SAVE));}catch(e){}}
 const today=Math.floor(Date.now()/864e5);
 const localDay=()=>Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5);
 if(SAVE.first==null){SAVE.first=today;save();}
+if(STREAM){SAVE.name=STREAM_NAME||null;SAVE.nameAsked=1;SAVE.kept=1;SAVE.knudge=1;save();}
 if(SAVE.stars==null){SAVE.stars=(SAVE.done||[]).length*3;SAVE.own=[];SAVE.sty={f:"f-gold",w:"w-wood",s:"s-red"};save();}
 if(!SAVE.sty||typeof SAVE.sty!=="object")SAVE.sty={f:"f-gold",w:"w-wood",s:"s-red"};if(!Array.isArray(SAVE.own))SAVE.own=[];
 (function(){const d=today-SAVE.first;
@@ -67,9 +72,9 @@ if(!SAVE.sty||typeof SAVE.sty!=="object")SAVE.sty={f:"f-gold",w:"w-wood",s:"s-re
   if(d>=30&&d<60&&!SAVE.ret.m1){SAVE.ret.m1=1;save();trk("ret-m1");}
   if(SAVE.lastDay!==today){SAVE.lastDay=today;save();trk("day");}
   if(SAVE.pt==null){SAVE.pt=Math.floor(Math.random()*6);save();}
-  let src=(QS.get("src")||QS.get("utm_source")||"").toLowerCase().replace(/[^a-z0-9]/g,"").slice(0,12);
+  let src=(QS.get("src")||QS.get("s")||QS.get("utm_source")||"").toLowerCase().replace(/[^a-z0-9]/g,"").slice(0,12);
   if(!src){const r=document.referrer||"";const m=[["youtube","yt"],["youtu.be","yt"],["tiktok","tt"],["instagram","ig"],["threads","th"],["bsky","bs"],["facebook","fb"],["pinterest","pin"],["t.co","x"],["twitter","x"]];for(const [k,v] of m)if(r.includes(k)){src=v;break;}}
-  if(YTG)src="ytp";trk("open");if(src)trk("src-"+src);
+  if(YTG)src="ytp";trk("open");if(src)trk("src-"+src);if(src.indexOf("cr")===0&&src.length>2)trk("src-cr");if(STREAM){trk("st-open");if(STREAM_NAME)trk("st-named");}
   // bounce diagnostics (2026-12-24 run 9): did people who never tapped look and leave, or leave at once?
   const t0=Date.now();setTimeout(()=>{try{if(!firstTap&&!document.hidden)trk("notap-5s");}catch(e){}},5000);
   const leave=()=>{try{if(firstTap)return;}catch(e){}if(TRK.sent.left)return;TRK.sent.left=1;const s=(Date.now()-t0)/1000;trk("left-notap-"+(s<3?"3":s<10?"10":s<30?"30":"long"));};
@@ -517,7 +522,7 @@ window.GL={get scene(){return scene;},get save(){return SAVE;},toScreen:(x,y)=>(
 
 function nextNight(){for(let n=1;n<=MAXN;n++)if(!SAVE.done.includes(n))return n;return MAXN;}
 // open = previous night done, and (n<=FREE_N or the previous night was finished on an earlier local day)
-function waitLock(n){if(n<=FREE_N||SAVE.done.includes(n))return false;const d=SAVE.dday[n-1];return d!=null&&localDay()<=d;}
+function waitLock(n){if(STREAM||n<=FREE_N||SAVE.done.includes(n))return false;const d=SAVE.dday[n-1];return d!=null&&localDay()<=d;}
 function nightOpen(n){return n<=MAXN&&(n===1||SAVE.done.includes(n-1))&&!waitLock(n);}
 function playNight(n){if(waitLock(n)){Lock.n=n;go(Lock);}else Night.start(n);}
 function hoursToMidnight(){const d=new Date();return Math.max(1,Math.ceil((24*60-(d.getHours()*60+d.getMinutes()))/60));}
@@ -570,7 +575,7 @@ function styleTap(id){const it=STY[id];if(!it)return;
 // ---------- TITLE ----------
 const Title={name:"title",enter(){},
  tap(p){if(!SAVE.done.length&&p.y>60){trkOnce("title-tap");playNight(1);}},
- draw(t){if(!SAVE.done.length&&!firstTap&&!YTG&&t>2.0&&!this.auto){this.auto=1;trkOnce("auto-title");playNight(1);return;}nightSky(t);
+ draw(t){if(!SAVE.done.length&&!firstTap&&!YTG&&!STREAM&&t>2.0&&!this.auto){this.auto=1;trkOnce("auto-title");playNight(1);return;}nightSky(t);
   // distant train + lamps
   ctx.fillStyle="#0a0910";ctx.fillRect(VX,470,VW,VY+VH-470);
   for(let i=0;i<6;i++){ctx.fillStyle="rgba(255,210,122,.8)";ctx.fillRect(20+i*58,440,24,16);}
@@ -636,7 +641,7 @@ const Home={name:"home",enter(){trk("home-open");this.say="";this.sayT=0;this.ca
    else if(!f.done){f.done=1;this.msg="Lost thing back home!  +1 \u2605\n"+PASS[f.i].name+": "+LOST_THANKS[f.id];this.msgT=4;SFX.tick();}}
   txt("ROOK'S CARRIAGE",W/2,40,20,C.brass,"center","Georgia,serif","900");
   txt("Saved: "+SAVE.done.length+" / "+MAXN,W/2,66,14,C.muted,"center",SANS,"700");
-  if(SAVE.done.includes(3)&&starterLeft()>0)button("starter",240,76,112,24,"Starter pack!",{size:12,primary:1});
+  if(!STREAM&&SAVE.done.includes(3)&&starterLeft()>0)button("starter",240,76,112,24,"Starter pack!",{size:12,primary:1});
   if(SAVE.done.length){button("card",8,76,112,24,"Rook card",{size:12});button("style",8,104,112,24,"Style \u2605"+SAVE.stars,{size:12});button("fanwall",8,132,112,24,"Fan wall"+(FAN.length?" ("+FAN.length+")":""),{size:12});if(SAVE.done.length>=3)button("maker",8,160,112,24,"Make a night",{size:12});button("plushvote",8,SAVE.done.length>=3?188:160,112,24,SAVE.pv?"Plush vote ✓":"Plush vote!",{size:12,primary:!SAVE.pv});button("keep",240,104,112,24,SAVE.kept?"My nights ✓":"Keep my nights",{size:12,primary:IN_APP&&!SAVE.kept});if(voteOpen())button("vote",240,132,112,24,SAVE["v"+VOTE.n]?"Night "+VOTE.n+" vote ✓":"Night "+VOTE.n+" vote!",{size:12,primary:!SAVE["v"+VOTE.n]});}
   if(this.sayT>0){this.sayT-=dt;ctx.fillStyle="rgba(243,230,207,.95)";rr(30,190,300,40,12);ctx.fill();txt(this.say,180,210,15,"#1b1420","center",SANS,"800");}
   else if(this.lost&&SAVE.done.length<MAXN)txt("Something glows on the floor...",W/2,500,13,C.candle,"center",SANS,"800");
@@ -644,7 +649,7 @@ const Home={name:"home",enter(){trk("home-open");this.say="";this.sayT=0;this.ca
   const n=nextNight(),allDone=SAVE.done.length>=MAXN;
   if(!allDone)button("play",50,515,260,58,waitLock(n)?"NIGHT "+n+": TOMORROW":"PLAY NIGHT "+n,{primary:!waitLock(n),size:waitLock(n)?19:22});
   else{txt("All "+MAXN+" safe. More Season 2 soon.",W/2,500,14,C.candle,"center",SANS,"900");button("s2want",50,515,260,58,"Night "+(MAXN+1)+": I want it!",{primary:1,size:19});}
-  button("nights",50,584,124,40,"Nights",{size:15});button("shop",186,584,124,40,"Shop",{size:15});
+  if(STREAM)button("nights",50,584,260,40,"Nights",{size:15});else{button("nights",50,584,124,40,"Nights",{size:15});button("shop",186,584,124,40,"Shop",{size:15});}
   if(this.card)clueCard(this.card,true);
   if(this.msg){this.msgT-=dt;if(this.msgT<=0)this.msg=null;else{ctx.fillStyle="rgba(10,8,14,.94)";rr(30,240,300,130,14);ctx.fill();ctx.strokeStyle=C.brass;ctx.lineWidth=2;ctx.stroke();const ps=this.msg.split("\n");let yy=ps.length>1?270:290;if(ps.length>1){txt(ps[0],180,yy,13,C.brass,"center",SANS,"800");yy+=28;}wrap(ps[ps.length-1],180,yy,260,16,C.fg,22,SANS,"700");}}
  }};
@@ -991,14 +996,14 @@ const Night={name:"night",
   if(fresh&&this.n===1&&this.softB>=2){this.phase="assist";this.pt=0;SFX.bad();shake=6;trk("fail-"+beat);trkOnce("n1-assist-"+beat);this.rookSay="";this.sayT=0;return;}
   if(fresh&&(this.n===1||(this.n===2&&!this.soft))){this.soft++;this.softB++;this.help=1;this.phase="soft";this.pt=0;SFX.bad();shake=8;if(this.softB===1)trk("soft-"+beat);else trkOnce("soft2-"+beat);trk("fail-"+beat);
    this.rookSay=this.n===1?"Close! Again. I will help.":"Close! One more time.";this.sayT=2.2;return;}
-  this.phase="fail";this.failBeat=beat;SFX.bad();shake=14;trk("fail-"+beat);
+  this.phase="fail";this.failBeat=beat;SFX.bad();shake=14;trk("fail-"+beat);if(STREAM)trk("st-fail");
   setTimeout(()=>{if(scene===this)go(Fail);},900);},
  beatDone(){SFX.ok();this.bi++;this.softB=0;if(this.n===1&&this.bi<this.def.beats.length)trkOnce("n1-b"+(this.bi+1));if(this.bi>=this.def.beats.length){this.win();}else{this.phase="between";this.pt=0;}},
- win(){const n=this.n;if(n===0){trk("my-done");go(MyWin);return;}const first=!SAVE.done.includes(n);Win.got=first?3:1;SAVE.stars=(SAVE.stars||0)+Win.got;save();if(first){SAVE.done.push(n);SAVE.dday[n]=localDay();save();if(n===1)trk("core-done");if(n===3)trk("ch1-done");if(n===10)trk("ch2-done");if(n===14)trk("season1-done");if(n===15)trk("s2-n1-done");if(n===22)trk("s2-n8-done");if(n===23)trk("s2-n9-done");if(n===24)trk("s2-n10-done");if(n===25)trk("s2-n11-done");if(n===16)trk("s2-n2-done");if(n===17)trk("s2-n3-done");if(n===18)trk("s2-n4-done");if(n===19)trk("s2-n5-done");if(n===20)trk("s2-n6-done");if(n===21)trk("s2-n7-done");}trk("night-"+n+"-done");go(Win);},
+ win(){const n=this.n;if(n===0){trk("my-done");go(MyWin);return;}if(STREAM)trk("st-win");const first=!SAVE.done.includes(n);Win.got=first?3:1;SAVE.stars=(SAVE.stars||0)+Win.got;save();if(first){SAVE.done.push(n);SAVE.dday[n]=localDay();save();if(n===1)trk("core-done");if(n===3)trk("ch1-done");if(n===10)trk("ch2-done");if(n===14)trk("season1-done");if(n===15)trk("s2-n1-done");if(n===22)trk("s2-n8-done");if(n===23)trk("s2-n9-done");if(n===24)trk("s2-n10-done");if(n===25)trk("s2-n11-done");if(n===16)trk("s2-n2-done");if(n===17)trk("s2-n3-done");if(n===18)trk("s2-n4-done");if(n===19)trk("s2-n5-done");if(n===20)trk("s2-n6-done");if(n===21)trk("s2-n7-done");}trk("night-"+n+"-done");go(Win);},
  update(dt){const b=this.beat;this.pt+=dt;
   if(this.phase==="between"&&this.pt>1.1)this.setupBeat();
-  if(!firstTap&&this.phase==="intro"&&this.pt>2.2){trk("auto-intro");this.setupBeat();return;}
-  if(!firstTap&&this.phase==="instr"&&b&&b.k==="count"&&this.pt>2.6){trk("auto-start");this.phase="play";this.pt=0;return;}
+  if(!firstTap&&!STREAM&&this.phase==="intro"&&this.pt>2.2){trk("auto-intro");this.setupBeat();return;}
+  if(!firstTap&&!STREAM&&this.phase==="instr"&&b&&b.k==="count"&&this.pt>2.6){trk("auto-start");this.phase="play";this.pt=0;return;}
   if(this.phase==="soft"&&this.pt>1.9)this.setupBeat();
   if(this.phase==="assist"&&this.pt>1.8){this.beatDone();return;}
   if(this.phase!=="play"||!b)return;b.t+=dt;const d=b.d;
@@ -1917,7 +1922,7 @@ function onButton(id){
  else if(id==="cluewant"){trkOnce("clue-want");Home.card=null;Home.msg="More story comes with the next nights. Thank you for wanting it!";Home.msgT=2.6;}
  else if(id==="s2want"){trkOnce("s2-want");trkOnce("pass-want");if(scene!==Home)go(Home);Home.msg="SEASON 2\nNight "+(MAXN+1)+" is on its way. Rook is fixing the lamp. Thank you for wanting it!";Home.msgT=3.4;}
  else if(id==="pass"){trkOnce("pass-want");if(scene!==Home)go(Home);Home.msg="Night "+(MAXN+1)+" is coming. Rook is keeping the candle lit for you.";Home.msgT=3;}
- else if(id==="shop"){go(Shop);}
+ else if(id==="shop"){if(!STREAM)go(Shop);}
  else if(id==="card"){go(RookCard);}
  else if(id.startsWith("mood")){RookCard.m=+id.slice(4);keySpeed=RookCard.m===1?14:4;if(RookCard.m===1){SFX.tick();setTimeout(SFX.tick,120);setTimeout(SFX.tick,240);}}
  else if(id==="cardsave"){cardSave(0);}
@@ -1965,6 +1970,20 @@ const KeepLoad={name:"keepload",o:null,enter(){},
   button("kyes",50,450,260,56,"YES, LOAD",{primary:1,size:20});button("kno",50,520,260,44,"No",{size:16});},
  yes(){SAVE=Object.assign(SAVE,this.o);delete SAVE.knudge;SAVE.kept=1;save();trk("keep-load");clearHash();go(SAVE.done.length?Home:Title);},
  no(){trk("keep-load-no");clearHash();go(Title);}};
+// ---------- streamer panels (wide screens only, drawn in the empty side space) ----------
+function streamPanels(){const side=-VX;if(side<120)return;ctx.setTransform(S*DPR,0,0,S*DPR,OX*DPR,OY*DPR);
+ const lw=Math.min(side-24,300),lx=VX+(side-lw)/2,rx=W+(side-lw)/2;
+ ctx.fillStyle="rgba(20,18,35,.92)";rr(lx,120,lw,400,18);ctx.fill();rr(rx,120,lw,400,18);ctx.fill();ctx.strokeStyle=C.brassD;ctx.lineWidth=2;rr(lx,120,lw,400,18);ctx.stroke();rr(rx,120,lw,400,18);ctx.stroke();
+ const lc=lx+lw/2,rc=rx+lw/2,big=Math.min(40,lw/6.5);
+ txt("GLOAMRUN",lc,180,big,C.brass,"center","Georgia,serif","900");txt("ROOK AND THE HUSH",lc,218,Math.min(17,lw/15),C.fg,"center",SANS,"800");
+ drawRook(lc,330,1.05,{t:T,key:keyA,eye:1.2,look:1});
+ txt("Play free:",lc,440,18,C.muted,"center",SANS,"700");txt("ranta46.github.io",lc,470,Math.min(22,lw/11),C.candle,"center",SANS,"900");txt("/TheHush",lc,496,Math.min(22,lw/11),C.candle,"center",SANS,"900");
+ const n=(scene===Night||scene===Fail)&&Night.n>0?Night.n:nextNight(),done=(SAVE.done||[]).length;
+ txt(scene===Night?"NOW":"NEXT",rc,170,18,C.muted,"center",SANS,"800");txt("NIGHT "+n,rc,215,Math.min(48,lw/5),C.fg,"center","Georgia,serif","900");
+ drawHush(rc,300,.62,{t:T,open:Math.sin(T*.7)>-.6?1:.2,look:-1});
+ txt("Saved: "+done+" / "+MAXN,rc,410,Math.min(26,lw/9),C.candle,"center",SANS,"900");
+ if(STREAM_NAME)txt("with "+STREAM_NAME,rc,450,Math.min(22,lw/11),C.fg,"center",SANS,"800");
+ txt("Rule: ...Don't move.",rc,490,15,C.muted,"center","Georgia,serif","italic 700");}
 // ---------- loop ----------
 let last=performance.now();
 let FF=false;
@@ -1975,6 +1994,7 @@ function frame(now){if(YT_PAUSED){last=now;requestAnimationFrame(frame);return;}
  const sx=(Math.random()-.5)*shake,sy=(Math.random()-.5)*shake;
  ctx.setTransform(S*DPR,0,0,S*DPR,(OX+sx*S)*DPR,(OY+sy*S)*DPR);
  ctx.save();BTN=[];DEWPOCKET=!(scene===Home&&(SAVE.done||[]).includes(24));scene.draw(scene.t,dt);ctx.restore();
+ if(STREAM)streamPanels();
  if(!FF){FF=true;if(YTG)try{YTG.game.firstFrameReady();}catch(e){}}
  requestAnimationFrame(frame);}
 // deep link from a short: ?n=4 opens that night (nights 1..FREE_N always, later nights only if open)
