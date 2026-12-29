@@ -209,8 +209,9 @@ const PASS=[
  {id:"otto",name:"Otto",what:"an old dog who keeps a tiny station",clue:"Your lamp is still on the track. It sits there. Is it cold? Or is it waiting?",col:"#b08050"},
  {id:"dew",name:"Dew",what:"a tiny duckling in an eggshell hat",clue:"Rook's coat is warm. His key ticks like a heart. Does the Hush have a heart?",col:"#f2d04a"},
  {id:"tilly",name:"Tilly",what:"a little moth with a star in a jar",clue:"I wished on a star. It heard me. Do wishes go up... or down?",col:"#c8b8e8"},
- {id:"pim",name:"Pim",what:"a tiny hare who hears everything",clue:"I hear Rook's key at night. Tick... tick... Who wound it the first time?",col:"#c9b49a"}];
-const AWAY=["Pip: I counted the stars. One more than yesterday.","Old Tam: Kesmoor had so many lamps. I lit them all, once.","Wren: Rook sleeps with one eye on. The red one.","Gus: I am slow. But I am still here.","Nan Ivy: Rook hums when he thinks no one can hear.","Bo: Rook blinks his lamp three times at the dark. Like a call.","Finn: I hear the whistle at night. Nobody blows it.","Kit: I kept one eye open all night. Like Rook.","Sola: I hum very, very quietly now. Only in my head.","Mr. Hobb: Rook blinks the call better than I did.","Moss: I found a button. It is brass. Like Rook's coat.","Juno: I drew a new line on my map. It goes to the sea.","Dot: Rook and I wind our keys at the same time. Tick, tick.","Mira: I keep the curtain open now. For the morning.","Bram: I checked the last door ten times. Rook checked it eleven.","Nell: I mended Rook's red lamp. He said thank you. Two times.","Lumi: I sold a ticket tonight. I did not see who paid.","Puff: I swept the platform. In the morning, it was swept again. Not by me.","Hazel: I polish the bells every night. In the morning they are cold. Very cold.","Fern: I am not scared of the dark now. Only a little.","Lark: The train shook all night. Rook did not. Not one bit.","Wick: I made Rook a candle. He said Hmph. He kept it.","Otto: My station has one lamp. Rook said: keep it lit. Always.","Dew sat on Rook's foot all night. Peep. Rook did not move once.","Tilly: My star is still in the jar. It hums at night. Shh.","Pim: Rook's key ticked all night. I counted. It never stopped."];
+ {id:"pim",name:"Pim",what:"a tiny hare who hears everything",clue:"I hear Rook's key at night. Tick... tick... Who wound it the first time?",col:"#c9b49a"},
+ {id:"tock",name:"Tock",what:"a little goat with a red drum",clue:"My drum and its steps keep the same beat. Who taught who?",col:"#d8d2c4"}];
+const AWAY=["Pip: I counted the stars. One more than yesterday.","Old Tam: Kesmoor had so many lamps. I lit them all, once.","Wren: Rook sleeps with one eye on. The red one.","Gus: I am slow. But I am still here.","Nan Ivy: Rook hums when he thinks no one can hear.","Bo: Rook blinks his lamp three times at the dark. Like a call.","Finn: I hear the whistle at night. Nobody blows it.","Kit: I kept one eye open all night. Like Rook.","Sola: I hum very, very quietly now. Only in my head.","Mr. Hobb: Rook blinks the call better than I did.","Moss: I found a button. It is brass. Like Rook's coat.","Juno: I drew a new line on my map. It goes to the sea.","Dot: Rook and I wind our keys at the same time. Tick, tick.","Mira: I keep the curtain open now. For the morning.","Bram: I checked the last door ten times. Rook checked it eleven.","Nell: I mended Rook's red lamp. He said thank you. Two times.","Lumi: I sold a ticket tonight. I did not see who paid.","Puff: I swept the platform. In the morning, it was swept again. Not by me.","Hazel: I polish the bells every night. In the morning they are cold. Very cold.","Fern: I am not scared of the dark now. Only a little.","Lark: The train shook all night. Rook did not. Not one bit.","Wick: I made Rook a candle. He said Hmph. He kept it.","Otto: My station has one lamp. Rook said: keep it lit. Always.","Dew sat on Rook's foot all night. Peep. Rook did not move once.","Tilly: My star is still in the jar. It hums at night. Shh.","Pim: Rook's key ticked all night. I counted. It never stopped.","Tock: I play my drum very softly. Rook taps his foot. Tick, tick."];
 function starShape(x,y,r,rot){ctx.beginPath();for(let i=0;i<10;i++){const a=rot+i*Math.PI/5-Math.PI/2,q=i%2?r*.45:r;ctx.lineTo(x+Math.cos(a)*q,y+Math.sin(a)*q);}ctx.closePath();}
 function starJar(x,y,s,glow,t){ctx.save();ctx.translate(x,y);ctx.scale(s,s);
   if(glow>0){const R=Math.min(60,26+glow*5),g=ctx.createRadialGradient(0,2,2,0,2,R);g.addColorStop(0,"rgba(255,226,140,"+Math.min(.7,.25+glow*.12)+")");g.addColorStop(1,"rgba(255,226,140,0)");ctx.fillStyle=g;ctx.fillRect(-R,2-R,R*2,R*2);}
@@ -363,6 +364,19 @@ function drawPassenger(p,x,y,s,t){ctx.save();ctx.translate(x,y+Math.sin(t*2+x)*1
     ctx.fillStyle="#f0a8a0";ctx.globalAlpha=.6;ctx.beginPath();ctx.arc(-8,-6,2.4,0,7);ctx.arc(8,-6,2.4,0,7);ctx.fill();ctx.globalAlpha=1;
     ctx.strokeStyle="#6a3a2a";ctx.lineWidth=1.4;ctx.beginPath();ctx.arc(0,-6,2.2,.2,Math.PI-.2);ctx.stroke();
     ctx.save();ctx.translate(14,12);ctx.scale(.7,.7);candle(0,0,true,0);ctx.restore();ctx.fillStyle="#f0c8a0";ctx.beginPath();ctx.arc(12,10,3.5,0,7);ctx.fill();
+  }else if(p.id==="tock"){ // little goat with a red drum
+    const hit=Math.max(0,Math.sin(t*8.7));
+    ctx.fillStyle="#d8d2c4";ctx.beginPath();ctx.ellipse(0,10,13,15,0,0,7);ctx.fill();
+    ctx.strokeStyle="#9a8a6a";ctx.lineWidth=3;ctx.lineCap="round";ctx.beginPath();ctx.moveTo(-6,-21);ctx.quadraticCurveTo(-12,-32,-5,-33);ctx.moveTo(6,-21);ctx.quadraticCurveTo(12,-32,5,-33);ctx.stroke();ctx.lineCap="butt";
+    ctx.fillStyle="#c8c0b0";ctx.beginPath();ctx.ellipse(-13,-14,6,3,-.4,0,7);ctx.ellipse(13,-14,6,3,.4,0,7);ctx.fill();
+    ctx.fillStyle="#e8e2d6";ctx.beginPath();ctx.arc(0,-11,12,0,7);ctx.fill();
+    ctx.fillStyle="#111";ctx.beginPath();ctx.arc(-4.6,-12,2.4,0,7);ctx.arc(4.6,-12,2.4,0,7);ctx.fill();ctx.fillStyle="#fff";ctx.beginPath();ctx.arc(-4,-12.9,.9,0,7);ctx.arc(5.2,-12.9,.9,0,7);ctx.fill();
+    ctx.fillStyle="#f0a8a0";ctx.globalAlpha=.55;ctx.beginPath();ctx.arc(-8,-6,2.3,0,7);ctx.arc(8,-6,2.3,0,7);ctx.fill();ctx.globalAlpha=1;
+    ctx.fillStyle="#d8d2c4";ctx.beginPath();ctx.moveTo(-3,-1);ctx.lineTo(3,-1);ctx.lineTo(0,5);ctx.fill();
+    ctx.fillStyle="#7a4a3a";ctx.beginPath();ctx.arc(0,-5.5,1.6,0,7);ctx.fill();
+    ctx.fillStyle="#c0504a";rr(-12,10,24,14,3);ctx.fill();ctx.fillStyle=C.brass;ctx.fillRect(-12,9,24,3);ctx.fillRect(-12,22,24,3);
+    ctx.strokeStyle="#f3e6cf";ctx.lineWidth=1.2;ctx.beginPath();for(let k=0;k<4;k++){ctx.moveTo(-12+k*8,12);ctx.lineTo(-8+k*8,22);}ctx.stroke();
+    ctx.strokeStyle="#8a6420";ctx.lineWidth=2.4;ctx.lineCap="round";ctx.beginPath();ctx.moveTo(-14,2-hit*4);ctx.lineTo(-4,10);ctx.moveTo(14,2-(1-hit)*4);ctx.lineTo(4,10);ctx.stroke();ctx.lineCap="butt";
   }else if(p.id==="pim"){ // tiny hare who hears everything
     const tw=Math.sin(t*3)*.08;ctx.fillStyle="#b89f84";ctx.save();ctx.translate(-6,-22);ctx.rotate(-.18+tw);ctx.beginPath();ctx.ellipse(0,-12,5,15,0,0,7);ctx.fill();ctx.fillStyle="#f0c0c0";ctx.beginPath();ctx.ellipse(0,-12,2.4,11,0,0,7);ctx.fill();ctx.restore();
     ctx.fillStyle="#b89f84";ctx.save();ctx.translate(7,-22);ctx.rotate(.5-tw);ctx.beginPath();ctx.ellipse(0,-10,5,13,0,0,7);ctx.fill();ctx.fillStyle="#f0c0c0";ctx.beginPath();ctx.ellipse(0,-10,2.4,9,0,0,7);ctx.fill();ctx.restore();
@@ -485,12 +499,14 @@ const NIGHTS=[
  // night 25 = WISH: catch falling stars, but never while it looks; the lonely wish, and only Dew answers (USE NEXT 3 ROOK'S WISH + CANON Dew beat c)
  {n:25,pass:24,isNew:"wish",beats:[{k:"lights",win:6,speed:60,relight:2},{k:"wish",need:6,miss:4,v:[150,200],gap:[.7,1.1],lookAt:[2,4],warn:1.0,look:1.6},{k:"hide",opens:4,openT:[.8,1.3],gapT:[1.0,1.5]}]},
  // night 26 = WIND: Rook's key runs down; wind it only while the bridge is loud (CLACK CLACK) - a tick in the quiet calls it closer (CANON open question: who made Rook - asked, never answered)
- {n:26,pass:25,isNew:"wind",beats:[{k:"count",steps:7,gap:[.45,.9]},{k:"wind",need:9,per:3,drain:.045,add:.16,loud:[1.7,2.3],quiet:[1.5,2.4],heard:3,lookAt:[3,6],warn:1.0,look:1.6},{k:"lights",win:6,speed:62,relight:2}]}];
+ {n:26,pass:25,isNew:"wind",beats:[{k:"count",steps:7,gap:[.45,.9]},{k:"wind",need:9,per:3,drain:.045,add:.16,loud:[1.7,2.3],quiet:[1.5,2.4],heard:3,lookAt:[3,6],warn:1.0,look:1.6},{k:"lights",win:6,speed:62,relight:2}]},
+ // night 27 = MARCH: walk in step with Tock's drum (it hears only the train's beat); when Rook's lamp goes dark it steps - FREEZE (CANON 12-13; USE NEXT bench PLAY ALONG: FREEZE WHEN THE LAMP GOES DARK; strategy #108 NecroDancer: move on the beat)
+ {n:27,pass:26,isNew:"march",beats:[{k:"hide",opens:4,openT:[.8,1.3],gapT:[1.0,1.5]},{k:"march",need:12,per:.74,win:.17,time:16,heard:3,lookAt:[4,8],warn:.9,look:1.6},{k:"lights",win:6,speed:62,relight:2}]}];
 const BELLX=[70,180,290],BELLNOTE=[523,659,784];
 const TKZ=[84,156],TKX0=410,S1N=14,DOORX=[70,180,290],POSTX=[40,110,180,250,320];
-const ENDLINE={26:"...Wound. Tick, tick. Who wound me first? Hmph.",25:"...Only Dew answered. Hmph. That is enough.",24:"...Small feet. Big trouble. Hmph. Stay close.",23:"...It stopped at my lamp. It just looked.",22:"...It walked us right to him. Hmph. Why?",21:"...The rails are quiet now. Good hands.",7:"...Tomorrow. It knows our door.",10:"...No answer. We keep looking.",12:"...It followed my lamp. Good. Good.",13:"...It looked at the wrong cup. Hmph.",14:"First light. ...It will come back tonight.",15:"...It knows our door. Not tonight.",16:"...Five lamps. Maybe a train will see.",17:"...A black ticket. No name. Not on my train.",18:"...Snow on our prints. It lost us. Tonight.",19:"...Kesmoor's song. Someone still knows it.",20:"...Found you. Hmph. Took long enough."};
-const MAXN=26,FREE_N=4; // nights 1-4 open at once; from night 5 one new night a day (story cadence)
-const NEWTXT={hush:"New: HUSH. When it listens, do not move.",signal:"New: SIGNAL. Pick the safe track.",back:"New: it comes from the other side.",four:"Four beats tonight. Hold the bar.",find:"New: FIND. One stone has eyes.",hum:"New: HUM. Shh them before it hears.",call:"New: CALL. Blink only when its eyes close.",return:"New: RETURN. Give back lost things.",lure:"New: LURE. Pull it away with the lamp.",shuffle:"New: SHUFFLE. Watch the candle.",dawn:"Last night. Run to the morning!",door:"Season 2! New: DOOR. Bolt the door it comes to.",hang:"New: HANG. Light lamps for lost trains.",ticket:"New: TICKET. Never punch the black one.",snow:"New: SNOW. Rub out our prints.",bells:"New: BELLS. Ring Kesmoor's song.",beam:"New: BEAM. Find Fern. Not its face!",sway:"New: SWAY. Keep the candle up!",follow:"You chose it! FOLLOW its steps.",lamp:"You chose it! LEAVE A LAMP.",small:"New: SMALL. Keep Dew close.",wish:"New: WISH. Catch a falling star.",wind:"New: WIND. Wind Rook's key. Only when it is loud!"};
+const ENDLINE={27:"...In step. It heard only the train. Hmph.",26:"...Wound. Tick, tick. Who wound me first? Hmph.",25:"...Only Dew answered. Hmph. That is enough.",24:"...Small feet. Big trouble. Hmph. Stay close.",23:"...It stopped at my lamp. It just looked.",22:"...It walked us right to him. Hmph. Why?",21:"...The rails are quiet now. Good hands.",7:"...Tomorrow. It knows our door.",10:"...No answer. We keep looking.",12:"...It followed my lamp. Good. Good.",13:"...It looked at the wrong cup. Hmph.",14:"First light. ...It will come back tonight.",15:"...It knows our door. Not tonight.",16:"...Five lamps. Maybe a train will see.",17:"...A black ticket. No name. Not on my train.",18:"...Snow on our prints. It lost us. Tonight.",19:"...Kesmoor's song. Someone still knows it.",20:"...Found you. Hmph. Took long enough."};
+const MAXN=27,FREE_N=4; // nights 1-4 open at once; from night 5 one new night a day (story cadence)
+const NEWTXT={march:"New: MARCH. Step on the drum beat.",hush:"New: HUSH. When it listens, do not move.",signal:"New: SIGNAL. Pick the safe track.",back:"New: it comes from the other side.",four:"Four beats tonight. Hold the bar.",find:"New: FIND. One stone has eyes.",hum:"New: HUM. Shh them before it hears.",call:"New: CALL. Blink only when its eyes close.",return:"New: RETURN. Give back lost things.",lure:"New: LURE. Pull it away with the lamp.",shuffle:"New: SHUFFLE. Watch the candle.",dawn:"Last night. Run to the morning!",door:"Season 2! New: DOOR. Bolt the door it comes to.",hang:"New: HANG. Light lamps for lost trains.",ticket:"New: TICKET. Never punch the black one.",snow:"New: SNOW. Rub out our prints.",bells:"New: BELLS. Ring Kesmoor's song.",beam:"New: BEAM. Find Fern. Not its face!",sway:"New: SWAY. Keep the candle up!",follow:"You chose it! FOLLOW its steps.",lamp:"You chose it! LEAVE A LAMP.",small:"New: SMALL. Keep Dew close.",wish:"New: WISH. Catch a falling star.",wind:"New: WIND. Wind Rook's key. Only when it is loud!"};
 const PRICES={s1pack:[499,699],starter:[99,199],pass:[299,399,499],support:[499],plush:[2499,2999]};
 function price(id){const a=PRICES[id];return a[SAVE.pt%a.length];}
 const money=c=>"$"+(c/100).toFixed(2);
@@ -515,7 +531,8 @@ const INSTR={count:["COUNT","Its feet only move in the dark.","Count its steps."
  lamp:["LAMP","It will not move in the light.","Leave a lamp on a gold mark. Not in the water!"],
  small:["SMALL","Dew is tiny. Dew walks to the light.","Tap Dew. Rook brings Dew home. Its eye? Dew home!"],
  wish:["WISH","Stars fall. Catch them for a wish.","Tap the stars. When it looks, do not tap!"],
- wind:["WIND","Rook's key is slow. It ticks. It can hear ticks.","Tap to wind ONLY on the loud bridge. Its eye? Do not move!"]};
+ wind:["WIND","Rook's key is slow. It ticks. It can hear ticks.","Tap to wind ONLY on the loud bridge. Its eye? Do not move!"],
+ march:["MARCH","Tock's drum hides our steps.","Tap ON the drum beat. Lamp dark? FREEZE!"]};
 const LOST={pip:"Pip's tiny lamp",wren:"Wren's old ticket",finn:"Finn's whistle",ivy:"Nan Ivy's red yarn",hobb:"Mr. Hobb's green flag"};
 function drawLost(id,x,y,s,t){ctx.save();ctx.translate(x,y);ctx.scale(s,s);
  const g=ctx.createRadialGradient(0,0,3,0,0,44);g.addColorStop(0,"rgba(255,210,122,.55)");g.addColorStop(1,"rgba(255,210,122,0)");ctx.fillStyle=g;ctx.beginPath();ctx.arc(0,0,44,0,7);ctx.fill();
@@ -668,7 +685,7 @@ const Home={name:"home",enter(){trk("home-open");this.say="";this.sayT=0;this.ca
   if(this.card)clueCard(this.card,true);
   if(this.msg){this.msgT-=dt;if(this.msgT<=0)this.msg=null;else{ctx.fillStyle="rgba(10,8,14,.94)";rr(30,240,300,130,14);ctx.fill();ctx.strokeStyle=C.brass;ctx.lineWidth=2;ctx.stroke();const ps=this.msg.split("\n");let yy=ps.length>1?270:290;if(ps.length>1){txt(ps[0],180,yy,13,C.brass,"center",SANS,"800");yy+=28;}wrap(ps[ps.length-1],180,yy,260,16,C.fg,22,SANS,"700");}}
  }};
-function seatPos(i){if(i>=22)return {x:[162,214,266,318][Math.min(3,i-22)],y:178,w:50};return i<9?{x:20+i*40,y:445,w:38}:i<15?{x:[30,82,134,226,278,330][i-9],y:352,w:52}:{x:[30,330,82,278,134,226,180][i-15],y:262,w:52};}
+function seatPos(i){if(i>=22)return {x:[146,190,234,278,322][Math.min(4,i-22)],y:178,w:44};return i<9?{x:20+i*40,y:445,w:38}:i<15?{x:[30,82,134,226,278,330][i-9],y:352,w:52}:{x:[30,330,82,278,134,226,180][i-15],y:262,w:52};}
 function starterLeft(){const d=SAVE.dday[3];return d==null?0:(d+2)-localDay();}
 function clueCard(p,withWant){ctx.fillStyle="rgba(0,0,0,.6)";ctx.fillRect(VX,VY,VW,VH);ctx.fillStyle="#f3e6cf";rr(30,150,300,300,14);ctx.fill();
   ctx.strokeStyle=C.brassD;ctx.lineWidth=3;rr(38,158,284,284,10);ctx.stroke();
@@ -904,6 +921,7 @@ const Night={name:"night",
   if(d.k==="snow"){b.pr=[];for(let i=0;i<d.prints;i++){const u=(i+1)/(d.prints+1),q=snowP(u);b.pr.push({u,x:q.x+(i%2?8:-8)*q.s,y:q.y,s:q.s,rub:0,gone:0,puff:0});}
    b.hi=-1;b.hu=0;b.state="walk";b.timer=rnd(d.step[0],d.step[1])+.6;b.lookIn=rnd(2.6,3.4);b.lk=0;b.lt=0;b.mv=0;b.last=null;b.sniff=0;b.end=0;b.open=.12;b.pop=0;b.looks=0;}
   if(d.k==="bells"){b.round=0;b.open=.15;b.third=0;this.bellRound(b);}
+  if(d.k==="march"){b.step=0;b.clk=-1.1;b.lb=-99;b.used=-99;b.near=0;b.ph="walk";b.pt=0;b.lk=0;b.left=d.time;b.open=0;b.third=0;b.end=0;b.et=0;b.easy=this.help?1:0;b.wt=0;b.pop=0;b.ok=0;b.px=0;b.drum=0;}
   if(d.k==="wind"){b.pw=.62;b.turns=0;b.near=0;b.ph="quiet";b.pt=0;b.loud=0;b.lt=rnd(1.0,1.4);b.lk=0;b.open=0;b.third=0;b.end=0;b.et=0;b.easy=this.help?1:0;b.wt=0;b.gs=0;b.tk=0;b.miss=0;b.cool=0;b.pop=0;}
   if(d.k==="wish"){b.stars=[];b.got=0;b.miss=0;b.ph="walk";b.pt=0;b.lk=0;b.sp=.8;b.open=0;b.third=0;b.end=0;b.et=0;b.pp=0;b.wt=0;b.easy=this.help?1:0;b.cool=1.2;b.taps=0;}
   if(d.k==="small"){b.x=180;b.ph="walk";b.pt=0;b.left=d.time;b.lk=0;b.lookAt=[];for(let i=0;i<d.looks;i++)b.lookAt.push(d.time*(1-(i+.5)/(d.looks+.5)));b.st="sit";b.sit=1.0;b.dir=1;b.fly=0;b.fx=180;b.open=0;b.third=0;b.end=0;b.et=0;b.easy=this.help?1:0;b.wt=0;b.ok=0;b.miss=0;}
@@ -944,6 +962,18 @@ const Night={name:"night",
    if(ln!==b.q){b.bad=ln;b.pt=0;shake=8;tone(150,.18,"square",.07,90);this.rookSay="CLANK! The loose rail!";this.sayT=1.2;return;}
    b.from=b.lane;b.lane=ln;b.mv=1;b.sc=1;b.n++;b.ph="wait";b.pt=0;b.q=-1;b.next=rnd(d0(b).gap[0],d0(b).gap[1]);tone(380+b.n*24,.07,"triangle",.06);
    if(b.n>=b.d.steps){b.end=1;b.et=0;this.rookSay="...Someone is here.";this.sayT=1.4;SFX.ok();}
+   return;}
+  if(b.k==="march"){if(b.end)return;const d=b.d,lim=d.heard+(b.easy?1:0);
+   if(b.ph==="look"){this.rookSay="It saw us move!";this.sayT=1.2;b.open=1;return this.fail("march-seen");}
+   const idx=Math.round(b.clk/d.per),off=Math.abs(b.clk-idx*d.per);
+   if(b.ph==="walk"&&idx>=0&&idx!==b.used&&off<=d.win*(b.easy?1.35:1)){b.used=idx;b.step++;b.ok=1;tone(300+b.step*22,.07,"triangle",.06);
+    if(Math.random()<.35){this.rookSay=["Left. Right.","In step. Hmph.","Good feet.","Like the train."][b.step%4];this.sayT=.7;}
+    if(b.step>=d.need){b.end=1;b.et=0;this.rookSay="...In step. Good.";this.sayT=1.5;SFX.ok();}
+    return;}
+   if(b.ph==="walk"&&idx===b.used&&off<=d.win*1.5)return; // a double tap on the same beat is forgiven
+   b.near++;b.pop=1;shake=3;tone(160,.12,"square",.06,90);
+   this.rookSay=b.ph==="warn"?"Shh! The lamp!":(b.near>=lim-1?"Last chance! On the drum!":"Off the beat! It heard us...");this.sayT=1;
+   if(b.near>=lim){b.open=1;return this.fail("march-heard");}
    return;}
   if(b.k==="wind"){if(b.end)return;const d=b.d;
    if(b.ph==="look"){this.rookSay="It heard the tick!";this.sayT=1.2;b.open=1;return this.fail("wind-seen");}
@@ -1025,7 +1055,7 @@ const Night={name:"night",
   this.phase="fail";this.failBeat=beat;SFX.bad();shake=14;trk("fail-"+beat);if(STREAM)trk("st-fail");
   setTimeout(()=>{if(scene===this)go(Fail);},900);},
  beatDone(){SFX.ok();this.bi++;this.softB=0;if(this.n===1&&this.bi<this.def.beats.length)trkOnce("n1-b"+(this.bi+1));if(this.bi>=this.def.beats.length){this.win();}else{this.phase="between";this.pt=0;}},
- win(){const n=this.n;if(n===0){trk("my-done");go(MyWin);return;}if(STREAM)trk("st-win");const first=!SAVE.done.includes(n);Win.got=first?3:1;SAVE.stars=(SAVE.stars||0)+Win.got;save();if(first){SAVE.done.push(n);SAVE.dday[n]=localDay();save();if(n===1)trk("core-done");if(n===3)trk("ch1-done");if(n===10)trk("ch2-done");if(n===14)trk("season1-done");if(n===15)trk("s2-n1-done");if(n===22)trk("s2-n8-done");if(n===23)trk("s2-n9-done");if(n===24)trk("s2-n10-done");if(n===25)trk("s2-n11-done");if(n===26)trk("s2-n12-done");if(n===16)trk("s2-n2-done");if(n===17)trk("s2-n3-done");if(n===18)trk("s2-n4-done");if(n===19)trk("s2-n5-done");if(n===20)trk("s2-n6-done");if(n===21)trk("s2-n7-done");}trk("night-"+n+"-done");go(Win);},
+ win(){const n=this.n;if(n===0){trk("my-done");go(MyWin);return;}if(STREAM)trk("st-win");const first=!SAVE.done.includes(n);Win.got=first?3:1;SAVE.stars=(SAVE.stars||0)+Win.got;save();if(first){SAVE.done.push(n);SAVE.dday[n]=localDay();save();if(n===1)trk("core-done");if(n===3)trk("ch1-done");if(n===10)trk("ch2-done");if(n===14)trk("season1-done");if(n===15)trk("s2-n1-done");if(n===22)trk("s2-n8-done");if(n===23)trk("s2-n9-done");if(n===24)trk("s2-n10-done");if(n===25)trk("s2-n11-done");if(n===26)trk("s2-n12-done");if(n===27)trk("s2-n13-done");if(n===16)trk("s2-n2-done");if(n===17)trk("s2-n3-done");if(n===18)trk("s2-n4-done");if(n===19)trk("s2-n5-done");if(n===20)trk("s2-n6-done");if(n===21)trk("s2-n7-done");}trk("night-"+n+"-done");go(Win);},
  update(dt){const b=this.beat;this.pt+=dt;
   if(this.phase==="between"&&this.pt>1.1)this.setupBeat();
   if(!firstTap&&!STREAM&&this.phase==="intro"&&this.pt>1.2){trk("auto-intro");this.setupBeat();return;}
@@ -1129,6 +1159,16 @@ const Night={name:"night",
    b.v+=f*dt;b.v*=Math.exp(-d.damp*dt);b.a+=b.v*dt;
    if(Math.abs(b.a)>=1){b.a=Math.sign(b.a);this.rookSay="It fell! The light!";this.sayT=1.2;return this.fail("sway");}
    if(b.left<=0&&b.ph==="sway"){b.end=1;b.et=0;this.rookSay="...The rails are quiet. Good hands.";this.sayT=1.4;SFX.ok();}
+   return;}
+  if(b.k==="march"){b.wt+=dt;b.pop=Math.max(0,b.pop-dt*2);b.ok=Math.max(0,b.ok-dt*3);b.drum=Math.max(0,b.drum-dt*4);b.px+=((b.step/d.need)-b.px)*Math.min(1,dt*8);
+   if(b.end){b.et+=dt;b.open=Math.max(0,b.open-dt*3);b.third=0;if(b.et>1.8&&b.end===1){b.end=2;this.beatDone();}return;}
+   if(b.ph==="walk"){const per=d.per*(b.easy?1.12:1);b.clk+=dt*(d.per/per);b.left-=dt*(b.easy?.75:1);b.open=Math.max(b.near*.1,b.open-dt*2);b.third=0;
+    const bi=Math.floor(b.clk/d.per);if(bi>b.lb){b.lb=bi;if(bi>=0){b.drum=1;tone(95,.12,"sine",.12,55);tone(240,.03,"triangle",.03);}
+     if(b.lk<d.lookAt.length&&b.step>=d.lookAt[b.lk]){b.ph="warn";b.pt=0;b.lk++;tone(520,.25,"sine",.06);this.rookSay="...My lamp. It flickers.";this.sayT=1;}}
+    if(b.left<=0){this.rookSay="Too slow! It caught up.";this.sayT=1.3;b.open=1;return this.fail("march");}}
+   else if(b.ph==="warn"){b.pt+=dt;b.third=1;b.open=Math.min(.3,b.open+dt);if(b.pt>d.warn*(b.easy?1.5:1)){b.ph="look";b.pt=0;this.rookSay="...Don't move.";this.sayT=d.look;}}
+   else if(b.ph==="look"){b.pt+=dt;b.open=Math.min(1,b.open+dt*6);b.third=1;
+    if(b.pt>d.look){b.ph="walk";b.clk=-.75;b.lb=-99;b.used=-99;this.rookSay=["...Lamp on. March!","Hmph. Again. On the drum."][(b.lk-1)%2];this.sayT=1;}}
    return;}
   if(b.k==="wind"){b.wt+=dt;b.tk=Math.max(0,b.tk-dt);b.pop=Math.max(0,b.pop-dt*2);if(b.loud)b.gs+=dt*(b.easy?520:640);
    if(b.end){b.et+=dt;b.open=Math.max(0,b.open-dt*3);b.third=0;b.loud=0;if(b.et>1.8&&b.end===1){b.end=2;this.beatDone();}return;}
@@ -1264,7 +1304,7 @@ const Night={name:"night",
    wrap("Tonight: get "+PASS[d.pass].name+" to the next light.",W/2,240,320,16,C.fg,22,SANS,"700");
    if(d.isNew){ctx.fillStyle="rgba(216,50,42,.9)";rr(40,268,280,30,8);ctx.fill();txt(d.vk?(SAVE["v"+d.vk]===d.vote?NEWTXT[d.isNew]:"The other choice! LEAVE A LAMP."):d.vote&&SAVE["v"+d.n]!==d.vote?"Players chose it! FOLLOW its steps.":NEWTXT[d.isNew],180,283,13,"#fff","center",SANS,"800");}
    drawPassenger(PASS[d.pass],180,345,1.6,t);drawRook(180,475,1,{t,key:keyA});{const pu=.75+.25*Math.sin(t*5);ctx.fillStyle="rgba(255,196,90,"+pu+")";rr(105,566,150,36,18);ctx.fill();txt("TAP TO START",W/2,584,15,"#1b1420","center",SANS,"900");}return;}
-  if(b.k==="count")this.drawCount(t,b);else if(b.k==="hide")this.drawHide(t,b);else if(b.k==="hush")this.drawHush(t,b);else if(b.k==="signal")this.drawSignal(t,b);else if(b.k==="find")this.drawFind(t,b);else if(b.k==="hum")this.drawHum(t,b);else if(b.k==="call")this.drawCall(t,b);else if(b.k==="return")this.drawReturn(t,b);else if(b.k==="lure")this.drawLure(t,b);else if(b.k==="shuffle")this.drawShuffle(t,b);else if(b.k==="dawn")this.drawDawn(t,b);else if(b.k==="door")this.drawDoor(t,b);else if(b.k==="hang")this.drawHang(t,b);else if(b.k==="ticket")this.drawTicket(t,b);else if(b.k==="snow")this.drawSnow(t,b);else if(b.k==="bells")this.drawBells(t,b);else if(b.k==="beam")this.drawBeam(t,b);else if(b.k==="sway")this.drawSway(t,b);else if(b.k==="follow")this.drawFollow(t,b);else if(b.k==="lamp")this.drawLamp(t,b);else if(b.k==="small")this.drawSmall(t,b);else if(b.k==="wish")this.drawWish(t,b);else if(b.k==="wind")this.drawWind(t,b);else this.drawLights(t,b);
+  if(b.k==="count")this.drawCount(t,b);else if(b.k==="hide")this.drawHide(t,b);else if(b.k==="hush")this.drawHush(t,b);else if(b.k==="signal")this.drawSignal(t,b);else if(b.k==="find")this.drawFind(t,b);else if(b.k==="hum")this.drawHum(t,b);else if(b.k==="call")this.drawCall(t,b);else if(b.k==="return")this.drawReturn(t,b);else if(b.k==="lure")this.drawLure(t,b);else if(b.k==="shuffle")this.drawShuffle(t,b);else if(b.k==="dawn")this.drawDawn(t,b);else if(b.k==="door")this.drawDoor(t,b);else if(b.k==="hang")this.drawHang(t,b);else if(b.k==="ticket")this.drawTicket(t,b);else if(b.k==="snow")this.drawSnow(t,b);else if(b.k==="bells")this.drawBells(t,b);else if(b.k==="beam")this.drawBeam(t,b);else if(b.k==="sway")this.drawSway(t,b);else if(b.k==="follow")this.drawFollow(t,b);else if(b.k==="lamp")this.drawLamp(t,b);else if(b.k==="small")this.drawSmall(t,b);else if(b.k==="wish")this.drawWish(t,b);else if(b.k==="wind")this.drawWind(t,b);else if(b.k==="march")this.drawMarch(t,b);else this.drawLights(t,b);
   // HUD
   ctx.fillStyle="rgba(10,8,14,.7)";ctx.fillRect(VX,VY,VW,38-VY);txt(this.n===0?"FAN NIGHT":"NIGHT "+this.n,14,19,14,C.brass,"left",SANS,"900");
   for(let i=0;i<d.beats.length;i++){ctx.fillStyle=i<this.bi?C.candle:(i===this.bi?"#fff":"rgba(255,255,255,.25)");ctx.beginPath();ctx.arc(W-60+i*18,19,5,0,7);ctx.fill();}
@@ -1639,6 +1679,36 @@ const Night={name:"night",
   if((!firstTap||b.turns===0&&b.wt<6)&&L){const q=(t*1.4)%1;ctx.strokeStyle="rgba(239,233,220,"+(1-q)+")";ctx.lineWidth=2.5;ctx.beginPath();ctx.arc(150,470,24+q*18,0,7);ctx.stroke();}
   ctx.fillStyle="rgba(10,8,14,.6)";rr(30,600,300,28,10);ctx.fill();
   txt(b.end?"Rook is wound up!":warn?"Its eye! No taps!":look?"Don't move. Not one tick.":L?"Tap! Tap! Wind the key!":"Wait for the loud bridge...",W/2,614,16,b.end?C.candle:(look||warn?C.red:(L?C.candle:C.fg)),"center",SANS,"900");},
+ drawMarch(t,b){const d=b.d,look=b.ph==="look",warn=b.ph==="warn",dark=look||(warn&&Math.sin(t*30)>0);
+  interior(SAVE.sty.w);
+  const wx=36,wy=96,ww=288,wh=210;carriageWindow(wx,wy,ww,wh);ctx.save();rr(wx,wy,ww,wh,10);ctx.clip();nightSky(t,"#06060c","#141226");
+  ctx.fillStyle="#0b0a14";for(let i=0;i<7;i++){const x=wx+((i*61-t*40)%(ww+60)+ww+60)%(ww+60)-30;ctx.beginPath();ctx.moveTo(x-22,wy+wh);ctx.lineTo(x,wy+wh-70-(i%3)*18);ctx.lineTo(x+22,wy+wh);ctx.fill();}
+  {const hx=200+Math.sin(t*.7)*40*(b.ph==="walk"?1:0);ctx.globalAlpha=Math.min(1,.3+b.near*.2+b.open);drawHush(hx,wy+wh*.7,.6+b.near*.18+(b.open>.5?.1:0),{t,open:Math.max(b.open,b.near*.18),third:b.third,look:0});ctx.globalAlpha=1;}
+  if(b.ph==="walk"&&!b.end)txt("It walks beside the train...",180,wy+22,12,"rgba(243,230,207,.5)","center",SANS,"800");
+  ctx.restore();
+  // the floor: walk to the door on the right
+  const fy=468;ctx.fillStyle="rgba(0,0,0,.22)";ctx.fillRect(VX,fy+22,VW,6);
+  ctx.fillStyle=C.woodD;rr(318,330,46,160,6);ctx.fill();ctx.fillStyle="#2a1b14";rr(324,338,34,148,4);ctx.fill();ctx.fillStyle=C.brass;ctx.beginPath();ctx.arc(352,414,3.5,0,7);ctx.fill();
+  txt("DOOR",341,326,11,C.candle,"center",SANS,"900");
+  for(let i=0;i<=d.need;i++){const x=40+i*(250/d.need);ctx.fillStyle=i<=b.step?"rgba(255,210,122,.55)":"rgba(255,255,255,.12)";ctx.beginPath();ctx.ellipse(x,fy+25,5,2.5,0,0,7);ctx.fill();}
+  const px=40+b.px*250,hop=b.ok>0?-Math.sin(b.ok*Math.PI)*8:0;
+  drawPassenger(PASS[26],px,fy+4+hop,.95,look?0:(b.drum>0?t:0));
+  drawRook(Math.min(300,px+58),fy-24+hop,.78,{t,key:keyA,eye:dark?0:(b.third?1.4:1.1),wing:look?1:0,still:look?1:0,beakUp:b.end?1:0,flinch:b.pop>.5?1:0});
+  if(dark){ctx.fillStyle="rgba(0,0,8,.55)";ctx.fillRect(VX,wy+wh+8,VW,VY+VH-(wy+wh+8));}
+  if(b.pop>0)txt("stomp!",px,fy-70-b.pop*8,16+b.pop*6,"rgba(216,50,42,"+b.pop+")","center",SANS,"900");
+  // the drum beat ring
+  const cx=180,cy=540,lim=d.heard+(b.easy?1:0);
+  if(b.ph==="walk"&&!b.end){const ph=((b.clk%d.per)+d.per)%d.per,u=1-ph/d.per;
+   ctx.fillStyle="rgba(10,8,14,.55)";ctx.beginPath();ctx.arc(cx,cy,30,0,7);ctx.fill();
+   ctx.strokeStyle=C.candle;ctx.lineWidth=4;ctx.beginPath();ctx.arc(cx,cy,22+b.drum*6,0,7);ctx.stroke();
+   if(b.clk>-d.per*.6){ctx.strokeStyle="rgba(239,233,220,"+(.35+.6*(1-u))+")";ctx.lineWidth=3;ctx.beginPath();ctx.arc(cx,cy,22+u*48,0,7);ctx.stroke();}
+   txt("BOOM",cx,cy+1,11,b.drum>0?"#fff":C.muted,"center",SANS,"900");
+   if(!firstTap||b.step===0&&b.wt<6){txt("Tap when the ring hits the drum!",cx,cy+50,12,C.candle,"center",SANS,"800");}}
+  else if(look){txt("...Don't move.",cx,cy,22,C.red,"center","Georgia,serif","900");}
+  txt("Steps",30,328,12,C.muted,"left",SANS,"800");txt(b.step+" / "+d.need,30,346,16,C.candle,"left",SANS,"900");
+  txt("Heard: "+b.near+" / "+lim,30,368,13,b.near>=lim-1?C.red:C.muted,"left",SANS,"800");
+  ctx.fillStyle="rgba(10,8,14,.6)";rr(30,600,300,28,10);ctx.fill();
+  txt(b.end?"Through the door!":warn?"The lamp! No taps!":look?"FREEZE. Not one step.":"Tap ON the drum beat!",W/2,614,16,b.end?C.candle:(look||warn?C.red:C.candle),"center",SANS,"900");},
  drawWish(t,b){const d=b.d,look=b.ph==="look",warn=b.ph==="warn";
   nightSky(t,"#05050f","#1a1634");
   for(let i=0;i<46;i++){const x=VX+((i*97)%Math.max(1,VW)),y=VY+((i*53)%300)+10,a=.25+.35*Math.abs(Math.sin(t*.9+i));ctx.fillStyle="rgba(255,250,230,"+a+")";ctx.fillRect(x,y,1.6,1.6);}
@@ -1837,8 +1907,8 @@ function interior2(){ctx.fillStyle=C.woodD;ctx.fillRect(VX,380,VW,VY+VH-380);ctx
 const Fail={name:"fail",draw(t){ctx.fillStyle="#020203";ctx.fillRect(VX,VY,VW,VH);
   drawHush(180,250,1.6,{t,open:1,third:1,look:Math.sin(t)});
   ctx.fillStyle="rgba(0,0,0,.55)";ctx.fillRect(VX,380,VW,VY+VH-380);
-  txt(/^wind/.test(Night.failBeat)?"IT HEARD THE TICK.":"IT SAW THE LIGHT.",W/2,410,26,C.hush,"center","Georgia,serif","900");
-  const why={count:"Count again. Its feet move only in the dark.",hide:"Hold when its eyes open.","hide-air":"The candle needs air. Let go when its eyes close.",lights:"Every window must be dark when it passes.",hush:"When it listens, do not tap. Wait.",signal:"Watch the tunnels. Pick the one with no eyes.",find:"Watch the stones. Tap the one with eyes.",hum:"Shh them fast. But not when it listens.",call:"Blink only when its eyes are closed.",return:"Look at the thing. Tap who owns it. Fast.",lure:"Blink to pull it. Not too much. Not too little.",shuffle:"Watch the cup with the candle. Do not look away.",dawn:"Tap fast. Keep the train ahead of it.",door:"Watch the LAST step. Tap that door. Fast.",hang:"Wait until its shadow moves. Then hang the lamp.",ticket:"Punch gold tickets in the box. Never the black one.",snow:"Rub the prints near it first. When its eyes open, stop.",bells:"Watch the bells. Ring the same. When it listens, wait.",beam:"Look for the green rustle. Keep the light off its face.",sway:"Tap the other side before it falls. Small taps.",follow:"Tap the lane with the green step. Fast.",lamp:"Tap on GOLD marks. A lamp makes it stop.",small:"Tap Dew before Dew gets to the light.",wish:"Tap the stars before they fall away.",wind:"Watch the key bar. Wind on every loud bridge.","wind-heard":"Tap ONLY when it says CLACK CLACK. In the quiet, wait.","wind-seen":"When it looks, do not tap. Wait.","wish-seen":"When it looks, do not tap. Not even a star.","small-seen":"Its third eye? Tap Dew home fast. Then wait.","lamp-seen":"When it looks, do not tap. Wait.","follow-seen":"When it looks back, do not tap. Wait.","sway-seen":"When its eyes come, lean the candle to Rook. Keep it there.","dawn-still":"When it listens, do not tap. Wait."}[Night.failBeat]||"";
+  txt(/^wind/.test(Night.failBeat)?"IT HEARD THE TICK.":/^march-heard/.test(Night.failBeat)?"IT HEARD THE STEP.":"IT SAW THE LIGHT.",W/2,410,26,C.hush,"center","Georgia,serif","900");
+  const why={count:"Count again. Its feet move only in the dark.",hide:"Hold when its eyes open.","hide-air":"The candle needs air. Let go when its eyes close.",lights:"Every window must be dark when it passes.",hush:"When it listens, do not tap. Wait.",signal:"Watch the tunnels. Pick the one with no eyes.",find:"Watch the stones. Tap the one with eyes.",hum:"Shh them fast. But not when it listens.",call:"Blink only when its eyes are closed.",return:"Look at the thing. Tap who owns it. Fast.",lure:"Blink to pull it. Not too much. Not too little.",shuffle:"Watch the cup with the candle. Do not look away.",dawn:"Tap fast. Keep the train ahead of it.",door:"Watch the LAST step. Tap that door. Fast.",hang:"Wait until its shadow moves. Then hang the lamp.",ticket:"Punch gold tickets in the box. Never the black one.",snow:"Rub the prints near it first. When its eyes open, stop.",bells:"Watch the bells. Ring the same. When it listens, wait.",beam:"Look for the green rustle. Keep the light off its face.",sway:"Tap the other side before it falls. Small taps.",follow:"Tap the lane with the green step. Fast.",lamp:"Tap on GOLD marks. A lamp makes it stop.",small:"Tap Dew before Dew gets to the light.",wish:"Tap the stars before they fall away.",march:"Step ON the drum beat. Faster, before it comes.","march-heard":"Tap only when the ring hits the drum. Not between.","march-seen":"When the lamp goes dark, FREEZE. Wait for the light.",wind:"Watch the key bar. Wind on every loud bridge.","wind-heard":"Tap ONLY when it says CLACK CLACK. In the quiet, wait.","wind-seen":"When it looks, do not tap. Wait.","wish-seen":"When it looks, do not tap. Not even a star.","small-seen":"Its third eye? Tap Dew home fast. Then wait.","lamp-seen":"When it looks, do not tap. Wait.","follow-seen":"When it looks back, do not tap. Wait.","sway-seen":"When its eyes come, lean the candle to Rook. Keep it there.","dawn-still":"When it listens, do not tap. Wait."}[Night.failBeat]||"";
   wrap(why,W/2,444,290,15,C.fg,20,SANS,"700");
   button("retry",50,478,260,54,"TRY AGAIN",{primary:1,size:21});
   button("retrywant",50,542,260,42,"Keep going from here",{size:15});
@@ -1873,7 +1943,7 @@ function share(){const n=Night.n,url="https://ranta46.github.io/TheHush/?src=sha
   try{navigator.clipboard.writeText(text+" "+url).then(()=>{Win.shared=2;}).catch(()=>{});}catch(e){}}
 
 // ---------- MAKE A NIGHT (fan tool, strategy #38: fans make and share their own night) ----------
-const BK=["count","hide","lights","hush","signal","find","hum","call","return","lure","shuffle","dawn","door","hang","ticket","snow","bells","beam","sway","follow","lamp","small","wish","wind"];
+const BK=["count","hide","lights","hush","signal","find","hum","call","return","lure","shuffle","dawn","door","hang","ticket","snow","bells","beam","sway","follow","lamp","small","wish","wind","march"];
 // beat settings = the latest story night that has this beat (so a fan night is as hard as the story)
 function beatP(k){for(let n=MAXN;n>=1;n--){const q=NIGHTS[n].beats.find(o=>o.k===k);if(q)return JSON.parse(JSON.stringify(q));}return null;}
 function beatSeen(k){return SAVE.done.some(n=>NIGHTS[n]&&NIGHTS[n].beats.some(o=>o.k===k));}
@@ -1889,9 +1959,9 @@ const Maker={name:"maker",sl:[],p:0,enter(){trk("maker-open");this.msg=null;if(!
  draw(t,dt){nightSky(t);
   txt("MAKE A NIGHT",W/2,36,26,C.brass,"center","Georgia,serif","900");
   txt("Pick 3 beats. Pick who to save. Share it!",W/2,60,13,C.muted,"center",SANS,"700");
-  BK.forEach((k,i)=>{const x=12+(i%3)*114,y=74+Math.floor(i/3)*31,open=beatSeen(k),used=this.sl.includes(k);
-   if(open)button("mk-"+k,x,y,108,26,INSTR[k][0],{size:12,bg:used?"rgba(90,60,20,.95)":null,col:used?C.candle:C.fg});
-   else{BTN.push({id:"mk-"+k,x,y,w:108,h:26});ctx.fillStyle="rgba(255,255,255,.05)";rr(x,y,108,26,10);ctx.fill();txt("?",x+54,y+14,14,"rgba(255,255,255,.25)","center",SANS,"800");}});
+  BK.forEach((k,i)=>{const x=8+(i%4)*87,y=74+Math.floor(i/4)*31,open=beatSeen(k),used=this.sl.includes(k);
+   if(open)button("mk-"+k,x,y,82,26,INSTR[k][0],{size:11,bg:used?"rgba(90,60,20,.95)":null,col:used?C.candle:C.fg});
+   else{BTN.push({id:"mk-"+k,x,y,w:82,h:26});ctx.fillStyle="rgba(255,255,255,.05)";rr(x,y,82,26,10);ctx.fill();txt("?",x+41,y+14,14,"rgba(255,255,255,.25)","center",SANS,"800");}});
   // the 3 slots = tonight's order
   txt("TONIGHT",W/2,294,12,C.candle,"center",SANS,"900");
   for(let i=0;i<3;i++){const x=12+i*114,y=306,k=this.sl[i];
