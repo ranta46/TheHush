@@ -40,6 +40,13 @@ def main():
     flt = (f"[0:v]drawbox=x=0:y=0:w={W}:h={band}:color=0x07080f@1:t=fill[bg];"
            f"[bg][1:v]overlay=0:0:enable='lt(t,{hu})'[a];[a][2:v]overlay=0:0:enable='gte(t,{hu})',format=yuv420p[v]")
     ins = ["-i", body, "-i", os.path.join(tmp, "hook.png"), "-i", os.path.join(tmp, "ask.png")]
+    if cfg.get("hud"):  # 2026-12-29 rule: small fixed tag "ROOK'S LOG - NIGHT N" top-left, under the band, whole short
+        im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im); f = ImageFont.truetype(FONT, 46)
+        tw = d.textlength(cfg["hud"], font=f); y0 = band + 18
+        d.rounded_rectangle([36, y0, 36 + tw + 36, y0 + 70], radius=14, fill=(7, 8, 15, 170))
+        d.text((54, y0 + 6), cfg["hud"], font=f, fill=(255, 255, 255), stroke_width=3, stroke_fill=(8, 10, 20))
+        im.save(os.path.join(tmp, "hud.png")); ins += ["-i", os.path.join(tmp, "hud.png")]
+        flt = flt.replace(",format=yuv420p[v]", "[h];[h][3:v]overlay=0:0,format=yuv420p[v]")
     if cfg.get("end_text"):  # 2026-12-24 rule: the LAST 1.0 s is the follow promise (["NEW NIGHT EVERY DAY", "Follow - next night 19:03"])
         dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", body],
                                    capture_output=True, text=True).stdout)
@@ -49,8 +56,8 @@ def main():
             f = ImageFont.truetype(FONT, sz)
             while d.textlength(t, font=f) > W * 0.9: sz -= 4; f = ImageFont.truetype(FONT, sz)
             d.text(((W - d.textlength(t, font=f)) / 2, H // 2 - 150 + j * 150), t, font=f, fill=col, stroke_width=6, stroke_fill=(8, 10, 20))
-        im.save(os.path.join(tmp, "end.png")); ins += ["-i", os.path.join(tmp, "end.png")]
-        flt = flt.replace(",format=yuv420p[v]", f"[b];[b][3:v]overlay=0:0:enable='gte(t,{dur - 1.0:.2f})',format=yuv420p[v]")
+        im.save(os.path.join(tmp, "end.png")); ins += ["-i", os.path.join(tmp, "end.png")]; ei = len(ins) // 2 - 1
+        flt = flt.replace(",format=yuv420p[v]", f"[b];[b][{ei}:v]overlay=0:0:enable='gte(t,{dur - 1.0:.2f})',format=yuv420p[v]")
     run(["ffmpeg", "-y", "-loglevel", "error"] + ins + [
          "-filter_complex", flt, "-map", "[v]", "-map", "0:a", "-c:v", "libx264", "-crf", "20", "-preset", "medium",
          "-c:a", "copy", "-movflags", "+faststart", out])

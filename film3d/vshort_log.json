@@ -3811,6 +3811,126 @@
     "pinterest": 489619245
    },
    "trial_reel": "skipped (IG 2 followers; _b file made)"
+  },
+  {
+   "kind": "altcut2",
+   "film_no": 50,
+   "date": "2026-12-29 19:03 JST",
+   "night_log": 1,
+   "source": "Stock 0 (Film 54 not rendered since the 12-25 GPU failure). RUNBOOK 12-28: stock-0 slot = MEET AGAIN alt cut; RUNBOOK 12-29: NIGHT N + ONE-WORD VOTE from this post. Film 41 (CANDLE) and Film 42 (LAMP) are kept as the two vote candidates for 12-30 19:03, so tonight's MEET AGAIN source is Film 50 Foll",
+   "video": "gloamrun/shorts/gloamrun_altcut2_film50.mp4",
+   "video_b": "gloamrun/shorts/gloamrun_altcut2_film50_b.mp4",
+   "video_youtube": "gloamrun/shorts/gloamrun_altcut2_film50_yt.mp4",
+   "cover": "gloamrun/shorts/gloamrun_altcut2_film50_cover.jpg",
+   "cut": "film3d/films/film45/altcut2_film50.json",
+   "media_sha": "b9e3728f6fb9e285084373b0927c104902e8787d",
+   "media_sha_youtube": "cd8b20320c619630dfedc80100b95e7c018f7dd0",
+   "length_s": 23.5,
+   "segs": [
+    [
+     0.0,
+     22.45
+    ]
+   ],
+   "hook": "It follows lamps. So Rook walks off alone.",
+   "hook_b": "Not the train. Follow MY lamp.",
+   "ask": "Count its steps.",
+   "answer": 7,
+   "title_aorb": "Lamp or train? Rook walks it away alone 😨",
+   "question": "CANDLE or LAMP? One word - Rook rides it next night.",
+   "vote": "CANDLE (Film 41) or LAMP (Film 42) -> 12-30 19:03",
+   "refs": [
+    {
+     "ref": "miimii 12-06 + rakkoma (USE NEXT, 12-28)",
+     "technique": "MEET AGAIN - ROOK CHOOSES FOR SOMEONE",
+     "how_here": "the kept beats 3.0-7.0 s: Rook steps off the train and walks the giant away from the passengers ('Not the train. Follow my lamp.' / 'This way. Away from them.'); the new hook and the caption name the choice"
+    },
+    {
+     "ref": "30 Day Glow Up vote series + The Glow Up Project (Virlo 12-28 / Atlas 12-17, USE NEXT 2)",
+     "technique": "NIGHT N + ONE-WORD VOTE",
+     "how_here": "'ROOK'S LOG - NIGHT 1' tag for the whole short; last 1.0 s panel 'NEXT NIGHT: CANDLE or LAMP?' / 'Follow + comment one word' = Film 41 vs Film 42; first comment repeats the vote"
+    },
+    {
+     "ref": "own Film 50 (12-22) + Dune: Part Three sandworm dance (USE NEXT, 12-22)",
+     "technique": "FIRST FRAME = THE STEP LANDING + THE CALL AND THE ANSWER",
+     "how_here": "original frame 0 (Rook small in the lit door, footprint slams the ice at 0.27 s = sound and step before the face) kept"
+    },
+    {
+     "ref": "Bodi A-OR-B",
+     "technique": "A-OR-B POSTING TITLE",
+     "how_here": "'Lamp or train? Rook walks it away alone 😨'"
+    }
+   ],
+   "metricool_ids": {
+    "youtube": 491733166,
+    "tiktok": 491726643,
+    "instagram": 491726660,
+    "facebook": 491726683,
+    "threads": 491726708,
+    "bluesky": 491726728,
+    "pinterest": 491726756
+   },
+   "trial_reel": "skipped (IG 2 followers; _b file made)"
+  },
+  {
+   "kind": "altcut2",
+   "film_no": 51,
+   "date": "2026-12-30 10:43 JST",
+   "night_log": 2,
+   "source": "Stock 0 (Film 54 not rendered). MEET AGAIN slot (RUNBOOK 12-28) + NIGHT N + ONE-WORD VOTE (12-29), Night 2. Film 41 / 42 stay the vote candidates for 12-30 19:03. Source Film 51 First Light (never alt-cut): Rook holds the summit for the passengers until the sun ('Sun's up soon. Hold on.'), brave jok",
+   "video": "gloamrun/shorts/gloamrun_altcut2_film51.mp4",
+   "video_b": "gloamrun/shorts/gloamrun_altcut2_film51_b.mp4",
+   "video_youtube": "gloamrun/shorts/gloamrun_altcut2_film51_yt.mp4",
+   "cover": "gloamrun/shorts/gloamrun_altcut2_film51_cover.jpg",
+   "cut": "film3d/films/film46/altcut2_film51.json",
+   "media_sha": "a4c18143234e6fa976b36bd1d074d89dfaff4780",
+   "media_sha_youtube": "cd8b20320c619630dfedc80100b95e7c018f7dd0",
+   "length_s": 23.5,
+   "segs": [
+    [
+     0.0,
+     22.45
+    ]
+   ],
+   "hook": "He can't stop blinking. The sun is ten seconds away.",
+   "hook_b": "Every blink, it steps. Hold on till sunrise.",
+   "ask": "Count its steps.",
+   "answer": 6,
+   "title_aorb": "Blink or wait? The sun is coming 😨",
+   "question": "CANDLE or LAMP? One word - Rook rides it next night.",
+   "vote": "CANDLE (Film 41) or LAMP (Film 42) -> 12-30 19:03",
+   "refs": [
+    {
+     "ref": "miimii 12-06 + rakkoma (USE NEXT, 12-28)",
+     "technique": "MEET AGAIN - ROOK CHOOSES FOR SOMEONE",
+     "how_here": "kept beats 3.0-11.2 s: Rook stays on the summit for the passengers ('Sun's up soon. Hold on.') and greets the giant with a brave 'Good morning.' as the sun hits it"
+    },
+    {
+     "ref": "30 Day Glow Up vote series + The Glow Up Project (USE NEXT 2)",
+     "technique": "NIGHT N + ONE-WORD VOTE",
+     "how_here": "'ROOK'S LOG - NIGHT 2' tag; last 1.0 s 'NEXT NIGHT: CANDLE or LAMP?' / 'Follow + comment one word'; first comment repeats the vote"
+    },
+    {
+     "ref": "own data (count tasks with a deadline) + 'DAYS LEFT' tag (Atlas 12-17)",
+     "technique": "TICKING DEADLINE IN THE HOOK",
+     "how_here": "new hook names the clock: 'The sun is ten seconds away.' (sun breaks at ~10 s in the film)"
+    },
+    {
+     "ref": "Bodi A-OR-B",
+     "technique": "A-OR-B POSTING TITLE",
+     "how_here": "'Blink or wait? The sun is coming 😨'"
+    }
+   ],
+   "metricool_ids": {
+    "youtube": 491733205,
+    "tiktok": 491730236,
+    "instagram": 491730249,
+    "facebook": 491730268,
+    "threads": 491730280,
+    "bluesky": 491730293,
+    "pinterest": 491730308
+   },
+   "trial_reel": "skipped (IG 2 followers; _b file made)"
   }
  ],
  "weekly": [

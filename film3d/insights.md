@@ -9,6 +9,16 @@
 
 # Gloamrun 3D films: insights (newest first)
 
+## 2026-12-29 18:50 JST (posting run)
+| | YT subs | TT | IG | total | 7-d views (posts 12-22..28) | Love |
+|---|---|---|---|---|---|---|
+| 12-29 | 75 | 49 | 2 | 126 (=) | YT 4,023 (rows to 12-27) / TT 1,998 / IG 2,333 = ~8,350 + YT lag | ~13 (=) |
+- No hit. Subs flat 4th day. Likes ~1 per post, comments 0 except ours.
+- New finding: YouTube buries exact re-uploads - 12-26 'Night 1' re-post of Film 45 = 0 views, alt cut2 35 exact repeat = 1 view (new cuts 12-22..24 got 720-990). IG/TT gave the repeats their normal ~110-360. 12-29 10:43 YouTube upload failed (Metricool daily upload quota).
+- Tonight 19:03: ROOK'S LOG NIGHT 1 = alt cut2 Film 50 Follow My Lamp, new hook 'It follows lamps. So Rook walks off alone.' + vote panel CANDLE or LAMP. Tomorrow 10:43: NIGHT 2 = alt cut2 Film 51 First Light, hook 'He can't stop blinking. The sun is ten seconds away.' Both 7 networks; YouTube gets a 1.1x crop-zoom variant.
+- Change (one lever): YouTube always gets a picture it has not seen (crop-zoom variant for every re-cut). altcut.py takes 'hud' for the Night tag. 12-30 run counts CANDLE/LAMP votes.
+- Ops: Facebook ERROR on every post since 12-12 (Page Access Token) - owner must reconnect FB in Metricool. IG trial reels skipped (2 followers; _b files made). Film 54 still 'rendering' (GPU failure 12-25) -> stock 0. Both PC tasks enabled. Ride page/open 33 (=), gl open 28 / src-yt 12.
+
 ## 2026-12-28 18:45 JST (posting run)
 | | YT subs | TT | IG | total | 7-d views (posts 12-21..27) | Love |
 |---|---|---|---|---|---|---|

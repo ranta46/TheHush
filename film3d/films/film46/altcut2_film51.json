@@ -1,0 +1,25 @@
+{
+ "source": "gloamrun/films/gloamrun_film51_9x16.mp4",
+ "kind": "altcut2",
+ "night_log": 2,
+ "segs": [[0.0, 22.45]],
+ "hook": ["He can't stop blinking.", "The sun is ten seconds away."],
+ "hook_b": ["Every blink, it steps.", "Hold on till sunrise."],
+ "ask": "Count its steps.",
+ "answer": 6,
+ "hud": "ROOK'S LOG - NIGHT 2",
+ "end_text": ["NEXT NIGHT: CANDLE or LAMP?", "Follow + comment one word"],
+ "title_aorb": "Blink or wait? The sun is coming 😨",
+ "question": "CANDLE or LAMP? One word - Rook rides it next night.",
+ "band_px": 450,
+ "hook_until_s": 3.2,
+ "brand": "lanternfold.safe_brand",
+ "note": "Stock 0 (Film 54 not rendered). MEET AGAIN slot (RUNBOOK 12-28) + NIGHT N + ONE-WORD VOTE (12-29), Night 2. Film 41 / 42 stay the vote candidates for 12-30 19:03. Source Film 51 First Light (never alt-cut): Rook holds the summit for the passengers until the sun ('Sun's up soon. Hold on.'), brave joke 'Good morning.' as the first ray hits its face. Whole loop with its own opener.",
+ "voice_lines": [[1.2, 2.7, "It steps when my lamp blinks. (in film)"], [3.0, 4.2, "Sun's up soon. Hold on. (in film)"], [5.6, 6.9, "I can't stop blinking! (in film)"], [7.8, 8.9, "...Don't move. (in film)"], [10.0, 11.2, "Good morning. (in film)"], [12.6, 14.0, "It sinks in the sun. Not gone. (in film)"], [16.4, 18.2, "Six steps. Then the sun. (in film)"], [18.6, 19.5, "Hmph. Too slow. (in film)"], [20.7, 21.6, "...Not a word. (in film)"]],
+ "refs": [
+  {"ref": "miimii 12-06 + rakkoma (USE NEXT, 12-28)", "technique": "MEET AGAIN - ROOK CHOOSES FOR SOMEONE", "how_here": "kept beats 3.0-11.2 s: Rook stays on the summit for the passengers ('Sun's up soon. Hold on.') and greets the giant with a brave 'Good morning.' as the sun hits it"},
+  {"ref": "30 Day Glow Up vote series + The Glow Up Project (USE NEXT 2)", "technique": "NIGHT N + ONE-WORD VOTE", "how_here": "'ROOK'S LOG - NIGHT 2' tag; last 1.0 s 'NEXT NIGHT: CANDLE or LAMP?' / 'Follow + comment one word'; first comment repeats the vote"},
+  {"ref": "own data (count tasks with a deadline) + 'DAYS LEFT' tag (Atlas 12-17)", "technique": "TICKING DEADLINE IN THE HOOK", "how_here": "new hook names the clock: 'The sun is ten seconds away.' (sun breaks at ~10 s in the film)"},
+  {"ref": "Bodi A-OR-B", "technique": "A-OR-B POSTING TITLE", "how_here": "'Blink or wait? The sun is coming 😨'"}
+ ]
+}
