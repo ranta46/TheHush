@@ -1,0 +1,94 @@
+{
+ "source": "gloamrun/films/gloamrun_film41_9x16.mp4",
+ "kind": "altcut2",
+ "night_log": 4,
+ "segs": [
+  [
+   0.0,
+   27.45,
+   {
+    "crop": [
+     982,
+     1746,
+     49,
+     87
+    ]
+   }
+  ]
+ ],
+ "hook": [
+  "It eats every light.",
+  "Rook hides a candle."
+ ],
+ "hook_b": [
+  "One small flame.",
+  "For you."
+ ],
+ "ask": "Watch the flame.",
+ "hud": "ROOK'S LOG - NIGHT 4",
+ "end_text": [
+  "NEXT NIGHT: BELL or DOOR?",
+  "Follow + comment one word"
+ ],
+ "title_aorb": "Candle or run? Rook hides the last flame",
+ "question": "BELL or DOOR? One word - Rook rides it next night.",
+ "vote": "BELL (Film 39 Till It Strikes - the midnight bell, fits New Year's Eve) or DOOR (Film 53 The Door, never alt-cut) -> 12-31 19:03 Night 5",
+ "band_px": 450,
+ "hook_until_s": 3.2,
+ "brand": "lanternfold.safe_brand",
+ "note": "NIGHT 4 = the other choice of the CANDLE/LAMP vote (RUNBOOK 12-29). MEET AGAIN source Film 41 Not One Flame: Rook cups the train's last small candle in his shut wings ('One small flame. For you.' / 'Wings shut. Not one flame.'), payoff 'Still lit!'. Whole loop, own opener (finger to the mask). Ask is a live watch task (the film's past-tense 'Spot the first warning.' got 49.3 % skip).",
+ "voice_lines": [
+  [
+   0.3,
+   2.5,
+   "...Lights out? Not one flame. (in film)"
+  ],
+  [
+   3.3,
+   5.4,
+   "Lanterns going out. Far to near. (in film)"
+  ],
+  [
+   6.1,
+   8.0,
+   "One small flame. For you. (in film)"
+  ],
+  [
+   11.2,
+   12.8,
+   "...That was the warning. (in film)"
+  ],
+  [
+   15.1,
+   16.8,
+   "Wings shut. Not one flame. (in film)"
+  ],
+  [
+   23.5,
+   25.4,
+   "Still lit! Ride again tomorrow? (in film)"
+  ]
+ ],
+ "refs": [
+  {
+   "ref": "miimii 12-06 + rakkoma (USE NEXT, 12-28)",
+   "technique": "MEET AGAIN - ROOK CHOOSES FOR SOMEONE",
+   "how_here": "kept beats 6-9 s and 15-17 s: Rook keeps the passengers' last candle inside his shut wings; payoff 'Still lit!'"
+  },
+  {
+   "ref": "30 Day Glow Up vote series (USE NEXT 2, 12-29)",
+   "technique": "NIGHT N + ONE-WORD VOTE",
+   "how_here": "'ROOK'S LOG - NIGHT 4' tag; last 1.0 s 'NEXT NIGHT: BELL or DOOR?'; first comment repeats the vote"
+  },
+  {
+   "ref": "RABBITWARREN Oniball Ep.N titles (USE NEXT 2 (e), 12-30)",
+   "technique": "TITLE NUMBER - NIGHT N IN FRONT OF THE TITLE",
+   "how_here": "every title / caption line 1 starts '😨Night 4😨 '"
+  },
+  {
+   "ref": "Bodi A-OR-B",
+   "technique": "A-OR-B POSTING TITLE",
+   "how_here": "'Candle or run? Rook hides the last flame'"
+  }
+ ]
+}

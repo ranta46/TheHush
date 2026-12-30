@@ -9,6 +9,17 @@
 
 # Gloamrun 3D films: insights (newest first)
 
+## 2026-12-30 18:45 JST (posting run)
+| | YT subs | TT | IG | total | 7-d views (posts 12-23..29) | Love |
+|---|---|---|---|---|---|---|
+| 12-30 | 75 | 49 | 1 | 125 (-1) | YT 2,710 (rows to 12-27) / TT 1,821 / IG 2,170 = ~6,700 + YT lag | ~12 (-1) |
+- No hit. Subs flat 5th day (YT 75), IG 2 -> 1. Likes 0-4 per post, comments 0 except ours, shares/saves 0.
+- Vote CANDLE or LAMP (Nights 1-2): 0 one-word comments -> 'Rook chose LAMP.' (never invented). Night 2 never reached YouTube (quota) and Threads (container error).
+- YouTube: exact repeats confirmed 0 views (12-27 alt cut2 30, 12-28 alt cut2 37). The 10:43 YouTube upload has now failed 4 times on Metricool's 'Video Uploads per day' quota (12-23, 12-24, 12-29, 12-30); every 19:03 upload went through -> the quota resets around 17:00 JST (Pacific midnight) and is used up by morning.
+- Tonight 19:03: NIGHT 3 = alt cut2 Film 42 Not Ours ('It takes every light. Rook hides just one.', Rook chose LAMP), 7 networks, first 'TITLE NUMBER' titles ('😨Night 3😨 ...'). Tomorrow: NIGHT 4 = alt cut2 Film 41 Not One Flame ('It eats every light. Rook hides a candle.', vote BELL or DOOR for 12-31 19:03), 6 networks at 10:43 + YouTube 17:01.
+- Change (one lever): the morning post's YouTube copy is scheduled at 17:01 JST (after the quota reset, >= 2 h before 19:03); other networks stay 10:43. Judge: YouTube upload success + YT views of Night 4 vs 12-27 alt cut2 43 (312).
+- Ops: Facebook ERROR on every post since 12-12 (Page Access Token) - owner must reconnect FB in Metricool. IG trial reels skipped (1 follower; _b files made). Film 54 still 'rendering' (GPU failure 12-25; PC run 12-30 15:38 'GPU still broken') -> stock 0. Both PC tasks enabled. Ride page/open 33 (=), gl open 28 / src-yt 12.
+
 ## 2026-12-29 18:50 JST (posting run)
 | | YT subs | TT | IG | total | 7-d views (posts 12-22..28) | Love |
 |---|---|---|---|---|---|---|

@@ -3931,6 +3931,122 @@
     "pinterest": 491730308
    },
    "trial_reel": "skipped (IG 2 followers; _b file made)"
+  },
+  {
+   "kind": "altcut2",
+   "film_no": 42,
+   "date": "2026-12-30 19:03 JST",
+   "night_log": 3,
+   "video": "gloamrun/shorts/gloamrun_altcut2_film42.mp4",
+   "video_b": "gloamrun/shorts/gloamrun_altcut2_film42_b.mp4",
+   "video_youtube": "gloamrun/shorts/gloamrun_altcut2_film42_yt.mp4",
+   "cover": "gloamrun/shorts/gloamrun_altcut2_film42_cover.jpg",
+   "cut": "film3d/films/film37/altcut2_film42.json",
+   "media_sha": "00f24986ebc2344e72a34abb6225494f8f61b0e2",
+   "length_s": 28.5,
+   "segs": [
+    [
+     0.0,
+     27.45
+    ]
+   ],
+   "hook": "It takes every light. Rook hides just one.",
+   "hook_b": "One small lamp. Just for you.",
+   "ask": "Count the lights it leaves.",
+   "title_aorb": "😨Night 3😨 Lamp or run? Rook hides the last light",
+   "question": "LAMP or RUN? One word - what would you do?",
+   "metricool_ids": {
+    "youtube": 493774235,
+    "tiktok": 493774263,
+    "instagram": 493774283,
+    "facebook": 493774313,
+    "threads": 493774338,
+    "bluesky": 493774365,
+    "pinterest": 493774396,
+    "instagram_trial": "skipped (IG followers 1 - trial reel follower requirement)"
+   },
+   "source": "NIGHT 3 = vote winner: 0 votes on CANDLE/LAMP -> 'Rook chose LAMP.' Film 42 Not Ours (Rook hides the passengers' last lamp in the coal box).",
+   "vote_result": "0 votes -> Rook chose LAMP",
+   "refs": [
+    {
+     "ref": "miimii 12-06 + rakkoma (USE NEXT, 12-28)",
+     "technique": "MEET AGAIN - ROOK CHOOSES FOR SOMEONE",
+     "how_here": "kept beats 6-9 s and 15-17 s: Rook gives the passengers' last lamp a home in the coal box ('One small lamp. Just for you.' / 'Lid shut. Stay dark, little lamp.'), payoff 'One. Ours.'"
+    },
+    {
+     "ref": "30 Day Glow Up vote series (USE NEXT 2, 12-29)",
+     "technique": "NIGHT N + ONE-WORD VOTE",
+     "how_here": "'ROOK'S LOG - NIGHT 3' tag; caption opens 'Rook chose LAMP.' (0 votes, never invented); last 1.0 s 'NEXT NIGHT: THE CANDLE' (Night 4 = the other choice); the new vote moves to Night 4"
+    },
+    {
+     "ref": "RABBITWARREN Oniball Ep.N titles (USE NEXT 2 (e), 12-30)",
+     "technique": "TITLE NUMBER - NIGHT N IN FRONT OF THE TITLE",
+     "how_here": "every title / caption line 1 starts '😨Night 3😨 '"
+    },
+    {
+     "ref": "Bodi A-OR-B",
+     "technique": "A-OR-B POSTING TITLE",
+     "how_here": "'Lamp or run? Rook hides the last light'"
+    }
+   ]
+  },
+  {
+   "kind": "altcut2",
+   "film_no": 41,
+   "date": "2026-12-31 10:43 JST (YouTube 17:01 JST)",
+   "night_log": 4,
+   "video": "gloamrun/shorts/gloamrun_altcut2_film41.mp4",
+   "video_b": "gloamrun/shorts/gloamrun_altcut2_film41_b.mp4",
+   "video_youtube": "gloamrun/shorts/gloamrun_altcut2_film41_yt.mp4",
+   "cover": "gloamrun/shorts/gloamrun_altcut2_film41_cover.jpg",
+   "cut": "film3d/films/film36/altcut2_film41.json",
+   "media_sha": "a302b062ea2c596c2258d7802da34cef1db669e6",
+   "length_s": 28.5,
+   "segs": [
+    [
+     0.0,
+     27.45
+    ]
+   ],
+   "hook": "It eats every light. Rook hides a candle.",
+   "hook_b": "One small flame. For you.",
+   "ask": "Watch the flame.",
+   "title_aorb": "😨Night 4😨 Candle or run? Rook hides the last flame",
+   "question": "BELL or DOOR? One word - Rook rides it next night.",
+   "metricool_ids": {
+    "youtube": 493779017,
+    "tiktok": 493779058,
+    "instagram": 493779085,
+    "facebook": 493779107,
+    "threads": 493779133,
+    "bluesky": 493779155,
+    "pinterest": 493779182,
+    "instagram_trial": "skipped (follower requirement)"
+   },
+   "source": "NIGHT 4 = the other choice CANDLE, Film 41 Not One Flame (Rook keeps the last candle in his shut wings). YouTube moved to 17:01 JST (Metricool upload quota resets ~17:00 JST; 10:43 YouTube uploads failed 4 times).",
+   "vote": "BELL (Film 39 Till It Strikes - the midnight bell, fits New Year's Eve) or DOOR (Film 53 The Door, never alt-cut) -> 12-31 19:03 Night 5",
+   "refs": [
+    {
+     "ref": "miimii 12-06 + rakkoma (USE NEXT, 12-28)",
+     "technique": "MEET AGAIN - ROOK CHOOSES FOR SOMEONE",
+     "how_here": "kept beats 6-9 s and 15-17 s: Rook keeps the passengers' last candle inside his shut wings; payoff 'Still lit!'"
+    },
+    {
+     "ref": "30 Day Glow Up vote series (USE NEXT 2, 12-29)",
+     "technique": "NIGHT N + ONE-WORD VOTE",
+     "how_here": "'ROOK'S LOG - NIGHT 4' tag; last 1.0 s 'NEXT NIGHT: BELL or DOOR?'; first comment repeats the vote"
+    },
+    {
+     "ref": "RABBITWARREN Oniball Ep.N titles (USE NEXT 2 (e), 12-30)",
+     "technique": "TITLE NUMBER - NIGHT N IN FRONT OF THE TITLE",
+     "how_here": "every title / caption line 1 starts '😨Night 4😨 '"
+    },
+    {
+     "ref": "Bodi A-OR-B",
+     "technique": "A-OR-B POSTING TITLE",
+     "how_here": "'Candle or run? Rook hides the last flame'"
+    }
+   ]
   }
  ],
  "weekly": [

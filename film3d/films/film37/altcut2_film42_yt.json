@@ -1,0 +1,90 @@
+{
+ "source": "gloamrun/films/gloamrun_film42_9x16.mp4",
+ "kind": "altcut2",
+ "night_log": 3,
+ "vote_result": "0 one-word votes on YT/TT/IG for Nights 1-2 (only our own first comments) -> 'Rook chose LAMP.'",
+ "segs": [
+  [
+   0.0,
+   27.45,
+   {
+    "crop": [
+     982,
+     1746,
+     49,
+     87
+    ]
+   }
+  ]
+ ],
+ "hook": [
+  "It takes every light.",
+  "Rook hides just one."
+ ],
+ "hook_b": [
+  "One small lamp.",
+  "Just for you."
+ ],
+ "ask": "Count the lights it leaves.",
+ "answer": 1,
+ "hud": "ROOK'S LOG - NIGHT 3",
+ "end_text": [
+  "NEXT NIGHT: THE CANDLE",
+  "Follow - Night 4 tomorrow"
+ ],
+ "title_aorb": "Lamp or run? Rook hides the last light",
+ "question": "LAMP or RUN? One word - what would you do?",
+ "band_px": 440,
+ "hook_until_s": 3.2,
+ "brand": "lanternfold.safe_brand",
+ "note": "NIGHT 3. Vote CANDLE (Film 41) vs LAMP (Film 42) got 0 votes -> Rook chose LAMP (Film 42 IG 133 vs Film 41 87 originally). MEET AGAIN source: Rook keeps the passengers' last small lamp ('One small lamp. Just for you.'), hides it in the coal box, one light left ('One. Ours.'). Whole loop with its own opener (finger to the mask at 1-2 s). Night 4 (12-31 10:43) is already fixed = the vote's other choice CANDLE (Film 41, RUNBOOK 12-29), so tonight's panel names it honestly instead of a fake vote; the new two-word vote goes on Night 4.",
+ "voice_lines": [
+  [
+   2.6,
+   4.8,
+   "Every town's lit. We got a guest. (in film)"
+  ],
+  [
+   6.2,
+   8.1,
+   "One small lamp. Just for you. (in film)"
+  ],
+  [
+   11.2,
+   12.8,
+   "...It takes them. One by one. (in film)"
+  ],
+  [
+   15.1,
+   16.8,
+   "Lid shut. Stay dark, little lamp. (in film)"
+  ],
+  [
+   23.5,
+   25.6,
+   "One. Ours. Ride again tomorrow? (in film)"
+  ]
+ ],
+ "refs": [
+  {
+   "ref": "miimii 12-06 + rakkoma (USE NEXT, 12-28)",
+   "technique": "MEET AGAIN - ROOK CHOOSES FOR SOMEONE",
+   "how_here": "kept beats 6-9 s and 15-17 s: Rook gives the passengers' last lamp a home in the coal box ('One small lamp. Just for you.' / 'Lid shut. Stay dark, little lamp.'), payoff 'One. Ours.'"
+  },
+  {
+   "ref": "30 Day Glow Up vote series (USE NEXT 2, 12-29)",
+   "technique": "NIGHT N + ONE-WORD VOTE",
+   "how_here": "'ROOK'S LOG - NIGHT 3' tag; caption opens 'Rook chose LAMP.' (0 votes, never invented); last 1.0 s 'NEXT NIGHT: THE CANDLE' (Night 4 = the other choice); the new vote moves to Night 4"
+  },
+  {
+   "ref": "RABBITWARREN Oniball Ep.N titles (USE NEXT 2 (e), 12-30)",
+   "technique": "TITLE NUMBER - NIGHT N IN FRONT OF THE TITLE",
+   "how_here": "every title / caption line 1 starts '😨Night 3😨 '"
+  },
+  {
+   "ref": "Bodi A-OR-B",
+   "technique": "A-OR-B POSTING TITLE",
+   "how_here": "'Lamp or run? Rook hides the last light'"
+  }
+ ]
+}

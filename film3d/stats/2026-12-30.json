@@ -1,0 +1,130 @@
+{
+ "date": "2026-12-30",
+ "read_jst": "18:45",
+ "followers": {
+  "youtube": 75,
+  "tiktok": 49,
+  "instagram": 1
+ },
+ "note": "TT rows end 12-29 19:06, IG 12-29 19:06 (Night 1 12 views @partial), YT shorts rows end 12-28 10:43, YT evolution views end 12-26. YouTube upload FAILED again at 10:43 (12-30 Night 2; also 12-23, 12-24, 12-29): Metricool project 'Video Uploads per day' quota - evening uploads go through. Threads ERROR 12-30 10:43 ('Media container not created'). Facebook ERROR every post (Page Access Token). Vote CANDLE/LAMP: 0 one-word comments on YT/TT/IG (IG comments = 1 each = our own first comment; TT 0).",
+ "tiktok_posts": [
+  {
+   "jst": "12-29 19:06",
+   "title": "It follows lamps (Night 1)",
+   "views": 82,
+   "likes": 3,
+   "comments": 0,
+   "shares": 0
+  },
+  {
+   "jst": "12-29 10:43",
+   "title": "Stone or steam (alt cut2 36)",
+   "views": 78,
+   "likes": 2,
+   "comments": 0,
+   "shares": 0
+  },
+  {
+   "jst": "12-28 19:06",
+   "title": "Blink or light (alt cut2 44)",
+   "views": 91,
+   "likes": 4
+  },
+  {
+   "jst": "12-28 10:43",
+   "title": "Hold it or hide (alt cut2 37)",
+   "views": 92,
+   "likes": 2
+  }
+ ],
+ "instagram_reels": [
+  {
+   "jst": "12-29 19:06",
+   "views": 12,
+   "reach": 10,
+   "likes": 0,
+   "comments": 1,
+   "avg_s": 14.5,
+   "skip": 30.0,
+   "note": "partial"
+  },
+  {
+   "jst": "12-29 10:43",
+   "views": 122,
+   "likes": 1,
+   "skip": 46.7
+  },
+  {
+   "jst": "12-28 19:06",
+   "views": 145,
+   "likes": 1,
+   "skip": 35.5
+  },
+  {
+   "jst": "12-28 10:43",
+   "views": 119,
+   "likes": 1,
+   "skip": 40.8
+  },
+  {
+   "jst": "12-27 19:05",
+   "views": 318,
+   "likes": 2,
+   "skip": 28.3
+  },
+  {
+   "jst": "12-26 19:05",
+   "views": 360,
+   "likes": 3,
+   "skip": 29.6
+  }
+ ],
+ "youtube_videos": [
+  {
+   "jst": "12-28 10:43",
+   "title": "Hold it or hide (alt cut2 37, exact repeat)",
+   "views": 0
+  },
+  {
+   "jst": "12-27 19:05",
+   "title": "Stop or go (alt cut2 30, exact repeat)",
+   "views": 0
+  },
+  {
+   "jst": "12-27 15:35",
+   "title": "weekly 12-20..26",
+   "views": 17,
+   "avg_s": 15
+  },
+  {
+   "jst": "12-27 10:43",
+   "title": "Stare or blink (alt cut2 43)",
+   "views": 312,
+   "likes": 2
+  },
+  {
+   "jst": "12-26 19:05",
+   "title": "Run or hide (alt cut2 35 repeat)",
+   "views": 2
+  },
+  {
+   "jst": "12-26 10:43",
+   "title": "Night 1 Film 45 repeat",
+   "views": 0
+  }
+ ],
+ "sum_posts_12-23_29": {
+  "tiktok": 1821,
+  "instagram": 2170,
+  "youtube_rows_to_12-27": 2710,
+  "total": 6701
+ },
+ "ride": {
+  "page/open": 33
+ },
+ "gl": {
+  "open": 28,
+  "first-tap": 3,
+  "src-yt": 12
+ }
+}
