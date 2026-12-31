@@ -4047,6 +4047,109 @@
      "how_here": "'Candle or run? Rook hides the last flame'"
     }
    ]
+  },
+  {
+   "kind": "pc_film",
+   "film_no": 54,
+   "date": "2026-12-31 19:03 JST (YouTube 2027-01-01 17:01 JST)",
+   "video": "gloamrun/films/gloamrun_film54_9x16.mp4",
+   "cover": "gloamrun/shorts/gloamrun_film54_cover.jpg",
+   "media_sha": "aac60565872b0063f97960d8fd58274f3c7b8252",
+   "length_s": 23.7,
+   "segs": [
+    [
+     0.0,
+     23.68
+    ]
+   ],
+   "hook": "It found our train again.",
+   "hook_b": "It came back. Five steps wasn't enough.",
+   "ask": "Count its steps.",
+   "answer": 6,
+   "title_aorb": "😨Five Steps, Night 2😨 It found our train again",
+   "question": "FIRE or LAMP? One word - what would you keep on?",
+   "vote": "BELL or DOOR still open in IG/TT captions -> Night 5 = BELL (2027-01-01 10:43)",
+   "refs": [
+    {
+     "ref": "WATLAS sequel guide (12-25)",
+     "technique": "SEQUEL TO OUR BIGGEST SHORT",
+     "how_here": "Film 54 is the direct sequel of Film 45 Five Steps (IG 1,234)"
+    },
+    {
+     "ref": "RABBITWARREN Oniball (12-30)",
+     "technique": "TITLE NUMBER",
+     "how_here": "caption/title line 1 starts '😨Five Steps, Night 2😨' = same N as the burned NIGHT 2 tag"
+    },
+    {
+     "ref": "game run 12-31",
+     "technique": "CLICKABLE MOMENT LINK",
+     "how_here": "ranta46.github.io/TheHush/<net>/?c=count in YT/FB/Threads/Bluesky, pin link /pin/?c=count; IG/TT 'Play it free - link in bio'"
+    }
+   ],
+   "metricool_ids": {
+    "tiktok": 495818723,
+    "instagram": 495818751,
+    "facebook": 495818774,
+    "threads": 495818803,
+    "bluesky": 495818827,
+    "pinterest": 495818851,
+    "youtube": "495818872 (2027-01-01 17:01 JST: YouTube max 1 Short/day rule, 12-31 already had Night 4 at 17:01)",
+    "instagram_trial": "skipped (IG followers 1 - trial reel follower requirement)"
+   },
+   "source": "FIRST NEW PC FOOTAGE since 12-25 (GPU outage) -> back on all networks (12-31 DATA RULE 2)."
+  },
+  {
+   "kind": "altcut3",
+   "film_no": 39,
+   "date": "2027-01-01 10:43 JST",
+   "night_log": 5,
+   "video": "gloamrun/shorts/gloamrun_altcut3_film39.mp4",
+   "cover": "gloamrun/shorts/gloamrun_altcut3_film39_cover.jpg",
+   "cut": "film3d/films/film34/altcut2_film39.json",
+   "media_sha": "c43402096c923af53af3523e2a502064fb375100",
+   "length_s": 24.6,
+   "segs": [
+    [
+     0.0,
+     3.0
+    ],
+    [
+     6.9,
+     27.45
+    ]
+   ],
+   "hook": "The bell strikes twelve. Don't move till it's done.",
+   "hook_b": "Twelve strikes. Rook holds still for us.",
+   "ask": "Watch the clock hand.",
+   "title_aorb": "😨Night 5😨 The bell strikes twelve",
+   "question": "Would you hold still, or run? One word.",
+   "refs": [
+    {
+     "ref": "Reddit Dummy (USE NEXT 1, 12-31)",
+     "technique": "FACE ON EVERY LINE",
+     "how_here": "dropped the wide-shot line 3.0-6.9 s"
+    },
+    {
+     "ref": "30 Day Glow Up (12-29)",
+     "technique": "NIGHT N + ONE-WORD VOTE",
+     "how_here": "HUD NIGHT 5, BELL = vote choice, last 1 s 'NIGHT 6 TONIGHT 19:03'"
+    },
+    {
+     "ref": "RABBITWARREN (12-30)",
+     "technique": "TITLE NUMBER",
+     "how_here": "'😨Night 5😨' first"
+    }
+   ],
+   "metricool_ids": {
+    "instagram": 495820965,
+    "threads": 495820991,
+    "bluesky": 495821022,
+    "pinterest": 495821044,
+    "tiktok": "skipped (re-cut of posted footage, 12-31 DATA RULE 2)",
+    "youtube": "skipped (re-cut, 12-31 DATA RULE)",
+    "facebook": "skipped (re-cut rule + Page token error)",
+    "instagram_trial": "skipped (follower requirement)"
+   }
   }
  ],
  "weekly": [

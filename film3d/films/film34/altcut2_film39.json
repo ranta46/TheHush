@@ -1,0 +1,23 @@
+{
+ "source": "gloamrun/films/gloamrun_film39_9x16.mp4",
+ "kind": "altcut2",
+ "night_log": 5,
+ "segs": [[0.0, 3.0], [6.9, 27.45]],
+ "hook": ["The bell strikes twelve.", "Don't move till it's done."],
+ "hook_b": ["Twelve strikes.", "Rook holds still for us."],
+ "ask": "Watch the clock hand.",
+ "hud": "ROOK'S LOG - NIGHT 5",
+ "end_text": ["NIGHT 6 TONIGHT 19:03", "Follow so you don't miss it"],
+ "title_aorb": "Twelve strikes. Rook doesn't move",
+ "question": "BELL or DOOR next? One word - what would you ride?",
+ "band_px": 450,
+ "hook_until_s": 3.2,
+ "brand": "lanternfold.safe_brand",
+ "note": "NIGHT 5 (2027-01-01 10:43, New Year's Day) = BELL from the Night 4 BELL/DOOR vote (Film 39 Till It Strikes, the midnight bell). Re-cut of posted footage -> Instagram/Threads/Bluesky/Pinterest only (12-31 DATA RULE 2: no TikTok, no YouTube). Cut 3.0-6.9 s (the 'Midnight bell. Twelve loud strikes.' line is over a wide shot with Rook tiny = FACE ON EVERY LINE (b) drops it); the hook carries that setup. Opens on the Hush mask > 1/2 frame width at 0 s (12-31 DATA RULE 2 opener check).",
+ "voice_lines": [[0.0, 2.6, "...Don't move till it strikes. (in film)"], [3.1, 5.0, "We roll under the bell. (in film)"], [6.1, 8.0, "...It's looking right at us. (in film)"], [11.1, 12.8, "...Shh. Yes. Got it. (in film)"], [17.1, 19.0, "You didn't move! Same time tomorrow? (in film)"]],
+ "refs": [
+  {"ref": "Reddit Dummy / ride POV one-liner (USE NEXT 1, 12-31)", "technique": "FACE ON EVERY LINE", "how_here": "dropped the only Rook line spoken over a wide shot (3.0-6.9 s); every kept line is over a Rook or Hush face close-up"},
+  {"ref": "30 Day Glow Up vote series (USE NEXT 2, 12-29)", "technique": "NIGHT N + ONE-WORD VOTE", "how_here": "'ROOK'S LOG - NIGHT 5' tag; BELL was a vote choice; last 1.0 s 'NIGHT 6 TONIGHT 19:03' over moving action"},
+  {"ref": "RABBITWARREN Oniball Ep.N titles (USE NEXT 2 (e), 12-30)", "technique": "TITLE NUMBER", "how_here": "every caption line 1 / pin title starts '😨Night 5😨 '"}
+ ]
+}
