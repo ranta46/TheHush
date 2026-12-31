@@ -1,3 +1,12 @@
+## 2026-12-31 18:45 JST (posting run)
+| | YT subs | TT | IG | total | TT 7-d views | IG 7-d views | Love |
+|---|---|---|---|---|---|---|---|
+| 12-31 | 75 | 48 | 1 | 124 (-1) | 1,490 | 2,070 | ~12 (-1) |
+- Rook's Log re-cut week is the low point: TT Night 3 = 37 (lowest ever), IG Night 3 = 52; 0 viewer comments / 0 shares / 0 votes. YT shorts rows end 12-28 (repeats 0 views).
+- Tonight 19:03: PC Film 54 Five Steps - Night 2 (first NEW footage since 12-25) on all networks; YouTube queued 01-01 17:01 (one Short a day). Tomorrow 10:43: Night 5 BELL = alt cut3 Film 39 (IG/Threads/Bluesky/Pinterest only).
+- Change (one lever): YouTube gets one Short per day, queued at 17:01; PC hud must continue the Rook's Log night count. Stock after tonight: 0 vertical (Film 55 not rendered).
+- Ops: Facebook ERROR every post (Page Access Token - owner must reconnect the Facebook Page in Metricool); Threads ERROR 12-30 + 12-31 ('Media container not created').
+
 ## 2026-12-09 19:00 JST (posting run)
 | | YT subs | TT | IG | total | TT 7-d views | Love |
 |---|---|---|---|---|---|---|
