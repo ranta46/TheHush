@@ -408,10 +408,10 @@ MASKL = Vector((0, -0.95, 9.0)) * HS
 def base_for(mask_w, lean, yaw, roll=0.0):
     R3 = Euler((math.radians(lean), math.radians(roll), math.radians(yaw)), "XYZ").to_matrix(); return Vector(mask_w) - R3 @ MASKL
 HIDE = Vector((0, 0, -400))
-HK = [(FOOT1, (-11.0, 34.0, 13.0), 10, 14, 0),          # 1: lands ahead-left of the moving train
+HK = [(FOOT1, (-11.0, 34.0, 8.5), 20, 14, 0),          # 1: lands ahead-left of the moving train
       (STEP2, (-4.6, 17.5, 11.5), 28, 10, 0),          # 2: head down, big
       (STEP3, (-3.4, 11.8, 10.0), 32, -8, 0),          # 3: between Rook and the mitten
-      (STEP4, (-3.6, 12.6, 8.6), 42, -20, 0),          # 4: finger at its mouth, over the mitten
+      (STEP4, (-3.6, 12.6, 9.2), 32, -20, 0),          # 4: finger at its mouth, over the mitten
       (STEP5, (-2.6, 10.9, 5.4), 55, 28, 4),           # 5 (in the black): right above the print - looking at the CAR, not down in its own print
       (STEP6, (0.0, 5.8, 11.0), 25, 180, 0)]           # 6: on the track behind the train - too late
 def hstate(t):
@@ -513,13 +513,13 @@ cam("Cam_03", 2.5, (0.2, -1.5, 1.0), (0.0, 0.0, 1.0), 28, R)                    
 cam("Cam_04", 3.6, (-2.15, 8.75, GZ + 0.3), (-2.6, 10.2, GZ + 0.35), 30)             # insert: the red mitten in the snow, its smoke behind
 cam("Cam_05", 4.1, (0.45, -1.25, 1.0), (0.0, 0.0, 1.15), 24, R)                        # FACE: MEET AGAIN (a) he tilts the lantern onto her + a nod
 cam("Cam_06", 5.6, (-1.75, 0.6, GZ + 0.6), (-2.9, 10.0, 3.6), 17)                     # behind him, low: small Rook, the giant above; step 3 lands in his way
-cam("Cam_07", 7.4, (-5.0, 5.2, GZ + 0.45), (-2.9, 8.7, 1.2), 14)                       # side, snow level: he dives into its print; step 4 beside the mitten
-cam("Cam_08", DARK0, (-0.25, -1.0, 0.6), (-0.05, 0.0, 1.45), 18, R)                # black: step 5 above him -> EYE macro "...Don't move."
-cam("Cam_09", 11.1, (0.35, -1.0, 0.95), (0.0, 0.0, 1.6), 24, R)                      # FACE in the print: "Its own footprint. It never looks in."
+cam("Cam_07", 7.4, (-1.5, 3.8, GZ + 0.45), (-3.0, 10.5, 3.0), 16)                       # side, snow level: he dives into its print; step 4 beside the mitten
+cam("Cam_08", DARK0, (-0.3, -0.9, 0.9), (0.0, 0.0, 1.35), 30, R)                # black: step 5 above him -> EYE macro "...Don't move."
+cam("Cam_09", 11.1, (0.45, -0.9, 0.8), (0.0, 0.0, 1.7), 22, R)                      # FACE in the print: "Its own footprint. It never looks in."
 cam("Cam_10", 12.5, (-0.5, 2.6, 1.3), (-2.4, 8.5, 2.5), 18)                          # from the car: he grabs it and runs back under the frozen giant
 cam("Cam_11", 14.45, (1.0, -0.4, 1.2), (-3.4, 10.0, 4.0), 16)                         # GO: the car rolls past its frozen legs
 cam("Cam_12", 16.1, (0.5, -2.8, 1.35), (-1.2, -18.0, 5.0), 17)                         # looking back: one blink - step 6 on the track behind, too late
-cam("Cam_13", 17.6, (-0.3, 0.3, 1.25), (-0.6, 1.95, 1.4), 30)                          # RETURN (MEET AGAIN c): over her shoulder, he puts it back on her hand
+cam("Cam_13", 17.6, (-0.4, 0.45, 1.05), (-0.75, 1.6, 1.05), 20)                          # RETURN (MEET AGAIN c): over her shoulder, he puts it back on her hand
 cam("Cam_14", 19.2, (0.1, -1.3, 1.0), (0.0, 0.0, 0.95), 28, R)                         # FACE to us: "Six steps. Did you get six?"
 cam("Cam_15", 20.7, (0.77, 0.9, 1.4), (-0.3, 2.4, 1.5), 28)                            # HONEST KEY (same as Films 48-54)
 cam("Cam_16", 23.75, (-1.7, 3.9, 1.6), (-0.6, 2.75, 1.45), 30)                          # WISH: "...Any train out there?" - no answer - one slow tick
