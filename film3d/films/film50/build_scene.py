@@ -519,7 +519,7 @@ cam("Cam_09", 11.1, (0.45, -0.9, 0.8), (0.0, 0.0, 1.7), 22, R)                  
 cam("Cam_10", 12.5, (-0.5, 2.6, 1.3), (-2.4, 8.5, 2.5), 18)                          # from the car: he grabs it and runs back under the frozen giant
 cam("Cam_11", 14.45, (1.0, -0.4, 1.2), (-3.4, 10.0, 4.0), 16)                         # GO: the car rolls past its frozen legs
 cam("Cam_12", 16.1, (0.5, -2.8, 1.35), (-1.2, -18.0, 5.0), 17)                         # looking back: one blink - step 6 on the track behind, too late
-cam("Cam_13", 17.6, (-0.38, 0.62, 1.3), (-0.72, 1.6, 1.0), 20)                          # RETURN (MEET AGAIN c): over her shoulder, he puts it back on her hand
+cam("Cam_13", 17.6, (-0.38, 0.62, 1.3), (-0.72, 1.6, 1.15), 20)                          # RETURN (MEET AGAIN c): over her shoulder, he puts it back on her hand
 cam("Cam_14", 19.2, (0.1, -1.3, 1.0), (0.0, 0.0, 0.95), 28, R)                         # FACE to us: "Six steps. Did you get six?"
 cam("Cam_15", 20.7, (0.77, 0.9, 1.4), (-0.3, 2.4, 1.5), 28)                            # HONEST KEY (same as Films 48-54)
 cam("Cam_16", 23.75, (-1.7, 3.9, 1.6), (-0.6, 2.75, 1.45), 30)                          # WISH: "...Any train out there?" - no answer - one slow tick
