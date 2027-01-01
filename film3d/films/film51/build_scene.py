@@ -539,7 +539,7 @@ def cam(name, start_s, loc, look, lens=28, parent=None):
 C1o = cam("Cam_01", 0, (0.0, -1.0, 1.35), (-1.0, 12.0, 2.6), 19)                    # seat POV: moving; step 1 lands ahead-left; brakes; the mitten flies out
 cam("Cam_02", 1.6, (-0.9, 2.9, 1.0), (-6.5, 21.0, 10.8), 55)                          # money shot: the lit mask big (step 2)
 cam("Cam_03", 2.5, (0.2, -1.5, 1.0), (0.0, 0.0, 1.0), 28, R)                         # FACE: "Her mitten fell out. I'll get it."
-cam("Cam_04", 3.6, (-3.75, 9.35, GZ + 0.3), (-4.15, 10.55, GZ + 0.3), 30)             # insert: the red mitten in the snow, its smoke behind
+cam("Cam_04", 3.6, (-3.85, 9.55, GZ + 0.8), (-4.2, 10.55, GZ + 0.05), 32)             # insert: the red mitten in the snow, its smoke behind
 cam("Cam_05", 4.1, (0.45, -1.25, 1.0), (0.0, 0.0, 1.15), 24, R)                        # FACE: MEET AGAIN (a) he tilts the lantern onto her + a nod
 cam("Cam_06", 5.6, (-1.9, 0.6, GZ + 0.6), (-4.5, 12.5, 4.0), 17)                     # behind him, low: small Rook, the giant above; step 3 lands in his way
 cam("Cam_07", 7.4, (-1.9, 4.6, GZ + 0.45), (-4.3, 13.0, 3.5), 16)                       # side, snow level: he dives into its print; step 4 beside the mitten
@@ -547,7 +547,7 @@ cam("Cam_08", DARK0, (-0.35, -1.25, 0.95), (0.0, 0.0, 1.35), 28, R)             
 cam("Cam_09", 11.1, (0.45, -0.9, 0.8), (0.0, 0.0, 1.7), 22, R)                      # FACE in the print: "Its own footprint. It never looks in."
 cam("Cam_10", 12.5, (-0.5, 2.6, 1.3), (-3.8, 10.0, 2.5), 18)                          # from the car: he grabs it and runs back under the frozen giant
 cam("Cam_11", 14.45, (1.0, -0.4, 1.2), (-4.5, 11.0, 4.0), 16)                         # GO: the car rolls past its frozen legs
-cam("Cam_12", 16.1, (0.5, -2.8, 1.35), (-3.5, -18.0, 5.0), 17)                         # looking back: one blink - step 6 on the track behind, too late
+cam("Cam_12", 16.1, (0.5, -2.8, 1.35), (-5.0, -9.0, 5.0), 17)                         # looking back: one blink - step 6 on the track behind, too late
 cam("Cam_13", 17.6, (-0.38, 0.62, 1.3), (-0.72, 1.6, 1.15), 20)                          # RETURN (MEET AGAIN c): over her shoulder, he puts it back on her hand
 cam("Cam_14", 19.2, (0.1, -1.3, 1.0), (0.0, 0.0, 0.95), 28, R)                         # FACE to us: "Six steps. Did you get six?"
 cam("Cam_15", 20.7, (0.77, 0.9, 1.4), (-0.3, 2.4, 1.5), 28)                            # HONEST KEY (same as Films 48-54)
