@@ -513,8 +513,8 @@ cam("Cam_03", 2.5, (0.2, -1.5, 1.0), (0.0, 0.0, 1.0), 28, R)                    
 cam("Cam_04", 3.6, (-2.15, 8.75, GZ + 0.3), (-2.6, 10.2, GZ + 0.35), 30)             # insert: the red mitten in the snow, its smoke behind
 cam("Cam_05", 4.1, (0.45, -1.25, 1.0), (0.0, 0.0, 1.15), 24, R)                        # FACE: MEET AGAIN (a) he tilts the lantern onto her + a nod
 cam("Cam_06", 5.6, (-1.75, 0.6, GZ + 0.6), (-2.9, 10.0, 3.6), 17)                     # behind him, low: small Rook, the giant above; step 3 lands in his way
-cam("Cam_07", 7.4, (-5.0, 5.2, GZ + 0.45), (-2.8, 9.5, 2.0), 16)                       # side, snow level: he dives into its print; step 4 beside the mitten
-cam("Cam_08", DARK0, (-0.3, -1.25, -0.02), (-0.1, -0.1, 0.6), 32, HP)                # black: step 5 above him -> EYE macro "...Don't move."
+cam("Cam_07", 7.4, (-5.0, 5.2, GZ + 0.45), (-2.9, 8.7, 1.2), 14)                       # side, snow level: he dives into its print; step 4 beside the mitten
+cam("Cam_08", DARK0, (-0.25, -1.0, 0.6), (-0.05, 0.0, 1.45), 18, R)                # black: step 5 above him -> EYE macro "...Don't move."
 cam("Cam_09", 11.1, (0.35, -1.0, 0.95), (0.0, 0.0, 1.6), 24, R)                      # FACE in the print: "Its own footprint. It never looks in."
 cam("Cam_10", 12.5, (-0.5, 2.6, 1.3), (-2.4, 8.5, 2.5), 18)                          # from the car: he grabs it and runs back under the frozen giant
 cam("Cam_11", 14.45, (1.0, -0.4, 1.2), (-3.4, 10.0, 4.0), 16)                         # GO: the car rolls past its frozen legs
