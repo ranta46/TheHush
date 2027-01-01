@@ -1470,7 +1470,7 @@
   "title": "Thin Ice",
   "date_made": "2027-01-01",
   "frames": 649,
-  "status": "rendering",
+  "status": "stock",
   "night": 7,
   "series": "rooks-log",
   "clever_move": "Rook walks where the lake ice is thin ('Ice holds a crow. Not a giant.'); the Hush's 5th step (in the black) goes through - cracks - it freezes, afraid to shift its weight; he takes the boy's ticket from under its foot and the train rolls past the stuck giant (5 steps).",
@@ -1486,6 +1486,12 @@
   "first_comment": "Would you walk out on the ice?",
   "egg": "LANTERNFOLD lantern on the front-right corner of the open car's deck (0-1.6 s, 19.2-20.7 s, 26-27 s)",
   "note": "First film with the Dew model (film3d/dew_model.py, built 01-01 per RUNBOOK 12-27 model change; DEW_PEEP = gloamrun_sound peep()). night_tag/hud NIGHT 7 (change if the order changes). Finish like Film 55: encode 720x1280 (patch blender_encode resolution), pull raw.mp4 by base64 through Blender (device folder not connected), post3d (pip piper-tts for the voice).",
-  "vertical": true
+  "vertical": true,
+  "video": "gloamrun/films/gloamrun_film56_9x16.mp4",
+  "poster": "gloamrun/films/gloamrun_film56_poster.jpg",
+  "moment_video": "gloamrun/shorts/gloamrun_film56_moment.mp4",
+  "duration": 28.05,
+  "video_sha": "4101870d0ac44384",
+  "finished": "2027-01-01 ~13:15 PC clock (render 12:02-13:04, encoded 720x1280 via Blender, raw pulled by base64; post3d with Rook voice + DEW_PEEP)"
  }
 ]
