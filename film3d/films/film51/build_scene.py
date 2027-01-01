@@ -213,7 +213,7 @@ railM = newM("S_Rail", (0.25, 0.25, 0.28), rough=0.35, metal=0.8); sleepM = newM
 pboxes("S_TrackRails", railM, [((sx * 0.72, 20, GZ + 0.07), (0.07, 320, 0.06), (0, 0)) for sx in (-1, 1)], parent=WORLD)
 pboxes("S_Sleepers", sleepM, [((0, -140.0 + k * 0.9, GZ + 0.03), (2.1, 0.24, 0.05), (0, 0)) for k in range(356)], parent=WORLD)
 iceM = newM("S_Ice", (0.5, 0.66, 0.82), emit=0.04, rough=0.12)
-pboxes("S_Ice", iceM, [((-36.0, -57.0, GZ + 0.012), (68.2, 166.0, 0.02), (0, 0))], parent=WORLD)   # the frozen lake: x < -1.9, y < 26
+pboxes("S_Ice", iceM, [((-36.0, -57.0, GZ + 0.07), (68.2, 166.0, 0.04), (0, 0))], parent=WORLD)   # the frozen lake: x < -1.9, y < 26
 pboxes("S_Shore", newM("S_ShoreSnow", (0.75, 0.8, 0.93), rough=0.9), [((-36.0, 26.4, GZ + 0.05), (68.2, 1.2, 0.12), (0, 0))], parent=WORLD)
 pineM = newM("S_Pine", (0.02, 0.045, 0.035), rough=1)
 bm = bmesh.new()
@@ -235,7 +235,7 @@ for i, (fx, fy, fr) in enumerate(FP):
     for tx in (-0.45, 0.0, 0.45):
         g = bmesh.ops.create_uvsphere(bm, u_segments=10, v_segments=5, radius=1.0)["verts"]; bmesh.ops.scale(bm, vec=(0.24, 0.33, 0.05), verts=g)
         bmesh.ops.translate(bm, vec=(tx * 1.25, 2.05, 0), verts=g)
-    o = mk("S_Foot%d" % i, bm, fpM, (fx, fy, GZ + 0.03), (0, 0, math.radians(180 + fr)), parent=WORLD, smooth=True)
+    o = mk("S_Foot%d" % i, bm, fpM, (fx, fy, GZ + 0.1), (0, 0, math.radians(180 + fr)), parent=WORLD, smooth=True)
     parts = [o]
     if False:
         bm = bmesh.new(); bmesh.ops.create_circle(bm, cap_ends=False, segments=28, radius=1.0)
@@ -264,7 +264,7 @@ for k in range(14):
     c0 = Vector((math.cos(a) * (r0 + L_ / 2), math.sin(a) * (r0 + L_ / 2) * 1.2, 0.0))
     CI.append(((c0.x, c0.y, 0.0), (L_, rr.uniform(0.03, 0.07), 0.012), (0, a)))
     CI.append(((c0.x * 1.3 + rr.uniform(-0.5, 0.5), c0.y * 1.3, 0.0), (L_ * 0.5, 0.03, 0.012), (0, a + rr.uniform(-0.8, 0.8))))
-CR = pboxes("S_Cracks", crackM, CI, parent=WORLD); CR.location = (FP[4][0], FP[4][1], GZ + 0.03)
+CR = pboxes("S_Cracks", crackM, CI, parent=WORLD); CR.location = (FP[4][0], FP[4][1], GZ + 0.1)
 for t, s_ in ((0, 0.001), (STEP5 - 0.01, 0.001), (STEP5, 0.75), (12.55, 0.75), (12.6, 1.0), (LOOP_T - 0.01, 1.0), (LOOP_T, 0.001)):
     key(CR, "scale", F(t), Vector((s_, s_, 1.0)))
 interp(CR, "CONSTANT")
@@ -298,11 +298,11 @@ O["Rook"].parent = None
 R = O["Rook"]
 DECK = Vector((0.35, 2.5, 0.44))
 HOLE = Vector((-2.4, 7.6, GZ - 0.45)); TOE = Vector((-2.45, 9.0, GZ - 0.45))
-MIT = Vector((-4.2, 10.5, GZ + 0.03))
+MIT = Vector((-4.2, 10.5, GZ + 0.1))
 def lerp(a, b, u): u = max(0.0, min(1.0, u)); return a + (b - a) * u
 def hop(a, b, u, h): p = lerp(a, b, u); p.z += h * 4 * u * (1 - u); return p
-PTS = [Vector((-1.0, 2.2, 0.44)), Vector((-2.2, 3.6, GZ)), Vector((-3.0, 6.3, GZ)), Vector((-3.5, 8.2, GZ)), Vector((-0.6, 1.95, 0.44)), Vector((-0.3, 2.4, 0.44)), Vector((-0.6, 2.75, 0.44))]
-TICKP = Vector((-4.0, 10.1, GZ))
+PTS = [Vector((-1.0, 2.2, 0.44)), Vector((-2.2, 3.6, GZ + 0.09)), Vector((-3.0, 6.3, GZ + 0.09)), Vector((-3.5, 8.2, GZ + 0.09)), Vector((-0.6, 1.95, 0.44)), Vector((-0.3, 2.4, 0.44)), Vector((-0.6, 2.75, 0.44))]
+TICKP = Vector((-4.0, 10.1, GZ + 0.09))
 def rbase(t):
     if t >= LOOP_T or t < 4.1: return DECK.copy()
     if t < 5.2: return PTS[0].copy()
@@ -539,7 +539,7 @@ def cam(name, start_s, loc, look, lens=28, parent=None):
 C1o = cam("Cam_01", 0, (0.0, -1.0, 1.35), (-1.0, 12.0, 2.6), 19)                    # seat POV: moving; step 1 lands ahead-left; brakes; the mitten flies out
 cam("Cam_02", 1.6, (-0.9, 2.9, 1.0), (-6.5, 21.0, 10.8), 55)                          # money shot: the lit mask big (step 2)
 cam("Cam_03", 2.5, (0.2, -1.5, 1.0), (0.0, 0.0, 1.0), 28, R)                         # FACE: "Her mitten fell out. I'll get it."
-cam("Cam_04", 3.6, (-3.85, 9.55, GZ + 0.8), (-4.2, 10.55, GZ + 0.05), 32)             # insert: the red mitten in the snow, its smoke behind
+cam("Cam_04", 3.6, (-3.85, 9.55, GZ + 0.85), (-4.2, 10.55, GZ + 0.1), 32)             # insert: the red mitten in the snow, its smoke behind
 cam("Cam_05", 4.1, (0.45, -1.25, 1.0), (0.0, 0.0, 1.15), 24, R)                        # FACE: MEET AGAIN (a) he tilts the lantern onto her + a nod
 cam("Cam_06", 5.6, (-1.9, 0.6, GZ + 0.6), (-4.5, 12.5, 4.0), 17)                     # behind him, low: small Rook, the giant above; step 3 lands in his way
 cam("Cam_07", 7.4, (-1.9, 4.6, GZ + 0.45), (-4.3, 13.0, 3.5), 16)                       # side, snow level: he dives into its print; step 4 beside the mitten
@@ -547,7 +547,7 @@ cam("Cam_08", DARK0, (-0.35, -1.25, 0.95), (0.0, 0.0, 1.35), 28, R)             
 cam("Cam_09", 11.1, (0.45, -0.9, 0.8), (0.0, 0.0, 1.7), 22, R)                      # FACE in the print: "Its own footprint. It never looks in."
 cam("Cam_10", 12.5, (-0.5, 2.6, 1.3), (-3.8, 10.0, 2.5), 18)                          # from the car: he grabs it and runs back under the frozen giant
 cam("Cam_11", 14.45, (1.0, -0.4, 1.2), (-4.5, 11.0, 4.0), 16)                         # GO: the car rolls past its frozen legs
-cam("Cam_12", 16.1, (0.5, -2.8, 1.35), (-5.0, -9.0, 5.0), 17)                         # looking back: one blink - step 6 on the track behind, too late
+cam("Cam_12", 16.8, (0.5, -2.8, 1.35), (-5.5, -8.0, 5.0), 16)                         # looking back: one blink - step 6 on the track behind, too late
 cam("Cam_13", 17.6, (-0.38, 0.62, 1.3), (-0.72, 1.6, 1.15), 20)                          # RETURN (MEET AGAIN c): over her shoulder, he puts it back on her hand
 cam("Cam_14", 19.2, (0.1, -1.3, 1.0), (0.0, 0.0, 0.95), 28, R)                         # FACE to us: "Six steps. Did you get six?"
 cam("Cam_15", 20.7, (0.77, 0.9, 1.4), (-0.3, 2.4, 1.5), 28)                            # HONEST KEY (same as Films 48-54)
