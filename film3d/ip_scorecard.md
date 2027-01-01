@@ -40,6 +40,7 @@ A short that gets views but no Love is a weak win; a short that grows Love on fe
 | Month | Followers total (YT / TT / IG) | Views (YT, 28 d) | Revenue (yen) | Love score | Notes |
 |---|---|---|---|---|---|
 | 2026-11 | 100 (55 / 44 / 1) - from 75 on 11-01 (47 / 27 / 1) | ~9,000 (YT, 11-01..27 rows) | 0 (YT not monetized; no other source) | 19 (see baseline) | Switched to vertical viral shorts 11-27. IG: thousands of reel views but 1 follower = profile does not convert. |
+| 2026-12 | 124 (75 / 48 / 1) - from 100 on 11-30 (+24) | ~40,000 (YT rows 12-01..28; 12-29..31 not in yet) | 0 (YPP 75/1,000 = 7.5 %; weeklies 4_IolZz-GpE / SXeUzJaFacs / 1h1aXfM7Udc tens of views each) | ~12 (from 19 on 12-01) | Best: 12-07..20 new film every slot (YT 1,100-3,200/day, +9 followers/week). Collapse from 12-25: GPU outage -> re-cuts -> YT 0-impression Shorts, TT ~80, IG ~100. Biggest lever for January: never run out of new footage (PC stock >= 2) + Love beats (ONE THING TO GET BACK, FACE ON EVERY LINE). |
 
 ## Baseline 2026-12-01 (vertical shorts 11-27..11-30)
 - Reach: YT subs 55 (+8 in Nov, +2 since vertical), TikTok 44 (+17 in Nov), IG 1. YT Shorts views 1,106 / 554 / 331 / 185 (vcut 18, vcut 16, vcut 17, Film 29). Best IG: Film 30 1,565 in 24 h.

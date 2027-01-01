@@ -4150,6 +4150,105 @@
     "facebook": "skipped (re-cut rule + Page token error)",
     "instagram_trial": "skipped (follower requirement)"
    }
+  },
+  {
+   "kind": "pc_film",
+   "film_no": 55,
+   "night_log": 6,
+   "date": "2027-01-01 19:03 JST (YouTube 2027-01-02 17:01 JST)",
+   "video": "gloamrun/films/gloamrun_film55_9x16.mp4",
+   "cover": "gloamrun/shorts/gloamrun_film55_cover.jpg",
+   "media_sha": "87662f0a4d7a6eaa8e801df79ef0b6a084365f90",
+   "length_s": 28.05,
+   "segs": [
+    [
+     0.0,
+     28.05
+    ]
+   ],
+   "hook": "Every blink, it steps closer.",
+   "hook_b": "Rook goes back for her mitten. It's watching.",
+   "ask": "Count its steps.",
+   "answer": 6,
+   "question": "Would you go back for the mitten, or stay on the train?",
+   "refs": [
+    {
+     "ref": "The Amazing Digital Circus: SIDESHOW + Plott (library USE NEXT 2, 01-01)",
+     "technique": "ONE THING TO GET BACK",
+     "how_here": "Rook says 'Her mitten fell out. I'll get it.' at 2.6 s, mitten insert 3.6 s, hands it back 18.3 s"
+    },
+    {
+     "ref": "Reddit Dummy (library USE NEXT 1, 12-31)",
+     "technique": "FACE ON EVERY LINE",
+     "how_here": "every Rook line in face close-up; Hush face fills frame at 2.0 s"
+    },
+    {
+     "ref": "RABBITWARREN Oniball (12-30)",
+     "technique": "TITLE NUMBER",
+     "how_here": "'😨Night 6😨' starts every title/caption = burned ROOK'S LOG - NIGHT 6 HUD"
+    }
+   ],
+   "similarity_vs_film54": "audio 0.03 picture 0.03 ok",
+   "metricool_ids": {
+    "tiktok": 497472304,
+    "instagram": 497472339,
+    "facebook": 497472369,
+    "threads": 497472397,
+    "bluesky": 497472425,
+    "pinterest": 497472450,
+    "youtube": "497472467 (01-02 17:01, one Short/day)",
+    "instagram_trial": "skipped (IG followers 1 - trial reel follower requirement)"
+   },
+   "change": "no one-word vote line in captions (01-01 research: vote panel dropped); either/or question only as first comment"
+  },
+  {
+   "kind": "pc_film",
+   "film_no": 56,
+   "night_log": 7,
+   "date": "2027-01-02 10:43 JST (YouTube 2027-01-04 17:01 JST)",
+   "video": "gloamrun/films/gloamrun_film56_9x16.mp4",
+   "cover": "gloamrun/shorts/gloamrun_film56_cover.jpg",
+   "media_sha": "87662f0a4d7a6eaa8e801df79ef0b6a084365f90",
+   "length_s": 28.05,
+   "segs": [
+    [
+     0.0,
+     28.05
+    ]
+   ],
+   "hook": "It moves every time we blink.",
+   "hook_b": "The ice holds a crow. Not a giant.",
+   "ask": "Count its steps.",
+   "answer": 5,
+   "question": "Would you walk out on the ice, or wait on the train?",
+   "refs": [
+    {
+     "ref": "The Amazing Digital Circus: SIDESHOW + Plott (library USE NEXT 2, 01-01)",
+     "technique": "ONE THING TO GET BACK",
+     "how_here": "'His ticket blew out. I'll get it.' - boy's ticket on thin lake ice"
+    },
+    {
+     "ref": "Reddit Dummy (library USE NEXT 1, 12-31)",
+     "technique": "FACE ON EVERY LINE",
+     "how_here": "every Rook line in face close-up; Hush face fills frame at 2.0 s"
+    },
+    {
+     "ref": "RABBITWARREN Oniball (12-30)",
+     "technique": "TITLE NUMBER",
+     "how_here": "'😨Night 7😨' = HUD NIGHT 7, end panel NIGHT 8 TOMORROW"
+    }
+   ],
+   "similarity_vs_film55": "audio 0.87 picture 0.62 TOO CLOSE (exit 1) -> YouTube not on 01-03 (day after Film 55), queued 01-04 17:01; 01-03 YouTube left for Film 57",
+   "metricool_ids": {
+    "tiktok": 497472947,
+    "instagram": 497472970,
+    "facebook": 497472993,
+    "threads": 497473022,
+    "bluesky": 497473040,
+    "pinterest": 497473054,
+    "youtube": "497473385 (01-04 17:01, DATA RULE 4)",
+    "instagram_trial": "skipped (follower requirement)"
+   }
   }
  ],
  "weekly": [

@@ -1,3 +1,14 @@
+## 2027-01-01 18:45 JST (posting run, 1st of month = monthly row)
+| | YT subs | TT | IG | total | TT 7-d views | IG 7-d views | Love |
+|---|---|---|---|---|---|---|---|
+| 01-01 | 75 | 48 | 1 | 124 (=) | 1,379 (14 posts) | 1,884 | ~12 (=) |
+- No hit. Film 54 (first new footage since 12-25) @~24 h: IG 26 / skip 45.8 % / 7.5 s, TT 70 = no better than the re-cuts so far; YT copy went out 01-01 17:01 (judge 01-03: >= 300 = GPU-outage cause confirmed).
+- December month: followers 100 -> 124 (+24; YT 55->75, TT 44->48, IG 1), YT views ~40,000 (rows 12-01..28), revenue 0 (YPP 75/1,000 = 7.5 %). Best weeks 12-07..20 (new film every slot); collapse from 12-25 (GPU outage -> re-cuts).
+- Tonight 19:03: PC Film 55 The Red Mitten = NIGHT 6 (TT/IG/FB/Threads/Bluesky/Pinterest), YouTube 01-02 17:01. Tomorrow 10:43: PC Film 56 Thin Ice = NIGHT 7 (same 6 networks), YouTube 01-04 17:01 (similarity.py 0.87 to Film 55 -> not on consecutive YouTube days; 01-03 YouTube free for Film 57).
+- Change (one lever): captions drop the one-word vote line (0 votes on Nights 1-4); the either/or question lives only in the first comment. Judge: comments per 1,000 views on Nights 6-7 vs Nights 3-4 (0).
+- Stock after tomorrow: 0 vertical. Film 56 ends on 'NIGHT 8 TOMORROW' -> 01-02 19:03 needs Film 57 (PC run 01-02 10:4x must render it; else a re-cut only to IG/Threads/Bluesky/Pinterest).
+- Ops: Facebook ERROR on every post since 12-12 (Page Access Token - owner must reconnect the Page in Metricool). Threads ERROR 12-30/31 AM, OK 12-31 PM + 01-01. IG trial reels skipped (1 follower). Ride page/open 33 (=), gl open 30 (+2) / src-yt 12 / src-th 3 / c-open 1.
+
 ## 2026-12-31 18:45 JST (posting run)
 | | YT subs | TT | IG | total | TT 7-d views | IG 7-d views | Love |
 |---|---|---|---|---|---|---|---|

@@ -1,0 +1,59 @@
+{
+ "date": "2027-01-01",
+ "time": "18:45 JST",
+ "followers": {
+  "youtube": 75,
+  "tiktok": 48,
+  "instagram": 1,
+  "total": 124
+ },
+ "tiktok_posts_views_12-25..12-31": {
+  "sum": 1379,
+  "n": 14,
+  "film54_night2": 70,
+  "night4": 75,
+  "night3": 65
+ },
+ "instagram_reels_12-25..12-31": {
+  "views_sum": 1884,
+  "film54": {
+   "views": 26,
+   "avg_watch": 7.5,
+   "skip": 45.8
+  },
+  "night4": {
+   "views": 47,
+   "skip": 43.9
+  },
+  "night3": {
+   "views": 76,
+   "skip": 40.0
+  }
+ },
+ "youtube_daily_views_dec_rows": {
+  "sum_rows_12-01..12-28": 40037,
+  "note": "YTEV rows end 12-28; 12-29..31 missing"
+ },
+ "youtube_shorts_rows": "YTVP rows end 12-29 (Night 1 re-run 0, alt cut2 44 0, alt cut2 37 2)",
+ "revenue_yen": 0,
+ "ypp": "75/1000 subs",
+ "ride": {
+  "page/open": 33,
+  "ride/again": 5
+ },
+ "gl": {
+  "open": 30,
+  "src-yt": 12,
+  "src-th": 3,
+  "c-open": 1,
+  "c-start": 1,
+  "c-count": 1
+ },
+ "love_approx": {
+  "a_ig": 0.4,
+  "a_tt": "~3 likes/70",
+  "b": "~0",
+  "c": 0,
+  "note": "0 shares/saves on reels 12-25..31 except 1 save; 0 viewer comments"
+ }
+}
