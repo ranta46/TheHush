@@ -206,7 +206,7 @@ interp(GIRL, "BEZIER")
 # ---------------- outside: the WORLD (snow, rails, sleepers, pines, footprints, puffs, the mitten's spot) ----------------
 WORLD = empty("S_World", (0, 0, 0))
 GZ = -1.0
-G = O["Ground"]; G.location = (0, 0, GZ); G.scale = (G.scale[0] * 8, G.scale[1] * 8, G.scale[2])
+G = O["Ground"]; G.location = (0, 0, GZ); G.scale = (G.scale[0] * 8, G.scale[1] * 8, 0.1)             # flat snow at z = -1 (the base mesh has 1 m dunes)
 snowM = newM("S_Snow", (0.72, 0.78, 0.92), rough=0.9); G.data.materials.clear(); G.data.materials.append(snowM)
 railM = newM("S_Rail", (0.25, 0.25, 0.28), rough=0.35, metal=0.8); sleepM = newM("S_Sleeper", (0.06, 0.035, 0.025), rough=0.9)
 pboxes("S_TrackRails", railM, [((sx * 0.72, 20, GZ + 0.07), (0.07, 320, 0.06), (0, 0)) for sx in (-1, 1)], parent=WORLD)
