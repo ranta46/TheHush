@@ -58,6 +58,11 @@ class Score:
         s = sum(np.sin(2 * np.pi * f * k * t) / k * np.exp(-t * (8 + k * 3)) for k in range(1, 7))
         return s * np.minimum(1, t / 0.003)
 
+    def peep(self):                                                                  # DEW_PEEP (CANON 12-27, fixed forever): Dew's one soft high chirp, ~0.12 s, our own synthesis
+        t = tt(0.12); f = 2350 + 900 * np.minimum(1, t / 0.05) - 500 * np.maximum(0, (t - 0.06) / 0.06)
+        ph = 2 * np.pi * np.cumsum(f) / SR
+        return (np.sin(ph) + 0.25 * np.sin(2 * ph)) * np.sin(np.pi * t / 0.12) ** 1.5 * 0.6
+
     def bass(self, m, dur):
         t = tt(dur); f = mtof(m)
         return (np.sin(2 * np.pi * f * t) + 0.3 * np.sin(2 * np.pi * 2 * f * t)) * np.exp(-t * 2.2) * np.minimum(1, t / 0.01)
