@@ -961,7 +961,7 @@ const Night={name:"night",
   if(d.k==="count"){b.steps=0;b.target=d.steps;b.next=rnd(1.2,1.6);b.dark=0;b.scale=.35;b.done=false;b.ask=null;b.help=this.n===1;b.helped=0;b.dk=this.n<=2?.38:.22;}
   if(d.k==="hide"){b.opens=0;b.state="closed";b.timer=rnd(d.gapT[0],d.gapT[1])+.6;b.air=1;b.cover=0;b.open=0;b.third=0;b.seen=0;b.easy=this.help?1:0;}
   if(d.k==="lights"){b.wins=[];const n=d.win,sp=(W-30)/n;for(let i=0;i<n;i++)b.wins.push({x:15+sp*i+sp/2,lit:true,rel:0});b.dir=d.dir||1;b.hx=b.dir>0?-90:W+90;b.relights=this.help?0:d.relight;b.relT=rnd(2,3.5);b.easy=this.help?1:0;}
-  if(d.k==="hush"){b.steps=0;b.target=d.steps;b.state="away";b.timer=rnd(1.3,1.8);b.lt=0;b.open=.15;b.third=0;b.pop=0;}
+  if(d.k==="hush"){b.steps=0;b.target=d.steps;b.state="away";b.timer=rnd(1.3,1.8)+(this.def.clip?.8:0);b.lt=0;b.open=.15;b.third=0;b.pop=0;b.easy=(this.help||this.def.clip)?1:0;}
   if(d.k==="find"){b.round=0;this.findRound(b);}
   if(d.k==="hum"){b.done=0;b.state="away";b.timer=rnd(1.6,2.2);b.lt=0;b.open=.15;b.third=0;b.m=[0,0,0];b.who=-1;b.wait=1.2;b.shh=[0,0,0];b.who2=-1;}
   if(d.k==="call"){b.ci=0;b.n=0;b.state="closed";b.timer=rnd(d.gapT[0],d.gapT[1])+.8;b.open=0;b.third=0;b.dark=0;b.scale=.5;b.pause=0;}
@@ -1003,6 +1003,7 @@ const Night={name:"night",
   if(this.phase==="intro"){this.setupBeat();return;}
   if(this.phase==="instr"){this.phase="play";this.pt=0;return;}
   if(this.phase!=="play"||!b)return;
+  if(this.def.clip)trkOnce("c-tap");
   if(b.k==="lamp"){if(b.end)return;
    if(b.ph==="look"||b.ph==="warn"&&b.pt>.25){this.rookSay="It saw us move!";this.sayT=1.2;b.open=1;return this.fail("lamp-seen");}
    if(b.ph!=="run")return;
@@ -1066,7 +1067,7 @@ const Night={name:"night",
    else if(!b.fly){b.miss++;if(b.miss%2===1){this.rookSay="Tap Dew!";this.sayT=.8;}}return;}
   if(b.k==="sway"){if(b.end)return;const dir=p.x<180?-1:1;b.v+=dir*b.d.push;b.fl=dir;b.flt=.2;SFX.tap();return;}
   if(b.k==="lights"){for(const w of b.wins){if(w.lit&&Math.abs(p.x-w.x)<26&&p.y>300&&p.y<420){w.lit=false;SFX.puff();break;}}}
-  if(b.k==="hush"){if(b.state==="listen"&&b.lt>.12)return this.fail("hush");b.steps++;b.pop=1;tone(300+b.steps*20,.06,"triangle",.06);if(b.steps>=b.target){b.state="end";this.rookSay="STILL. Good.";this.sayT=1.2;this.beatDone();}}
+  if(b.k==="hush"){if(b.state==="listen"&&b.lt>(b.easy?.35:.12))return this.fail("hush");b.steps++;b.pop=1;tone(300+b.steps*20,.06,"triangle",.06);if(b.steps>=b.target){b.state="end";this.rookSay="STILL. Good.";this.sayT=1.2;this.beatDone();}}
   if(b.k==="find"){if(b.hit>0)return;let best=-1,bd=1e9;b.stones.forEach((q,i)=>{const dd=Math.hypot(p.x-q.x,p.y-q.y);if(dd<q.r+14&&dd<bd){bd=dd;best=i;}});if(best<0)return;
    if(best===b.eye&&b.shows>0){b.hit=1;b.round++;SFX.ok();this.rookSay=b.round>=b.d.rounds?"Got you. Keep still, train.":"There! I see you.";this.sayT=1.1;}else{this.rookSay="Not that one...";this.sayT=1.4;return this.fail("find");}}
   if(b.k==="hum"){if(b.state==="listen"&&b.lt>.12)return this.fail("hum");for(let i=0;i<3;i++){if(Math.abs(p.x-(70+i*110))<40&&p.y>400&&p.y<510&&b.m[i]>0){b.m[i]=0;b.shh[i]=1;b.done++;SFX.puff();this.rookSay="Shh.";this.sayT=.7;if(b.who===i)b.who=-1;if(b.done>=b.d.shh){b.state="end";this.rookSay="Not one note. Good.";this.sayT=1.2;this.beatDone();}return;}}}
@@ -1123,6 +1124,8 @@ const Night={name:"night",
   const fresh=this.n>=1&&!SAVE.done.includes(this.n);
   // night 1 (first time) never shows the fail screen: 2 soft retries per beat, then Rook does the beat (data 12-24: night-1-start 2 -> night-1-done 0)
   if(fresh&&this.n===1&&this.softB>=2){this.phase="assist";this.pt=0;SFX.bad();shake=6;trk("fail-"+beat);trkOnce("n1-assist-"+beat);this.rookSay="";this.sayT=0;return;}
+  // from-the-short beat: one soft retry before the fail screen (data 01-01: c-start 3 -> c-done 0)
+  if(this.n===0&&this.def.clip&&!this.soft){this.soft++;this.softB++;this.help=1;this.phase="soft";this.pt=0;SFX.bad();shake=8;trk("c-soft");trk("fail-"+beat);this.rookSay="Close! Again. I will help.";this.sayT=2.2;return;}
   if(fresh&&(this.n===1||(this.n===2&&!this.soft))){this.soft++;this.softB++;this.help=1;this.phase="soft";this.pt=0;SFX.bad();shake=8;if(this.softB===1)trk("soft-"+beat);else trkOnce("soft2-"+beat);trk("fail-"+beat);
    this.rookSay=this.n===1?"Close! Again. I will help.":"Close! One more time.";this.sayT=2.2;return;}
   this.phase="fail";this.failBeat=beat;SFX.bad();shake=14;trk("fail-"+beat);if(STREAM)trk("st-fail");
@@ -1132,7 +1135,7 @@ const Night={name:"night",
  update(dt){const b=this.beat;this.pt+=dt;
   if(this.phase==="between"&&this.pt>1.1)this.setupBeat();
   if(!firstTap&&!STREAM&&this.phase==="intro"&&this.pt>1.2){trk("auto-intro");this.setupBeat();return;}
-  if(!firstTap&&!STREAM&&this.phase==="instr"&&b&&b.k==="count"&&this.pt>1.6){trk("auto-start");this.phase="play";this.pt=0;if((this.n===1&&!SAVE.done.length)||(this.n===0&&this.def.clip)){b.quick=1;b.next=.6;}return;}
+  if(!firstTap&&!STREAM&&this.phase==="instr"&&b&&(b.k==="count"||this.def.clip)&&this.pt>(b.k==="count"?1.6:2.4)){trk("auto-start");if(this.def.clip)trk("c-auto");this.phase="play";this.pt=0;if(b.k==="count"&&((this.n===1&&!SAVE.done.length)||(this.n===0&&this.def.clip))){b.quick=1;b.next=.6;}return;}
   if(this.phase==="soft"&&this.pt>1.9)this.setupBeat();
   if(this.phase==="assist"&&this.pt>1.8){this.beatDone();return;}
   if(this.phase!=="play"||!b)return;b.t+=dt;const d=b.d;
@@ -1151,7 +1154,7 @@ const Night={name:"night",
     if(b.timer<=0){b.state="closed";b.opens++;b.timer=rnd(d.gapT[0],d.gapT[1]);if(b.opens>=d.opens){b.state="end";this.beatDone();}}}
   }
   if(b.k==="hush"){b.pop=Math.max(0,b.pop-dt*5);b.timer-=dt;
-   if(b.state==="away"){b.open=Math.max(.15,b.open-dt*4);b.third=b.timer<.65?1:0;if(b.timer<=0){b.state="listen";b.lt=0;b.timer=rnd(d.listen[0],d.listen[1]);this.rookSay="...Don't move.";this.sayT=b.timer;tone(110,b.timer,"sine",.08);}}
+   if(b.state==="away"){b.open=Math.max(.15,b.open-dt*4);b.third=b.timer<(b.easy?1.0:.65)?1:0;if(b.timer<=0){b.state="listen";b.lt=0;b.timer=rnd(d.listen[0],d.listen[1]);this.rookSay="...Don't move.";this.sayT=b.timer;tone(110,b.timer,"sine",.08);}}
    else if(b.state==="listen"){b.lt+=dt;b.open=Math.min(1,b.open+dt*6);b.third=1;if(b.timer<=0){b.state="away";b.timer=rnd(d.away[0],d.away[1]);}}}
   if(b.k==="find"){
    if(b.hit>0){b.hit+=dt;if(b.hit>1.0){if(b.round>=d.rounds){b.hit=0;b.stones=[];this.beatDone();return;}this.findRound(b);}}
@@ -1491,6 +1494,8 @@ const Night={name:"night",
   drawPassenger(PASS[this.def.pass],px,448-b.pop*6,1.05,L?0:t);
   if(L){ctx.fillStyle="rgba(0,0,0,.35)";ctx.fillRect(VX,38,VW,VY+VH-38);}
   ctx.fillStyle="rgba(255,255,255,.15)";rr(80,520,200,10,5);ctx.fill();ctx.fillStyle=C.candle;rr(80,520,200*b.steps/b.target,10,5);ctx.fill();
+  if(b.steps<3&&!L&&!b.third&&(this.def.clip||!SAVE.done.includes(this.n))){const bob=Math.abs(Math.sin(t*4))*10;drawHand(px+30,462+bob);}
+  if(L&&b.steps<3&&(this.def.clip||!SAVE.done.includes(this.n))){ctx.fillStyle="rgba(230,80,80,.9)";ctx.beginPath();ctx.arc(px,412,22,0,7);ctx.fill();ctx.fillStyle="#fff";ctx.fillRect(px-11,408,22,8);}
   txt(L?"IT LISTENS. DON'T TAP.":(b.third?"Its eye...":"Tap to walk!"),W/2,568,L?22:20,L?C.hush:(b.third?C.red:C.fg),"center",SANS,"900");},
  drawFind(t,b){ctx.fillStyle="#0e0c16";ctx.fillRect(VX,VY,VW,VH);
   carriageWindow(30,70,300,300);ctx.save();rr(30,70,300,300,12);ctx.clip();nightSky(t,"#07060e","#151227");
