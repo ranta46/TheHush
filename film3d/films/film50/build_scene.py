@@ -514,12 +514,12 @@ cam("Cam_04", 3.6, (-2.15, 8.75, GZ + 0.3), (-2.6, 10.2, GZ + 0.35), 30)        
 cam("Cam_05", 4.1, (0.45, -1.25, 1.0), (0.0, 0.0, 1.15), 24, R)                        # FACE: MEET AGAIN (a) he tilts the lantern onto her + a nod
 cam("Cam_06", 5.6, (-1.75, 0.6, GZ + 0.6), (-2.9, 10.0, 3.6), 17)                     # behind him, low: small Rook, the giant above; step 3 lands in his way
 cam("Cam_07", 7.4, (-1.5, 3.8, GZ + 0.45), (-3.0, 10.5, 3.0), 16)                       # side, snow level: he dives into its print; step 4 beside the mitten
-cam("Cam_08", DARK0, (-0.3, -0.9, 0.9), (0.0, 0.0, 1.35), 30, R)                # black: step 5 above him -> EYE macro "...Don't move."
+cam("Cam_08", DARK0, (-0.35, -1.25, 0.95), (0.0, 0.0, 1.35), 28, R)                # black: step 5 above him -> EYE macro "...Don't move."
 cam("Cam_09", 11.1, (0.45, -0.9, 0.8), (0.0, 0.0, 1.7), 22, R)                      # FACE in the print: "Its own footprint. It never looks in."
 cam("Cam_10", 12.5, (-0.5, 2.6, 1.3), (-2.4, 8.5, 2.5), 18)                          # from the car: he grabs it and runs back under the frozen giant
 cam("Cam_11", 14.45, (1.0, -0.4, 1.2), (-3.4, 10.0, 4.0), 16)                         # GO: the car rolls past its frozen legs
 cam("Cam_12", 16.1, (0.5, -2.8, 1.35), (-1.2, -18.0, 5.0), 17)                         # looking back: one blink - step 6 on the track behind, too late
-cam("Cam_13", 17.6, (-0.4, 0.45, 1.05), (-0.75, 1.6, 1.05), 20)                          # RETURN (MEET AGAIN c): over her shoulder, he puts it back on her hand
+cam("Cam_13", 17.6, (-0.38, 0.62, 1.3), (-0.72, 1.6, 1.0), 20)                          # RETURN (MEET AGAIN c): over her shoulder, he puts it back on her hand
 cam("Cam_14", 19.2, (0.1, -1.3, 1.0), (0.0, 0.0, 0.95), 28, R)                         # FACE to us: "Six steps. Did you get six?"
 cam("Cam_15", 20.7, (0.77, 0.9, 1.4), (-0.3, 2.4, 1.5), 28)                            # HONEST KEY (same as Films 48-54)
 cam("Cam_16", 23.75, (-1.7, 3.9, 1.6), (-0.6, 2.75, 1.45), 30)                          # WISH: "...Any train out there?" - no answer - one slow tick
