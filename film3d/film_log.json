@@ -1440,7 +1440,7 @@
   "title": "The Red Mitten",
   "date_made": "2027-01-01",
   "frames": 649,
-  "status": "rendering",
+  "status": "stock",
   "night": 6,
   "series": "rooks-log",
   "clever_move": "Rook hides inside the Hush's own fresh footprint ('Its own footprint. It never looks in.'), crawls to the toe, grabs the girl's red mitten and runs back; the train rolls past its frozen legs, step 6 lands on the track behind (6 steps).",
@@ -1456,6 +1456,12 @@
   "first_comment": "Would you go back for the mitten?",
   "egg": "LANTERNFOLD lantern on the front-right corner of the open car's deck (0-1.6 s, 19.2-20.7 s, 26-27 s)",
   "note": "No Dew (model not built yet). night_tag/hud = ROOK'S LOG - NIGHT 6 (change if it posts later than 01-01 19:03). end_text ROOK IS LOOKING / Follow - help him look over the moving loop tail (research 01-01 WISH line). PC folder C:\\Users\\81803\\TremenFilm\\hush\\film50 (not connected to the device bridge: pull raw.mp4 through Blender base64 per RUNBOOK).",
-  "vertical": true
+  "vertical": true,
+  "video": "gloamrun/films/gloamrun_film55_9x16.mp4",
+  "poster": "gloamrun/films/gloamrun_film55_poster.jpg",
+  "moment_video": "gloamrun/shorts/gloamrun_film55_moment.mp4",
+  "duration": 28.05,
+  "video_sha": "03dbdeb13d50fb4c",
+  "finished": "2027-01-01 ~11:55 PC clock (render 11:00-11:49, encoded 720x1280 via Blender, raw pulled by base64 - device folder not connected; post3d with Rook voice)"
  }
 ]
