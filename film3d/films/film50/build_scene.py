@@ -176,11 +176,11 @@ bulbM = newM("S_Bulb", (1.0, 0.72, 0.35), emit=9.0); bulbM.node_tree.nodes["Prin
 LANP = []; LANL = []
 for i, (x, y, z) in enumerate(((-0.95, 1.95, RZ), (0.8, -1.6, RZ))):
     pv = empty("S_LanPivot%d" % i, (x, y, z))
-    mk("S_LanRod%d" % i, cyl(0.012, 0.012, 0.55, 6), brass, (0, 0, -0.27), parent=pv)
-    mk("S_LanCap%d" % i, cyl(0.02, 0.12, 0.1, 12), brass, (0, 0, -0.58), parent=pv)
-    mk("S_LanGlass%d" % i, cyl(0.09, 0.09, 0.2, 12), bulbM, (0, 0, -0.73), parent=pv)
-    mk("S_LanBase%d" % i, cyl(0.11, 0.11, 0.04, 12), brass, (0, 0, -0.85), parent=pv)
-    LANL.append(light("S_LanL%d" % i, "POINT", 70, (1.0, 0.7, 0.4), (0, 0, -0.75), pv)); LANP.append(pv)
+    mk("S_LanRod%d" % i, cyl(0.012, 0.012, 0.3, 6), brass, (0, 0, -0.15), parent=pv)
+    mk("S_LanCap%d" % i, cyl(0.02, 0.12, 0.1, 12), brass, (0, 0, -0.33), parent=pv)
+    mk("S_LanGlass%d" % i, cyl(0.09, 0.09, 0.2, 12), bulbM, (0, 0, -0.48), parent=pv)
+    mk("S_LanBase%d" % i, cyl(0.11, 0.11, 0.04, 12), brass, (0, 0, -0.6), parent=pv)
+    LANL.append(light("S_LanL%d" % i, "POINT", 70, (1.0, 0.7, 0.4), (0, 0, -0.5), pv)); LANP.append(pv)
 
 # ---------------- the girl (small passenger, front row left, facing +y) ----------------
 coatM = newM("S_GirlCoat", (0.1, 0.22, 0.5), rough=0.8); skinM = newM("S_GirlSkin", (0.85, 0.62, 0.5), rough=0.6)
@@ -224,7 +224,7 @@ pn = mk("S_Pines", bm, pineM); pn.parent = WORLD
 fpM = newM("S_FootPrint", (0.01, 0.015, 0.04), rough=1.0)
 puffM = newM("S_Puff", (0.8, 0.85, 0.95), emit=0.2, rough=0.9)
 rimM = newM("S_SnowRim", (0.78, 0.83, 0.95), rough=0.9)
-FP = [(-5.0, 26.5, 8), (-3.3, 15.0, -6), (-2.4, 7.6, 4), (-4.7, 11.8, -10), (-5.2, 8.2, 12), (0.2, 2.0, 180)]
+FP = [(-8.5, 30.5, 14), (-3.3, 15.0, -6), (-2.4, 7.6, 4), (-4.7, 11.8, -10), (-5.2, 8.2, 12), (0.2, 2.0, 180)]
 for i, (fx, fy, fr) in enumerate(FP):
     bm = bmesh.new()
     g = bmesh.ops.create_uvsphere(bm, u_segments=16, v_segments=6, radius=1.0)["verts"]; bmesh.ops.scale(bm, vec=(1.0, 1.8, 0.05), verts=g)
@@ -286,7 +286,7 @@ HOLE = Vector((-2.4, 7.6, GZ - 0.45)); TOE = Vector((-2.45, 9.0, GZ - 0.45))
 MIT = Vector((-2.55, 9.85, GZ + 0.05))
 def lerp(a, b, u): u = max(0.0, min(1.0, u)); return a + (b - a) * u
 def hop(a, b, u, h): p = lerp(a, b, u); p.z += h * 4 * u * (1 - u); return p
-PTS = [Vector((-1.0, 2.2, 0.44)), Vector((-1.9, 3.6, GZ)), Vector((-2.2, 6.0, GZ)), Vector((-2.45, 9.3, GZ)), Vector((-0.75, 1.9, 0.44)), Vector((-0.3, 2.4, 0.44)), Vector((-0.6, 2.75, 0.44))]
+PTS = [Vector((-1.0, 2.2, 0.44)), Vector((-1.9, 3.6, GZ)), Vector((-2.2, 6.0, GZ)), Vector((-2.45, 9.3, GZ)), Vector((-0.6, 1.95, 0.44)), Vector((-0.3, 2.4, 0.44)), Vector((-0.6, 2.75, 0.44))]
 def rbase(t):
     if t >= LOOP_T or t < 4.1: return DECK.copy()
     if t < 5.2: return PTS[0].copy()
@@ -408,7 +408,7 @@ MASKL = Vector((0, -0.95, 9.0)) * HS
 def base_for(mask_w, lean, yaw, roll=0.0):
     R3 = Euler((math.radians(lean), math.radians(roll), math.radians(yaw)), "XYZ").to_matrix(); return Vector(mask_w) - R3 @ MASKL
 HIDE = Vector((0, 0, -400))
-HK = [(FOOT1, (-7.0, 30.0, 13.5), 10, 8, 0),          # 1: lands ahead-left of the moving train
+HK = [(FOOT1, (-11.0, 34.0, 13.0), 10, 14, 0),          # 1: lands ahead-left of the moving train
       (STEP2, (-4.6, 17.5, 11.5), 28, 10, 0),          # 2: head down, big
       (STEP3, (-3.4, 11.8, 10.0), 32, -8, 0),          # 3: between Rook and the mitten
       (STEP4, (-3.6, 12.6, 8.6), 42, -20, 0),          # 4: finger at its mouth, over the mitten
@@ -441,12 +441,12 @@ rim = light("T_HushRim", "SPOT", 1800, (0.55, 0.7, 1.0), (0, 0, 0)); rim.data.sp
 moonF = light("T_MoonFace", "SPOT", 520, (0.7, 0.82, 1.0), (0, 0, 0)); moonF.data.spot_size = math.radians(30); track(moonF); moonF.location = (-4.0, -2.5, 3.0)
 greenL = light("T_EyeGlow", "POINT", 160, (0.5, 1.0, 0.6), (0, -2.5, -0.5))
 greenL.parent = O["H_Mask"]; greenL.location = Vector((0, -1.6, -0.2))
-MITL = light("T_MittenGlow", "POINT", 0, (1.0, 0.85, 0.7), (0, 0, 0.4), mit)          # a small key on the mitten while it lies in the snow (insert readable)
+MITL = light("T_MittenGlow", "POINT", 0, (1.0, 0.85, 0.7), (0, 0, 0.7), mit)          # a small key on the mitten while it lies in the snow (insert readable)
 
 # ---------------- lights ----------------
 for i in range(2): keyE(LANL[i], ksF(70, lamp_f), "CONSTANT")
 qb = bulbM.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]; keyval(qb, bulbM.node_tree, ksF(9.0, lamp_f), "CONSTANT")
-keyE(MITL, [(0, 0), (LAND, 0), (LAND + 0.01, 6), (GRAB, 6), (GRAB + 0.01, 0), (END_T, 0)], "CONSTANT")
+keyE(MITL, [(0, 0), (LAND, 0), (LAND + 0.01, 1.2), (GRAB, 1.2), (GRAB + 0.01, 0), (END_T, 0)], "CONSTANT")
 se = M("H_Signal").node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]   # his lamp-eye: 60 = 1.0, 96 = 1.6, 0 blink, 21 = 0.35, 48 = 0.8
 def eye_f(t):
     if t >= LOOP_T: return 60
@@ -507,19 +507,19 @@ def cam(name, start_s, loc, look, lens=28, parent=None):
     tgt = bpy.data.objects.new("Cam_T_" + name, None); sc.collection.objects.link(tgt); tgt.location = look; tgt.parent = parent or RIG
     k = c.constraints.new("TRACK_TO"); k.target = tgt; k.track_axis = "TRACK_NEGATIVE_Z"; k.up_axis = "UP_Y"
     m = sc.timeline_markers.new(name, frame=F(start_s)); m.camera = c; return c
-C1o = cam("Cam_01", 0, (0.38, -1.05, 1.2), (-0.7, 12.0, 2.2), 19)                    # seat POV: moving; step 1 lands ahead-left; brakes; the mitten flies out
+C1o = cam("Cam_01", 0, (0.0, -1.0, 1.35), (-1.0, 12.0, 2.6), 19)                    # seat POV: moving; step 1 lands ahead-left; brakes; the mitten flies out
 cam("Cam_02", 1.6, (-0.9, 2.9, 1.0), (-4.6, 17.5, 11.2), 55)                          # money shot: the lit mask big (step 2)
-cam("Cam_03", 2.5, (0.2, -1.15, 1.0), (0.0, 0.0, 1.0), 28, R)                         # FACE: "Her mitten fell out. I'll get it."
+cam("Cam_03", 2.5, (0.2, -1.5, 1.0), (0.0, 0.0, 1.0), 28, R)                         # FACE: "Her mitten fell out. I'll get it."
 cam("Cam_04", 3.6, (-2.15, 8.75, GZ + 0.3), (-2.6, 10.2, GZ + 0.35), 30)             # insert: the red mitten in the snow, its smoke behind
-cam("Cam_05", 4.1, (0.3, -1.1, 1.25), (0.0, 0.0, 1.15), 24, R)                        # FACE: MEET AGAIN (a) he tilts the lantern onto her + a nod
+cam("Cam_05", 4.1, (0.45, -1.25, 1.0), (0.0, 0.0, 1.15), 24, R)                        # FACE: MEET AGAIN (a) he tilts the lantern onto her + a nod
 cam("Cam_06", 5.6, (-1.75, 0.6, GZ + 0.6), (-2.9, 10.0, 3.6), 17)                     # behind him, low: small Rook, the giant above; step 3 lands in his way
-cam("Cam_07", 7.4, (-8.0, 4.5, GZ + 0.4), (-3.0, 9.0, 3.2), 14)                       # side, snow level: he dives into its print; step 4 beside the mitten
-cam("Cam_08", DARK0, (-0.3, -1.25, -0.02), (-0.11, -0.2, 0.3), 32, HP)                # black: step 5 above him -> EYE macro "...Don't move."
-cam("Cam_09", 11.1, (0.35, -1.0, 0.95), (0.0, 0.0, 1.25), 24, R)                      # FACE in the print: "Its own footprint. It never looks in."
-cam("Cam_10", 12.5, (-0.95, 1.6, 1.45), (-2.4, 9.0, 0.6), 20)                          # from the car: he grabs it and runs back under the frozen giant
-cam("Cam_11", 14.45, (1.0, -0.4, 1.55), (-3.4, 10.0, 7.0), 16)                         # GO: the car rolls past its frozen legs
+cam("Cam_07", 7.4, (-5.0, 5.2, GZ + 0.45), (-2.8, 9.5, 2.0), 16)                       # side, snow level: he dives into its print; step 4 beside the mitten
+cam("Cam_08", DARK0, (-0.3, -1.25, -0.02), (-0.1, -0.1, 0.6), 32, HP)                # black: step 5 above him -> EYE macro "...Don't move."
+cam("Cam_09", 11.1, (0.35, -1.0, 0.95), (0.0, 0.0, 1.6), 24, R)                      # FACE in the print: "Its own footprint. It never looks in."
+cam("Cam_10", 12.5, (-0.5, 2.6, 1.3), (-2.4, 8.5, 2.5), 18)                          # from the car: he grabs it and runs back under the frozen giant
+cam("Cam_11", 14.45, (1.0, -0.4, 1.2), (-3.4, 10.0, 4.0), 16)                         # GO: the car rolls past its frozen legs
 cam("Cam_12", 16.1, (0.5, -2.8, 1.35), (-1.2, -18.0, 5.0), 17)                         # looking back: one blink - step 6 on the track behind, too late
-cam("Cam_13", 17.6, (-0.42, 0.2, 1.3), (-0.75, 1.9, 1.4), 30)                          # RETURN (MEET AGAIN c): over her shoulder, he puts it back on her hand
+cam("Cam_13", 17.6, (-0.3, 0.3, 1.25), (-0.6, 1.95, 1.4), 30)                          # RETURN (MEET AGAIN c): over her shoulder, he puts it back on her hand
 cam("Cam_14", 19.2, (0.1, -1.3, 1.0), (0.0, 0.0, 0.95), 28, R)                         # FACE to us: "Six steps. Did you get six?"
 cam("Cam_15", 20.7, (0.77, 0.9, 1.4), (-0.3, 2.4, 1.5), 28)                            # HONEST KEY (same as Films 48-54)
 cam("Cam_16", 23.75, (-1.7, 3.9, 1.6), (-0.6, 2.75, 1.45), 30)                          # WISH: "...Any train out there?" - no answer - one slow tick
