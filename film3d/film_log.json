@@ -1463,5 +1463,29 @@
   "duration": 28.05,
   "video_sha": "03dbdeb13d50fb4c",
   "finished": "2027-01-01 ~11:55 PC clock (render 11:00-11:49, encoded 720x1280 via Blender, raw pulled by base64 - device folder not connected; post3d with Rook voice)"
+ },
+ {
+  "film_no": 56,
+  "folder": "films/film51",
+  "title": "Thin Ice",
+  "date_made": "2027-01-01",
+  "frames": 649,
+  "status": "rendering",
+  "night": 7,
+  "series": "rooks-log",
+  "clever_move": "Rook walks where the lake ice is thin ('Ice holds a crow. Not a giant.'); the Hush's 5th step (in the black) goes through - cracks - it freezes, afraid to shift its weight; he takes the boy's ticket from under its foot and the train rolls past the stuck giant (5 steps).",
+  "places": [
+   "the open summer car on a causeway across a frozen lake at night; the thin lake ice"
+  ],
+  "render_started": "2027-01-01 12:02 PC clock, 720x1280 vertical checked (~4.5-5.5 s/frame incl. rest, done ~12:55-13:05)",
+  "pattern": "FIRST DEW FILM (4 beats) + ONE THING TO GET BACK + FACE ON EVERY LINE + RULE + COUNT ITS STEPS (5) + MEET AGAIN + HONEST KEY + LONELY CALL (Dew answers) + LOOP",
+  "hook": "It moves every time we blink.",
+  "ask": "Count its steps.",
+  "title_suggestion": "😨Night 7😨 The ice holds a crow. Not a giant.",
+  "caption_line": "Rook's smallest passenger, Dew, rides in his pocket tonight. A boy's ticket blew onto the lake - and the ice only holds the small ones.",
+  "first_comment": "Would you walk out on the ice?",
+  "egg": "LANTERNFOLD lantern on the front-right corner of the open car's deck (0-1.6 s, 19.2-20.7 s, 26-27 s)",
+  "note": "First film with the Dew model (film3d/dew_model.py, built 01-01 per RUNBOOK 12-27 model change; DEW_PEEP = gloamrun_sound peep()). night_tag/hud NIGHT 7 (change if the order changes). Finish like Film 55: encode 720x1280 (patch blender_encode resolution), pull raw.mp4 by base64 through Blender (device folder not connected), post3d (pip piper-tts for the voice).",
+  "vertical": true
  }
 ]
