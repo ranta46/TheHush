@@ -323,7 +323,7 @@ def hop(a, b, u, h): p = lerp(a, b, u); p.z += h * 4 * u * (1 - u); return p
 GZR = GZ + 0.09
 P0 = Vector((-1.0, 2.2, 0.44)); P1 = Vector((-1.9, 3.6, GZR)); PG = Vector((-2.05, 7.35, GZR))
 PL = Vector((LVX, LVY - 0.1, GZ + 0.35)); PS = Vector((-1.05, 8.6, GZR)); P1b = Vector((-1.75, 3.5, GZR))
-P4 = Vector((-0.55, 1.95, 0.44)); P5 = Vector((-0.3, 2.4, 0.44)); P6 = Vector((-0.6, 2.75, 0.44))
+P4 = Vector((-0.1, 1.4, 0.44)); P5 = Vector((-0.3, 2.4, 0.44)); P6 = Vector((-0.6, 2.75, 0.44))
 def rbase(t):
     if t >= LOOP_T or t < 4.1: return DECK.copy()
     if t < 5.2: return P0.copy()
@@ -372,7 +372,7 @@ except Exception as e:
     print("DEW failed", e)
 SIGL = light("T_SignalGlow", "POINT", 4, (1, 0.08, 0.04), (-0.11, -0.45, 1.04), R)
 O["Fill"].parent = None; FILL = O["Fill"]; FILL.location = (0.9, -1.4, 2.2); FILL.data.energy = 25
-YAW = [(0, 0), (4.1, 9), (5.2, 196), (7.45, 20), (8.5, 185), (9.5, 30), (12.4, 8), (13.62, 0), (14.45, 0), (20.7, 100), (23.75, 200), (LOOP_T, 0)]
+YAW = [(0, 0), (4.1, 9), (5.2, 196), (7.45, 20), (8.5, 185), (9.5, 30), (12.4, 8), (13.62, 0), (14.45, 0), (17.6, -47), (18.8, 0), (20.7, 100), (23.75, 200), (LOOP_T, 0)]
 for t, a in YAW: key(R, "rotation_euler", F(t), math.radians(a), 2)
 interp(R, "CONSTANT")
 HY = [(0, 0), (0.25, 25), (0.95, 25), (1.1, -55), (2.5, -55), (2.6, 0), (4.1, 0), (4.6, 0), (4.75, 20), (5.2, 0), (9.9, 0), (10.05, 25), (11.1, 25), (11.2, 0),
@@ -578,7 +578,7 @@ def cam(name, start_s, loc, look, lens=28, parent=None):
     tgt = bpy.data.objects.new("Cam_T_" + name, None); sc.collection.objects.link(tgt); tgt.location = look; tgt.parent = parent or RIG
     k = c.constraints.new("TRACK_TO"); k.target = tgt; k.track_axis = "TRACK_NEGATIVE_Z"; k.up_axis = "UP_Y"
     m = sc.timeline_markers.new(name, frame=F(start_s)); m.camera = c; return c
-C1o = cam("Cam_01", 0, (0.75, -0.4, 0.8), (-0.6, 14.0, 4.2), 19)                     # low seat POV, right: Rook + Dew face us; step 1 lands ON our line ahead
+C1o = cam("Cam_01", 0, (0.0, -1.2, 1.05), (-0.7, 14.0, 4.4), 18)                     # low seat POV, right: Rook + Dew face us; step 1 lands ON our line ahead
 cam("Cam_02", 1.0, (-1.0, 1.6, 1.15), (-1.9, 6.0, GZ + 0.6), 22)                       # over grandpa: his glasses fly out of the window into the snow
 cam("Cam_03", STEP2, (0.6, 3.15, 0.75), (-2.0, 25.0, 10.4), 42)                       # money shot: the mask big on our line (step 2)
 cam("Cam_04", 2.6, (0.2, -1.5, 1.0), (0.0, 0.0, 1.0), 28, R)                           # FACE: "Grandpa's glasses! Back I go."
@@ -590,9 +590,9 @@ cam("Cam_09", 8.5, (-0.6, 5.6, GZ + 0.3), (-2.6, 10.5, 4.5), 14, WRIG)          
 cam("Cam_10", DARK0, (-0.35, -1.25, 0.95), (0.0, 0.0, 1.35), 28, R)                    # black (his long blink): step 4 - EYE macro + Dew shush "...Don't move."
 cam("Cam_11", 11.1, (1.7, 5.0, GZ + 0.5), (-2.4, 9.8, 3.2), 14, WRIG)                   # reveal: its foot on the lever, the points thrown, signal GREEN, Rook small
 cam("Cam_12", 12.4, (-0.55, 2.9, 1.25), (-2.6, 7.5, 2.6), 16)                          # from the deck: he runs back - blink - STEP 5 right behind him
-cam("Cam_13", GO, (-1.45, 2.0, 0.55), (-5.0, -3.0, 6.5), 16)                           # GO: the car takes the branch, past it, frozen in the lamp light
+cam("Cam_13", GO, (-1.45, 2.0, 0.55), (-4.5, 4.5, 6.8), 16)                           # GO: the car takes the branch, past it, frozen in the lamp light
 cam("Cam_14", 16.6, (0.5, -2.8, 1.35), (-5.5, -8.0, 5.0), 16)                          # looking back: on the old line, finger at its mouth
-cam("Cam_15", 17.6, (0.45, 1.75, 1.3), (-0.7, 1.3, 1.05), 17)                          # RETURN: the glasses back on grandpa's nose; he sleeps on, the girl watches the window
+cam("Cam_15", 17.6, (-0.72, 2.35, 1.35), (-0.55, 0.9, 1.0), 20)                          # RETURN: the glasses back on grandpa's nose; he sleeps on, the girl watches the window
 cam("Cam_16", 18.8, (0.1, -1.25, 1.02), (0.0, 0.0, 0.98), 30, R)                       # FACE (2 s): nobody saw; side-glance; "...Don't tell him."
 cam("Cam_17", 20.7, (0.77, 0.9, 1.4), (-0.3, 2.4, 1.5), 28)                            # HONEST KEY
 cam("Cam_18", 23.75, (-1.7, 3.9, 1.6), (-0.6, 2.75, 1.45), 30)                         # WISH
