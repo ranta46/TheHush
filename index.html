@@ -76,7 +76,7 @@ if(!SAVE.sty||typeof SAVE.sty!=="object")SAVE.sty={f:"f-gold",w:"w-wood",s:"s-re
   if(!src){const r=document.referrer||"";const m=[["youtube","yt"],["youtu.be","yt"],["tiktok","tt"],["instagram","ig"],["threads","th"],["bsky","bs"],["facebook","fb"],["pinterest","pin"],["t.co","x"],["twitter","x"]];for(const [k,v] of m)if(r.includes(k)){src=v;break;}}
   if(YTG)src="ytp";trk("open");if(src)trk("src-"+src);if(src.indexOf("cr")===0&&src.length>2)trk("src-cr");if(STREAM){trk("st-open");if(STREAM_NAME)trk("st-named");}
   // bounce diagnostics (2026-12-24 run 9): did people who never tapped look and leave, or leave at once?
-  const t0=Date.now();setTimeout(()=>{try{if(!firstTap&&!document.hidden)trk("notap-5s");}catch(e){}},5000);
+  const t0=Date.now();setTimeout(()=>{try{if(!firstTap&&!document.hidden){trk("notap-5s");const f=window.GL_FR||0;trk("notap-5s-f"+(f<5?"0":f<100?"lo":"ok"));}}catch(e){}},5000);
   const leave=()=>{try{if(firstTap)return;}catch(e){}if(TRK.sent.left)return;TRK.sent.left=1;const s=(Date.now()-t0)/1000;trk("left-notap-"+(s<3?"3":s<10?"10":s<30?"30":"long"));};
   addEventListener("pagehide",leave);if(!YTG)document.addEventListener("visibilitychange",()=>{if(document.hidden)leave();});
 })();
@@ -2362,7 +2362,7 @@ function streamPanels(){const side=-VX;if(side<120)return;ctx.setTransform(S*DPR
 // ---------- loop ----------
 let last=performance.now();
 let FF=false;
-function frame(now){if(YT_PAUSED){last=now;requestAnimationFrame(frame);return;}const dt=Math.min(.05,(now-last)/1000);last=now;T+=dt;scene.t+=dt;
+function frame(now){window.GL_FR=(window.GL_FR||0)+1;if(YT_PAUSED){last=now;requestAnimationFrame(frame);return;}const dt=Math.min(.05,(now-last)/1000);last=now;T+=dt;scene.t+=dt;
  keySpeed=lerp(keySpeed,2,dt*1.5);const before=Math.floor(keyA/(Math.PI/2));keyA+=keySpeed*dt;if(Math.floor(keyA/(Math.PI/2))!==before&&keySpeed>6)SFX.tick();
  shake=Math.max(0,shake-dt*30);
  ctx.setTransform(1,0,0,1,0,0);ctx.fillStyle=C.ink;ctx.fillRect(0,0,cv.width,cv.height);
@@ -2388,7 +2388,9 @@ if(YTG){try{YT_MUTED=!YTG.system.isAudioEnabled();YTG.system.onAudioEnabledChang
   YTG.system.onPause(()=>{YT_PAUSED=true;try{AC&&AC.suspend();}catch(e){}});YTG.system.onResume(()=>{YT_PAUSED=false;try{AC&&AC.resume();}catch(e){}});}catch(e){}
  const yb=d=>{try{const o=d?JSON.parse(d):null;if(o&&typeof o==="object")SAVE=Object.assign(SAVE,o);}catch(e){}YT_LOADED=true;save();boot();try{YTG.game.gameReady();}catch(e){}};
  go(Title);YTG.game.loadData().then(yb,()=>yb(null));}
-else boot();
+else{boot();
+ // deep analysis 01-02 #6: the title's auto-start ran on game time (dt capped at 0.05 -> slow phones under 20 fps wait far longer than 1.4 s); wall-clock fallback at 2.2 s
+ setTimeout(()=>{try{if(scene===Title&&!Title.auto&&!SAVE.done.length&&!firstTap&&!STREAM&&!document.hidden){Title.auto=1;trkOnce("auto-title");trk("auto-title-wall");playNight(1);}}catch(e){}},2200);}
 if(navigator.webdriver)window.GL_T={Maker,PlushVote,go,Vote,Win,Night,NameAsk,Home,Title,SAVE:()=>SAVE,scene:()=>scene};
 requestAnimationFrame(frame);
 </script>
