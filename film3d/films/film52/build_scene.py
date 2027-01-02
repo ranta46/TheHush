@@ -593,7 +593,7 @@ def cam(name, start_s, loc, look, lens=28, parent=None):
     k = c.constraints.new("TRACK_TO"); k.target = tgt; k.track_axis = "TRACK_NEGATIVE_Z"; k.up_axis = "UP_Y"
     m = sc.timeline_markers.new(name, frame=F(start_s)); m.camera = c; return c
 C1o = cam("Cam_01", 0, (-3.9, 11.5, 3.2), (-6.0, 28.0, 9.0), 42, WRIG)              # FRAME 0: the Hush's lit face, close, eyes into the lens (no text)
-cam("Cam_02", STEP1, (0.0, -1.0, 0.9), (-3.5, 12.0, 4.5), 17)                       # seat POV, moving into the halt: step 1 lands beside the platform end; the toy flies
+cam("Cam_02", STEP1, (0.55, -1.0, 0.9), (-3.0, 12.0, 4.0), 17)                       # seat POV, moving into the halt: step 1 lands beside the platform end; the toy flies
 cam("Cam_03", STEP2, (0.6, 3.2, 0.8), (-7.8, 18.6, 10.2), 45)                        # money shot: the mask big (step 2)
 cam("Cam_04", 2.6, (0.2, -1.5, 1.0), (0.0, 0.0, 1.0), 28, R)                          # FACE: "Her toy fell out. Back I go."
 cam("Cam_05", 3.6, (-2.55, 9.9, 0.32), (-3.0, 11.0, 0.08), 30, WRIG)                  # insert: the red toy horse on the icy platform, its legs behind
@@ -604,7 +604,7 @@ cam("Cam_09", 8.3, (0.3, 7.0, 0.25), (-4.2, 10.0, 4.2), 16, WRIG)               
 cam("Cam_10", DARK0, (-0.35, -1.25, 0.95), (0.0, 0.0, 1.35), 28, R)                   # black: step 4 at the roof's end -> EYE macro + Dew shush "...Don't move."
 cam("Cam_11", 11.1, (-2.2, 14.5, 0.4), (-3.8, 10.8, 3.0), 12, WRIG)                    # behind him under the roof: he dashes out, grabs the toy under its face
 cam("Cam_12", 12.2, (-0.5, 2.9, 1.3), (-3.0, 9.0, 1.9), 18)                           # from the deck: he runs back under the roof (blink - no step), out - blink - STEP 5
-cam("Cam_12b", 13.35, (0.0, 7.5, 0.6), (-3.5, 1.5, 3.5), 14, WRIG)                  # from under the roof: he is out - blink - STEP 5 lands behind him by the car
+cam("Cam_12b", 13.35, (0.0, 7.5, 0.6), (-3.8, 1.0, 4.4), 14, WRIG)                  # from under the roof: he is out - blink - STEP 5 lands behind him by the car
 cam("Cam_13", GO, (-1.45, 2.0, 0.55), (-5.0, -3.0, 6.5), 16)                             # GO: the car rolls past it, frozen in the halt's light
 cam("Cam_14", 16.6, (0.5, -2.8, 1.35), (-5.5, -8.0, 5.0), 16)                          # looking back: small, finger at its mouth
 cam("Cam_15", 17.6, (0.45, 1.75, 1.3), (-0.7, 1.3, 0.9), 17)                        # RETURN: over her shoulder - he tucks the horse into her hands; she turns over asleep
