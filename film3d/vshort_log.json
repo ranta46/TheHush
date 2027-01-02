@@ -4249,6 +4249,103 @@
     "youtube": "497473385 (01-04 17:01, DATA RULE 4)",
     "instagram_trial": "skipped (follower requirement)"
    }
+  },
+  {
+   "kind": "pc_film",
+   "film_no": 57,
+   "night_log": 8,
+   "date": "2027-01-02 19:03 JST (YouTube 2027-01-03 17:01 JST)",
+   "video": "gloamrun/films/gloamrun_film57_9x16.mp4",
+   "cover": "gloamrun/shorts/gloamrun_film57_cover.jpg",
+   "media_sha": "31ff50c9fc4a68af5d3904b9f62a46fdc118158b",
+   "length_s": 28.05,
+   "segs": [
+    [
+     0.0,
+     28.05
+    ]
+   ],
+   "hook": "It steps when he blinks.",
+   "hook_b": "It can't see under a roof.",
+   "ask": "Count its steps.",
+   "answer": 5,
+   "question": "Nobody saw what Rook did tonight. Would you tell her, or keep his secret?",
+   "refs": [
+    {
+     "ref": "own data DATA RULE 4 (PC run 01-02)",
+     "technique": "FACE AT FRAME 0, NO HOOK TEXT",
+     "how_here": "Rook face close at 0 s, hook only in caption/title"
+    },
+    {
+     "ref": "The Amazing Digital Circus: SIDESHOW + Plott (library USE NEXT 2)",
+     "technique": "ONE THING TO GET BACK",
+     "how_here": "sleeping girl's toy horse"
+    },
+    {
+     "ref": "RABBITWARREN Oniball (12-30)",
+     "technique": "TITLE NUMBER",
+     "how_here": "'😨Night 8😨' = HUD ROOK'S LOG - NIGHT 8"
+    }
+   ],
+   "metricool_ids": {
+    "tiktok": 499155129,
+    "instagram": 499155151,
+    "facebook": 499155172,
+    "threads": 499155194,
+    "bluesky": 499155218,
+    "pinterest": 499155248,
+    "youtube": "499155266 (01-03 17:01)",
+    "instagram_trial": "skipped (IG followers 1 - trial reel follower requirement)"
+   }
+  },
+  {
+   "kind": "pc_film",
+   "film_no": 58,
+   "night_log": 9,
+   "date": "2027-01-03 10:43 JST (YouTube 2027-01-05 17:01 JST)",
+   "video": "gloamrun/films/gloamrun_film58_9x16.mp4",
+   "cover": "gloamrun/shorts/gloamrun_film58_cover.jpg",
+   "media_sha": "31ff50c9fc4a68af5d3904b9f62a46fdc118158b",
+   "length_s": 28.05,
+   "segs": [
+    [
+     0.0,
+     28.05
+    ]
+   ],
+   "hook": "Every blink, one step.",
+   "hook_b": "Too heavy for a crow. Not for a giant.",
+   "ask": "Count its steps.",
+   "answer": 5,
+   "question": "Would you pull the lever yourself, or let the giant do it?",
+   "refs": [
+    {
+     "ref": "own Films 55-57 (Rook's Log)",
+     "technique": "NOBODY THANKS HIM",
+     "how_here": "grandpa sleeps through; only Dew and the viewer saw"
+    },
+    {
+     "ref": "The Amazing Digital Circus: SIDESHOW + Plott (library USE NEXT 2)",
+     "technique": "ONE THING TO GET BACK",
+     "how_here": "the giant's own step throws the points lever"
+    },
+    {
+     "ref": "RABBITWARREN Oniball (12-30)",
+     "technique": "TITLE NUMBER",
+     "how_here": "'😨Night 9😨' = HUD NIGHT 9"
+    }
+   ],
+   "similarity_vs_film57": "audio 0.85 TOO CLOSE -> YouTube 01-05 17:01 (01-04 = Film 56)",
+   "metricool_ids": {
+    "tiktok": 499155799,
+    "instagram": 499155824,
+    "facebook": 499155845,
+    "threads": 499155868,
+    "bluesky": 499155889,
+    "pinterest": 499155908,
+    "youtube": "499155935 (01-05 17:01)",
+    "instagram_trial": "skipped (follower requirement)"
+   }
   }
  ],
  "weekly": [
@@ -4307,6 +4404,20 @@
    },
    "note": "next run: fill youtube_url after publish; until then keep 1h1aXfM7Udc in shorts descriptions",
    "published": "2026-12-27 15:33 JST YouTube PUBLISHED (486546798, URL not in Metricool rows yet); Facebook ERROR (Object 1081415088384576 / permissions)"
+  },
+  {
+   "week": "2026-12-29..01-02 (Rook's Log Nights 1-7 + Five Steps)",
+   "video": "gloamrun/weekly/gloamrun_week_2026-12-27_01-02.mp4",
+   "duration": 223.5,
+   "nights": 8,
+   "media_sha": "6aed5d3d7d2033d77d30d13359951ccdbe9671bb",
+   "scheduled": "2027-01-03 15:33 JST",
+   "metricool_ids": {
+    "youtube": 499165994,
+    "facebook": 499166012
+   },
+   "change": "only the numbered Rook's Log nights (no old re-cuts) so 'Start at Night 1 on our channel' lands on one video; labels = series night numbers",
+   "note": "next run: fill youtube_url after publish; 12-27 weekly URL also still unknown; until then keep 1h1aXfM7Udc"
   }
  ]
 }

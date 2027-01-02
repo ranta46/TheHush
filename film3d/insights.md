@@ -1,3 +1,13 @@
+## 2027-01-02 18:50 JST (posting run, Saturday = weekly)
+| | YT subs | TT | IG | total | TT 7-d views (13 posts 12-26..01-01) | IG 7-d views (14) | Love |
+|---|---|---|---|---|---|---|---|
+| 01-02 | 75 | 48 | 1 | 124 (=) | 1,295 | 2,070 | ~12 (=) |
+- No hit. But new PC footage beats re-cuts again: Film 54 (Five Steps N2) TT 250 @48h = best TT post of the week (re-cuts 65-97); Film 55 Night 6 IG 178 / skip 30.5 % / 10.3 s = best IG since 12-27 (Night 5 re-cut 126 / 46.4 %). Night 6 TT 71 @24h. Night 7 rows not in yet. YT rows still end 12-29; 12-27 weekly long video = 29 views.
+- Tonight 19:03: PC Film 57 Under the Roof = NIGHT 8 (first no-burned-hook, face at frame 0), 6 networks; YouTube 01-03 17:01. Tomorrow 10:43: PC Film 58 The Lever = NIGHT 9, 6 networks; YouTube 01-05 17:01 (similarity audio 0.85 to Film 57). First comments = either/or ('tell her, or keep his secret?').
+- Weekly (Sun 01-03 15:33, YouTube video + FB): Rook's Log Nights 1-7 + Five Steps only (223 s) - the captions say 'Start at Night 1 on our channel', so the long video now IS Night 1-7.
+- Change (one lever): weekly = the numbered series only (no old re-cuts, series night labels). Judge vs 12-27 weekly 29 views + subs.
+- Stock after tomorrow: 0 vertical -> PC run 01-03 must render Film 59 (NIGHT 10) before 18:30. IG trial reels skipped (1 follower). Facebook ERROR every post since 12-12 (Page Access Token - owner must reconnect the FB Page in Metricool). Ride page/open 33 (=), gl open 34 (+4) / first-tap 5 / src-yt 12.
+
 ## 2027-01-01 18:45 JST (posting run, 1st of month = monthly row)
 | | YT subs | TT | IG | total | TT 7-d views | IG 7-d views | Love |
 |---|---|---|---|---|---|---|---|
