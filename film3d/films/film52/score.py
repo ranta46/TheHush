@@ -10,8 +10,11 @@ def score(S, dur):
     STEPS = [1.0, 2.2, 5.7, 9.8, 13.6]
     BLINK = [1.0, 2.2, 5.7, 13.6]
     NOSTEP = [8.1, 13.0]                                                             # blinks under the roof: click only, NO boom
-    S.add(S.drone(3.4, 31), 0, 0.42)                                                 # its hum: loud and steady under the face at frame 0
-    S.add(S.drone(3.4, 43), 0, 0.16)                                                 # + a fifth above it (bed never drops in 0-3 s)
+    import gloamrun_sound as GS
+    def steady(d, base):                                                             # a drone already at full level at its first sample (no 1.2 s fade-in)
+        return S.drone(d + 1.2, base)[int(1.2 * GS.SR):]
+    S.add(steady(3.4, 31), 0, 0.5)                                                   # its hum: loud and steady under the face at frame 0
+    S.add(steady(3.4, 43), 0, 0.2)                                                   # + a fifth above it (bed never drops in 0-3 s)
     S.add(S.wind(dur, 0.45), 0, 0.1)                                                 # birch wind
     for k in range(int(dur / 1.9)):                                                  # birch trunks creak, slow pulse
         t = 0.4 + k * 1.9 + rr.uniform(-0.1, 0.1)
@@ -48,8 +51,8 @@ def score(S, dur):
     for t in (22.1, 22.22, 22.34): S.add(tk, t, 1.1, 0.0)                           # THREE FAST TICKS (+2 st)
     S.silence_music(25.3, 25.9, 0.8)                                                 # the WISH: no answer
     S.add(_pitch(S.clack(), -2.0), 25.9, 0.5, 0.0)                                   # one slow sad tick (-2 st)
-    S.add(S.drone(dur - 26.0 + 0.05, 31), 26.0, 0.42)                               # tail = frame 0's hum (loop)
-    S.add(S.drone(dur - 26.0 + 0.05, 43), 26.0, 0.16)
+    S.add(steady(dur - 26.0 + 2.0, 31), 26.0, 0.5)                                  # tail = frame 0's hum at the same level (seamless loop)
+    S.add(steady(dur - 26.0 + 2.0, 43), 26.0, 0.2)
     S.add(S.peep(), 10.0, 0.18)                                                      # DEW (b) starts to peep -> cut off by Rook's wing
     S.add(S.peep(), 23.65, 0.3)                                                      # DEW (c) after "...Not a word."
     S.add(S.peep(), 25.6, 0.35)                                                      # DEW (d) WISH: the only answer from the dark
