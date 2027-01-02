@@ -1502,7 +1502,7 @@
   "title": "Under the Roof",
   "date_made": "2027-01-02",
   "frames": 649,
-  "status": "rendering",
+  "status": "stock",
   "night": 8,
   "series": "rooks-log",
   "clever_move": "The Hush looks down from above, so under Birch Halt's little roof it can't see Rook's blinks (two blinks under it, no step); he runs the roof's length, dashes out for the sleeping girl's toy horse, and his one blink in the open lands step 5 behind him as the car leaves (5 steps).",
@@ -1518,6 +1518,13 @@
   "first_comment": "Nobody saw what Rook did tonight. Did you?",
   "egg": "LANTERNFOLD lantern on the snowy front corner of the halt roof (11.1-14.5 s)",
   "note": "No hook burned at frame 0 (film.json burn_hook false, post3d patched); hook goes in the caption. Finish like Film 56: encode 720x1280, pull raw.mp4 by base64 through Blender if the folder is not readable, post3d (pip piper-tts). Run similarity.py vs Film 56 before YouTube.",
-  "vertical": true
+  "vertical": true,
+  "video": "gloamrun/films/gloamrun_film57_9x16.mp4",
+  "poster": "gloamrun/films/gloamrun_film57_poster.jpg",
+  "moment_video": "gloamrun/shorts/gloamrun_film57_moment.mp4",
+  "duration": 28.05,
+  "video_sha": "5616449cb22d5d2b",
+  "finished": "2027-01-02 ~12:20 PC clock (render 10:54-12:16, encoded 720x1280 via Blender, raw pulled by base64 - md5 checked; post3d with Rook voice + DEW_PEEP; poster = face close at 0.5 s)",
+  "similarity_vs_56": "audio 0.47 picture 0.32 ok (similarity.py exit 0) - may take the free YouTube day 01-03 17:01"
  }
 ]
