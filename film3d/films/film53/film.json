@@ -1,0 +1,170 @@
+{
+ "film_no": 58,
+ "title": "The Lever",
+ "night": 9,
+ "night_tag": "ROOK'S LOG - NIGHT 9",
+ "hud": "ROOK'S LOG - NIGHT 9",
+ "hud_note": "N = next free ROOK'S LOG night when posted (Night 9 if Film 57 is Night 8). The finishing/posting run changes night_tag + hud if the order changes.",
+ "end_text": [
+  26.0,
+  "NIGHT 10 TOMORROW",
+  "Follow Rook"
+ ],
+ "pattern": "ONE THING TO GET BACK (sleeping grandpa's glasses) + NOBODY THANKS HIM + FACE ON EVERY LINE (moving low seat-POV opener) + THE RULE (it steps when Rook's lamp-eye blinks) + COUNT ITS STEPS (5) + its own step throws the points + DEW + HONEST KEY + LONELY CALL + LOOP",
+ "loop": true,
+ "hook": "Every blink, one step.",
+ "hook_corner": "top",
+ "ask": "Count its steps.",
+ "title_suggestion": "😨Night 9😨 Too heavy for a crow. Not for a giant.",
+ "question": "Nobody saw what Rook did tonight. Did you?",
+ "caption_line": "Rook can't move the points lever. So he lets the giant do it - and grandpa sleeps through the whole night.",
+ "goal": {
+  "line": "Grandpa's glasses! Back I go.",
+  "object": "a sleeping grandpa's small brass glasses, thrown out of the window by the brake jolt into the snow beside the points lever",
+  "t_line": 2.65,
+  "t_insert": [
+   3.6,
+   4.1
+  ],
+  "t_return": 18.3
+ },
+ "synopsis": "Night. The open car rolls up to Crow's Junction; Rook and Dew face us. Rook's lamp-eye blinks - a giant footprint lands ON their line ahead. Brakes: sleeping grandpa's glasses fly out of the window into the snow by the red points lever. 'Grandpa's glasses! Back I go.' Rook tilts the lantern onto grandpa, a small nod, drops down and runs; step three, finger at its mouth. He picks up the glasses and climbs onto the lever: 'Its foot can pull this.' He pushes - it won't budge for a crow. He hops off and blinks long, on purpose: in the black the giant's foot comes down ON the lever - clang - the points swing over. Dew starts to peep - Rook's wing-tip: '...Don't move.' The signal turns green for the branch. He runs back - a blink - step five lands behind him. The car takes the branch, past the giant, and leaves it standing on the old line. He sets the glasses back on grandpa's nose; grandpa nods and sleeps on, the girl watches the other window. Rook's lamp-eye softens, a tiny shrug, one soft tick, a side-glance at you. '...Don't tell him.' 'Five steps. Did you get five?' 'Hmph. Too slow.' - three fast ticks, Dew bobs - '...Not a word.' Peep. '...Any train out there?' Only Dew's peep. One slow tick.",
+ "poster_t": 2.3,
+ "hush_reveal": "hidden at frame 0 (car moving); 0.25 s lands ON our line far ahead (step 1); 2.0 s big on the line (2, mask > 1/2 frame width by 2.2 s); 5.7 s finger at its mouth (3); 9.8 s in the black its foot comes down on the points lever (4); 13.6 s behind Rook by the car (5); frozen while the car takes the branch; 26.0 s hidden (loop tail)",
+ "steps": [
+  0.25,
+  2.0,
+  5.7,
+  9.8,
+  13.6
+ ],
+ "ticks": [
+  22.1,
+  22.22,
+  22.34
+ ],
+ "lines": [
+  [
+   2.65,
+   3.5,
+   "Grandpa's glasses! Back I go."
+  ],
+  [
+   7.6,
+   8.45,
+   "Its foot can pull this."
+  ],
+  [
+   10.2,
+   11.0,
+   "...Don't move."
+  ],
+  [
+   18.9,
+   19.6,
+   "...Don't tell him."
+  ],
+  [
+   19.85,
+   20.6,
+   "Five steps. Did you get five?"
+  ],
+  [
+   20.9,
+   21.8,
+   "Hmph. Too slow."
+  ],
+  [
+   22.8,
+   23.6,
+   "...Not a word."
+  ],
+  [
+   24.2,
+   25.3,
+   "...Any train out there?"
+  ]
+ ],
+ "hums": [
+  [
+   11.05,
+   0,
+   0.35
+  ]
+ ],
+ "moment": {
+  "t0": 8.5,
+  "t1": 12.3,
+  "word": "TOO HEAVY FOR A CROW"
+ },
+ "dew_beats": {
+  "a_frame0": "Dew's head out of Rook's pocket at frame 0 on the moving seat POV; blinks at 0.3 s when step 1 lands, does not flinch",
+  "b_peak": [
+   10.0,
+   11.0,
+   "Dew opens its beak to peep -> Rook lays his wing-tip over it, whisper '...Don't move.'"
+  ],
+  "c_after_key": "Dew bobs on the three fast ticks + one tiny peep at 23.65",
+  "d_wish": "Dew's single peep at 25.6 is the only answer - one slow tick 25.9",
+  "extra": "19.0-20.0 Dew tilts its head at sleeping grandpa (only Dew and the viewer saw)"
+ },
+ "love_beat": {
+  "a_choice_first": [
+   4.1,
+   5.2,
+   "Before he drops down Rook tilts the car lantern onto sleeping grandpa + a tiny nod"
+  ],
+  "b_peak": [
+   10.0,
+   11.0,
+   "the Dew shush"
+  ],
+  "c_nobody_thanks": [
+   17.6,
+   20.7,
+   "He sets the glasses back on sleeping grandpa's nose; grandpa nods and sleeps on, the girl keeps watching the other window; close-up: lamp-eye 1.0 -> 0.8, tiny shrug, one soft tick (19.3), Dew's head tilt, 0.2 s side-glance to the lens (19.5), whisper '...Don't tell him.' - then the honest key"
+  ]
+ },
+ "refs": [
+  {
+   "ref": "おぱんちゅうさぎ (research 01-02, USE NEXT 3)",
+   "technique": "NOBODY THANKS HIM - ONLY YOU SAW",
+   "how_here": "The glasses go back onto a SLEEPING grandpa; he nods and never knows, the girl watches the other window; 2 s face close-up + '...Don't tell him.' before the honest key."
+  },
+  {
+   "ref": "The Amazing Digital Circus: SIDESHOW + Plott (research 01-01, USE NEXT 2)",
+   "technique": "ONE THING TO GET BACK",
+   "how_here": "2.65 s face close-up goal ('Grandpa's glasses! Back I go.'), 0.5 s insert of the glasses in the snow by the lever, returned at 18.3 s."
+  },
+  {
+   "ref": "Reddit Dummy + ride POV (research 12-31)",
+   "technique": "FACE ON EVERY LINE",
+   "how_here": "moving low seat-POV opener with Rook + Dew facing us, the footprint inside 8 frames; all 8 lines over face close-ups."
+  },
+  {
+   "ref": "CANON 12-13",
+   "technique": "IT MOVES WHEN THE LAMP BLINKS - COUNT ITS STEPS",
+   "how_here": "Five steps: four on blinks, one in his long deliberate blink (on the lever); 'Five steps. Did you get five?'"
+  },
+  {
+   "ref": "own Film 48 / Doomsday meme",
+   "technique": "ROOK'S HONEST KEY",
+   "how_here": "Same 2 s as Films 48-57."
+  },
+  {
+   "ref": "What's your wish for 2027? (01-01 line)",
+   "technique": "ROOK'S LONELY CALL",
+   "how_here": "'...Any train out there?' - Dew's peep - one slow tick."
+  }
+ ],
+ "clever_move": "The points lever is too heavy for a small clockwork crow - so Rook uses the giant's own weight: he stands on the lever so it is where his light is, hops off and blinks long on purpose; its step comes down on the lever and throws the points, and the car takes the branch away from it.",
+ "egg": "LANTERNFOLD lantern on the signal box's window sill (visible 5.2-7.45 s and 11.1-12.4 s)",
+ "gate": {
+  "premise": "A giant that steps every time Rook blinks stands on their line - and the lever that would switch them away is too heavy for a crow.",
+  "pattern": "goal + rule + live step count (5) + its own step helps him + nobody thanks him + face on every line + honest key + lonely call + loop",
+  "frame0": "Moving low seat POV: Rook + Dew face us at the front rail, the junction and the track ahead; 0.25 s the footprint lands ON our line and the lit mask is there; hook 'It steps when he blinks. So he blinks.' then 'Count its steps.' + ROOK'S LOG tag",
+  "comment_moment": "The giant's own foot throwing the lever; grandpa sleeping through it -> 'Nobody saw what Rook did tonight. Did you?'"
+ },
+ "similarity_note": "Check film3d/similarity.py vs Film 57 before it takes a YouTube day.",
+ "vertical": true
+}

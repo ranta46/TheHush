@@ -1526,5 +1526,29 @@
   "video_sha": "5616449cb22d5d2b",
   "finished": "2027-01-02 ~12:20 PC clock (render 10:54-12:16, encoded 720x1280 via Blender, raw pulled by base64 - md5 checked; post3d with Rook voice + DEW_PEEP; poster = face close at 0.5 s)",
   "similarity_vs_56": "audio 0.47 picture 0.32 ok (similarity.py exit 0) - may take the free YouTube day 01-03 17:01"
+ },
+ {
+  "film_no": 58,
+  "folder": "films/film53",
+  "title": "The Lever",
+  "date_made": "2027-01-02",
+  "frames": 649,
+  "status": "rendering",
+  "night": 9,
+  "series": "rooks-log",
+  "clever_move": "The points lever is too heavy for a crow, so Rook stands on it, hops off and blinks long on purpose: the giant's step comes down on the lever and throws the points; the car takes the branch and leaves it on the old line (5 steps).",
+  "places": [
+   "Crow's Junction: a snowy night junction among pines - the main line, a branch to the right, a red points lever, a signal box on stilts, a signal"
+  ],
+  "render_started": "2027-01-02 12:30 PC clock, 720x1280 vertical checked (~9.5 s/frame incl. rest, done ~14:10-14:20)",
+  "pattern": "ONE THING TO GET BACK + NOBODY THANKS HIM + FACE ON EVERY LINE (moving low seat-POV opener) + RULE + COUNT ITS STEPS (5) + its own step helps + DEW + HONEST KEY + LONELY CALL + LOOP",
+  "hook": "Every blink, one step.",
+  "ask": "Count its steps.",
+  "title_suggestion": "😨Night 9😨 Too heavy for a crow. Not for a giant.",
+  "caption_line": "Rook can't move the points lever. So he lets the giant do it - and grandpa sleeps through the whole night.",
+  "first_comment": "Nobody saw what Rook did tonight. Did you?",
+  "egg": "LANTERNFOLD lantern on the signal box's window sill (5.2-7.45 s, 11.1-12.4 s)",
+  "note": "Finish like Film 57: encode 720x1280 (patch blender_encode resolution), pull raw.mp4 by base64 through Blender if the folder is not readable, post3d, check similarity.py vs Film 57.",
+  "vertical": true
  }
 ]
