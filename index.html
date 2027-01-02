@@ -705,7 +705,7 @@ const Home={name:"home",enter(){trk("home-open");this.say="";this.sayT=0;this.ca
   this.lost=lostToday();this.fly=null;if(this.lost)trkOnce("lost-seen");
   if(SAVE.name&&!Home.greeted){Home.greeted=1;this.say="Hmph. "+SAVE.name+". You came back.";this.sayT=2.8;trkOnce("name-greet");}},
  tap(p){if(this.card){this.card=null;return;}
-  if(Math.hypot(p.x-180,p.y-310)<60){this.say=SAVE.name&&Math.random()<.4?ROOK_NAMED[Math.floor(Math.random()*ROOK_NAMED.length)].replace("{n}",SAVE.name):ROOK_LINES[Math.floor(Math.random()*ROOK_LINES.length)];this.sayT=2.6;keySpeed=8;SFX.tick();return;}
+  if(Math.hypot(p.x-180,p.y-310)<60){if(SAVE.thx&&Math.random()<.25){this.say=["...You saw that? Hmph. Forget it.","Hmph. ...Thank you for the thank you."][Math.floor(Math.random()*2)];this.sayT=2.6;keySpeed=8;SFX.tick();return;}this.say=SAVE.name&&Math.random()<.4?ROOK_NAMED[Math.floor(Math.random()*ROOK_NAMED.length)].replace("{n}",SAVE.name):ROOK_LINES[Math.floor(Math.random()*ROOK_LINES.length)];this.sayT=2.6;keySpeed=8;SFX.tick();return;}
   if(this.lost&&!this.fly&&Math.hypot(p.x-180,p.y-404)<34){const id=this.lost,i=PASS.findIndex(q=>q.id===id);this.fly={id,i,t:0};this.lost=null;this.msg=null;
    SAVE.lostDay=localDay();SAVE.lostN=(SAVE.lostN||0)+1;SAVE.stars=(SAVE.stars||0)+1;save();trk("lost-return");trkOnce("lost-"+id);
    this.say=SAVE.name&&Math.random()<.3?"Hmph. "+SAVE.name+" found it.":"Hmph. ...You forgot this.";this.sayT=2.4;keySpeed=8;SFX.tick();return;}
@@ -1131,7 +1131,7 @@ const Night={name:"night",
   this.phase="fail";this.failBeat=beat;SFX.bad();shake=14;trk("fail-"+beat);if(STREAM)trk("st-fail");
   setTimeout(()=>{if(scene===this)go(Fail);},900);},
  beatDone(){SFX.ok();this.bi++;this.softB=0;if(this.n===1&&this.bi<this.def.beats.length)trkOnce("n1-b"+(this.bi+1));if(this.bi>=this.def.beats.length){this.win();}else{this.phase="between";this.pt=0;}},
- win(){const n=this.n;if(n===0){trk(this.def.clip?"c-done":"my-done");go(MyWin);return;}if(STREAM)trk("st-win");const first=!SAVE.done.includes(n);Win.got=first?3:1;SAVE.stars=(SAVE.stars||0)+Win.got;save();if(first){SAVE.done.push(n);SAVE.dday[n]=localDay();save();if(n===1){trk("core-done");if(!firstTap)trk("n1-watch-win");}if(n===3)trk("ch1-done");if(n===10)trk("ch2-done");if(n===14)trk("season1-done");if(n===15)trk("s2-n1-done");if(n===22)trk("s2-n8-done");if(n===23)trk("s2-n9-done");if(n===24)trk("s2-n10-done");if(n===25)trk("s2-n11-done");if(n===26)trk("s2-n12-done");if(n===27)trk("s2-n13-done");if(n===28)trk("s2-n14-done");if(n===29)trk("s2-n15-done");if(n===30)trk("s2-n16-done");if(n===16)trk("s2-n2-done");if(n===17)trk("s2-n3-done");if(n===18)trk("s2-n4-done");if(n===19)trk("s2-n5-done");if(n===20)trk("s2-n6-done");if(n===21)trk("s2-n7-done");}trk("night-"+n+"-done");go(Win);},
+ win(){const n=this.n;if(n===0){trk(this.def.clip?"c-done":"my-done");go(MyWin);return;}if(STREAM)trk("st-win");const first=!SAVE.done.includes(n);Win.got=first?3:1;SAVE.stars=(SAVE.stars||0)+Win.got;save();if(first){SAVE.done.push(n);SAVE.dday[n]=localDay();SAVE.sawP=n;save();if(n===1){trk("core-done");if(!firstTap)trk("n1-watch-win");}if(n===3)trk("ch1-done");if(n===10)trk("ch2-done");if(n===14)trk("season1-done");if(n===15)trk("s2-n1-done");if(n===22)trk("s2-n8-done");if(n===23)trk("s2-n9-done");if(n===24)trk("s2-n10-done");if(n===25)trk("s2-n11-done");if(n===26)trk("s2-n12-done");if(n===27)trk("s2-n13-done");if(n===28)trk("s2-n14-done");if(n===29)trk("s2-n15-done");if(n===30)trk("s2-n16-done");if(n===16)trk("s2-n2-done");if(n===17)trk("s2-n3-done");if(n===18)trk("s2-n4-done");if(n===19)trk("s2-n5-done");if(n===20)trk("s2-n6-done");if(n===21)trk("s2-n7-done");}trk("night-"+n+"-done");go(Win);},
  update(dt){const b=this.beat;this.pt+=dt;
   if(this.phase==="between"&&this.pt>1.1)this.setupBeat();
   if(!firstTap&&!STREAM&&this.phase==="intro"&&this.pt>(this.n===1&&!SAVE.done.length?.5:1.2)){trk("auto-intro");this.setupBeat();return;}
@@ -2175,6 +2175,47 @@ function share(){const n=Night.n,url="https://ranta46.github.io/TheHush/?src=sha
   try{if(navigator.share){navigator.share({title:"Gloamrun: Rook and the Hush",text,url}).catch(()=>{});return;}}catch(e){}
   try{navigator.clipboard.writeText(text+" "+url).then(()=>{Win.shared=2;}).catch(()=>{});}catch(e){}}
 
+
+// ---------- ONLY YOU SAW (2027-01-02, library USE NEXT 3 "nobody thanks him - only you saw"; strategy #121 Spiritfarer hugs) ----------
+// after a new night, the first visit to the Carriage: everyone sleeps, Rook does one small kind thing nobody sees. Only the player saw. They can thank him.
+function goHome(){if(SAVE.sawP&&!STREAM&&PASS[NIGHTS[SAVE.sawP].pass])go(Saw);else go(Home);}
+const SAW_ACT=["Rook puts a blanket on {p}.","Rook lights {p}\u2019s candle again."];
+const Saw={name:"saw",enter(){this.n=SAVE.sawP;SAVE.sawP=0;save();this.th=-1;this.tk=0;this.tk2=0;trk("saw-see");},
+ tap(p){if(this.th<0&&this.t<4.8)this.t=4.8;},
+ thank(){if(this.th>=0)return;this.th=0;SAVE.thx=(SAVE.thx||0)+1;save();trk("saw-thank");if(SAVE.thx===1)trk("saw-thank-first");trkOnce("saw-thank-n"+Math.min(this.n,99));keySpeed=8;},
+ draw(t,dt){const T=this.t,n=this.n,p=PASS[NIGHTS[n].pass],act=n%2;
+  interior(SAVE.sty.w);ctx.fillStyle="rgba(8,6,16,.62)";ctx.fillRect(VX,VY,VW,VH);
+  for(let i=0;i<3;i++){const x=30+i*110;carriageWindow(x,120,80,110);ctx.save();rr(x,120,80,110,10);ctx.clip();nightSky(t+i);ctx.restore();}
+  // seat + the sleeping passenger
+  const sx=246,sy=372;ctx.fillStyle="#3a2a30";rr(sx-44,sy+14,88,34,8);ctx.fill();ctx.fillStyle="#4a3038";rr(sx-44,sy-26,88,42,8);ctx.fill();
+  drawPassenger(p,sx,sy+2,1.15,0);
+  const u=Math.max(0,Math.min(1,(T-1.1)/1.2));
+  if(act===0&&u>0){const h=34*u;ctx.fillStyle="#8a3a34";rr(sx-34,sy+30-h,68,h,10);ctx.fill();ctx.fillStyle="#d6a64a";for(let k=0;k<3;k++)ctx.fillRect(sx-34,sy+30-h+8+k*9,68*(h>8+k*9?1:0),2);}
+  if(act===1){const lit=T>1.9;if(lit){const g=ctx.createRadialGradient(sx+52,sy-4,2,sx+52,sy-4,70);g.addColorStop(0,"rgba(255,210,122,.45)");g.addColorStop(1,"rgba(255,210,122,0)");ctx.fillStyle=g;ctx.fillRect(sx-30,sy-80,160,150);}ctx.fillStyle=C.brassD||"#8a6a2a";ctx.fillRect(sx+38,sy+31,28,4);ctx.fillRect(sx+49,sy+35,6,12);candle(sx+52,sy+26,lit,0);}
+  // z z z
+  for(let k=0;k<3;k++){const zt=(t*.6+k/3)%1;ctx.globalAlpha=1-zt;txt("z",sx+20+zt*18,sy-34-zt*40,12+k*3,C.fg,"center",SANS,"800");}ctx.globalAlpha=1;
+  // Rook tiptoes in, does it, tiptoes back, looks at you
+  let rx=118,lk=0;if(T<1)rx=40+T*110;else if(T<2.6)rx=150;else if(T<3.4)rx=150-(T-2.6)*40;if(T<1)lk=1;else if(T<2.6)lk=1;else if(T<3.4)lk=-1;
+  if(T>1.8&&!this.tk){this.tk=1;SFX.tick();}
+  if(this.th<0)drawRook(rx,sy+16,.92,{t,still:T<3.4,key:keyA,eye:1,look:lk});
+  txt("Night "+n+" is over. Everyone sleeps.",W/2,60,15,C.muted,"center",SANS,"700");
+  if(T>1)txt(SAW_ACT[act].replace("{p}",p.name),W/2,88,16,C.candle,"center",SANS,"800");
+  if(this.th<0){
+   if(T>3.5){ctx.globalAlpha=Math.min(1,(T-3.5)*2);txt("Nobody saw.",W/2,470,20,C.fg,"center","Georgia,serif","800");ctx.globalAlpha=1;}
+   if(T>4.2){ctx.globalAlpha=Math.min(1,(T-4.2)*2);txt("...Only you.",W/2,506,26,C.candle,"center","Georgia,serif","900");ctx.globalAlpha=1;}
+   if(T>=4.8){button("sawthx",50,532,260,54,"Thank you, Rook",{primary:1,size:21});button("sawgo",110,596,140,34,"Carriage",{size:14});}
+   else txt("Tap to skip",W/2,612,11,"rgba(243,230,207,.35)","center",SANS,"600");
+   return;}
+  // he heard you
+  this.th+=dt;const th=this.th,line=th<1.3?"...Hmph.":(th<3?"...No one ever says that.":"*tick tick*");
+  ctx.fillStyle="rgba(8,6,16,.55)";ctx.fillRect(VX,VY,VW,VH);
+  drawRookFace(180,250,78,line,t);
+  ctx.fillStyle="rgba(255,120,140,"+Math.min(.55,th*.6)+")";ctx.beginPath();ctx.ellipse(150,292,12,6,0,0,7);ctx.ellipse(214,292,12,6,0,0,7);ctx.fill();
+  ctx.fillStyle="rgba(243,230,207,.95)";rr(40,348,280,46,12);ctx.fill();txt(line,180,372,18,"#1b1420","center",SANS,"800");
+  if(th>3&&!this.tk2){this.tk2=1;SFX.tick();setTimeout(SFX.tick,140);}
+  txt("You thanked Rook: "+SAVE.thx,W/2,430,14,C.candle,"center",SANS,"800");
+  if(th>3.4)txt("He will remember.",W/2,460,15,C.muted,"center",SANS,"700");
+  if(th>4.6)go(Home);}};
 // ---------- MAKE A NIGHT (fan tool, strategy #38: fans make and share their own night) ----------
 const BK=["count","hide","lights","hush","signal","find","hum","call","return","lure","shuffle","dawn","door","hang","ticket","snow","bells","beam","sway","follow","lamp","small","wish","wind","march","fire","knock","hook"];
 // beat settings = the latest story night that has this beat (so a fan night is as hard as the story)
@@ -2243,7 +2284,7 @@ const NameAsk={name:"nameask",after:"home",enter(){trk("name-ask");SAVE.nameAske
  ok(){if(this.said)return;const v=cleanName(this.el&&this.el.value);if(!v){this.msg="Type a name. Or tap Skip.";this.msgT=1.8;return;}
   SAVE.name=v;save();trk("name-set");Home.greeted=1;if(this.el)this.el.blur();this.leave();this.said="Hmph. "+v+". ...I will remember.";this.sayT=2.2;keySpeed=8;SFX.tick();},
  skip(){trk("name-skip");this.leave();this.cont();},
- cont(){const a=this.after;if(a==="next")playNight(2);else go(Home);},
+ cont(){const a=this.after;if(a==="next")playNight(2);else goHome();},
  draw(t,dt){nightSky(t);this.place();
   txt("ONE THING...",W/2,60,26,C.brass,"center","Georgia,serif","900");
   drawRook(180,250,1.15,{t,key:keyA,eye:1,beakUp:!this.said||this.sayT>1});
@@ -2272,7 +2313,9 @@ function onButton(id){
  if(id==="kno"){KeepLoad.no();return;}
  if(id.startsWith("pv-")){PlushVote.vote(id.slice(3));return;}
  if(id==="play"){playNight(nextNight());}
- else if(id==="home"){go(Home);}
+ else if(id==="home"){goHome();}
+ else if(id==="sawthx"){Saw.thank();}
+ else if(id==="sawgo"){trk("saw-skip");go(Home);}
  else if(id==="classic"){location.href="classic.html";}
  else if(id==="watch"){trk("watch-story");try{window.open(WATCH_URL,"_blank","noopener");}catch(e){location.href=WATCH_URL;}}
  else if(id==="nights"){go(Nights);}
