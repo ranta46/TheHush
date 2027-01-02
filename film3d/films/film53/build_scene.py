@@ -457,7 +457,7 @@ def gpos(t):
     if t < RET0: return held
     return lerp(held, NOSE, (t - RET0) / (RET1 - RET0))
 def grot(t):
-    if t < JOLT or t >= RET1 or t >= LOOP_T: return Euler((0, 0, 0))
+    if t < JOLT or t >= RET1 or t >= LOOP_T: return Euler((0, 0, math.pi))                # arms back over his ears
     if t < LAND: return Euler((t * 9, 0, t * 6))
     if t < GRAB: return Euler((math.radians(90), 0, math.radians(35)))
     return Euler((0, 0, math.radians(ryaw(t) + 180)))
