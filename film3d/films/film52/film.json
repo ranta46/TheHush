@@ -1,0 +1,182 @@
+{
+ "film_no": 57,
+ "title": "Under the Roof",
+ "night": 8,
+ "night_tag": "ROOK'S LOG - NIGHT 8",
+ "hud": "ROOK'S LOG - NIGHT 8",
+ "hud_note": "N = next free ROOK'S LOG night when posted (Night 8 follows Film 56 = Night 7). The finishing/posting run changes night_tag + hud if the order changes.",
+ "end_text": [
+  26.0,
+  "NIGHT 9 TOMORROW",
+  "Follow Rook"
+ ],
+ "pattern": "NEW OPENER (DATA RULE 4 test: frame 0 = the Hush's lit face close, eyes into the lens, no burned hook) + ONE THING TO GET BACK (a sleeping girl's red toy horse) + NOBODY THANKS HIM (first film) + FACE ON EVERY LINE + THE RULE (steps on Rook's blinks; under the roof it can't see them) + COUNT ITS STEPS (5) + DEW beats + HONEST KEY + LONELY CALL + LOOP",
+ "loop": true,
+ "burn_hook": false,
+ "ask_t0": 1.2,
+ "hook": "It steps when he blinks.",
+ "hook_corner": "top",
+ "hook_note": "DATA RULE 4 (01-01) test 1 of 4: the hook is NOT burned over frame 0 (post3d burn_hook false); it goes in the caption; the ask appears from 1.2 s after the face.",
+ "ask": "Count its steps.",
+ "title_suggestion": "😨Night 8😨 It can't see under a roof.",
+ "question": "Nobody saw what Rook did tonight. Did you?",
+ "caption_line": "The halt roof hides Rook's blinks. The girl sleeps through the whole night - only Dew and you saw what he did.",
+ "goal": {
+  "line": "Her toy fell out. Back I go.",
+  "object": "a sleeping girl's small red wooden toy horse on rockers, thrown out of her lap by the brake jolt; it slides down the icy platform past the roof's end",
+  "t_line": 2.65,
+  "t_insert": [
+   3.6,
+   4.1
+  ],
+  "t_return": 18.3
+ },
+ "synopsis": "Frame 0: the Hush's lit face, close, looking into the lens. Rook's lamp-eye blinks - step one slams down beside Birch Halt as the open car rolls in. Brakes: a sleeping girl's red toy horse flies out of her lap and slides down the icy platform, past the end of the little roof. 'Her toy fell out. Back I go.' He tilts the lantern onto her, a small nod, and runs. Step three, finger at its mouth. Under the roof he blinks - and nothing steps. 'It can't see under a roof.' At the roof's end the halt lamp dies - step four, right over the edge. Dew opens its beak to peep - Rook's wing-tip closes over it: '...Don't move.' He dashes out under its face, grabs the horse, runs back under the roof (a blink - nothing), out - a blink - step five lands right behind him. The car is already going. He tucks the horse into the sleeping girl's hands; she turns over and sleeps on, and the boy across never looks round. Rook's lamp-eye softens, a tiny shrug, one soft tick, a side-glance at you. '...Don't tell her.' 'Five steps. Did you get five?' 'Hmph. Too slow.' - three fast ticks, Dew bobs - '...Not a word.' Peep. At the front rail: '...Any train out there?' Only Dew's peep. One slow tick - and the face is back in the lens.",
+ "poster_t": 0.5,
+ "hush_reveal": "frame 0: lit face close, eyes into the lens (S0, far end of the halt); 1.0 s step 1 beside the platform end; 2.2 s big (2); 5.7 s in front of the roof, finger at its mouth (3); 9.8 s in the black over the roof's end (4); 13.6 s on the platform by the car (5); frozen in the halt light while the car rolls past; 26.0 s back to the frame-0 face (loop)",
+ "steps": [
+  1.0,
+  2.2,
+  5.7,
+  9.8,
+  13.6
+ ],
+ "nostep_blinks": [
+  8.1,
+  13.0
+ ],
+ "ticks": [
+  22.1,
+  22.22,
+  22.34
+ ],
+ "lines": [
+  [
+   2.65,
+   3.5,
+   "Her toy fell out. Back I go."
+  ],
+  [
+   7.05,
+   7.95,
+   "It can't see under a roof."
+  ],
+  [
+   10.2,
+   11.0,
+   "...Don't move."
+  ],
+  [
+   18.9,
+   19.6,
+   "...Don't tell her."
+  ],
+  [
+   19.85,
+   20.6,
+   "Five steps. Did you get five?"
+  ],
+  [
+   20.9,
+   21.8,
+   "Hmph. Too slow."
+  ],
+  [
+   22.8,
+   23.6,
+   "...Not a word."
+  ],
+  [
+   24.2,
+   25.3,
+   "...Any train out there?"
+  ]
+ ],
+ "hums": [
+  [
+   11.05,
+   0,
+   0.35
+  ]
+ ],
+ "moment": {
+  "t0": 17.6,
+  "t1": 20.7,
+  "word": "ONLY YOU SAW"
+ },
+ "dew_beats": {
+  "a_frame0": "Dew's head out of Rook's pocket on the seat-POV shot when step 1 lands (1.0 s); blinks at 1.05 s, does not flinch",
+  "b_peak": [
+   10.0,
+   11.0,
+   "Dew opens its beak to peep -> Rook lays his wing-tip over it, whisper '...Don't move.'"
+  ],
+  "c_after_key": "Dew bobs on the three fast ticks (22.1/22.22/22.34) + one tiny peep at 23.65 (honest key 2 s unchanged)",
+  "d_wish": "after '...Any train out there?' Dew's single peep at 25.6 is the only answer - one slow tick 25.9",
+  "extra": "19.0-20.0 Dew tilts its head at the sleeping girl (only Dew and the viewer saw)"
+ },
+ "love_beat": {
+  "a_choice_first": [
+   4.1,
+   5.2,
+   "Before he runs Rook tilts the car lantern onto the sleeping girl + a tiny nod"
+  ],
+  "b_peak": [
+   10.0,
+   11.0,
+   "the Dew shush"
+  ],
+  "c_nobody_thanks": [
+   17.6,
+   20.7,
+   "He tucks the toy horse into the sleeping girl's hands; she turns over and sleeps on, the boy keeps watching the far window; close-up: lamp-eye 1.0 -> 0.8, tiny wing/cap shrug, one soft tick (19.3), Dew's head tilt, 0.2 s side-glance to the lens (19.5), whisper '...Don't tell her.' - then the honest key"
+  ]
+ },
+ "refs": [
+  {
+   "ref": "おぱんちゅうさぎ (research 01-02, USE NEXT 3)",
+   "technique": "NOBODY THANKS HIM - ONLY YOU SAW",
+   "how_here": "The toy goes back into a SLEEPING girl's hands; she turns over and never knows, the boy watches the other window; 2 s face close-up (soft eye, shrug, soft tick, Dew tilt, side-glance) + '...Don't tell her.' before the honest key."
+  },
+  {
+   "ref": "Ovophobia + toothy-monster loop (DATA RULE 4, 01-01)",
+   "technique": "FACE AT FRAME 0, NO TEXT (test 1 of 4)",
+   "how_here": "Frame 0 and the loop tail = the Hush's lit face close, eyes into the lens, no burned hook (caption only); a steady two-drone bed from 0 s (no dip in 0-3 s); new opener, camera order and score bed vs Film 56."
+  },
+  {
+   "ref": "The Amazing Digital Circus: SIDESHOW + Plott (research 01-01, USE NEXT 2)",
+   "technique": "ONE THING TO GET BACK",
+   "how_here": "2.65 s face close-up goal in 7 words ('Her toy fell out. Back I go.'), 0.5 s insert of the red toy horse on the icy platform, the steps stand between him and it, returned at 18.3 s."
+  },
+  {
+   "ref": "Reddit Dummy + ride POV (research 12-31)",
+   "technique": "FACE ON EVERY LINE",
+   "how_here": "all 8 lines over Rook face close-ups (Dew in frame); moving seat POV at 1.0 s."
+  },
+  {
+   "ref": "CANON 12-13",
+   "technique": "IT MOVES WHEN THE LAMP BLINKS - COUNT ITS STEPS",
+   "how_here": "Five steps: four on blinks, one in the black; two blinks under the roof cost nothing (it can't see them) - paid off truthfully: 'Five steps. Did you get five?'"
+  },
+  {
+   "ref": "own Film 48 / Doomsday meme",
+   "technique": "ROOK'S HONEST KEY",
+   "how_here": "Same 2 s as Films 48-56."
+  },
+  {
+   "ref": "What's your wish for 2027? (01-01 line)",
+   "technique": "ROOK'S LONELY CALL",
+   "how_here": "'...Any train out there?' - Dew's peep - one slow tick."
+  }
+ ],
+ "clever_move": "The Hush looks down from above, so under the halt's little roof it cannot see Rook's lamp-eye blink - blinks under the roof cost no step. He runs the length of the roof to the toy, dashes out only for the grab, and the one blink he makes in the open lands step five behind him as the car leaves.",
+ "egg": "LANTERNFOLD lantern on the snowy front corner of the halt roof (visible 11.1-14.5 s from the platform and the track)",
+ "gate": {
+  "premise": "A giant that steps every time Rook blinks can't see under a roof - and a sleeping girl's toy lies just past the roof's end.",
+  "pattern": "face-first opener + goal + rule + live step count (5) + nobody thanks him + face on every line + honest key + lonely call + loop",
+  "frame0": "The Hush's lit bone mask fills the frame width, green-white eyes straight into the lens, no text except the ROOK'S LOG tag; 1.0 s cut to the moving seat POV as step 1 lands",
+  "comment_moment": "She sleeps through it - only Dew and you saw -> 'Nobody saw what Rook did tonight. Did you?'"
+ },
+ "similarity_note": "Must pass film3d/similarity.py vs Film 56 before it takes a YouTube day (new opener, new camera order, new score bed).",
+ "vertical": true
+}

@@ -43,7 +43,9 @@ def main_v(fd, raw, meta):
     ins += ["-i", os.path.join(tmp, "hook.png"), "-i", os.path.join(tmp, "ask.png")]
     et = meta.get("end_text")   # TWO NIGHTS (2026-12-23): [t0, "NIGHT 1 of 2", "Night 2 tomorrow"] burned over the last frames, replaces the ask
     ask_end = float(et[0]) if et else 1e9
-    flt += f"{last}[{n}:v]overlay=0:0:enable='lt(t,3.2)'[h];[h][{n+1}:v]overlay=0:0:enable='between(t,3.2,{ask_end})'[ha]"
+    # DATA RULE 4 (2027-01-01): film.json "burn_hook": false = no hook text over frame 0 (caption only); the ask starts at "ask_t0"
+    h_end = 3.2 if meta.get("burn_hook", True) else 0.0; a_t0 = float(meta.get("ask_t0", 3.2))
+    flt += f"{last}[{n}:v]overlay=0:0:enable='lt(t,{h_end})'[h];[h][{n+1}:v]overlay=0:0:enable='between(t,{a_t0},{ask_end})'[ha]"
     last, k = "[ha]", n + 2
     if meta.get("night_tag"):   # small series tag at the left of the hook strip ("NIGHT 1"), until the end text
         from PIL import ImageDraw, ImageFont
