@@ -1533,7 +1533,7 @@
   "title": "The Lever",
   "date_made": "2027-01-02",
   "frames": 649,
-  "status": "rendering",
+  "status": "stock",
   "night": 9,
   "series": "rooks-log",
   "clever_move": "The points lever is too heavy for a crow, so Rook stands on it, hops off and blinks long on purpose: the giant's step comes down on the lever and throws the points; the car takes the branch and leaves it on the old line (5 steps).",
@@ -1549,6 +1549,13 @@
   "first_comment": "Nobody saw what Rook did tonight. Did you?",
   "egg": "LANTERNFOLD lantern on the signal box's window sill (5.2-7.45 s, 11.1-12.4 s)",
   "note": "Finish like Film 57: encode 720x1280 (patch blender_encode resolution), pull raw.mp4 by base64 through Blender if the folder is not readable, post3d, check similarity.py vs Film 57.",
-  "vertical": true
+  "vertical": true,
+  "video": "gloamrun/films/gloamrun_film58_9x16.mp4",
+  "poster": "gloamrun/films/gloamrun_film58_poster.jpg",
+  "moment_video": "gloamrun/shorts/gloamrun_film58_moment.mp4",
+  "duration": 28.05,
+  "video_sha": "6bec3679b93e4f05",
+  "finished": "2027-01-02 ~15:45 PC clock (render done ~14:10, encoded 720x1280 via Blender, raw pulled by base64 - md5 checked; post3d)",
+  "similarity_vs_57": "audio 0.85 picture 0.34 TOO CLOSE (similarity.py) - YouTube: give it a day away from Film 57 or change the audio; TT/IG/FB etc. fine"
  }
 ]
